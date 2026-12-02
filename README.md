@@ -7,6 +7,8 @@ noticias que de verdad importan, agrupadas por tema, con su fuente y sin ruido.
 La web está pensada para publicarse sola: recoge fuentes, genera la semana,
 construye el sitio estático y lo deja listo para desplegar sin intervención manual.
 
+Publicada en <https://jlmf12.github.io/noticias-semanales/>.
+
 ## Cómo funciona
 
 1. Cada día, `npm run recoger` lee las fuentes de `data/fuentes.json` y guarda
