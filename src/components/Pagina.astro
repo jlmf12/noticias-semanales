@@ -5,30 +5,29 @@ import Setmana from './Setmana.astro';
 import Peu from './Peu.astro';
 import Mapa from './Mapa.astro';
 import { empreses, agrupaPerMes, mesDeSetmana } from '../lib/dades.js';
-import { BASE, T, nomMes } from '../lib/i18n.js';
-// permanent: la pàgina d'una setmana (només aquella amb cos; la resta, en resum). Si no, la portada (totes senceres).
-const { lang, setmanes, oberta, permanent, title, description, ogImage, ogAlt, url, alternates } = Astro.props;
-// A la permanent d'una setmana que no és la més nova, filtre.js hi fa scroll en carregar.
+import { BASE, T, nomMes } from '../lib/textos.js';
+// permanent: la página de una semana (solo esa con cuerpo; las demás, resumidas). Si no, la portada completa.
+const { setmanes, oberta, permanent, title, description, ogImage, ogAlt, url } = Astro.props;
+// En la permanente de una semana que no es la más nueva, filtro.js hace scroll al cargar.
 const obre = permanent && oberta !== setmanes[0]?.week ? oberta : undefined;
-// La llista, per mesos (el del dijous de cada setmana): obert el de la setmana oberta, la resta plegats.
 const grups = agrupaPerMes(setmanes);
 const objectiu = setmanes.find((s) => s.week === oberta);
 const mesObert = objectiu ? mesDeSetmana(objectiu) : undefined;
 ---
-<Base {lang} {title} {description} {ogImage} {ogAlt} {url} {alternates}>
+<Base {title} {description} {ogImage} {ogAlt} {url}>
   <main class="pagina">
-    <Capcalera {lang} {alternates} />
-    <Mapa setmanes={setmanes} empreses={empreses()} {lang} propia={permanent ? oberta : undefined} />
+    <Capcalera />
+    <Mapa setmanes={setmanes} empreses={empreses()} propia={permanent ? oberta : undefined} />
     <div id="setmanes" data-obre={obre}>
-      {setmanes.length === 0 && <p class="buit">{T[lang].buit}</p>}
+      {setmanes.length === 0 && <p class="buit">{T.buit}</p>}
       {grups.map((g) => (
         <details class="mes" data-mes={g.mes} open={g.mes === mesObert}>
-          <summary><span class="mes-nom">{nomMes(g.mes, lang)}</span></summary>
-          {g.setmanes.map((s) => <Setmana setmana={s} {lang} oberta={s.week === oberta} resum={permanent && s.week !== oberta} />)}
+          <summary><span class="mes-nom">{nomMes(g.mes)}</span><span class="mes-recompte">{T.setmanes(g.setmanes.length)}</span></summary>
+          {g.setmanes.map((s) => <Setmana setmana={s} oberta={s.week === oberta} resum={permanent && s.week !== oberta} />)}
         </details>
       ))}
     </div>
-    <Peu {lang} />
-    <script is:inline src={`${BASE}/filtre.js`} defer></script>
+    <Peu />
+    <script is:inline src={`${BASE}/filtro.js`} defer></script>
   </main>
 </Base>

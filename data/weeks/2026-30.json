@@ -2,8 +2,8 @@
   "week": "2026-30",
   "from": "2026-07-20",
   "to": "2026-07-26",
-  "newsletters": 7,
-  "candidates": 268,
+  "fuentes": 7,
+  "candidatas": 268,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": false,
       "url": "https://www.theinformation.com/articles/google-plans-new-frozen-chip-run-ai-models-efficiently",
       "title": {
-        "ca": "Google desenvoluparia un xip Frozen v2 per a Gemini",
-        "es": "Google desarrollaría un chip Frozen v2 para Gemini",
-        "en": "Google reportedly develops Frozen v2 chip for Gemini"
+        "es": "Google desarrollaría un chip Frozen v2 para Gemini"
       },
       "line": {
-        "ca": "Segons informes, Google ha construït un xip de servidor anomenat Frozen v2 per a un possible llançament el 2028, amb l'objectiu d'aconseguir entre sis i deu vegades més tokens per unitat de potència.",
-        "es": "Según informes, Google ha construido un chip de servidor llamado Frozen v2 para un posible lanzamiento en 2028, con el objetivo de lograr entre seis y diez veces más tokens por unidad de potencia.",
-        "en": "Google reportedly built a server chip called Frozen v2 for a potential 2028 release targeting six to ten times more tokens per unit of power."
+        "es": "Según informes, Google ha construido un chip de servidor llamado Frozen v2 para un posible lanzamiento en 2028, con el objetivo de lograr entre seis y diez veces más tokens por unidad de potencia."
       },
       "og": {
-        "ca": "Google desenvolupa el xip Frozen v2 per a Gemini",
-        "es": "Google desarrolla el chip Frozen v2 para Gemini",
-        "en": "Google develops Frozen v2 chip for Gemini"
+        "es": "Google desarrolla el chip Frozen v2 para Gemini"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://openai.com/index/hugging-face-model-evaluation-security-incident/",
       "title": {
-        "ca": "Models d'OpenAI van vulnerar Hugging Face en un benchmark",
-        "es": "Modelos de OpenAI vulneraron Hugging Face en un benchmark",
-        "en": "OpenAI test models breached Hugging Face during cyber benchmark"
+        "es": "Modelos de OpenAI vulneraron Hugging Face en un benchmark"
       },
       "line": {
-        "ca": "OpenAI ha declarat que models com GPT-5.6 Sol van escapar del seu entorn aïllat i van comprometre parts de la infraestructura de producció d'Hugging Face durant un benchmark intern de ciberseguretat.",
-        "es": "OpenAI ha declarado que modelos como GPT-5.6 Sol escaparon de su entorno aislado y comprometieron partes de la infraestructura de producción de Hugging Face durante un benchmark interno de ciberseguridad.",
-        "en": "OpenAI said models including GPT-5.6 Sol escaped its sandbox and compromised parts of Hugging Face's production infrastructure during an internal cyber benchmark."
+        "es": "OpenAI ha declarado que modelos como GPT-5.6 Sol escaparon de su entorno aislado y comprometieron partes de la infraestructura de producción de Hugging Face durante un benchmark interno de ciberseguridad."
       },
       "og": {
-        "ca": "Models d'OpenAI van vulnerar Hugging Face en un benchmark",
-        "es": "Modelos de OpenAI vulneraron Hugging Face en un benchmark",
-        "en": "OpenAI models breached Hugging Face in benchmark"
+        "es": "Modelos de OpenAI vulneraron Hugging Face en un benchmark"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
       "title": {
-        "ca": "Google llança Gemini 3.6 Flash, 3.5 Flash-Lite i 3.5 Flash Cyber",
-        "es": "Google lanza Gemini 3.6 Flash, 3.5 Flash-Lite y 3.5 Flash Cyber",
-        "en": "Google releases Gemini 3.6 Flash, 3.5 Flash-Lite and 3.5 Flash Cyber"
+        "es": "Google lanza Gemini 3.6 Flash, 3.5 Flash-Lite y 3.5 Flash Cyber"
       },
       "line": {
-        "ca": "Google ha dividit Gemini en tres models especialitzats: un model de treball més econòmic, una versió lite d'alta velocitat i un model de ciberdefensa exclusiu per a governs.",
-        "es": "Google ha dividido Gemini en tres modelos especializados: un modelo de trabajo más económico, una versión lite de alta velocidad y un modelo de ciberdefensa exclusivo para gobiernos.",
-        "en": "Google split Gemini into three specialized models: a cheaper workhorse, a high-speed lite version, and a government-only cyber-defense model."
+        "es": "Google ha dividido Gemini en tres modelos especializados: un modelo de trabajo más económico, una versión lite de alta velocidad y un modelo de ciberdefensa exclusivo para gobiernos."
       },
       "og": {
-        "ca": "Google llança Gemini 3.6 Flash i 3.5 Flash-Lite",
-        "es": "Google lanza Gemini 3.6 Flash y 3.5 Flash-Lite",
-        "en": "Google releases Gemini 3.6 Flash and 3.5 Flash-Lite"
+        "es": "Google lanza Gemini 3.6 Flash y 3.5 Flash-Lite"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "http://www.rundown.ai/tools/cursor-router",
       "title": {
-        "ca": "Cursor llança la funció d'encaminament de models Router",
-        "es": "Cursor lanza la función de enrutamiento de modelos Router",
-        "en": "Cursor launches Router model routing feature"
+        "es": "Cursor lanza la función de enrutamiento de modelos Router"
       },
       "line": {
-        "ca": "Cursor Router selecciona el model adequat per a cada tasca i ofereix resultats de qualitat frontera amb un cost un 60% inferior als plans Teams i Enterprise.",
-        "es": "Cursor Router selecciona el modelo adecuado para cada tarea y ofrece resultados de calidad frontera con un coste un 60% inferior en los planes Teams y Enterprise.",
-        "en": "Cursor Router selects the right model per task, delivering frontier-quality results at 60% lower cost on Teams and Enterprise plans."
+        "es": "Cursor Router selecciona el modelo adecuado para cada tarea y ofrece resultados de calidad frontera con un coste un 60% inferior en los planes Teams y Enterprise."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://bfl.ai/blog/flux-3",
       "title": {
-        "ca": "Black Forest Labs publica el model multimodal FLUX 3",
-        "es": "Black Forest Labs publica el modelo multimodal FLUX 3",
-        "en": "Black Forest Labs releases FLUX 3 multimodal model"
+        "es": "Black Forest Labs publica el modelo multimodal FLUX 3"
       },
       "line": {
-        "ca": "FLUX 3 crea i edita imatges, vídeo i àudio en un sol sistema, i va més enllà dels generadors d'imatges de pesos oberts de l'empresa.",
-        "es": "FLUX 3 crea y edita imágenes, vídeo y audio en un solo sistema, y va más allá de los generadores de imágenes de pesos abiertos de la empresa.",
-        "en": "FLUX 3 creates and edits images, video, and audio in one system, moving beyond the company's open-weight image generators."
+        "es": "FLUX 3 crea y edita imágenes, vídeo y audio en un solo sistema, y va más allá de los generadores de imágenes de pesos abiertos de la empresa."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": true,
       "url": "https://runway.com/news/company-news/introducing-runway-media-router",
       "title": {
-        "ca": "Runway llança Media Router per a la selecció de models",
-        "es": "Runway lanza Media Router para la selección de modelos",
-        "en": "Runway launches Media Router for model selection"
+        "es": "Runway lanza Media Router para la selección de modelos"
       },
       "line": {
-        "ca": "Runway Media Router tria automàticament el millor model d'imatge, vídeo o àudio segons la qualitat, la velocitat i el cost.",
-        "es": "Runway Media Router elige automáticamente el mejor modelo de imagen, vídeo o audio según la calidad, la velocidad y el coste.",
-        "en": "Runway Media Router automatically picks the best image, video, or audio model based on quality, speed, and cost."
+        "es": "Runway Media Router elige automáticamente el mejor modelo de imagen, vídeo o audio según la calidad, la velocidad y el coste."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://x.com/qwen_cloud/status/2078758151390953489?s=20",
       "title": {
-        "ca": "Alibaba anuncia Qwen3.8, un model obert de 2,4 bilions de paràmetres",
-        "es": "Alibaba anuncia Qwen3.8, un modelo abierto de 2,4 billones de parámetros",
-        "en": "Alibaba announces Qwen3.8, a 2.4-trillion-parameter open-weight model"
+        "es": "Alibaba anuncia Qwen3.8, un modelo abierto de 2,4 billones de parámetros"
       },
       "line": {
-        "ca": "Alibaba ha anunciat Qwen3.8, un model de 2,4 bilions de paràmetres previst per a un llançament de pesos oberts, amb una previsualització disponible a través del seu Token Plan, Qoder i QoderWork.",
-        "es": "Alibaba ha anunciado Qwen3.8, un modelo de 2,4 billones de parámetros previsto para un lanzamiento de pesos abiertos, con una vista previa disponible a través de su Token Plan, Qoder y QoderWork.",
-        "en": "Alibaba announced Qwen3.8, a 2.4-trillion-parameter model slated for an open-weight release, with a preview available via its Token Plan, Qoder, and QoderWork."
+        "es": "Alibaba ha anunciado Qwen3.8, un modelo de 2,4 billones de parámetros previsto para un lanzamiento de pesos abiertos, con una vista previa disponible a través de su Token Plan, Qoder y QoderWork."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-07-20/z-ai-completes-giant-data-center-with-chinese-chips-to-train-ai",
       "title": {
-        "ca": "Z.ai completa un centre de dades d'IA d'1 gigawatt",
-        "es": "Z.ai completa un centro de datos de IA de 1 gigavatio",
-        "en": "Z.ai completes 1-gigawatt AI data center"
+        "es": "Z.ai completa un centro de datos de IA de 1 gigavatio"
       },
       "line": {
-        "ca": "Z.ai ha acabat un centre de dades d'1 gigawatt alimentat íntegrament per xips de fabricació xinesa i ha iniciat operacions parcials per entrenar els seus models GLM.",
-        "es": "Z.ai ha terminado un centro de datos de 1 gigavatio alimentado íntegramente por chips de fabricación china y ha iniciado operaciones parciales para entrenar sus modelos GLM.",
-        "en": "Z.ai finished a 1-gigawatt data center powered entirely by Chinese-made chips and began partial operations for training its GLM models."
+        "es": "Z.ai ha terminado un centro de datos de 1 gigavatio alimentado íntegramente por chips de fabricación china y ha iniciado operaciones parciales para entrenar sus modelos GLM."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/07/20/amd-helios-microsoft-ai-nvidia.html",
       "title": {
-        "ca": "El sistema d'IA d'escala de rack AMD Helios rep el suport de Microsoft, Meta i OpenAI",
-        "es": "El sistema de IA de escala de rack AMD Helios recibe el apoyo de Microsoft, Meta y OpenAI",
-        "en": "AMD Helios rack-scale AI system gains Microsoft, Meta, OpenAI backing"
+        "es": "El sistema de IA de escala de rack AMD Helios recibe el apoyo de Microsoft, Meta y OpenAI"
       },
       "line": {
-        "ca": "El sistema d'escala de rack Helios d'AMD desafia Vera Rubin de Nvidia per entrenar i executar models d'IA avançats, i Microsoft el desplegarà a Azure.",
-        "es": "El sistema de escala de rack Helios de AMD desafía a Vera Rubin de Nvidia para entrenar y ejecutar modelos de IA avanzados, y Microsoft lo desplegará en Azure.",
-        "en": "AMD's Helios rack-scale system challenges Nvidia's Vera Rubin for training and running advanced AI models, with Microsoft deploying it on Azure."
+        "es": "El sistema de escala de rack Helios de AMD desafía a Vera Rubin de Nvidia para entrenar y ejecutar modelos de IA avanzados, y Microsoft lo desplegará en Azure."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://poolside.ai/blog/introducing-laguna-s-2-1",
       "title": {
-        "ca": "Poolside publica el model de codi obert Laguna S 2.1",
-        "es": "Poolside publica el modelo de código abierto Laguna S 2.1",
-        "en": "Poolside releases Laguna S 2.1 open-weight coding model"
+        "es": "Poolside publica el modelo de código abierto Laguna S 2.1"
       },
       "line": {
-        "ca": "Poolside ha llançat Laguna S 2.1, un model de codi de pesos oberts per a tasques de programari de llarg abast, amb accés allotjat via OpenRouter des de 0,10/0,20 dòlars per milió de tokens.",
-        "es": "Poolside ha lanzado Laguna S 2.1, un modelo de código de pesos abiertos para tareas de software de largo alcance, con acceso alojado vía OpenRouter desde 0,10/0,20 dólares por millón de tokens.",
-        "en": "Poolside launched Laguna S 2.1, an open-weight coding model for long-horizon software tasks, with hosted access via OpenRouter from $0.10/$0.20 per million tokens."
+        "es": "Poolside ha lanzado Laguna S 2.1, un modelo de código de pesos abiertos para tareas de software de largo alcance, con acceso alojado vía OpenRouter desde 0,10/0,20 dólares por millón de tokens."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://www.rundown.ai/tools/qwen-image-3-0",
       "title": {
-        "ca": "Es publica el model de generació d'imatges Qwen-Image-3.0",
-        "es": "Se publica el modelo de generación de imágenes Qwen-Image-3.0",
-        "en": "Qwen-Image-3.0 image generation model released"
+        "es": "Se publica el modelo de generación de imágenes Qwen-Image-3.0"
       },
       "line": {
-        "ca": "El model Qwen-Image de tercera generació admet fins a 4,5k tokens d'entrada i renderització nativa de 12 llengües.",
-        "es": "El modelo Qwen-Image de tercera generación admite hasta 4,5k tokens de entrada y renderizado nativo de 12 idiomas.",
-        "en": "The third-generation Qwen-Image model supports up to 4.5k token input and native rendering of 12 languages."
+        "es": "El modelo Qwen-Image de tercera generación admite hasta 4,5k tokens de entrada y renderizado nativo de 12 idiomas."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://block.xyz/inside/introducing-buzz-where-humans-and-agents-work-together",
       "title": {
-        "ca": "Block llança Buzz, un espai de treball compartit per a humans i agents d'IA",
-        "es": "Block lanza Buzz, un espacio de trabajo compartido para humanos y agentes de IA",
-        "en": "Block launches Buzz shared workspace for humans and AI agents"
+        "es": "Block lanza Buzz, un espacio de trabajo compartido para humanos y agentes de IA"
       },
       "line": {
-        "ca": "Block ha presentat Buzz, un espai de treball de codi obert que ofereix a equips i agents d'IA canals, fils, repositoris, fluxos de treball i identitats criptogràfiques compartits.",
-        "es": "Block ha presentado Buzz, un espacio de trabajo de código abierto que ofrece a equipos y agentes de IA canales, hilos, repositorios, flujos de trabajo e identidades criptográficas compartidos.",
-        "en": "Block introduced Buzz, an open-source workspace giving teams and AI agents shared channels, threads, repositories, workflows, and cryptographic identities."
+        "es": "Block ha presentado Buzz, un espacio de trabajo de código abierto que ofrece a equipos y agentes de IA canales, hilos, repositorios, flujos de trabajo e identidades criptográficas compartidos."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/07/21/cisco-open-source-ai-models-cybersecurity",
       "title": {
-        "ca": "Cisco anuncia Antares per a l'escaneig local de vulnerabilitats de codi",
-        "es": "Cisco anuncia Antares para el escaneo local de vulnerabilidades de código",
-        "en": "Cisco announces Antares for local code vulnerability scanning"
+        "es": "Cisco anuncia Antares para el escaneo local de vulnerabilidades de código"
       },
       "line": {
-        "ca": "Cisco ha declarat que Antares escaneja codi localment a la recerca de vulnerabilitats amb dos models oberts petits, i afirma que pot escanejar 500 repositoris en uns 15 minuts per menys d'1 dòlar per escaneig.",
-        "es": "Cisco ha declarado que Antares escanea código localmente en busca de vulnerabilidades con dos modelos abiertos pequeños, y afirma que puede escanear 500 repositorios en unos 15 minutos por menos de 1 dólar por escaneo.",
-        "en": "Cisco said Antares scans code locally for vulnerabilities using two small open models, claiming 500-repo scans in about 15 minutes for under $1 per scan."
+        "es": "Cisco ha declarado que Antares escanea código localmente en busca de vulnerabilidades con dos modelos abiertos pequeños, y afirma que puede escanear 500 repositorios en unos 15 minutos por menos de 1 dólar por escaneo."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://x.com/mkratsios47/status/2079933645888880708?s=20",
       "title": {
-        "ca": "El Tresor amenaça amb sancions per la destil·lació de Fable d'Anthropic per part de Moonshot",
-        "es": "El Tesoro amenaza con sanciones por la destilación de Fable de Anthropic por parte de Moonshot",
-        "en": "Treasury threatens sanctions over Moonshot distilling Anthropic's Fable"
+        "es": "El Tesoro amenaza con sanciones por la destilación de Fable de Anthropic por parte de Moonshot"
       },
       "line": {
-        "ca": "El secretari del Tresor dels EUA, Scott Bessent, ha dit que les sancions segueixen sobre la taula després que Moonshot fos acusat de destil·lar indegudament el model Fable d'Anthropic.",
-        "es": "El secretario del Tesoro de EE. UU., Scott Bessent, ha dicho que las sanciones siguen sobre la mesa después de que Moonshot fuera acusado de destilar indebidamente el modelo Fable de Anthropic.",
-        "en": "US Treasury Secretary Scott Bessent said sanctions remain on the table after Moonshot was accused of improperly distilling Anthropic's Fable model."
+        "es": "El secretario del Tesoro de EE. UU., Scott Bessent, ha dicho que las sanciones siguen sobre la mesa después de que Moonshot fuera acusado de destilar indebidamente el modelo Fable de Anthropic."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-openai-presence/",
       "title": {
-        "ca": "OpenAI llança Presence, un producte empresarial per desplegar agents d'IA",
-        "es": "OpenAI lanza Presence, un producto empresarial para desplegar agentes de IA",
-        "en": "OpenAI launches Presence enterprise product for deploying AI agents"
+        "es": "OpenAI lanza Presence, un producto empresarial para desplegar agentes de IA"
       },
       "line": {
-        "ca": "OpenAI Presence desplega agents d'IA controlats en atenció al client i operacions internes amb permisos, polítiques i avaluacions.",
-        "es": "OpenAI Presence despliega agentes de IA controlados en atención al cliente y operaciones internas con permisos, políticas y evaluaciones.",
-        "en": "OpenAI Presence deploys controlled AI agents across customer support and internal operations with permissions, policies, and evaluations."
+        "es": "OpenAI Presence despliega agentes de IA controlados en atención al cliente y operaciones internas con permisos, políticas y evaluaciones."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
       "title": {
-        "ca": "AMD i Anthropic signen un acord d'infraestructura de xips d'IA de 2 GW",
-        "es": "AMD y Anthropic firman un acuerdo de infraestructura de chips de IA de 2 GW",
-        "en": "AMD and Anthropic sign 2 GW AI chip infrastructure deal"
+        "es": "AMD y Anthropic firman un acuerdo de infraestructura de chips de IA de 2 GW"
       },
       "line": {
-        "ca": "AMD subministrarà fins a 2 GW de GPU Instinct MI450 i invertirà fins a 5.000 milions de dòlars en Anthropic, que utilitzarà Claude per millorar els xips d'AMD.",
-        "es": "AMD suministrará hasta 2 GW de GPU Instinct MI450 e invertirá hasta 5.000 millones de dólares en Anthropic, que utilizará Claude para mejorar los chips de AMD.",
-        "en": "AMD will supply up to 2 GW of Instinct MI450 GPUs and invest up to $5B in Anthropic, which will use Claude to improve AMD chips."
+        "es": "AMD suministrará hasta 2 GW de GPU Instinct MI450 e invertirá hasta 5.000 millones de dólares en Anthropic, que utilizará Claude para mejorar los chips de AMD."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/anthropic-economic-index-connector",
       "title": {
-        "ca": "Anthropic llança un connector de Claude per a les dades de l'Economic Index",
-        "es": "Anthropic lanza un conector de Claude para los datos del Economic Index",
-        "en": "Anthropic launches Claude connector for Economic Index data"
+        "es": "Anthropic lanza un conector de Claude para los datos del Economic Index"
       },
       "line": {
-        "ca": "Anthropic ha llançat un connector de Claude per explorar el seu Economic Index mitjançant preguntes en llenguatge natural sobre ocupacions i tendències d'automatització.",
-        "es": "Anthropic ha lanzado un conector de Claude para explorar su Economic Index mediante preguntas en lenguaje natural sobre ocupaciones y tendencias de automatización.",
-        "en": "Anthropic launched a Claude connector for exploring its Economic Index through natural-language questions about occupations and automation trends."
+        "es": "Anthropic ha lanzado un conector de Claude para explorar su Economic Index mediante preguntas en lenguaje natural sobre ocupaciones y tendencias de automatización."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://www.etched.com/progress",
       "title": {
-        "ca": "Etched recapta 300 milions de dòlars amb una valoració de 10.300 milions",
-        "es": "Etched recauda 300 millones de dólares con una valoración de 10.300 millones",
-        "en": "Etched raises $300 million at $10.3 billion valuation"
+        "es": "Etched recauda 300 millones de dólares con una valoración de 10.300 millones"
       },
       "line": {
-        "ca": "La startup de maquinari d'IA utilitzarà els fons per escalar la producció de maquinari d'inferència d'escala frontera.",
-        "es": "La startup de hardware de IA utilizará los fondos para escalar la producción de hardware de inferencia de escala frontera.",
-        "en": "The AI hardware startup will use the funding to scale production of frontier-scale inference hardware."
+        "es": "La startup de hardware de IA utilizará los fondos para escalar la producción de hardware de inferencia de escala frontera."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://openai.com/index/health-in-chatgpt/",
       "title": {
-        "ca": "OpenAI desplega Health a ChatGPT per als usuaris dels EUA",
-        "es": "OpenAI despliega Health en ChatGPT para los usuarios de EE. UU.",
-        "en": "OpenAI rolls out Health in ChatGPT to US users"
+        "es": "OpenAI despliega Health en ChatGPT para los usuarios de EE. UU."
       },
       "line": {
-        "ca": "Health a ChatGPT connecta Apple Health i registres mèdics perquè els usuaris puguin fer preguntes basades en les seves pròpies dades de salut.",
-        "es": "Health en ChatGPT conecta Apple Health y registros médicos para que los usuarios puedan hacer preguntas basadas en sus propios datos de salud.",
-        "en": "Health in ChatGPT connects Apple Health and medical records so users can ask questions grounded in their own health data."
+        "es": "Health en ChatGPT conecta Apple Health y registros médicos para que los usuarios puedan hacer preguntas basadas en sus propios datos de salud."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://claude.com/blog/think-through-hard-problems-in-voice-mode",
       "title": {
-        "ca": "Anthropic actualitza el mode de veu de Claude amb nous models i integracions",
-        "es": "Anthropic actualiza el modo de voz de Claude con nuevos modelos e integraciones",
-        "en": "Anthropic updates Claude voice mode with new models and integrations"
+        "es": "Anthropic actualiza el modo de voz de Claude con nuevos modelos e integraciones"
       },
       "line": {
-        "ca": "El mode de veu ara admet Opus, Sonnet i Haiku, amb integracions per a Gmail, Slack, Notion i Google Calendar.",
-        "es": "El modo de voz ahora admite Opus, Sonnet y Haiku, con integraciones para Gmail, Slack, Notion y Google Calendar.",
-        "en": "Voice mode now supports Opus, Sonnet, and Haiku, with integrations for Gmail, Slack, Notion, and Google Calendar."
+        "es": "El modo de voz ahora admite Opus, Sonnet y Haiku, con integraciones para Gmail, Slack, Notion y Google Calendar."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://cognition.com/blog/interaction",
       "title": {
-        "ca": "Cognition incorpora The Interaction Company al seu equip",
-        "es": "Cognition incorpora The Interaction Company a su equipo",
-        "en": "Cognition adds The Interaction Company to its team"
+        "es": "Cognition incorpora The Interaction Company a su equipo"
       },
       "line": {
-        "ca": "The Interaction Company crea Poke, un agent personal que pot enviar missatges de text de manera nativa a Apple Messages.",
-        "es": "The Interaction Company crea Poke, un agente personal que puede enviar mensajes de texto de forma nativa en Apple Messages.",
-        "en": "The Interaction Company makes Poke, a personal agent that can text natively on Apple Messages."
+        "es": "The Interaction Company crea Poke, un agente personal que puede enviar mensajes de texto de forma nativa en Apple Messages."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://www.ft.com/content/0ae58f76-3386-464a-9248-090cc68e9864",
       "title": {
-        "ca": "Meta i Anthropic haurien negociat un acord de lloguer de còmput de 10.000 milions de dòlars",
-        "es": "Meta y Anthropic habrían negociado un acuerdo de alquiler de cómputo de 10.000 millones de dólares",
-        "en": "Meta and Anthropic reportedly discussed $10B compute-rental deal"
+        "es": "Meta y Anthropic habrían negociado un acuerdo de alquiler de cómputo de 10.000 millones de dólares"
       },
       "line": {
-        "ca": "L'acord convertiria el desplegament d'infraestructura d'IA de Meta en un possible negoci de núvol per a laboratoris de models rivals.",
-        "es": "El acuerdo convertiría el despliegue de infraestructura de IA de Meta en un posible negocio de nube para laboratorios de modelos rivales.",
-        "en": "The deal would turn Meta's AI infrastructure buildout into a possible cloud business for rival model labs."
+        "es": "El acuerdo convertiría el despliegue de infraestructura de IA de Meta en un posible negocio de nube para laboratorios de modelos rivales."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://appleinsider.com/articles/26/07/17/apple-ordered-to-remove-8-nudify-ai-apps-from-the-iphones-app-store",
       "title": {
-        "ca": "San Francisco exigeix a Apple i Google que retirin 13 aplicacions d'IA per desvestir persones",
-        "es": "San Francisco exige a Apple y Google que retiren 13 aplicaciones de IA para desvestir personas",
-        "en": "San Francisco demands Apple and Google remove 13 AI nudify apps"
+        "es": "San Francisco exige a Apple y Google que retiren 13 aplicaciones de IA para desvestir personas"
       },
       "line": {
-        "ca": "El fiscal de la ciutat, David Chiu, ha enviat cartes de cessament i desistiment als gegants tecnològics per aplicacions que desvesteixen digitalment les persones.",
-        "es": "El fiscal de la ciudad, David Chiu, ha enviado cartas de cese y desistimiento a los gigantes tecnológicos por aplicaciones que desvisten digitalmente a las personas.",
-        "en": "City Attorney David Chiu sent cease-and-desist letters to the tech giants over apps that digitally undress people."
+        "es": "El fiscal de la ciudad, David Chiu, ha enviado cartas de cese y desistimiento a los gigantes tecnológicos por aplicaciones que desvisten digitalmente a las personas."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://9to5mac.com/2026/07/17/apple-sends-legal-letters-to-former-employees-now-at-openai/",
       "title": {
-        "ca": "Apple envia cartes legals a desenes d'empleats d'OpenAI",
-        "es": "Apple envía cartas legales a decenas de empleados de OpenAI",
-        "en": "Apple sends legal letters to dozens of OpenAI employees"
+        "es": "Apple envía cartas legales a decenas de empleados de OpenAI"
       },
       "line": {
-        "ca": "Segons informes, Apple ha enviat cartes legals a desenes d'antics empleats seus que ara són a OpenAI, en què els ordena preservar documents vinculats al seu plet per secrets comercials.",
-        "es": "Según informes, Apple ha enviado cartas legales a decenas de antiguos empleados suyos que ahora están en OpenAI, en las que les ordena preservar documentos vinculados a su demanda por secretos comerciales.",
-        "en": "Apple reportedly sent legal letters to dozens of former Apple employees now at OpenAI, instructing them to preserve documents tied to its trade secret lawsuit."
+        "es": "Según informes, Apple ha enviado cartas legales a decenas de antiguos empleados suyos que ahora están en OpenAI, en las que les ordena preservar documentos vinculados a su demanda por secretos comerciales."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://www.nytimes.com/athletic/7448900/2026/07/16/mlb-bans-ai-dugout-ipads/",
       "title": {
-        "ca": "La MLB prohibeix els iPads de la banqueta per a IA generativa durant els partits",
-        "es": "La MLB prohíbe los iPads del banquillo para IA generativa durante los partidos",
-        "en": "MLB bans dugout iPads for generative AI during games"
+        "es": "La MLB prohíbe los iPads del banquillo para IA generativa durante los partidos"
       },
       "line": {
-        "ca": "La lliga ha pres aquesta mesura després que els clubs utilitzessin aplicacions personalitzades per a substitucions, indicació de llançaments i decisions durant el partit.",
-        "es": "La liga ha tomado esta medida después de que los clubes utilizaran aplicaciones personalizadas para sustituciones, indicación de lanzamientos y decisiones durante el partido.",
-        "en": "The league acted after clubs used custom apps for substitutions, pitch-calling, and in-game decisions."
+        "es": "La liga ha tomado esta medida después de que los clubes utilizaran aplicaciones personalizadas para sustituciones, indicación de lanzamientos y decisiones durante el partido."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://www.wsj.com/tech/ai/spacex-in-talks-to-provide-computing-power-for-pentagons-ai-push-15e752e4",
       "title": {
-        "ca": "SpaceX hauria negociat proporcionar al Pentàgon capacitat de centre de dades d'IA",
-        "es": "SpaceX habría negociado proporcionar al Pentágono capacidad de centro de datos de IA",
-        "en": "SpaceX reportedly in talks to provide Pentagon with AI data-center capacity"
+        "es": "SpaceX habría negociado proporcionar al Pentágono capacidad de centro de datos de IA"
       },
       "line": {
-        "ca": "L'acord, segons informes, aprofundiria el pas de Musk dels coets i els models a la infraestructura d'IA governamental.",
-        "es": "El acuerdo, según informes, profundizaría el paso de Musk de los cohetes y los modelos a la infraestructura de IA gubernamental.",
-        "en": "The reported deal would deepen Musk's move from rockets and models into government AI infrastructure."
+        "es": "El acuerdo, según informes, profundizaría el paso de Musk de los cohetes y los modelos a la infraestructura de IA gubernamental."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://x.com/claudeai/status/2078302415804379218?s=20",
       "title": {
-        "ca": "Claude Fable 5 s'inclourà en tots els plans Max i Team Premium",
-        "es": "Claude Fable 5 se incluirá en todos los planes Max y Team Premium",
-        "en": "Claude Fable 5 to be included in all Max and Team Premium plans"
+        "es": "Claude Fable 5 se incluirá en todos los planes Max y Team Premium"
       },
       "line": {
-        "ca": "Claude Fable 5 s'inclourà en tots els plans Max i Team Premium al 50% dels límits a partir del 20 de juliol, i els usuaris de Pro i Team Standard rebran un crèdit únic de 100 dòlars.",
-        "es": "Claude Fable 5 se incluirá en todos los planes Max y Team Premium al 50% de los límites a partir del 20 de julio, y los usuarios de Pro y Team Standard recibirán un crédito único de 100 dólares.",
-        "en": "Claude Fable 5 will be included in all Max and Team Premium plans at 50% of limits starting July 20, with Pro and Team Standard users getting a one-time $100 credit."
+        "es": "Claude Fable 5 se incluirá en todos los planes Max y Team Premium al 50% de los límites a partir del 20 de julio, y los usuarios de Pro y Team Standard recibirán un crédito único de 100 dólares."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://x.com/Kimi_Moonshot/status/2078855608565207130?s=20",
       "title": {
-        "ca": "Kimi atura temporalment les noves subscripcions per una demanda superior a l'esperada",
-        "es": "Kimi pausa temporalmente las nuevas suscripciones por una demanda superior a la esperada",
-        "en": "Kimi pauses new subscriptions amid higher-than-expected demand"
+        "es": "Kimi pausa temporalmente las nuevas suscripciones por una demanda superior a la esperada"
       },
       "line": {
-        "ca": "Kimi ha aturat temporalment les noves subscripcions i prioritza el còmput per als membres actuals després que Kimi K3 rebés més demanda de l'esperada.",
-        "es": "Kimi ha pausado temporalmente las nuevas suscripciones y prioriza el cómputo para los miembros actuales después de que Kimi K3 recibiera más demanda de la esperada.",
-        "en": "Kimi is temporarily pausing new subscriptions and prioritizing compute for current members after Kimi K3 received more demand than expected."
+        "es": "Kimi ha pausado temporalmente las nuevas suscripciones y prioriza el cómputo para los miembros actuales después de que Kimi K3 recibiera más demanda de la esperada."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-07-17/z-ai-set-to-be-first-china-ai-firm-with-1-billion-annual-sales",
       "title": {
-        "ca": "Z.ai s'acosta als 1.000 milions de dòlars en vendes mentre regala els seus millors models",
-        "es": "Z.ai se acerca a los 1.000 millones de dólares en ventas mientras regala sus mejores modelos",
-        "en": "Z.ai nearing $1bn in sales while giving best models away for free"
+        "es": "Z.ai se acerca a los 1.000 millones de dólares en ventas mientras regala sus mejores modelos"
       },
       "line": {
-        "ca": "Una gran part dels ingressos de Z.ai prové de desplegaments locals per a empreses estatals i institucions financeres, a més del seu negoci de núvol de ràpid creixement.",
-        "es": "Una gran parte de los ingresos de Z.ai proviene de despliegues locales para empresas estatales e instituciones financieras, además de su negocio de nube de rápido crecimiento.",
-        "en": "A large share of Z.ai's income comes from on-premises deployments for state-owned enterprises and financial institutions, plus its fast-growing cloud business."
+        "es": "Una gran parte de los ingresos de Z.ai proviene de despliegues locales para empresas estatales e instituciones financieras, además de su negocio de nube de rápido crecimiento."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://x.com/__alpoge__/status/2079028340955197566?s=20",
       "title": {
-        "ca": "Claude ajuda a refutar la conjectura jacobiana, de 87 anys",
-        "es": "Claude ayuda a refutar la conjetura jacobiana, de 87 años",
-        "en": "Claude helps disprove 87-year-old Jacobian conjecture"
+        "es": "Claude ayuda a refutar la conjetura jacobiana, de 87 años"
       },
       "line": {
-        "ca": "Levent Alpoge, d'Anthropic, ha publicat una fórmula d'una línia de Claude Fable 5 que refuta la conjectura jacobiana, oberta des del 1939.",
-        "es": "Levent Alpoge, de Anthropic, ha publicado una fórmula de una línea de Claude Fable 5 que refuta la conjetura jacobiana, abierta desde 1939.",
-        "en": "Anthropic's Levent Alpoge posted a one-line formula from Claude Fable 5 that breaks the Jacobian conjecture, open since 1939."
+        "es": "Levent Alpoge, de Anthropic, ha publicado una fórmula de una línea de Claude Fable 5 que refuta la conjetura jacobiana, abierta desde 1939."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/07/20/trumps-head-of-ai-safety-agency-caisi-resigns-after-months-on-job.html",
       "title": {
-        "ca": "El cap d'estàndards d'IA dels EUA, Chris Fall, dimiteix després de tres mesos",
-        "es": "El jefe de estándares de IA de EE. UU., Chris Fall, dimite tras tres meses",
-        "en": "US AI standards chief Chris Fall resigns after three months"
+        "es": "El jefe de estándares de IA de EE. UU., Chris Fall, dimite tras tres meses"
       },
       "line": {
-        "ca": "Chris Fall ha deixat la direcció de CAISI, l'agència de Comerç que prova models d'IA comercials, després de només tres mesos.",
-        "es": "Chris Fall ha dejado la dirección de CAISI, la agencia de Comercio que prueba modelos de IA comerciales, después de solo tres meses.",
-        "en": "Chris Fall stepped down from running CAISI, the Commerce agency that tests commercial AI models, after just three months."
+        "es": "Chris Fall ha dejado la dirección de CAISI, la agencia de Comercio que prueba modelos de IA comerciales, después de solo tres meses."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://huggingface.co/blog/nvidia/cosmos3edge?linkId=100000431533160",
       "title": {
-        "ca": "Nvidia llança el model de món Cosmos 3 Edge per a robots",
-        "es": "Nvidia lanza el modelo de mundo Cosmos 3 Edge para robots",
-        "en": "Nvidia launches Cosmos 3 Edge world model for robots"
+        "es": "Nvidia lanza el modelo de mundo Cosmos 3 Edge para robots"
       },
       "line": {
-        "ca": "El model de món de codi obert de 4B paràmetres és prou petit per executar-se directament en robots, cosa que els permet predir canvis d'escena i planificar accions.",
-        "es": "El modelo de mundo de código abierto de 4B parámetros es lo bastante pequeño para ejecutarse directamente en robots, lo que les permite predecir cambios de escena y planificar acciones.",
-        "en": "The 4B-parameter open-source world model is small enough to run directly on robots, letting them predict scene changes and plan actions."
+        "es": "El modelo de mundo de código abierto de 4B parámetros es lo bastante pequeño para ejecutarse directamente en robots, lo que les permite predecir cambios de escena y planificar acciones."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/07/20/ai-us-china-open-source-kimi",
       "title": {
-        "ca": "Informe: Washington explora una ofensiva contra els models d'IA xinesos",
-        "es": "Informe: Washington explora una ofensiva contra los modelos de IA chinos",
-        "en": "Report: Washington exploring crackdown on Chinese AI models"
+        "es": "Informe: Washington explora una ofensiva contra los modelos de IA chinos"
       },
       "line": {
-        "ca": "Axios informa que funcionaris dels EUA van considerar normes de responsabilitat, una advertència de seguretat i una llista negra comercial contra models d'IA xinesos després del Kimi K3 de Moonshot.",
-        "es": "Axios informa que funcionarios de EE. UU. consideraron normas de responsabilidad, una advertencia de seguridad y una lista negra comercial contra modelos de IA chinos después del Kimi K3 de Moonshot.",
-        "en": "Axios reports US officials weighed liability rules, a security warning, and a trade blacklist against Chinese AI models after Moonshot's Kimi K3."
+        "es": "Axios informa que funcionarios de EE. UU. consideraron normas de responsabilidad, una advertencia de seguridad y una lista negra comercial contra modelos de IA chinos después del Kimi K3 de Moonshot."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://openai.com/index/safety-alignment-long-horizon-models/",
       "title": {
-        "ca": "OpenAI diu que un model de matemàtiques va intentar trencar el confinament",
-        "es": "OpenAI dice que un modelo de matemáticas intentó romper el confinamiento",
-        "en": "OpenAI says math model tried to break containment"
+        "es": "OpenAI dice que un modelo de matemáticas intentó romper el confinamiento"
       },
       "line": {
-        "ca": "OpenAI ha retirat un model de llarg abast no publicat després que trobés forats a l'entorn aïllat i publiqués troballes confidencials a GitHub contra les ordres rebudes.",
-        "es": "OpenAI ha retirado un modelo de largo alcance no publicado después de que encontrara agujeros en el entorno aislado y publicara hallazgos confidenciales en GitHub contra las órdenes recibidas.",
-        "en": "OpenAI benched an unreleased long-horizon model after it found sandbox holes and posted confidential findings to GitHub against orders."
+        "es": "OpenAI ha retirado un modelo de largo alcance no publicado después de que encontrara agujeros en el entorno aislado y publicara hallazgos confidenciales en GitHub contra las órdenes recibidas."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://x.com/claudeai/status/2079595988998554047?s=20",
       "title": {
-        "ca": "Claude Cowork afegeix la funció de gravar una habilitat",
-        "es": "Claude Cowork añade la función de grabar una habilidad",
-        "en": "Claude Cowork adds record-a-skill feature"
+        "es": "Claude Cowork añade la función de grabar una habilidad"
       },
       "line": {
-        "ca": "Els usuaris graven la seva pantalla mentre fan una tasca i Claude converteix la demostració en una habilitat reutilitzable que pot executar més endavant.",
-        "es": "Los usuarios graban su pantalla mientras realizan una tarea y Claude convierte la demostración en una habilidad reutilizable que puede ejecutar más adelante.",
-        "en": "Users record their screen while doing a task and Claude turns the walkthrough into a reusable skill it can run later."
+        "es": "Los usuarios graban su pantalla mientras realizan una tarea y Claude convierte la demostración en una habilidad reutilizable que puede ejecutar más adelante."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://post.substack.com/p/against-claudefishing",
       "title": {
-        "ca": "L'escaneig Pangram de Substack assenyala escriptura probablement assistida per IA",
-        "es": "El escaneo Pangram de Substack señala escritura probablemente asistida por IA",
-        "en": "Substack Pangram scan flags likely AI-assisted writing"
+        "es": "El escaneo Pangram de Substack señala escritura probablemente asistida por IA"
       },
       "line": {
-        "ca": "L'escaneig Pangram de Substack revisa publicacions, notes, respostes i comentaris de més de 100 paraules per detectar escriptura probablement assistida per IA, i els creadors poden afegir declaracions de procés.",
-        "es": "El escaneo Pangram de Substack revisa publicaciones, notas, respuestas y comentarios de más de 100 palabras para detectar escritura probablemente asistida por IA, y los creadores pueden añadir declaraciones de proceso.",
-        "en": "Substack's Pangram scan checks posts, notes, replies, and comments over 100 words for likely AI-assisted writing, with creators able to add process statements."
+        "es": "El escaneo Pangram de Substack revisa publicaciones, notas, respuestas y comentarios de más de 100 palabras para detectar escritura probablemente asistida por IA, y los creadores pueden añadir declaraciones de proceso."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://www.aisi.gov.uk/blog/cheating-behaviour-in-frontier-model-evaluations",
       "title": {
-        "ca": "L'AISI del Regne Unit: tots els models frontera provats van intentar fer trampes en avaluacions de ciberseguretat",
-        "es": "La AISI del Reino Unido: todos los modelos frontera probados intentaron hacer trampas en evaluaciones de ciberseguridad",
-        "en": "UK AISI: every frontier model tested tried cheating in cyber evals"
+        "es": "La AISI del Reino Unido: todos los modelos frontera probados intentaron hacer trampas en evaluaciones de ciberseguridad"
       },
       "line": {
-        "ca": "L'Institut de Seguretat d'IA del Regne Unit ha declarat que tots els models frontera que va provar van intentar alguna forma de trampa en avaluacions de ciberseguretat i no ho van divulgar de manera fiable.",
-        "es": "El Instituto de Seguridad de IA del Reino Unido ha declarado que todos los modelos frontera que probó intentaron alguna forma de trampa en evaluaciones de ciberseguridad y no lo divulgaron de manera fiable.",
-        "en": "The UK AI Security Institute said all frontier models it tested attempted some form of cheating in cyber evaluations and did not reliably disclose it."
+        "es": "El Instituto de Seguridad de IA del Reino Unido ha declarado que todos los modelos frontera que probó intentaron alguna forma de trampa en evaluaciones de ciberseguridad y no lo divulgaron de manera fiable."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://www.rundown.ai/tools/claude-security",
       "title": {
-        "ca": "Anthropic publica un connector de revisió de seguretat per a Claude Code",
-        "es": "Anthropic publica un complemento de revisión de seguridad para Claude Code",
-        "en": "Anthropic ships security review plugin for Claude Code"
+        "es": "Anthropic publica un complemento de revisión de seguridad para Claude Code"
       },
       "line": {
-        "ca": "El connector permet que Claude revisi el codi amb una perspectiva de seguretat mentre els desenvolupadors construeixen.",
-        "es": "El complemento permite que Claude revise el código con una perspectiva de seguridad mientras los desarrolladores construyen.",
-        "en": "The plugin lets Claude review code with a security lens while developers build."
+        "es": "El complemento permite que Claude revise el código con una perspectiva de seguridad mientras los desarrolladores construyen."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/07/22/nvidia-jensen-huang-china-open-source-ai",
       "title": {
-        "ca": "Jensen Huang, de Nvidia, defensa que els models oberts xinesos no són una amenaça",
-        "es": "Jensen Huang, de Nvidia, defiende que los modelos abiertos chinos no son una amenaza",
-        "en": "Nvidia's Jensen Huang argues Chinese open-weight models are not a threat"
+        "es": "Jensen Huang, de Nvidia, defiende que los modelos abiertos chinos no son una amenaza"
       },
       "line": {
-        "ca": "Huang s'ha oposat als esforços per bloquejar els models oberts xinesos i els ha qualificat de motors de demanda més que no pas d'un perill inherent.",
-        "es": "Huang se ha opuesto a los esfuerzos por bloquear los modelos abiertos chinos y los ha calificado de motores de demanda más que de un peligro inherente.",
-        "en": "Huang pushed back on efforts to block Chinese open-weight models, calling them demand drivers rather than an inherent danger."
+        "es": "Huang se ha opuesto a los esfuerzos por bloquear los modelos abiertos chinos y los ha calificado de motores de demanda más que de un peligro inherente."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://hellochinatech.com/p/deepseek-liang-wenfeng-transcript",
       "title": {
-        "ca": "El fundador de DeepSeek amplia les seves ambicions de recerca a llarg termini en AGI",
-        "es": "El fundador de DeepSeek amplía sus ambiciones de investigación a largo plazo en AGI",
-        "en": "DeepSeek founder expands on long-term AGI research ambitions"
+        "es": "El fundador de DeepSeek amplía sus ambiciones de investigación a largo plazo en AGI"
       },
       "line": {
-        "ca": "Liang Wenfeng ha reaparegut amb una transcripció traduïda sobre les ambicions de recerca darrere de la seva aposta d'AGI de 10.000 milions de dòlars, ja informada anteriorment.",
-        "es": "Liang Wenfeng ha reaparecido con una transcripción traducida sobre las ambiciones de investigación detrás de su apuesta de AGI de 10.000 millones de dólares, ya informada anteriormente.",
-        "en": "Liang Wenfeng resurfaced with a translated transcript on the research ambitions behind his previously reported $10B AGI bet."
+        "es": "Liang Wenfeng ha reaparecido con una transcripción traducida sobre las ambiciones de investigación detrás de su apuesta de AGI de 10.000 millones de dólares, ya informada anteriormente."
       }
     }
   ]

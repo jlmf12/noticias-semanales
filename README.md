@@ -1,53 +1,142 @@
-# AI Weekly
+# Noticias Semanales
 
-Web: https://jrbayguade.github.io/ai-weekly/
+Resumen semanal de novedades de Inteligencia Artificial, en español. Cada
+semana se leen medios y fuentes públicas en español; el lunes tienes aquí las
+noticias que de verdad importan, agrupadas por tema, con su fuente y sin ruido.
 
-## Català
+La web está pensada para publicarse sola: recoge fuentes, genera la semana,
+construye el sitio estático y lo deja listo para desplegar sin intervención manual.
 
-Un resum setmanal, en català, castellà i anglès, de les notícies d'IA que més han sonat a les newsletters.
+## Cómo funciona
 
-### Com es fa
+1. Cada día, `npm run recoger` lee las fuentes de `data/fuentes.json` y guarda
+   las candidatas en `data/candidatas/<semana>.json`.
+2. Los lunes, `npm run publicar` agrupa las noticias de la última semana
+   completa, descarta duplicados y escribe `data/weeks/<semana>.json`.
+3. El build genera una página por semana, el mapa de lanzamientos y las imágenes
+   para compartir.
+4. El 🔥 marca las noticias de las que hablan tres o más fuentes a la vez.
 
-1. Es llegeixen les newsletters d'IA de la setmana.
-2. De cada una se n'extreuen fitxes de notícia (empresa, categoria, enllaç).
-3. El 🔥 marca les notícies de què parlen moltes newsletters alhora.
-4. Es tradueix cada titular i resum als tres idiomes.
+## Actualización automática
 
-Alguna cosa no quadra? Obre un [issue](https://github.com/jrbayguade/ai-weekly/issues/new/choose).
+Los flujos de GitHub Actions se ejecutan solos:
 
-Codi sota llicència MIT (vegeu `LICENSE`). Textos sota CC BY 4.0.
+- `actualizar.yml` recoge noticias cada día a las 06:15 UTC y publica la última
+  semana completa los lunes a las 07:45 UTC.
+- cuando publica una semana nueva, guarda los datos, actualiza el índice del
+  README, ejecuta pruebas, construye la web, la despliega y deja el paquete
+  `noticias-semanales.zip` como artefacto.
+- `deploy.yml` despliega automáticamente los cambios manuales que lleguen a
+  `main`.
 
-## English
+No hace falta intervenir cada semana. Si la rama `main` está protegida, hay que
+permitir que GitHub Actions haga push o conceder los permisos equivalentes.
 
-A weekly digest, in Catalan, Spanish and English, of the AI news that made the most noise in the newsletters.
+Para hacerlo a mano:
 
-### How it's made
+```bash
+npm run recoger
+npm run publicar
+npm run publicar -- --semana 2026-49
+npm run publicar -- --forzar
+```
 
-1. The week's AI newsletters are read.
-2. Story cards are extracted from each one (company, category, link).
-3. The 🔥 marks the stories that many newsletters are covering at once.
-4. Every headline and summary is translated into the three languages.
+Las fuentes están en `data/fuentes.json`; cada entrada necesita `nombre`, `url`
+e `idioma`. Si una fuente falla, el proceso avisa y sigue con las demás. Si no
+hay suficientes noticias, no se publica una semana vacía.
 
-Something off? Open an [issue](https://github.com/jrbayguade/ai-weekly/issues/new/choose).
+## Puesta en marcha
 
-Code under the MIT licence (see `LICENSE`). Texts under CC BY 4.0.
+Necesitas Node.js 22 o superior.
 
-## Castellano
+```bash
+npm install
+npm run dev      # servidor local
+npm test         # pruebas
+npm run build    # genera dist/
+```
 
-Un resumen semanal, en catalán, castellano e inglés, de las noticias de IA que más han sonado en las newsletters.
+Para subirlo a un servidor estático, genera el paquete completo:
 
-### Cómo se hace
+```bash
+npm run paquete
+```
 
-1. Se leen las newsletters de IA de la semana.
-2. De cada una se extraen fichas de noticia (empresa, categoría, enlace).
-3. El 🔥 marca las noticias de las que hablan muchas newsletters a la vez.
-4. Se traduce cada titular y resumen a los tres idiomas.
+Eso crea `publicar/sitio/` (los archivos tal cual) y
+`publicar/noticias-semanales.zip` (los mismos archivos comprimidos), además de
+`publicar/LEEME.txt` y `publicar/manifiesto.json`. El paquete se construye para
+la raíz del dominio. Si la web vivirá en una subcarpeta:
 
-¿Algo no cuadra? Abre un [issue](https://github.com/jrbayguade/ai-weekly/issues/new/choose).
+```bash
+npm run paquete -- --base /noticias
+```
 
-Código bajo licencia MIT (ver `LICENSE`). Textos bajo CC BY 4.0.
+Y para cambiar el dominio de las URLs canónicas y de las imágenes para
+compartir:
 
-## Setmanes · Weeks · Semanas
+```bash
+npm run paquete -- --site https://tudominio.com
+```
+
+El despliegue calcula la ruta base a partir del nombre del repositorio. Para un
+dominio propio, define las variables del repositorio `ASTRO_SITE` (por ejemplo,
+`https://noticias.tudominio.com`) y, si hace falta, `ASTRO_BASE`. En local el
+sitio se sirve desde la raíz. Para el paquete estático, `npm run paquete` usa la
+raíz del dominio salvo que se indique `--base` y `--site`.
+
+## Estructura
+
+- `data/weeks/*.json`: noticias de cada semana, con titulares en español.
+- `data/candidatas/*.json`: caché diaria de noticias antes de agruparlas.
+- `data/fuentes.json`: medios y fuentes RSS que se consultan.
+- `data/empresas.json`: empresas y alias para reconocer protagonistas.
+- `scripts/actualizar-noticias.mjs`: recogida diaria y publicación semanal.
+- `scripts/empaquetar.mjs`: genera la carpeta y el ZIP para el servidor.
+- `publicar/`: paquete listo para subir; se genera y no se versiona.
+- `.github/workflows/actualizar.yml`: programación diaria y semanal.
+- `.github/workflows/deploy.yml`: pruebas, build y publicación en GitHub Pages.
+- `src/pages/`: portada, `semana/[week]`, `privacidad` e imágenes OG.
+- `src/components/`: cabecera, mapa de calor, semanas y pie.
+- `src/lib/textos.js`: todos los textos visibles, en español.
+- `src/styles/amable.css`: diseño en azules oscuros degradados y tipografía legible.
+- `tests/`: pruebas de datos, rutas, HTML generado, imágenes OG y generador.
+- `public/jam-studio.png`: logo transparente de JAM Studio, centrado en la parte superior de la web.
+
+## Marca
+
+El logo de JAM Studio aparece centrado en la parte superior de todas las
+páginas. El pie termina con el aviso `©JAM STUDIO 2026`.
+
+## Semanas
 
 <!-- index -->
+- [2026-48 · 2026-11-23 – 2026-11-29](semana/2026-48/) — Publicada una prueba Lean de la hipótesis de Riemann
+- [2026-47 · 2026-11-16 – 2026-11-22](semana/2026-47/) — OpenAI presenta ChatGPT Wallet para compras de agentes
+- [2026-46 · 2026-11-09 – 2026-11-15](semana/2026-46/) — Anthropic lanza Claude Meetings, Whiteboards, Sheets y herramientas de datos
+- [2026-45 · 2026-11-02 – 2026-11-08](semana/2026-45/) — Anthropic declara 895.000 millones de dólares en compromisos de gasto y una pérdida neta trimestral de 23.300 millones
+- [2026-44 · 2026-10-26 – 2026-11-01](semana/2026-44/) — Mistral Large 4 con código abierto y precio más bajo en Ollama
+- [2026-43 · 2026-10-19 – 2026-10-25](semana/2026-43/) — MiniMax M3.1 Flash disponible en Ollama con contexto de 1M de tokens
+- [2026-42 · 2026-10-12 – 2026-10-18](semana/2026-42/) — Informe de Anthropic sobre acciones no intencionadas de Claude provoca respuesta de la Casa Blanca
+- [2026-41 · 2026-10-05 – 2026-10-11](semana/2026-41/) — Reflection presenta el modelo de código abierto Beam para codificación y cargas de trabajo agénticas
+- [2026-40 · 2026-09-28 – 2026-10-04](semana/2026-40/) — Anthropic lanza Claude Sonnet 5.5
+- [2026-39 · 2026-09-21 – 2026-09-27](semana/2026-39/) — OpenAI presenta los modelos GPT-6 Sol y Luna
+- [2026-38 · 2026-09-14 – 2026-09-20](semana/2026-38/) — Apple lanza iOS 27 con el asistente Siri AI reconstruido
+- [2026-37 · 2026-09-07 – 2026-09-13](semana/2026-37/) — Meta presenta el agente personal de IA Muse
+- [2026-36 · 2026-08-31 – 2026-09-06](semana/2026-36/) — OpenAI lanza GPT-6 Astra, el primer modelo de nivel crítico de ciberseguridad
+- [2026-35 · 2026-08-24 – 2026-08-30](semana/2026-35/) — Google presenta Gemini Omni 1.1 Flash con nuevos controles de vídeo
+- [2026-34 · 2026-08-17 – 2026-08-23](semana/2026-34/) — Stripe adquiriría OpenRouter por más de 7.000 M$
+- [2026-33 · 2026-08-10 – 2026-08-16](semana/2026-33/) — Meta publica el modelo agéntico de pesos abiertos Muse Glimmer
+- [2026-32 · 2026-08-03 – 2026-08-09](semana/2026-32/) — DeepSeek lanza la versión de producción de V4 Flash
+- [2026-31 · 2026-07-27 – 2026-08-02](semana/2026-31/) — Google lanza el modelo musical Lyria 3.5 con edición por secciones
+- [2026-30 · 2026-07-20 – 2026-07-26](semana/2026-30/) — Google desarrollaría un chip Frozen v2 para Gemini
+- [2026-29 · 2026-07-13 – 2026-07-19](semana/2026-29/) — Apple demanda a OpenAI por supuesto robo de secretos comerciales de hardware
+- [2026-28 · 2026-07-06 – 2026-07-12](semana/2026-28/) — Meta lanza Muse Image para la generación de imágenes con IA
+- [2026-27 · 2026-06-29 – 2026-07-05](semana/2026-27/) — Anthropic fija el precio de Fable 5 en 10/50 dólares por millón de tokens después del 7 de julio
+- [2026-26 · 2026-06-22 – 2026-06-28](semana/2026-26/) — Anthropic lanza Claude Tag para integrar Claude en Slack como miembro del equipo
+- [2026-25 · 2026-06-15 – 2026-06-21](semana/2026-25/) — Midjourney revela un escáner de ultrasonido de cuerpo completo y planes de spa
 <!-- /index -->
+
+## Licencia
+
+Código bajo licencia MIT (ver `LICENSE`). Textos bajo CC BY 4.0.
+©JAM STUDIO 2026.

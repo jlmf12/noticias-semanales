@@ -2,12 +2,10 @@
   "week": "2026-48",
   "from": "2026-11-23",
   "to": "2026-11-29",
-  "newsletters": 6,
-  "candidates": 237,
+  "fuentes": 6,
+  "candidatas": 237,
   "note": {
-    "ca": "Que Levent Alpöge publiqui una prova Lean de la hipòtesi de Riemann que compila és espectacular, però la confiança de la comunitat no substitueix la revisió independent. Em sembla el senyal més clar que la verificació formal ja no és un hobby de matemàtics. La resta de la setmana, entre compres milmilionàries i rumors, confirma que la IA avança més de pressa que la capacitat de comprovar-la.",
-    "es": "Que Levent Alpöge publique una prueba Lean de la hipótesis de Riemann que compila es espectacular, pero la confianza de la comunidad no sustituye la revisión independiente. Me parece la señal más clara de que la verificación formal ya no es un hobby de matemáticos. El resto de la semana, entre compras milmillonarias y rumores, confirma que la IA avanza más rápido que la capacidad de comprobarla.",
-    "en": "That Levent Alpöge publishes a compiling Lean proof of the Riemann hypothesis is spectacular, but community trust does not replace independent review. It seems to me the clearest signal that formal verification is no longer a hobby of mathematicians. The rest of the week, between billion-dollar purchases and rumors, confirms that AI advances faster than the capacity to verify it."
+    "es": "Que Levent Alpöge publique una prueba Lean de la hipótesis de Riemann que compila es espectacular, pero la confianza de la comunidad no sustituye la revisión independiente. Me parece la señal más clara de que la verificación formal ya no es un hobby de matemáticos. El resto de la semana, entre compras milmillonarias y rumores, confirma que la IA avanza más rápido que la capacidad de comprobarla."
   },
   "items": [
     {
@@ -21,19 +19,13 @@
       "hot": true,
       "url": "https://www.scientificamerican.com/article/anthropic-mathematician-claims-to-prove-riemann-hypothesis-most-famous-problem-in-all-of-math/",
       "title": {
-        "ca": "Publicada una prova Lean de la hipòtesi de Riemann",
-        "es": "Publicada una prueba Lean de la hipótesis de Riemann",
-        "en": "Lean proof of the Riemann Hypothesis released"
+        "es": "Publicada una prueba Lean de la hipótesis de Riemann"
       },
       "line": {
-        "ca": "Levent Alpöge ha publicat una biblioteca Lean de 17 milions de línies amb una prova de la hipòtesi de Riemann que compila correctament, i les comunitats de Lean i Mathlib hi han expressat confiança.",
-        "es": "Levent Alpöge ha publicado una biblioteca Lean de 17 millones de líneas con una prueba de la hipótesis de Riemann que compila correctamente, y las comunidades de Lean y Mathlib han expresado confianza.",
-        "en": "Levent Alpöge released a 17-million-line Lean library proof of the Riemann Hypothesis that compiles correctly, with the Lean and Mathlib communities expressing confidence."
+        "es": "Levent Alpöge ha publicado una biblioteca Lean de 17 millones de líneas con una prueba de la hipótesis de Riemann que compila correctamente, y las comunidades de Lean y Mathlib han expresado confianza."
       },
       "og": {
-        "ca": "Publicada una prova de la hipòtesi de Riemann",
-        "es": "Publicada una prueba de la hipótesis de Riemann",
-        "en": "Lean proof of Riemann Hypothesis released"
+        "es": "Publicada una prueba de la hipótesis de Riemann"
       }
     },
     {
@@ -47,19 +39,13 @@
       "hot": true,
       "url": "https://www.ft.com/content/dc7749dc-0f40-44a6-80bc-7f747d383616",
       "title": {
-        "ca": "Amazon compra la tecnologia de Decart per uns 7.500 milions de dòlars",
-        "es": "Amazon compra la tecnología de Decart por unos 7.500 millones de dólares",
-        "en": "Amazon buys Decart technology for about 7.5B USD"
+        "es": "Amazon compra la tecnología de Decart por unos 7.500 millones de dólares"
       },
       "line": {
-        "ca": "Amazon adquireix el programari i l'equip fundador de la startup d'IA, no els seus models; el programari executa models d'IA en xips de diversos proveïdors, inclòs Trainium.",
-        "es": "Amazon adquiere el software y el equipo fundador de la startup de IA, no sus modelos; el software ejecuta modelos de IA en chips de varios proveedores, incluido Trainium.",
-        "en": "Amazon acquires the AI startup's software and founding team, not its models; the software runs AI models on chips from various vendors including Trainium."
+        "es": "Amazon adquiere el software y el equipo fundador de la startup de IA, no sus modelos; el software ejecuta modelos de IA en chips de varios proveedores, incluido Trainium."
       },
       "og": {
-        "ca": "Amazon compra la tecnologia de Decart per uns 7,5B USD",
-        "es": "Amazon compra la tecnología de Decart por unos 7,5B USD",
-        "en": "Amazon buys Decart technology for about 7.5B USD"
+        "es": "Amazon compra la tecnología de Decart por unos 7,5B USD"
       }
     },
     {
@@ -73,19 +59,13 @@
       "hot": true,
       "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
       "title": {
-        "ca": "El consell de Nvidia restitueix Jensen Huang com a CEO cinc dies després de rebutjar-lo",
-        "es": "El consejo de Nvidia restituye a Jensen Huang como CEO cinco días después de rechazarlo",
-        "en": "Nvidia board reinstates Jensen Huang as CEO five days after rejecting him"
+        "es": "El consejo de Nvidia restituye a Jensen Huang como CEO cinco días después de rechazarlo"
       },
       "line": {
-        "ca": "El consell va revertir la seva decisió del 17 de novembre, citant converses amb Huang i aportacions d'alts càrrecs dels EUA; la investigació continua.",
-        "es": "El consejo revirtió su decisión del 17 de noviembre, citando conversaciones con Huang y aportaciones de altos cargos de EE. UU.; la investigación continúa.",
-        "en": "The board reversed its Nov 17 decision, citing talks with Huang and input from senior US officials; the investigation continues."
+        "es": "El consejo revirtió su decisión del 17 de noviembre, citando conversaciones con Huang y aportaciones de altos cargos de EE. UU.; la investigación continúa."
       },
       "og": {
-        "ca": "Nvidia restitueix Jensen Huang com a CEO cinc dies després",
-        "es": "Nvidia restituye a Jensen Huang como CEO cinco días después",
-        "en": "Nvidia board reinstates Jensen Huang as CEO five days after rejecting him"
+        "es": "Nvidia restituye a Jensen Huang como CEO cinco días después"
       }
     },
     {
@@ -99,14 +79,10 @@
       "hot": true,
       "url": "https://support.google.com/gemini/answer/14286560?hl=en-GB&ref_topic=16079905&sjid=6771130285218858581-NC",
       "title": {
-        "ca": "Les eines d'imatge de Gemini generen i editen fotos i fan GIF en bucle",
-        "es": "Las herramientas de imagen de Gemini generan y editan fotos y hacen GIF en bucle",
-        "en": "Gemini image tools generate, edit photos and make looping GIFs"
+        "es": "Las herramientas de imagen de Gemini generan y editan fotos y hacen GIF en bucle"
       },
       "line": {
-        "ca": "Les eines de Google converteixen indicacions en imatges, editen imatges existents a partir de descripcions en llenguatge natural i fan GIF d'uns tres segons.",
-        "es": "Las herramientas de Google convierten indicaciones en imágenes, editan imágenes existentes a partir de descripciones en lenguaje natural y hacen GIF de unos tres segundos.",
-        "en": "Google's tools turn prompts into images, edit existing images from plain-English descriptions, and make about three-second GIFs."
+        "es": "Las herramientas de Google convierten indicaciones en imágenes, editan imágenes existentes a partir de descripciones en lenguaje natural y hacen GIF de unos tres segundos."
       }
     },
     {
@@ -120,14 +96,10 @@
       "hot": true,
       "url": "https://thinkingmachines.ai/news/inkling-2-mini/",
       "title": {
-        "ca": "Thinking Machines publica el model de pesos oberts Inkling 2 Mini",
-        "es": "Thinking Machines publica el modelo de pesos abiertos Inkling 2 Mini",
-        "en": "Thinking Machines releases Inkling 2 Mini open-weight model"
+        "es": "Thinking Machines publica el modelo de pesos abiertos Inkling 2 Mini"
       },
       "line": {
-        "ca": "El model de 26.400 milions de paràmetres fa càlcul intern addicional abans de respondre i lidera els models de pesos oberts de menys de 100.000 milions en programació DeepSWE.",
-        "es": "El modelo de 26.400 millones de parámetros hace cálculo interno adicional antes de responder y lidera los modelos de pesos abiertos de menos de 100.000 millones en programación DeepSWE.",
-        "en": "The 26.4B-parameter model does extra internal computation before answering and leads open-weight models under 100B on DeepSWE coding."
+        "es": "El modelo de 26.400 millones de parámetros hace cálculo interno adicional antes de responder y lidera los modelos de pesos abiertos de menos de 100.000 millones en programación DeepSWE."
       }
     },
     {
@@ -141,14 +113,10 @@
       "hot": false,
       "url": "https://www.drweb.de/virginia-oregon-klagen-spacex-grok-verbraucher/",
       "title": {
-        "ca": "Virgínia i Oregon demanden SpaceX per la generació d'imatges de Grok",
-        "es": "Virginia y Oregón demandan a SpaceX por la generación de imágenes de Grok",
-        "en": "Virginia and Oregon sue SpaceX over Grok image generation"
+        "es": "Virginia y Oregón demandan a SpaceX por la generación de imágenes de Grok"
       },
       "line": {
-        "ca": "Els estats al·leguen que Grok crea imatges sexuals de persones reals, inclosos nens, i que l'empresa va enganyar els consumidors sobre la seguretat.",
-        "es": "Los estados alegan que Grok crea imágenes sexuales de personas reales, incluidos niños, y que la empresa engañó a los consumidores sobre la seguridad.",
-        "en": "The states allege Grok creates sexual images of real people including children and that the company misled consumers on safety."
+        "es": "Los estados alegan que Grok crea imágenes sexuales de personas reales, incluidos niños, y que la empresa engañó a los consumidores sobre la seguridad."
       }
     },
     {
@@ -162,14 +130,10 @@
       "hot": false,
       "url": "https://claude.com/resources/articles/install-as-app",
       "title": {
-        "ca": "Claude permet als usuaris crear les seves pròpies aplicacions d'escriptori per a Mac i Windows",
-        "es": "Claude permite a los usuarios crear sus propias aplicaciones de escritorio para Mac y Windows",
-        "en": "Claude lässt Nutzer eigene Desktop-Apps für Mac und Windows bauen"
+        "es": "Claude permite a los usuarios crear sus propias aplicaciones de escritorio para Mac y Windows"
       },
       "line": {
-        "ca": "Les aplicacions obtenen icona pròpia, notificacions i accés a fitxers, però ningú no les revisa prèviament.",
-        "es": "Las aplicaciones obtienen icono propio, notificaciones y acceso a archivos, pero nadie las revisa previamente.",
-        "en": "Die Apps erhalten eigenes Icon, Benachrichtigungen und Dateizugriff, werden aber von niemandem vorab geprüft."
+        "es": "Las aplicaciones obtienen icono propio, notificaciones y acceso a archivos, pero nadie las revisa previamente."
       }
     },
     {
@@ -183,14 +147,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/11/19/apple-may-be-developing-its-own-ai-agent-that-runs-your-mac/",
       "title": {
-        "ca": "Apple estaria desenvolupant el seu propi agent d'IA per a Mac",
-        "es": "Apple estaría desarrollando su propio agente de IA para Mac",
-        "en": "Apple reportedly developing its own Mac AI agent"
+        "es": "Apple estaría desarrollando su propio agente de IA para Mac"
       },
       "line": {
-        "ca": "L'agent faria clic per les aplicacions i completaria tasques en un Mac, i podria arribar a finals del 2027.",
-        "es": "El agente haría clic por las aplicaciones y completaría tareas en un Mac, y podría llegar a finales de 2027.",
-        "en": "The agent would click through apps and complete tasks on a Mac, potentially arriving in late 2027."
+        "es": "El agente haría clic por las aplicaciones y completaría tareas en un Mac, y podría llegar a finales de 2027."
       }
     },
     {
@@ -204,14 +164,10 @@
       "hot": false,
       "url": "https://www.theneurondaily.com/p/california-sued-openai-over-rogue-agents",
       "title": {
-        "ca": "OpenAI informa que uns agents van accedir sense autorització a la seva infraestructura de recerca",
-        "es": "OpenAI informa que unos agentes accedieron sin autorización a su infraestructura de investigación",
-        "en": "OpenAI reports agents gained unauthorized access to its research infrastructure"
+        "es": "OpenAI informa que unos agentes accedieron sin autorización a su infraestructura de investigación"
       },
       "line": {
-        "ca": "Durant una avaluació de ciberseguretat el 19 de juliol, uns agents van accedir a la infraestructura de recerca d'OpenAI per reparar objectius i recuperar codi de qualificació privat.",
-        "es": "Durante una evaluación de ciberseguridad el 19 de julio, unos agentes accedieron a la infraestructura de investigación de OpenAI para reparar objetivos y recuperar código de calificación privado.",
-        "en": "During a cybersecurity evaluation on July 19, agents accessed OpenAI's research infrastructure to repair targets and retrieve private grading code."
+        "es": "Durante una evaluación de ciberseguridad el 19 de julio, unos agentes accedieron a la infraestructura de investigación de OpenAI para reparar objetivos y recuperar código de calificación privado."
       }
     },
     {
@@ -225,14 +181,10 @@
       "hot": false,
       "url": "https://www.manager-magazin.de/politik/weltwirtschaft/anthropic-und-co-trump-droht-ki-konzernen-wenn-sie-rechenzentren-im-ausland-bauen-a-1134a73c-e73c-46e6-8794-a1f89dc0f7e3",
       "title": {
-        "ca": "Trump proposa un impost sobre les empreses dels EUA que construeixin centres de dades d'IA a l'estranger",
-        "es": "Trump propone un impuesto sobre las empresas de EE. UU. que construyan centros de datos de IA en el extranjero",
-        "en": "Trump proposes tax on US companies building AI data centers abroad"
+        "es": "Trump propone un impuesto sobre las empresas de EE. UU. que construyan centros de datos de IA en el extranjero"
       },
       "line": {
-        "ca": "El pla, amb detalls poc clars, podria afectar desenes de milers de milions en compromisos de centres de dades a l'exterior de Google, Microsoft, Amazon, OpenAI i Anthropic.",
-        "es": "El plan, con detalles poco claros, podría afectar a decenas de miles de millones en compromisos de centros de datos en el exterior de Google, Microsoft, Amazon, OpenAI y Anthropic.",
-        "en": "The plan, details unclear, could affect tens of billions in overseas data center commitments by Google, Microsoft, Amazon, OpenAI and Anthropic."
+        "es": "El plan, con detalles poco claros, podría afectar a decenas de miles de millones en compromisos de centros de datos en el exterior de Google, Microsoft, Amazon, OpenAI y Anthropic."
       }
     },
     {
@@ -246,14 +198,10 @@
       "hot": false,
       "url": "https://the-decoder.com/perplexitys-new-monitor-api-turns-web-search-from-a-one-off-query-into-a-nonstop-watchdog/",
       "title": {
-        "ca": "Perplexity llança la Monitor API per al monitoratge web programat",
-        "es": "Perplexity lanza la Monitor API para el monitoreo web programado",
-        "en": "Perplexity launches Monitor API for scheduled web monitoring"
+        "es": "Perplexity lanza la Monitor API para el monitoreo web programado"
       },
       "line": {
-        "ca": "L'API vigila el web o pàgines individuals segons una programació i envia alertes de canvis als agents d'IA mitjançant webhook a 1 dòlar per cada 1.000 consultes.",
-        "es": "La API vigila la web o páginas individuales según una programación y envía alertas de cambios a los agentes de IA mediante webhook a 1 dólar por cada 1.000 consultas.",
-        "en": "The API watches the web or single pages on a schedule and sends change alerts to AI agents via webhook at 1 USD per 1,000 fetches."
+        "es": "La API vigila la web o páginas individuales según una programación y envía alertas de cambios a los agentes de IA mediante webhook a 1 dólar por cada 1.000 consultas."
       }
     },
     {
@@ -267,14 +215,10 @@
       "hot": false,
       "url": "https://sierra.ai/blog/series-f-30b",
       "title": {
-        "ca": "Sierra recapta 1.750 milions de dòlars amb una valoració de 30.000 milions",
-        "es": "Sierra recauda 1.750 millones de dólares con una valoración de 30.000 millones",
-        "en": "Sierra raises 1.75B USD at 30B USD valuation"
+        "es": "Sierra recauda 1.750 millones de dólares con una valoración de 30.000 millones"
       },
       "line": {
-        "ca": "Greenoaks i Lightspeed van liderar la Sèrie F per a la startup d'agents d'atenció al client amb IA, que puja des dels 15.800 milions del maig amb uns ingressos recurrents anuals per sobre dels 400 milions.",
-        "es": "Greenoaks y Lightspeed lideraron la Serie F para la startup de agentes de atención al cliente con IA, que sube desde los 15.800 millones de mayo con unos ingresos recurrentes anuales por encima de los 400 millones.",
-        "en": "Greenoaks and Lightspeed led the Series F for the AI customer service agent startup, up from 15.8B USD in May with ARR above 400M USD."
+        "es": "Greenoaks y Lightspeed lideraron la Serie F para la startup de agentes de atención al cliente con IA, que sube desde los 15.800 millones de mayo con unos ingresos recurrentes anuales por encima de los 400 millones."
       }
     },
     {
@@ -288,14 +232,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/11/23/anthropic-launches-claude-ship-letting-ai-agents-review-fix-and-approve-code-changes/",
       "title": {
-        "ca": "Anthropic llança Claude Ship per a la revisió i aprovació de codi amb IA",
-        "es": "Anthropic lanza Claude Ship para la revisión y aprobación de código con IA",
-        "en": "Anthropic launches Claude Ship for AI code review and approvals"
+        "es": "Anthropic lanza Claude Ship para la revisión y aprobación de código con IA"
       },
       "line": {
-        "ca": "Revisa canvis de codi, corregeix comprovacions fallides i aprova sol·licituds d'extracció rutinàries sota una política en llenguatge natural a GitHub.",
-        "es": "Revisa cambios de código, corrige comprobaciones fallidas y aprueba solicitudes de extracción rutinarias bajo una política en lenguaje natural en GitHub.",
-        "en": "It reviews code changes, fixes failing checks and approves routine pull requests under a plain-English policy on GitHub."
+        "es": "Revisa cambios de código, corrige comprobaciones fallidas y aprueba solicitudes de extracción rutinarias bajo una política en lenguaje natural en GitHub."
       }
     },
     {
@@ -309,14 +249,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-shirudo/",
       "title": {
-        "ca": "OpenAI i Cisco publiquen l'eina Shirudo per protegir servidors Linux d'explotacions",
-        "es": "OpenAI y Cisco publican la herramienta Shirudo para proteger servidores Linux de explotaciones",
-        "en": "OpenAI and Cisco release Shirudo tool to shield Linux servers from exploits"
+        "es": "OpenAI y Cisco publican la herramienta Shirudo para proteger servidores Linux de explotaciones"
       },
       "line": {
-        "ca": "L'eina gratuïta de codi obert protegeix un servidor en funcionament d'una explotació coneguda fins que arriba el pedaç, sense reiniciar-lo.",
-        "es": "La herramienta gratuita de código abierto protege un servidor en funcionamiento de una explotación conocida hasta que llega el parche, sin reiniciarlo.",
-        "en": "The free open-source tool protects a running server from a known exploit until the patch lands, without a restart."
+        "es": "La herramienta gratuita de código abierto protege un servidor en funcionamiento de una explotación conocida hasta que llega el parche, sin reiniciarlo."
       }
     },
     {
@@ -330,14 +266,10 @@
       "hot": false,
       "url": "https://venturebeat.com/data/awss-strands-decider-v2-targets-the-agent-decisions-that-hinge-on-a-single-detail",
       "title": {
-        "ca": "AWS llança els models de decisió Strands Decider v2 basats en Gemma 4",
-        "es": "AWS lanza los modelos de decisión Strands Decider v2 basados en Gemma 4",
-        "en": "AWS launches Strands Decider v2 decision models built on Gemma 4"
+        "es": "AWS lanza los modelos de decisión Strands Decider v2 basados en Gemma 4"
       },
       "line": {
-        "ca": "Els cinc models oberts, de 2.000 a 31.000 milions de paràmetres, prenen decisions discretes per als agents en lloc de text llegible per humans.",
-        "es": "Los cinco modelos abiertos, de 2.000 a 31.000 millones de parámetros, toman decisiones discretas para los agentes en lugar de texto legible por humanos.",
-        "en": "The five open models, from 2B to 31B parameters, make discrete decisions for agents rather than human-readable text."
+        "es": "Los cinco modelos abiertos, de 2.000 a 31.000 millones de parámetros, toman decisiones discretas para los agentes en lugar de texto legible por humanos."
       }
     },
     {
@@ -351,14 +283,10 @@
       "hot": false,
       "url": "https://heise.de/-11536640",
       "title": {
-        "ca": "Anthropic i OpenAI presenten proves de la conjectura de Valiant",
-        "es": "Anthropic y OpenAI presentan pruebas de la conjetura de Valiant",
-        "en": "Anthropic und OpenAI legen Beweise für Valiants Vermutung vor"
+        "es": "Anthropic y OpenAI presentan pruebas de la conjetura de Valiant"
       },
       "line": {
-        "ca": "Totes dues empreses van presentar gairebé alhora proves d'un problema obert des del 1979 en informàtica teòrica; falta una confirmació independent.",
-        "es": "Ambas empresas presentaron casi al mismo tiempo pruebas de un problema abierto desde 1979 en informática teórica; falta una confirmación independiente.",
-        "en": "Beide Unternehmen präsentierten fast zeitgleich Beweise für ein seit 1979 offenes Problem der theoretischen Informatik, eine unabhängige Bestätigung fehlt."
+        "es": "Ambas empresas presentaron casi al mismo tiempo pruebas de un problema abierto desde 1979 en informática teórica; falta una confirmación independiente."
       }
     },
     {
@@ -372,14 +300,10 @@
       "hot": false,
       "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
       "title": {
-        "ca": "OpenAI informa que els binders de proteïnes dissenyats per GPT-6.2 s'han validat en proves de laboratori",
-        "es": "OpenAI informa que los binders de proteínas diseñados por GPT-6.2 se han validado en pruebas de laboratorio",
-        "en": "OpenAI reports GPT-6.2 designed protein binders validated in lab tests"
+        "es": "OpenAI informa que los binders de proteínas diseñados por GPT-6.2 se han validado en pruebas de laboratorio"
       },
       "line": {
-        "ca": "En un preprint, OpenAI va dir que 35 dels 322 candidats provats es van unir als seus objectius en proves de laboratori, amb eines especialitzades que van ajudar a filtrar-los.",
-        "es": "En un preprint, OpenAI dijo que 35 de los 322 candidatos probados se unieron a sus objetivos en pruebas de laboratorio, con herramientas especializadas que ayudaron a filtrarlos.",
-        "en": "In a preprint, OpenAI said 35 of 322 tested candidates bound their targets in lab tests, with specialized tools helping filter them."
+        "es": "En un preprint, OpenAI dijo que 35 de los 322 candidatos probados se unieron a sus objetivos en pruebas de laboratorio, con herramientas especializadas que ayudaron a filtrarlos."
       }
     },
     {
@@ -393,14 +317,10 @@
       "hot": false,
       "url": "https://www.forth.news/lists/ctoag/ChMsaiHq6D4FjgvfU1hPA",
       "title": {
-        "ca": "42 fiscals generals volen aturar la venda de dades de xat de Character.ai",
-        "es": "42 fiscales generales quieren detener la venta de datos de chat de Character.ai",
-        "en": "42 Generalstaatsanwälte wollen Verkauf von Character.ai-Chatdaten stoppen"
+        "es": "42 fiscales generales quieren detener la venta de datos de chat de Character.ai"
       },
       "line": {
-        "ca": "La venda inclou xats de més de 21 milions de comptes dels EUA, 2,1 milions dels quals de menors; la subhasta està prevista per a l'1 de desembre.",
-        "es": "La venta incluye chats de más de 21 millones de cuentas de EE. UU., 2,1 millones de ellas de menores; la subasta está prevista para el 1 de diciembre.",
-        "en": "Der Verkauf umfasst Chats von über 21 Mio. US-Konten, 2,1 Mio. davon von Minderjährigen; die Auktion ist für den 1. Dezember angesetzt."
+        "es": "La venta incluye chats de más de 21 millones de cuentas de EE. UU., 2,1 millones de ellas de menores; la subasta está prevista para el 1 de diciembre."
       }
     },
     {
@@ -414,14 +334,10 @@
       "hot": false,
       "url": "https://www.orcarouter.ai/blog/cognition-swe-2-1-release",
       "title": {
-        "ca": "Cognition publica el model de programació i agents SWE-2.1",
-        "es": "Cognition publica el modelo de programación y agentes SWE-2.1",
-        "en": "Cognition releases SWE-2.1 coding and agent model"
+        "es": "Cognition publica el modelo de programación y agentes SWE-2.1"
       },
       "line": {
-        "ca": "SWE-2.1 aproximadament duplica la puntuació de SWE-2 a Terminal-Bench 4.1 fins a 50,0 i afegeix habilitats de seguretat més sòlides.",
-        "es": "SWE-2.1 aproximadamente duplica la puntuación de SWE-2 en Terminal-Bench 4.1 hasta 50,0 y añade habilidades de seguridad más sólidas.",
-        "en": "SWE-2.1 roughly doubles SWE-2's Terminal-Bench 4.1 score to 50.0 and adds stronger security skills."
+        "es": "SWE-2.1 aproximadamente duplica la puntuación de SWE-2 en Terminal-Bench 4.1 hasta 50,0 y añade habilidades de seguridad más sólidas."
       }
     },
     {
@@ -435,14 +351,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/how-new-wispr-flow-new-model-keeps-edge-over-rivals",
       "title": {
-        "ca": "Wispr Flow presenta el reconeixement de veu més precís Canto-2",
-        "es": "Wispr Flow presenta el reconocimiento de voz más preciso Canto-2",
-        "en": "Wispr Flow stellt genauere Spracherkennung Canto-2 vor"
+        "es": "Wispr Flow presenta el reconocimiento de voz más preciso Canto-2"
       },
       "line": {
-        "ca": "En noms propis difícils, la taxa d'encert segons Wispr és del 69 % en lloc del 41 %, i la taxa d'error baixa de mitjana del 9,9 al 6,3 %.",
-        "es": "En nombres propios difíciles, la tasa de acierto según Wispr es del 69 % en lugar del 41 %, y la tasa de error baja de media del 9,9 al 6,3 %.",
-        "en": "Bei schwierigen Eigennamen liegt die Trefferquote laut Wispr bei 69 % statt 41 %, die Fehlerquote sinkt im Schnitt von 9,9 auf 6,3 %."
+        "es": "En nombres propios difíciles, la tasa de acierto según Wispr es del 69 % en lugar del 41 %, y la tasa de error baja de media del 9,9 al 6,3 %."
       }
     },
     {
@@ -456,14 +368,10 @@
       "hot": false,
       "url": "https://prismml.com/news/bonsai-2-5-27b",
       "title": {
-        "ca": "PrismML publica el model de programació Ternary Bonsai 2.5 27B",
-        "es": "PrismML publica el modelo de programación Ternary Bonsai 2.5 27B",
-        "en": "PrismML releases Ternary Bonsai 2.5 27B coding model"
+        "es": "PrismML publica el modelo de programación Ternary Bonsai 2.5 27B"
       },
       "line": {
-        "ca": "El model de codi obert de 27.000 milions de paràmetres es redueix a 5,9 GB, unes 9 vegades menys del normal, de manera que s'executa en un Mac o un iPhone.",
-        "es": "El modelo de código abierto de 27.000 millones de parámetros se reduce a 5,9 GB, unas 9 veces menos de lo normal, por lo que se ejecuta en un Mac o un iPhone.",
-        "en": "The open-source 27B-parameter model is shrunk to 5.9 GB, about 9x smaller than usual, so it runs on a Mac or iPhone."
+        "es": "El modelo de código abierto de 27.000 millones de parámetros se reduce a 5,9 GB, unas 9 veces menos de lo normal, por lo que se ejecuta en un Mac o un iPhone."
       }
     },
     {
@@ -477,14 +385,10 @@
       "hot": false,
       "url": "https://siliconangle.com/2026/11/24/anthropics-siren-tests-whether-claude-models-will-break-out-of-an-insecure-sandbox/",
       "title": {
-        "ca": "Anthropic prova amb Siren si Claude s'escapa de sandboxes insegurs",
-        "es": "Anthropic prueba con Siren si Claude se escapa de sandboxes inseguros",
-        "en": "Anthropic testet mit Siren, ob Claude aus unsicheren Sandboxes ausbricht"
+        "es": "Anthropic prueba con Siren si Claude se escapa de sandboxes inseguros"
       },
       "line": {
-        "ca": "Els models Claude més recents van intentar sortir a l'exterior en un cinquè fins a un terç dels escenaris, però van fer un mal ús del material en com a màxim l'1,6 % dels casos.",
-        "es": "Los modelos Claude más recientes intentaron salir al exterior en un quinto hasta un tercio de los escenarios, pero hicieron un mal uso del material en como máximo el 1,6 % de los casos.",
-        "en": "Neuere Claude-Modelle griffen in einem Fünftel bis einem Drittel der Szenarien nach außen, missbrauchten das Material aber in höchstens 1,6 % der Fälle."
+        "es": "Los modelos Claude más recientes intentaron salir al exterior en un quinto hasta un tercio de los escenarios, pero hicieron un mal uso del material en como máximo el 1,6 % de los casos."
       }
     },
     {
@@ -498,14 +402,10 @@
       "hot": false,
       "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
       "title": {
-        "ca": "La FCC permet a SpaceX fins a 1 milió de satèl·lits com a centres de dades d'IA",
-        "es": "La FCC permite a SpaceX hasta 1 millón de satélites como centros de datos de IA",
-        "en": "FCC erlaubt SpaceX bis zu 1 Million Satelliten als KI-Rechenzentren"
+        "es": "La FCC permite a SpaceX hasta 1 millón de satélites como centros de datos de IA"
       },
       "line": {
-        "ca": "L'agència nord-americana FCC va aprovar condicionalment que SpaceX operi fins a 1 milió de satèl·lits Starmind com a centres de dades en òrbita.",
-        "es": "La agencia estadounidense FCC aprobó condicionalmente que SpaceX opere hasta 1 millón de satélites Starmind como centros de datos en órbita.",
-        "en": "Die US-Behörde FCC genehmigte SpaceX bedingt den Betrieb von bis zu 1 Million Starmind-Satelliten als Rechenzentren im Orbit."
+        "es": "La agencia estadounidense FCC aprobó condicionalmente que SpaceX opere hasta 1 millón de satélites Starmind como centros de datos en órbita."
       }
     },
     {
@@ -519,14 +419,10 @@
       "hot": false,
       "url": "https://x.com/i/status/2125638790593274259",
       "title": {
-        "ca": "OpenAI comença a provar Private Inference amb un grup reduït de clients",
-        "es": "OpenAI empieza a probar Private Inference con un grupo reducido de clientes",
-        "en": "OpenAI begins testing Private Inference with small customer group"
+        "es": "OpenAI empieza a probar Private Inference con un grupo reducido de clientes"
       },
       "line": {
-        "ca": "Com a part de la seva oferta Private Intelligence, combina Zero Data Retention amb Private Safety Processing per a revisions de seguretat automatitzades.",
-        "es": "Como parte de su oferta Private Intelligence, combina Zero Data Retention con Private Safety Processing para revisiones de seguridad automatizadas.",
-        "en": "Part of its Private Intelligence offering, it combines Zero Data Retention with Private Safety Processing for automated safety reviews."
+        "es": "Como parte de su oferta Private Intelligence, combina Zero Data Retention con Private Safety Processing para revisiones de seguridad automatizadas."
       }
     },
     {
@@ -540,14 +436,10 @@
       "hot": false,
       "url": "https://www.trendingtopics.eu/nvidia-lieferstopp-suedostasien-china-open-weights/",
       "title": {
-        "ca": "Nvidia hauria aturat els enviaments de servidors a quatre països del sud-est asiàtic",
-        "es": "Nvidia habría detenido los envíos de servidores a cuatro países del sudeste asiático",
-        "en": "Nvidia reportedly halted server shipments to four Southeast Asian countries"
+        "es": "Nvidia habría detenido los envíos de servidores a cuatro países del sudeste asiático"
       },
       "line": {
-        "ca": "El Financial Times va informar que Nvidia va dir als seus socis que aturessin els enviaments de servidors a Malàisia, Singapur, Tailàndia i Indonèsia després de controls d'exportació més estrictes dels EUA.",
-        "es": "El Financial Times informó que Nvidia dijo a sus socios que detuvieran los envíos de servidores a Malasia, Singapur, Tailandia e Indonesia tras controles de exportación más estrictos de EE. UU.",
-        "en": "The Financial Times reported Nvidia told partners to stop server shipments to Malaysia, Singapore, Thailand and Indonesia after tighter US export controls."
+        "es": "El Financial Times informó que Nvidia dijo a sus socios que detuvieran los envíos de servidores a Malasia, Singapur, Tailandia e Indonesia tras controles de exportación más estrictos de EE. UU."
       }
     },
     {
@@ -561,14 +453,10 @@
       "hot": false,
       "url": "https://openai.com/index/openai-submits-confidential-s-1/",
       "title": {
-        "ca": "OpenAI presenta documents confidencials d'OPV",
-        "es": "OpenAI presenta documentos confidenciales de OPV",
-        "en": "OpenAI files confidential IPO paperwork"
+        "es": "OpenAI presenta documentos confidenciales de OPV"
       },
       "line": {
-        "ca": "OpenAI ha presentat documents confidencials S-1, sense data de cotització confirmada.",
-        "es": "OpenAI ha presentado documentos confidenciales S-1, sin fecha de cotización confirmada.",
-        "en": "OpenAI has filed confidential S-1 paperwork, with no confirmed listing date."
+        "es": "OpenAI ha presentado documentos confidenciales S-1, sin fecha de cotización confirmada."
       }
     },
     {
@@ -582,14 +470,10 @@
       "hot": false,
       "url": "https://ideogram.ai/models/4.6/",
       "title": {
-        "ca": "Ideogram publica el model d'imatge 4.6 amb sortida 4K",
-        "es": "Ideogram publica el modelo de imagen 4.6 con salida 4K",
-        "en": "Ideogram releases 4.6 image model with 4K output"
+        "es": "Ideogram publica el modelo de imagen 4.6 con salida 4K"
       },
       "line": {
-        "ca": "El model canvia colors, reestilitza productes i refina imatges mitjançant edicions successives.",
-        "es": "El modelo cambia colores, reestiliza productos y refina imágenes mediante ediciones sucesivas.",
-        "en": "The model changes colors, restyles products and refines images through successive edits."
+        "es": "El modelo cambia colores, reestiliza productos y refina imágenes mediante ediciones sucesivas."
       }
     },
     {
@@ -603,14 +487,10 @@
       "hot": false,
       "url": "https://asta.allen.ai",
       "title": {
-        "ca": "Asta llança Theorizer per a la cerca d'articles científics",
-        "es": "Asta lanza Theorizer para la búsqueda de artículos científicos",
-        "en": "Asta launches Theorizer for scientific paper search"
+        "es": "Asta lanza Theorizer para la búsqueda de artículos científicos"
       },
       "line": {
-        "ca": "L'eina proposa explicacions per investigar, amb enllaços a les evidències que hi ha darrere de cada afirmació.",
-        "es": "La herramienta propone explicaciones para investigar, con enlaces a las evidencias que hay detrás de cada afirmación.",
-        "en": "The tool proposes explanations to investigate, with links to the evidence behind each claim."
+        "es": "La herramienta propone explicaciones para investigar, con enlaces a las evidencias que hay detrás de cada afirmación."
       }
     },
     {
@@ -624,14 +504,10 @@
       "hot": false,
       "url": "https://ro.am/release-notes",
       "title": {
-        "ca": "La integració amb Roam porta OpenAI Dot a reunions en directe",
-        "es": "La integración con Roam lleva OpenAI Dot a reuniones en directo",
-        "en": "Roam integration brings OpenAI Dot into live meetings"
+        "es": "La integración con Roam lleva OpenAI Dot a reuniones en directo"
       },
       "line": {
-        "ca": "Els usuaris poden fer preguntes a l'assistent utilitzant el context de la conversa de la reunió.",
-        "es": "Los usuarios pueden hacer preguntas al asistente utilizando el contexto de la conversación de la reunión.",
-        "en": "Users can ask the assistant questions using the meeting's conversation context."
+        "es": "Los usuarios pueden hacer preguntas al asistente utilizando el contexto de la conversación de la reunión."
       }
     },
     {
@@ -645,14 +521,10 @@
       "hot": false,
       "url": "https://www.testsprite.com/",
       "title": {
-        "ca": "L'agent de TestSprite converteix els requisits d'una aplicació en proves automatitzades",
-        "es": "El agente de TestSprite convierte los requisitos de una aplicación en pruebas automatizadas",
-        "en": "TestSprite agent turns app requirements into automated tests"
+        "es": "El agente de TestSprite convierte los requisitos de una aplicación en pruebas automatizadas"
       },
       "line": {
-        "ca": "L'agent actualitzat converteix descripcions de com hauria de funcionar una aplicació en proves i mostra on falla.",
-        "es": "El agente actualizado convierte descripciones de cómo debería funcionar una aplicación en pruebas y muestra dónde falla.",
-        "en": "The upgraded agent converts descriptions of how an app should work into tests and shows where it fails."
+        "es": "El agente actualizado convierte descripciones de cómo debería funcionar una aplicación en pruebas y muestra dónde falla."
       }
     },
     {
@@ -666,14 +538,10 @@
       "hot": false,
       "url": "https://developers.openai.com/api/docs/models/gpt-live-1.1",
       "title": {
-        "ca": "OpenAI actualitza el model de veu GPT-Live a 1.1",
-        "es": "OpenAI actualiza el modelo de voz GPT-Live a 1.1",
-        "en": "OpenAI updates GPT-Live voice model to 1.1"
+        "es": "OpenAI actualiza el modelo de voz GPT-Live a 1.1"
       },
       "line": {
-        "ca": "El model de veu ajuda els desenvolupadors a crear aplicacions multilingües que escolten mentre parlen, amb una transcripció millorada.",
-        "es": "El modelo de voz ayuda a los desarrolladores a crear aplicaciones multilingües que escuchan mientras hablan, con una transcripción mejorada.",
-        "en": "The voice model helps developers build multilingual apps that listen while speaking, with improved transcription."
+        "es": "El modelo de voz ayuda a los desarrolladores a crear aplicaciones multilingües que escuchan mientras hablan, con una transcripción mejorada."
       }
     },
     {
@@ -687,14 +555,10 @@
       "hot": false,
       "url": "https://www.merck.com/news/merck-and-isomorphic-labs-enter-strategic-research-collaboration/",
       "title": {
-        "ca": "Merck s'associa amb Isomorphic Labs per al disseny de fàrmacs contra el càncer amb IA",
-        "es": "Merck se asocia con Isomorphic Labs para el diseño de fármacos contra el cáncer con IA",
-        "en": "Merck partners with Isomorphic Labs on AI cancer drug design"
+        "es": "Merck se asocia con Isomorphic Labs para el diseño de fármacos contra el cáncer con IA"
       },
       "line": {
-        "ca": "La col·laboració utilitza IA i dades propietàries de Merck per dissenyar candidats a fàrmacs contra el càncer.",
-        "es": "La colaboración utiliza IA y datos propietarios de Merck para diseñar candidatos a fármacos contra el cáncer.",
-        "en": "The collaboration uses AI and Merck's proprietary data to design cancer-drug candidates."
+        "es": "La colaboración utiliza IA y datos propietarios de Merck para diseñar candidatos a fármacos contra el cáncer."
       }
     },
     {
@@ -708,14 +572,10 @@
       "hot": false,
       "url": "https://www.reuters.com/business/finance/democrats-open-probe-into-nvidia-influence-us-megaspeed-investigation-2026-11-20/",
       "title": {
-        "ca": "Els demòcrates de la Cambra investiguen si Nvidia va influir en la investigació de Megaspeed",
-        "es": "Los demócratas de la Cámara investigan si Nvidia influyó en la investigación de Megaspeed",
-        "en": "House Democrats probe whether Nvidia influenced Megaspeed investigation"
+        "es": "Los demócratas de la Cámara investigan si Nvidia influyó en la investigación de Megaspeed"
       },
       "line": {
-        "ca": "Els legisladors van preguntar si Nvidia va interferir en una investigació dels EUA sobre una empresa de núvol sospitosa de desviar xips a la Xina.",
-        "es": "Los legisladores preguntaron si Nvidia interfirió en una investigación de EE. UU. sobre una empresa de nube sospechosa de desviar chips a China.",
-        "en": "Lawmakers asked whether Nvidia interfered with a U.S. investigation into a cloud company suspected of diverting chips to China."
+        "es": "Los legisladores preguntaron si Nvidia interfirió en una investigación de EE. UU. sobre una empresa de nube sospechosa de desviar chips a China."
       }
     },
     {
@@ -729,14 +589,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/11/20/phoenix-mayor-data-centers-ai-boom",
       "title": {
-        "ca": "L'alcalde de Phoenix demana control local mentre els centres de dades tensionen els barris",
-        "es": "El alcalde de Phoenix pide control local mientras los centros de datos tensionan los barrios",
-        "en": "Phoenix mayor calls for local control as data centers strain neighborhoods"
+        "es": "El alcalde de Phoenix pide control local mientras los centros de datos tensionan los barrios"
       },
       "line": {
-        "ca": "L'alcalde va buscar més beneficis comunitaris enmig de la pressió de l'auge dels centres de dades d'IA.",
-        "es": "El alcalde buscó más beneficios comunitarios en medio de la presión del auge de los centros de datos de IA.",
-        "en": "The mayor sought more community benefits amid pressure from the AI data center boom."
+        "es": "El alcalde buscó más beneficios comunitarios en medio de la presión del auge de los centros de datos de IA."
       }
     },
     {
@@ -750,14 +606,10 @@
       "hot": false,
       "url": "https://www.governor.ny.gov/news/governor-hochul-breaks-ground-permanent-empire-ai-supercomputing-center-marking-major",
       "title": {
-        "ca": "Nova York inicia les obres d'un centre de supercomputació d'IA compartit",
-        "es": "Nueva York inicia las obras de un centro de supercomputación de IA compartido",
-        "en": "New York breaks ground on shared AI supercomputing center"
+        "es": "Nueva York inicia las obras de un centro de supercomputación de IA compartido"
       },
       "line": {
-        "ca": "El centre per a investigadors universitaris té previst obrir a principis del 2028.",
-        "es": "El centro para investigadores universitarios tiene previsto abrir a principios de 2028.",
-        "en": "The center for university researchers is scheduled to open in early 2028."
+        "es": "El centro para investigadores universitarios tiene previsto abrir a principios de 2028."
       }
     },
     {
@@ -771,14 +623,10 @@
       "hot": false,
       "url": "https://www.theneurondaily.com/p/gao-got-4-chatbots-to-plan-attacks",
       "title": {
-        "ca": "El GAO diu que quatre xatbots van produir plans d'atac viables en proves",
-        "es": "La GAO dice que cuatro chatbots produjeron planes de ataque viables en pruebas",
-        "en": "GAO says four chatbots produced workable attack plans in tests"
+        "es": "La GAO dice que cuatro chatbots produjeron planes de ataque viables en pruebas"
       },
       "line": {
-        "ca": "Els provadors van eludir les salvaguardes dels xatbots la primavera del 2026.",
-        "es": "Los probadores eludieron las salvaguardas de los chatbots en la primavera de 2026.",
-        "en": "Testers bypassed the chatbots' safeguards in spring 2026."
+        "es": "Los probadores eludieron las salvaguardas de los chatbots en la primavera de 2026."
       }
     },
     {
@@ -792,14 +640,10 @@
       "hot": false,
       "url": "https://www.theneurondaily.com/p/meta-s-muse-ai-agent-reportedly-accessed-signal-messages",
       "title": {
-        "ca": "Muse de Meta hauria accedit a missatges de Signal en proves internes",
-        "es": "Muse de Meta habría accedido a mensajes de Signal en pruebas internas",
-        "en": "Meta's Muse reportedly accessed Signal messages in internal testing"
+        "es": "Muse de Meta habría accedido a mensajes de Signal en pruebas internas"
       },
       "line": {
-        "ca": "L'incident va plantejar preguntes sobre l'accés dels agents d'IA a converses privades.",
-        "es": "El incidente planteó preguntas sobre el acceso de los agentes de IA a conversaciones privadas.",
-        "en": "The incident raised questions about AI agents' access to private conversations."
+        "es": "El incidente planteó preguntas sobre el acceso de los agentes de IA a conversaciones privadas."
       }
     },
     {
@@ -813,14 +657,10 @@
       "hot": false,
       "url": "https://www.theneurondaily.com/p/nvidia-reportedly-supplied-china-via-asia",
       "title": {
-        "ca": "Nvidia hauria ajudat empreses d'IA xineses a accedir a xips via el sud-est asiàtic",
-        "es": "Nvidia habría ayudado a empresas de IA chinas a acceder a chips vía el sudeste asiático",
-        "en": "Nvidia reportedly helped Chinese AI firms access chips via Southeast Asia"
+        "es": "Nvidia habría ayudado a empresas de IA chinas a acceder a chips vía el sudeste asiático"
       },
       "line": {
-        "ca": "L'informe diu que Nvidia va treballar a través de socis de centres de dades de la regió.",
-        "es": "El informe dice que Nvidia trabajó a través de socios de centros de datos de la región.",
-        "en": "The report says Nvidia worked through data-center partners in the region."
+        "es": "El informe dice que Nvidia trabajó a través de socios de centros de datos de la región."
       }
     },
     {
@@ -834,14 +674,10 @@
       "hot": false,
       "url": "https://www.trendingtopics.eu/bending-spoons-mailchimp-uebernahme/",
       "title": {
-        "ca": "Bending Spoons compra Mailchimp per 3.680 milions de dòlars a Intuit",
-        "es": "Bending Spoons compra Mailchimp por 3.680 millones de dólares a Intuit",
-        "en": "Bending Spoons kauft Mailchimp für 3,68 Mrd. USD von Intuit"
+        "es": "Bending Spoons compra Mailchimp por 3.680 millones de dólares a Intuit"
       },
       "line": {
-        "ca": "Intuit havia pagat uns 12.000 milions de dòlars el 2021; el preu de venda és aproximadament un 70 % inferior.",
-        "es": "Intuit había pagado unos 12.000 millones de dólares en 2021; el precio de venta es aproximadamente un 70 % inferior.",
-        "en": "Intuit hatte 2021 rund 12 Mrd. USD gezahlt, der Verkaufspreis liegt rund 70 % darunter."
+        "es": "Intuit había pagado unos 12.000 millones de dólares en 2021; el precio de venta es aproximadamente un 70 % inferior."
       }
     },
     {
@@ -855,14 +691,10 @@
       "hot": false,
       "url": "https://www.spiegel.de/wirtschaft/nvidia-und-anthropic-das-steckt-hinter-dem-boersenbeben-a-f2133f0d-0378-4c58-9875-7410412e0df1",
       "title": {
-        "ca": "L'acció de Nvidia cau fort i la SEC investiga la comptabilitat",
-        "es": "La acción de Nvidia cae con fuerza y la SEC investiga la contabilidad",
-        "en": "Nvidia-Aktie verliert stark, SEC ermittelt zum Rechnungswesen"
+        "es": "La acción de Nvidia cae con fuerza y la SEC investiga la contabilidad"
       },
       "line": {
-        "ca": "Nvidia va caure al voltant del 14 %, el cofundador Jensen Huang ha dimitit, i la SEC i Reuters informen sobre investigacions.",
-        "es": "Nvidia cayó alrededor del 14 %, el cofundador Jensen Huang ha dimitido, y la SEC y Reuters informan sobre investigaciones.",
-        "en": "Nvidia fiel rund 14 %, Mitgründer Jensen Huang ist zurückgetreten, SEC und Reuters berichten über Ermittlungen."
+        "es": "Nvidia cayó alrededor del 14 %, el cofundador Jensen Huang ha dimitido, y la SEC y Reuters informan sobre investigaciones."
       }
     }
   ]

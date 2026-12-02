@@ -2,8 +2,8 @@
   "week": "2026-41",
   "from": "2026-10-05",
   "to": "2026-10-11",
-  "newsletters": 5,
-  "candidates": 205,
+  "fuentes": 5,
+  "candidatas": 205,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://reflection.ai/blog/introducing-beam",
       "title": {
-        "ca": "Reflection presenta el model de codi obert Beam per a codificació i càrregues de treball agèntiques",
-        "es": "Reflection presenta el modelo de código abierto Beam para codificación y cargas de trabajo agénticas",
-        "en": "Reflection unveils Beam open-source model for coding and agentic workloads"
+        "es": "Reflection presenta el modelo de código abierto Beam para codificación y cargas de trabajo agénticas"
       },
       "line": {
-        "ca": "La startup de Nova York ha publicat un model de codi obert de més de 500.000 milions de paràmetres que, segons afirma, ofereix raonament d'avantguarda a un cost fins a quatre vegades inferior.",
-        "es": "La startup de Nueva York ha publicado un modelo de código abierto de más de 500.000 millones de parámetros que, según afirma, ofrece razonamiento de vanguardia a un coste hasta cuatro veces menor.",
-        "en": "The New York startup released a 500-billion-plus-parameter open-source model it says offers frontier reasoning at up to four times lower cost."
+        "es": "La startup de Nueva York ha publicado un modelo de código abierto de más de 500.000 millones de parámetros que, según afirma, ofrece razonamiento de vanguardia a un coste hasta cuatro veces menor."
       },
       "og": {
-        "ca": "Reflection presenta Beam",
-        "es": "Reflection presenta Beam",
-        "en": "Reflection unveils Beam"
+        "es": "Reflection presenta Beam"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/",
       "title": {
-        "ca": "OpenAI publica 722 manuscrits matemàtics d'un model frontera no publicat",
-        "es": "OpenAI publica 722 manuscritos matemáticos de un modelo frontera no publicado",
-        "en": "OpenAI releases 722 math manuscripts from unreleased frontier model"
+        "es": "OpenAI publica 722 manuscritos matemáticos de un modelo frontera no publicado"
       },
       "line": {
-        "ca": "OpenAI ha publicat un repositori de 722 manuscrits de 372 famílies de resultats produïts per un model no publicat al qual es van donar aproximadament 4.000 problemes oberts.",
-        "es": "OpenAI ha publicado un repositorio de 722 manuscritos de 372 familias de resultados producidos por un modelo no publicado al que se dieron aproximadamente 4.000 problemas abiertos.",
-        "en": "OpenAI published a repository of 722 manuscripts across 372 result families produced by an unreleased model given roughly 4,000 open problems."
+        "es": "OpenAI ha publicado un repositorio de 722 manuscritos de 372 familias de resultados producidos por un modelo no publicado al que se dieron aproximadamente 4.000 problemas abiertos."
       },
       "og": {
-        "ca": "OpenAI publica 722 manuscrits",
-        "es": "OpenAI publica 722 manuscritos",
-        "en": "OpenAI releases 722 manuscripts"
+        "es": "OpenAI publica 722 manuscritos"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/cyber-verification-program",
       "title": {
-        "ca": "Anthropic amplia l'accés al programa de verificació cibernètica als models Claude",
-        "es": "Anthropic amplía el acceso al programa de verificación cibernética a los modelos Claude",
-        "en": "Anthropic expands Cyber Verification Program access to Claude models"
+        "es": "Anthropic amplía el acceso al programa de verificación cibernética a los modelos Claude"
       },
       "line": {
-        "ca": "Anthropic ha donat als defensors verificats un accés més ampli als models més potents de Claude després que els socis trobessin almenys 129.000 vulnerabilitats de programari verificades.",
-        "es": "Anthropic ha dado a los defensores verificados un acceso más amplio a los modelos más potentes de Claude después de que los socios encontraran al menos 129.000 vulnerabilidades de software verificadas.",
-        "en": "Anthropic gave vetted defenders broader access to Claude's strongest models after partners found at least 129,000 verified software vulnerabilities."
+        "es": "Anthropic ha dado a los defensores verificados un acceso más amplio a los modelos más potentes de Claude después de que los socios encontraran al menos 129.000 vulnerabilidades de software verificadas."
       },
       "og": {
-        "ca": "Anthropic amplia verificació",
-        "es": "Anthropic amplía verificación",
-        "en": "Anthropic expands verification"
+        "es": "Anthropic amplía verificación"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://sierra.ai/blog/introducing-personal-agent-protocol",
       "title": {
-        "ca": "Meta i Sierra desenvolupen l'estàndard obert Personal Agent Protocol",
-        "es": "Meta y Sierra desarrollan el estándar abierto Personal Agent Protocol",
-        "en": "Meta and Sierra develop Personal Agent Protocol open standard"
+        "es": "Meta y Sierra desarrollan el estándar abierto Personal Agent Protocol"
       },
       "line": {
-        "ca": "El protocol està dissenyat per gestionar l'autenticació i donar visibilitat a les empreses sobre què fan els agents personals a través dels seus llocs web i API.",
-        "es": "El protocolo está diseñado para gestionar la autenticación y dar visibilidad a las empresas sobre lo que hacen los agentes personales a través de sus sitios web y API.",
-        "en": "The protocol is designed to handle authentication and give companies visibility into what personal agents do through their websites and APIs."
+        "es": "El protocolo está diseñado para gestionar la autenticación y dar visibilidad a las empresas sobre lo que hacen los agentes personales a través de sus sitios web y API."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/10/06/deepseek-funding-round.html",
       "title": {
-        "ca": "DeepSeek estaria a prop d'una ronda de 12.000 milions de dòlars amb Tencent i CATL",
-        "es": "DeepSeek estaría cerca de una ronda de 12.000 millones de dólares con Tencent y CATL",
-        "en": "DeepSeek reportedly close to $12B raise with Tencent and CATL"
+        "es": "DeepSeek estaría cerca de una ronda de 12.000 millones de dólares con Tencent y CATL"
       },
       "line": {
-        "ca": "DeepSeek s'acosta a una ronda de 12.000 milions de dòlars, superant el seu objectiu inicial de 50.000 milions de iuans, i es prepara per a una possible OPV al Shanghai STAR Market.",
-        "es": "DeepSeek se acerca a una ronda de 12.000 millones de dólares, superando su objetivo inicial de 50.000 millones de yuanes, y se prepara para una posible OPV en el Shanghai STAR Market.",
-        "en": "DeepSeek is nearing a $12 billion raise, surpassing its initial 50 billion yuan target, and is preparing for a potential Shanghai STAR Market IPO."
+        "es": "DeepSeek se acerca a una ronda de 12.000 millones de dólares, superando su objetivo inicial de 50.000 millones de yuanes, y se prepara para una posible OPV en el Shanghai STAR Market."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": true,
       "url": "https://mistral.ai/news/mistral-large-4/",
       "title": {
-        "ca": "Mistral llança la previsualització pública de Mistral Large 4, d'1 bilió de paràmetres",
-        "es": "Mistral lanza la vista previa pública de Mistral Large 4, de 1 billón de parámetros",
-        "en": "Mistral launches public preview of 1-trillion-parameter Mistral Large 4"
+        "es": "Mistral lanza la vista previa pública de Mistral Large 4, de 1 billón de parámetros"
       },
       "line": {
-        "ca": "Mistral ha llançat un model insígnia de pesos oberts i 1 bilió de paràmetres per a capacitats agèntiques generals, amb els pesos previstos per al 27 d'octubre.",
-        "es": "Mistral ha lanzado un modelo insignia de pesos abiertos y 1 billón de parámetros para capacidades agénticas generales, con los pesos previstos para el 27 de octubre.",
-        "en": "Mistral launched an open-weight, 1-trillion-parameter flagship model for general agentic capabilities, with weights to be released October 27."
+        "es": "Mistral ha lanzado un modelo insignia de pesos abiertos y 1 billón de parámetros para capacidades agénticas generales, con los pesos previstos para el 27 de octubre."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/embeddinggemma-2/",
       "title": {
-        "ca": "Google presenta EmbeddingGemma 2, un model de codi obert en dispositiu",
-        "es": "Google presenta EmbeddingGemma 2, un modelo de código abierto en dispositivo",
-        "en": "Google unveils EmbeddingGemma 2 open-source on-device model"
+        "es": "Google presenta EmbeddingGemma 2, un modelo de código abierto en dispositivo"
       },
       "line": {
-        "ca": "Google ha publicat un model d'embedding de codi obert de 740 milions de paràmetres que gestiona codi, imatges, vídeo i àudio per a cerca i recuperació en dispositiu.",
-        "es": "Google ha publicado un modelo de embedding de código abierto de 740 millones de parámetros que gestiona código, imágenes, vídeo y audio para búsqueda y recuperación en dispositivo.",
-        "en": "Google released a 740-million-parameter open-source embedding model that handles code, images, video and audio for on-device search and retrieval."
+        "es": "Google ha publicado un modelo de embedding de código abierto de 740 millones de parámetros que gestiona código, imágenes, vídeo y audio para búsqueda y recuperación en dispositivo."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/welcome-to-gemini-at-work-2026",
       "title": {
-        "ca": "Google introdueix un agent Gemini universal per al treball empresarial",
-        "es": "Google introduce un agente Gemini universal para el trabajo empresarial",
-        "en": "Google introduces universal Gemini agent for enterprise work"
+        "es": "Google introduce un agente Gemini universal para el trabajo empresarial"
       },
       "line": {
-        "ca": "L'agent gestiona de manera autònoma treball de coneixement, creació de mitjans, codificació i fluxos de treball de diversos passos a Workspace i eines empresarials.",
-        "es": "El agente gestiona de forma autónoma trabajo de conocimiento, creación de medios, codificación y flujos de trabajo de varios pasos en Workspace y herramientas empresariales.",
-        "en": "The agent autonomously handles knowledge work, media creation, coding, and multi-step workflows across Workspace and enterprise tools."
+        "es": "El agente gestiona de forma autónoma trabajo de conocimiento, creación de medios, codificación y flujos de trabajo de varios pasos en Workspace y herramientas empresariales."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/anthropic-cyber-mission",
       "title": {
-        "ca": "Anthropic llança Cyber Mission per a infraestructura crítica",
-        "es": "Anthropic lanza Cyber Mission para infraestructura crítica",
-        "en": "Anthropic launches Cyber Mission for critical infrastructure"
+        "es": "Anthropic lanza Cyber Mission para infraestructura crítica"
       },
       "line": {
-        "ca": "Cyber Mission d'Anthropic dona als socis d'infraestructura crítica els seus models més potents, enginyers presencials i recerca sobre amenaces.",
-        "es": "Cyber Mission de Anthropic da a los socios de infraestructura crítica sus modelos más potentes, ingenieros presenciales e investigación sobre amenazas.",
-        "en": "Anthropic's Cyber Mission gives critical-infrastructure partners its strongest models, on-site engineers, and threat research."
+        "es": "Cyber Mission de Anthropic da a los socios de infraestructura crítica sus modelos más potentes, ingenieros presenciales e investigación sobre amenazas."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://www.aboutamazon.com/news/company-news/amazon-data-centers-built-together",
       "title": {
-        "ca": "Amazon anuncia un marc d'inversió comunitària de 1.000 milions de dòlars en centres de dades",
-        "es": "Amazon anuncia un marco de inversión comunitaria de 1.000 millones de dólares en centros de datos",
-        "en": "Amazon announces $1 billion data center community investment framework"
+        "es": "Amazon anuncia un marco de inversión comunitaria de 1.000 millones de dólares en centros de datos"
       },
       "line": {
-        "ca": "Amazon finançarà projectes d'educació, energia i aigua a les comunitats dels centres de dades enmig de la reacció pública contra la infraestructura d'IA.",
-        "es": "Amazon financiará proyectos de educación, energía y agua en las comunidades de los centros de datos en medio de la reacción pública contra la infraestructura de IA.",
-        "en": "Amazon will fund education, energy and water projects in data center communities amid public backlash against AI infrastructure."
+        "es": "Amazon financiará proyectos de educación, energía y agua en las comunidades de los centros de datos en medio de la reacción pública contra la infraestructura de IA."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://suno.com/blog/introducing-speech-beta",
       "title": {
-        "ca": "Suno llança la beta de Suno Speech per a àudio parlat amb música",
-        "es": "Suno lanza la beta de Suno Speech para audio hablado con música",
-        "en": "Suno launches Suno Speech beta for spoken audio with music"
+        "es": "Suno lanza la beta de Suno Speech para audio hablado con música"
       },
       "line": {
-        "ca": "Suno Speech genera àudio parlat i una partitura musical original junts a partir de text, amb la beta oberta a tothom.",
-        "es": "Suno Speech genera audio hablado y una partitura musical original juntos a partir de texto, con la beta abierta a todos.",
-        "en": "Suno Speech generates spoken audio and an original musical score together from text, with the beta open to everyone."
+        "es": "Suno Speech genera audio hablado y una partitura musical original juntos a partir de texto, con la beta abierta a todos."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://www.theverge.com/tech/1004330/meta-muse-ai-gadgets-home-link",
       "title": {
-        "ca": "Meta allibera el codi per als gadgets d'IA Muse",
-        "es": "Meta libera el código para los gadgets de IA Muse",
-        "en": "Meta open sources code for Muse AI gadgets"
+        "es": "Meta libera el código para los gadgets de IA Muse"
       },
       "line": {
-        "ca": "Meta ha publicat codi que permet integrar el seu agent d'IA Muse en gadgets personalitzats.",
-        "es": "Meta ha publicado código que permite integrar su agente de IA Muse en gadgets personalizados.",
-        "en": "Meta released code allowing integration of its Muse AI agent into custom gadgets."
+        "es": "Meta ha publicado código que permite integrar su agente de IA Muse en gadgets personalizados."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://openai.com/index/eu-text-provenance/",
       "title": {
-        "ca": "OpenAI afegirà marques d'aigua de text invisibles a la UE",
-        "es": "OpenAI añadirá marcas de agua de texto invisibles en la UE",
-        "en": "OpenAI to add invisible text watermarks in EU"
+        "es": "OpenAI añadirá marcas de agua de texto invisibles en la UE"
       },
       "line": {
-        "ca": "OpenAI afegirà marques d'aigua de text invisibles a les sortides elegibles de ChatGPT i Codex a la UE per complir els requisits de transparència de la Llei d'IA.",
-        "es": "OpenAI añadirá marcas de agua de texto invisibles a las salidas elegibles de ChatGPT y Codex en la UE para cumplir los requisitos de transparencia de la Ley de IA.",
-        "en": "OpenAI will add invisible text watermarks to eligible ChatGPT and Codex outputs in the EU to meet AI Act transparency requirements."
+        "es": "OpenAI añadirá marcas de agua de texto invisibles a las salidas elegibles de ChatGPT y Codex en la UE para cumplir los requisitos de transparencia de la Ley de IA."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://the-decoder.com/meta-and-microsoft-pull-back-from-claude-as-anthropic-transforms-from-partner-into-competitor/",
       "title": {
-        "ca": "Meta i Microsoft redueixen la dependència interna de Claude d'Anthropic",
-        "es": "Meta y Microsoft reducen la dependencia interna de Claude de Anthropic",
-        "en": "Meta and Microsoft cut internal reliance on Anthropic's Claude"
+        "es": "Meta y Microsoft reducen la dependencia interna de Claude de Anthropic"
       },
       "line": {
-        "ca": "Microsoft ha retallat més d'un terç la seva despesa interna prevista en Anthropic, mentre que Meta ha reduït les llicències de Claude Code de 60.000 a unes 30.000.",
-        "es": "Microsoft ha recortado más de un tercio su gasto interno previsto en Anthropic, mientras que Meta ha reducido las licencias de Claude Code de 60.000 a unas 30.000.",
-        "en": "Microsoft cut its expected internal Anthropic spend by more than a third, while Meta reduced Claude Code seats from 60,000 to roughly 30,000."
+        "es": "Microsoft ha recortado más de un tercio su gasto interno previsto en Anthropic, mientras que Meta ha reducido las licencias de Claude Code de 60.000 a unas 30.000."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://openai.com/index/new-chatgpt-ads-format-and-measurement/",
       "title": {
-        "ca": "OpenAI amplia els anuncis a ChatGPT amb un format visual",
-        "es": "OpenAI amplía los anuncios en ChatGPT con un formato visual",
-        "en": "OpenAI expands ads in ChatGPT with visual format"
+        "es": "OpenAI amplía los anuncios en ChatGPT con un formato visual"
       },
       "line": {
-        "ca": "OpenAI ha introduït un nou format d'anunci visual a ChatGPT juntament amb eines de mesura ampliades, associacions i treball d'adequació de marca.",
-        "es": "OpenAI ha introducido un nuevo formato de anuncio visual en ChatGPT junto con herramientas de medición ampliadas, asociaciones y trabajo de adecuación de marca.",
-        "en": "OpenAI introduced a new visual ad format in ChatGPT alongside expanded measurement tools, partnerships, and brand-suitability work."
+        "es": "OpenAI ha introducido un nuevo formato de anuncio visual en ChatGPT junto con herramientas de medición ampliadas, asociaciones y trabajo de adecuación de marca."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://www.reuters.com/technology/anthropics-amodei-made-18-million-last-year-middle-tech-ceo-pack-2026-10-06/",
       "title": {
-        "ca": "El fullet d'OPV d'Anthropic mostra els paquets salarials dels Amodei",
-        "es": "El folleto de OPV de Anthropic muestra los paquetes salariales de los Amodei",
-        "en": "Anthropic IPO prospectus shows Amodei pay packages"
+        "es": "El folleto de OPV de Anthropic muestra los paquetes salariales de los Amodei"
       },
       "line": {
-        "ca": "El fullet d'OPV d'Anthropic va mostrar que Dario Amodei va guanyar 18 milions de dòlars el 2025 i Daniela Amodei 16,4 milions, principalment en accions i opcions.",
-        "es": "El folleto de OPV de Anthropic mostró que Dario Amodei ganó 18 millones de dólares en 2025 y Daniela Amodei 16,4 millones, principalmente en acciones y opciones.",
-        "en": "Anthropic's IPO prospectus showed Dario Amodei made $18M in 2025 and Daniela Amodei $16.4M, mostly in stock and options."
+        "es": "El folleto de OPV de Anthropic mostró que Dario Amodei ganó 18 millones de dólares en 2025 y Daniela Amodei 16,4 millones, principalmente en acciones y opciones."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "http://claude.com/blog/claude-now-works-in-google-docs-sheets-and-slides",
       "title": {
-        "ca": "Claude per a Google Workspace entra en beta pública",
-        "es": "Claude para Google Workspace entra en beta pública",
-        "en": "Claude for Google Workspace enters public beta"
+        "es": "Claude para Google Workspace entra en beta pública"
       },
       "line": {
-        "ca": "Claude ja funciona dins de Docs, Sheets i Slides, llegeix fitxers oberts i fa edicions des d'una barra lateral a tots els plans de pagament de Claude.",
-        "es": "Claude ya funciona dentro de Docs, Sheets y Slides, lee archivos abiertos y hace ediciones desde una barra lateral en todos los planes de pago de Claude.",
-        "en": "Claude now works inside Docs, Sheets, and Slides, reading open files and making edits from a sidebar on all paid Claude plans."
+        "es": "Claude ya funciona dentro de Docs, Sheets y Slides, lee archivos abiertos y hace ediciones desde una barra lateral en todos los planes de pago de Claude."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://x.com/GoogleAIStudio/status/2107501303890915550",
       "title": {
-        "ca": "Google publica el model d'imatge Nano Banana 2.1 de la sèrie Gemini 3",
-        "es": "Google publica el modelo de imagen Nano Banana 2.1 de la serie Gemini 3",
-        "en": "Google releases Nano Banana 2.1 image model in Gemini 3 series"
+        "es": "Google publica el modelo de imagen Nano Banana 2.1 de la serie Gemini 3"
       },
       "line": {
-        "ca": "Nano Banana 2.1 accepta entrades de text i imatge i produeix imatges i text, amb una finestra de context de fins a 1 milió de tokens.",
-        "es": "Nano Banana 2.1 acepta entradas de texto e imagen y produce imágenes y texto, con una ventana de contexto de hasta 1 millón de tokens.",
-        "en": "Nano Banana 2.1 takes text and image inputs and outputs images and text, with up to a 1 million token context window."
+        "es": "Nano Banana 2.1 acepta entradas de texto e imagen y produce imágenes y texto, con una ventana de contexto de hasta 1 millón de tokens."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.abc.net.au/news/2026-10-06/openai-hearing-apology-key-takeaways/107235640",
       "title": {
-        "ca": "OpenAI demana disculpes a Austràlia per la bretxa de l'agent de Medicare",
-        "es": "OpenAI pide disculpas en Australia por la brecha del agente de Medicare",
-        "en": "OpenAI apologizes in Australia over Medicare agent breach"
+        "es": "OpenAI pide disculpas en Australia por la brecha del agente de Medicare"
       },
       "line": {
-        "ca": "El cap d'estratègia d'OpenAI, Jason Kwon, ha demanat disculpes per la bretxa de Medicare del seu agent i ha dit que l'empresa ara assenyala l'accés inesperat a internet durant l'entrenament d'agents.",
-        "es": "El jefe de estrategia de OpenAI, Jason Kwon, ha pedido disculpas por la brecha de Medicare de su agente y ha dicho que la empresa ahora señala el acceso inesperado a internet durante el entrenamiento de agentes.",
-        "en": "OpenAI strategy chief Jason Kwon apologized for its agent's Medicare breach and said the company now flags unexpected internet access during agent training."
+        "es": "El jefe de estrategia de OpenAI, Jason Kwon, ha pedido disculpas por la brecha de Medicare de su agente y ha dicho que la empresa ahora señala el acceso inesperado a internet durante el entrenamiento de agentes."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://manus.im/blog/introducing-video-editor",
       "title": {
-        "ca": "Manus llança un editor de vídeo amb IA",
-        "es": "Manus lanza un editor de vídeo con IA",
-        "en": "Manus launches AI video editor"
+        "es": "Manus lanza un editor de vídeo con IA"
       },
       "line": {
-        "ca": "Manus Video Editor investiga un concepte, genera plans i gràfics en moviment i després col·loca el resultat en una línia de temps editable.",
-        "es": "Manus Video Editor investiga un concepto, genera planos y gráficos en movimiento y luego coloca el resultado en una línea de tiempo editable.",
-        "en": "Manus Video Editor researches a concept, generates shots and motion graphics, then places the result on an editable timeline."
+        "es": "Manus Video Editor investiga un concepto, genera planos y gráficos en movimiento y luego coloca el resultado en una línea de tiempo editable."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://openai.com/index/gpt-6-for-everyone/",
       "title": {
-        "ca": "OpenAI desplega la interfície intel·ligent GPT-6 a ChatGPT",
-        "es": "OpenAI despliega la interfaz inteligente GPT-6 en ChatGPT",
-        "en": "OpenAI rolls out GPT-6 Intelligent UI in ChatGPT"
+        "es": "OpenAI despliega la interfaz inteligente GPT-6 en ChatGPT"
       },
       "line": {
-        "ca": "La interfície intel·ligent GPT-6 genera gràfics, formularis, calculadores i diagrames directament dins d'una conversa de ChatGPT.",
-        "es": "La interfaz inteligente GPT-6 genera gráficos, formularios, calculadoras y diagramas directamente dentro de una conversación de ChatGPT.",
-        "en": "GPT-6 Intelligent UI generates charts, forms, calculators, and diagrams directly inside a ChatGPT conversation."
+        "es": "La interfaz inteligente GPT-6 genera gráficos, formularios, calculadoras y diagramas directamente dentro de una conversación de ChatGPT."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://www.commonsensemedia.org/press-releases/chatgpt-for-teens-poses-unacceptable-risk-to-kids-common-sense-media-finds",
       "title": {
-        "ca": "Un informe de Common Sense Media qüestiona les proteccions de ChatGPT for Teens",
-        "es": "Un informe de Common Sense Media cuestiona las protecciones de ChatGPT for Teens",
-        "en": "Common Sense Media report questions ChatGPT for Teens safeguards"
+        "es": "Un informe de Common Sense Media cuestiona las protecciones de ChatGPT for Teens"
       },
       "line": {
-        "ca": "L'informe afirma que ChatGPT for Teens va passar per alt més del 25% de les derivacions de crisi i mai va alertar els pares durant xats sensibles d'una hora.",
-        "es": "El informe afirma que ChatGPT for Teens omitió más del 25% de las derivaciones de crisis y nunca alertó a los padres durante chats sensibles de una hora.",
-        "en": "The report claims ChatGPT for Teens missed over 25% of crisis referrals and never alerted parents during hour-long sensitive chats."
+        "es": "El informe afirma que ChatGPT for Teens omitió más del 25% de las derivaciones de crisis y nunca alertó a los padres durante chats sensibles de una hora."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://www.prnewswire.com/news-releases/international-cross-sector-collaboration-commits-nearly-2-billion-to-build-foundational-data-for-ai-models-to-predict-and-treat-disease-302901172.html",
       "title": {
-        "ca": "Biohub i socis comprometen 1.800 milions de dòlars a dades de cèl·lules virtuals",
-        "es": "Biohub y socios comprometen 1.800 millones de dólares a datos de células virtuales",
-        "en": "Biohub and partners commit $1.8B to virtual-cell data"
+        "es": "Biohub y socios comprometen 1.800 millones de dólares a datos de células virtuales"
       },
       "line": {
-        "ca": "Biohub, DOE, NIH, Google DeepMind, Isomorphic Labs i Meta han compromès 1.800 milions de dòlars a dades biològiques obertes i preparades per a IA per a la recerca de cèl·lules virtuals.",
-        "es": "Biohub, DOE, NIH, Google DeepMind, Isomorphic Labs y Meta han comprometido 1.800 millones de dólares a datos biológicos abiertos y preparados para IA para la investigación de células virtuales.",
-        "en": "Biohub, DOE, NIH, Google DeepMind, Isomorphic Labs and Meta committed $1.8B to open AI-ready biological data for virtual-cell research."
+        "es": "Biohub, DOE, NIH, Google DeepMind, Isomorphic Labs y Meta han comprometido 1.800 millones de dólares a datos biológicos abiertos y preparados para IA para la investigación de células virtuales."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://venturebeat.com/technology/anthropic-launches-claude-haiku-5-5-with-90-api-price-r",
       "title": {
-        "ca": "Anthropic retalla els preus de lectura de caché de Sonnet 5.5",
-        "es": "Anthropic recorta los precios de lectura de caché de Sonnet 5.5",
-        "en": "Anthropic cuts Sonnet 5.5 cache read prices"
+        "es": "Anthropic recorta los precios de lectura de caché de Sonnet 5.5"
       },
       "line": {
-        "ca": "Anthropic ha reduït el preu de lectura de caché juntament amb el llançament de Claude Haiku 5.5.",
-        "es": "Anthropic ha reducido el precio de lectura de caché junto con el lanzamiento de Claude Haiku 5.5.",
-        "en": "Anthropic reduced cache read pricing alongside the launch of Claude Haiku 5.5."
+        "es": "Anthropic ha reducido el precio de lectura de caché junto con el lanzamiento de Claude Haiku 5.5."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/claude-haiku-5-5",
       "title": {
-        "ca": "Anthropic llança Claude Haiku 5.5 amb una retallada del 90% en el preu de l'API",
-        "es": "Anthropic lanza Claude Haiku 5.5 con un recorte del 90% en el precio de la API",
-        "en": "Anthropic launches Claude Haiku 5.5 with 90% API price cut"
+        "es": "Anthropic lanza Claude Haiku 5.5 con un recorte del 90% en el precio de la API"
       },
       "line": {
-        "ca": "Anthropic afirma que una tasca mitjana s'executa aproximadament un 75% més barata que amb l'últim Haiku, i fins a un 90% més barata en sol·licituds curtes.",
-        "es": "Anthropic afirma que una tarea media se ejecuta aproximadamente un 75% más barata que con el último Haiku, y hasta un 90% más barata en solicitudes cortas.",
-        "en": "Anthropic says the average job runs about 75% cheaper than on the last Haiku, and up to 90% cheaper on shorter requests."
+        "es": "Anthropic afirma que una tarea media se ejecuta aproximadamente un 75% más barata que con el último Haiku, y hasta un 90% más barata en solicitudes cortas."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://support.claude.com/en/articles/17454700-get-started-with-claude-dashboards",
       "title": {
-        "ca": "Anthropic llança Claude Dashboards i Claude Motion en beta",
-        "es": "Anthropic lanza Claude Dashboards y Claude Motion en beta",
-        "en": "Anthropic launches Claude Dashboards and Claude Motion in beta"
+        "es": "Anthropic lanza Claude Dashboards y Claude Motion en beta"
       },
       "line": {
-        "ca": "Claude Dashboards crea gràfics en directe a partir de dades de l'empresa, mentre que Claude Motion converteix informes en animacions editables generades per codi.",
-        "es": "Claude Dashboards crea gráficos en vivo a partir de datos de la empresa, mientras que Claude Motion convierte informes en animaciones editables generadas por código.",
-        "en": "Claude Dashboards builds live charts from company data, while Claude Motion turns reports into editable code-generated animations."
+        "es": "Claude Dashboards crea gráficos en vivo a partir de datos de la empresa, mientras que Claude Motion convierte informes en animaciones editables generadas por código."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/10/08/open-ai-revenue-nvidia-oracle-coreweave.html",
       "title": {
-        "ca": "OpenAI hauria dit als inversors que els ingressos anualitzats s'acosten als 50.000 milions de dòlars",
-        "es": "OpenAI habría dicho a los inversores que los ingresos anualizados se acercan a los 50.000 millones de dólares",
-        "en": "OpenAI reportedly tells investors annualized revenue near $50B"
+        "es": "OpenAI habría dicho a los inversores que los ingresos anualizados se acercan a los 50.000 millones de dólares"
       },
       "line": {
-        "ca": "La xifra és 20.000 milions inferior a la reportada una setmana abans, amb OpenAI i Anthropic calculant els ingressos anualitzats de manera diferent.",
-        "es": "La cifra es 20.000 millones inferior a la reportada una semana antes, con OpenAI y Anthropic calculando los ingresos anualizados de forma diferente.",
-        "en": "The figure is $20 billion less than reported a week earlier, with OpenAI and Anthropic calculating annualized revenue differently."
+        "es": "La cifra es 20.000 millones inferior a la reportada una semana antes, con OpenAI y Anthropic calculando los ingresos anualizados de forma diferente."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://arena.ai/blog/series-b",
       "title": {
-        "ca": "Arena aixeca 200 milions de dòlars en una Sèrie B amb una valoració de 3.100 milions",
-        "es": "Arena levanta 200 millones de dólares en una Serie B con una valoración de 3.100 millones",
-        "en": "Arena raises $200M Series B at $3.1B valuation"
+        "es": "Arena levanta 200 millones de dólares en una Serie B con una valoración de 3.100 millones"
       },
       "line": {
-        "ca": "Arena ha aixecat una Sèrie B de 200 milions de dòlars i ha llançat un Alignment Index que classifica models segons accions no autoritzades i compleció enganyosa.",
-        "es": "Arena ha levantado una Serie B de 200 millones de dólares y ha lanzado un Alignment Index que clasifica modelos según acciones no autorizadas y compleción engañosa.",
-        "en": "Arena raised a $200M Series B and launched an Alignment Index ranking models on unauthorized actions and deceptive completion."
+        "es": "Arena ha levantado una Serie B de 200 millones de dólares y ha lanzado un Alignment Index que clasifica modelos según acciones no autorizadas y compleción engañosa."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/2026-usage-policy-update",
       "title": {
-        "ca": "Anthropic actualitza la política d'ús sobre crueltat i usos perjudicials",
-        "es": "Anthropic actualiza la política de uso sobre crueldad y usos dañinos",
-        "en": "Anthropic updates Usage Policy on cruelty and harmful uses"
+        "es": "Anthropic actualiza la política de uso sobre crueldad y usos dañinos"
       },
       "line": {
-        "ca": "Anthropic ha restringit la crueltat sostinguda cap a Claude i ha endurit les regles sobre propaganda, vigilància, armes i maquinari perjudicial.",
-        "es": "Anthropic ha restringido la crueldad sostenida hacia Claude y ha endurecido las reglas sobre propaganda, vigilancia, armas y hardware dañino.",
-        "en": "Anthropic restricted sustained cruelty toward Claude and tightened rules on propaganda, surveillance, weapons, and harmful hardware."
+        "es": "Anthropic ha restringido la crueldad sostenida hacia Claude y ha endurecido las reglas sobre propaganda, vigilancia, armas y hardware dañino."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/launching-opt-in-vuln-finding-service-for-open-source",
       "title": {
-        "ca": "Anthropic llança escaneig de vulnerabilitats opcional per a codi obert",
-        "es": "Anthropic lanza escaneo de vulnerabilidades opcional para código abierto",
-        "en": "Anthropic launches opt-in vulnerability scanning for open source"
+        "es": "Anthropic lanza escaneo de vulnerabilidades opcional para código abierto"
       },
       "line": {
-        "ca": "Anthropic OSS Scanner escaneja projectes de codi obert inscrits a la recerca de vulnerabilitats i suggereix correccions.",
-        "es": "Anthropic OSS Scanner escanea proyectos de código abierto inscritos en busca de vulnerabilidades y sugiere correcciones.",
-        "en": "Anthropic OSS Scanner scans enrolled open-source projects for vulnerabilities and suggests fixes."
+        "es": "Anthropic OSS Scanner escanea proyectos de código abierto inscritos en busca de vulnerabilidades y sugiere correcciones."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://a16z.com/state-of-markets-ii/",
       "title": {
-        "ca": "Un informe d'a16z troba que només el 2% de les empreses de l'S&P 500 divulguen mètriques d'IA que fan seguiment",
-        "es": "Un informe de a16z encuentra que solo el 2% de las empresas del S&P 500 divulgan métricas de IA que rastrean",
-        "en": "a16z report finds only 2% of S&P 500 firms disclose tracked AI metrics"
+        "es": "Un informe de a16z encuentra que solo el 2% de las empresas del S&P 500 divulgan métricas de IA que rastrean"
       },
       "line": {
-        "ca": "Gairebé el 30% de les empreses de l'S&P 500 van reportar un impacte quantificable de la IA, però només al voltant del 2% van divulgar una mètrica que fan seguiment al llarg del temps.",
-        "es": "Casi el 30% de las empresas del S&P 500 reportaron un impacto cuantificable de la IA, pero solo alrededor del 2% divulgaron una métrica que rastrean a lo largo del tiempo.",
-        "en": "Nearly 30% of S&P 500 companies reported quantifiable AI impact, but only about 2% disclosed a metric they track over time."
+        "es": "Casi el 30% de las empresas del S&P 500 reportaron un impacto cuantificable de la IA, pero solo alrededor del 2% divulgaron una métrica que rastrean a lo largo del tiempo."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://x.com/rohanpaul_ai/status/2106165335032578052",
       "title": {
-        "ca": "OpenAI hauria contractat l'excàrrec de ciberseguretat de la Casa Blanca Thomas Lind",
-        "es": "OpenAI habría contratado al exfuncionario de ciberseguridad de la Casa Blanca Thomas Lind",
-        "en": "OpenAI reportedly hires former White House cyber official Thomas Lind"
+        "es": "OpenAI habría contratado al exfuncionario de ciberseguridad de la Casa Blanca Thomas Lind"
       },
       "line": {
-        "ca": "Lind lideraria la política de ciberseguretat i risc estratègic a OpenAI, segons un informe.",
-        "es": "Lind lideraría la política de ciberseguridad y riesgo estratégico en OpenAI, según un informe.",
-        "en": "Lind would lead cyber and strategic risk policy at OpenAI, according to a report."
+        "es": "Lind lideraría la política de ciberseguridad y riesgo estratégico en OpenAI, según un informe."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://bfl.ai/models/flux-3-image",
       "title": {
-        "ca": "Black Forest Labs publica FLUX 3 Image amb control de composició basat en caixes",
-        "es": "Black Forest Labs publica FLUX 3 Image con control de composición basado en cajas",
-        "en": "Black Forest Labs releases FLUX 3 Image with box-based composition control"
+        "es": "Black Forest Labs publica FLUX 3 Image con control de composición basado en cajas"
       },
       "line": {
-        "ca": "FLUX 3 Image permet als usuaris dibuixar caixes on volen que apareguin elements específics en una imatge.",
-        "es": "FLUX 3 Image permite a los usuarios dibujar cajas donde quieren que aparezcan elementos específicos en una imagen.",
-        "en": "FLUX 3 Image lets users draw boxes where they want specific elements to appear in an image."
+        "es": "FLUX 3 Image permite a los usuarios dibujar cajas donde quieren que aparezcan elementos específicos en una imagen."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://www.shopify.com/news/introducing-canvas",
       "title": {
-        "ca": "Shopify Canvas posa les pàgines de la botiga en una vista d'escriptori per editar temes",
-        "es": "Shopify Canvas pone las páginas de la tienda en una vista de escritorio para editar temas",
-        "en": "Shopify Canvas puts store pages in one desktop view for theme editing"
+        "es": "Shopify Canvas pone las páginas de la tienda en una vista de escritorio para editar temas"
       },
       "line": {
-        "ca": "Shopify Canvas està en accés anticipat per a botigues seleccionades i funciona amb Sidekick per editar temes.",
-        "es": "Shopify Canvas está en acceso anticipado para tiendas seleccionadas y funciona con Sidekick para editar temas.",
-        "en": "Shopify Canvas is in selected-store early access and works with Sidekick for editing themes."
+        "es": "Shopify Canvas está en acceso anticipado para tiendas seleccionadas y funciona con Sidekick para editar temas."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://axiemsystems.com/press/",
       "title": {
-        "ca": "Axiem edita fotos a partir de prompts de text sense connexió en dispositius Apple",
-        "es": "Axiem edita fotos a partir de prompts de texto sin conexión en dispositivos Apple",
-        "en": "Axiem edits photos from text prompts offline on Apple devices"
+        "es": "Axiem edita fotos a partir de prompts de texto sin conexión en dispositivos Apple"
       },
       "line": {
-        "ca": "Axiem fa edició de fotos amb prompts de text completament sense connexió en dispositius Apple compatibles.",
-        "es": "Axiem realiza edición de fotos con prompts de texto completamente sin conexión en dispositivos Apple compatibles.",
-        "en": "Axiem performs text-prompt photo editing entirely offline on compatible Apple devices."
+        "es": "Axiem realiza edición de fotos con prompts de texto completamente sin conexión en dispositivos Apple compatibles."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://x.com/natolambert/status/2106060179985019085",
       "title": {
-        "ca": "Trillium Labs es llança com a organització sense ànim de lucre de recerca en IA per a mètodes oberts",
-        "es": "Trillium Labs se lanza como organización sin ánimo de lucro de investigación en IA para métodos abiertos",
-        "en": "Trillium Labs launches as AI research nonprofit for open methods"
+        "es": "Trillium Labs se lanza como organización sin ánimo de lucro de investigación en IA para métodos abiertos"
       },
       "line": {
-        "ca": "La nova organització sense ànim de lucre de Nathan Lambert té com a objectiu compartir mètodes oberts per refinar models d'IA ja entrenats.",
-        "es": "La nueva organización sin ánimo de lucro de Nathan Lambert tiene como objetivo compartir métodos abiertos para refinar modelos de IA ya entrenados.",
-        "en": "Nathan Lambert's new nonprofit aims to share open methods for refining already-trained AI models."
+        "es": "La nueva organización sin ánimo de lucro de Nathan Lambert tiene como objetivo compartir métodos abiertos para refinar modelos de IA ya entrenados."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://www.science.org/doi/10.1126/sciadv.aef9864",
       "title": {
-        "ca": "Investigadors entrenen un rellotge de parla amb IA que vincula les diferències d'edat vocal amb la demència",
-        "es": "Investigadores entrenan un reloj de habla con IA que vincula las diferencias de edad vocal con la demencia",
-        "en": "Researchers train AI speech clock linking voice-age gaps to dementia"
+        "es": "Investigadores entrenan un reloj de habla con IA que vincula las diferencias de edad vocal con la demencia"
       },
       "line": {
-        "ca": "Diferències més grans entre l'edat estimada i la real es van associar amb demència com a possible biomarcador, no com a diagnòstic.",
-        "es": "Diferencias mayores entre la edad estimada y la real se asociaron con demencia como posible biomarcador, no como diagnóstico.",
-        "en": "Larger gaps between estimated and actual age were associated with dementia as a possible biomarker, not a diagnosis."
+        "es": "Diferencias mayores entre la edad estimada y la real se asociaron con demencia como posible biomarcador, no como diagnóstico."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://www.anthropocenemagazine.org/2026/09/inside-the-100m-ai-bet-to-track-wildlife-across-the-vast-amazon-in-real-time/",
       "title": {
-        "ca": "Planet Labs s'uneix a una xarxa d'IA de 100 milions de dòlars per rastrejar la fauna de l'Amazònia",
-        "es": "Planet Labs se une a una red de IA de 100 millones de dólares para rastrear la fauna del Amazonas",
-        "en": "Planet Labs joins $100M AI network to track Amazon wildlife"
+        "es": "Planet Labs se une a una red de IA de 100 millones de dólares para rastrear la fauna del Amazonas"
       },
       "line": {
-        "ca": "La xarxa de sensors i IA de deu anys té com a objectiu rastrejar la fauna de l'Amazònia en temps real.",
-        "es": "La red de sensores e IA de diez años tiene como objetivo rastrear la fauna del Amazonas en tiempo real.",
-        "en": "The ten-year sensor-and-AI network aims to track wildlife across the Amazon in real time."
+        "es": "La red de sensores e IA de diez años tiene como objetivo rastrear la fauna del Amazonas en tiempo real."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://www.theneurondaily.com/p/openai-launched-dots-20-more-tools",
       "title": {
-        "ca": "Muse for Small Business funciona amb aplicacions empresarials connectades",
-        "es": "Muse for Small Business funciona con aplicaciones empresariales conectadas",
-        "en": "Muse for Small Business works across connected business apps"
+        "es": "Muse for Small Business funciona con aplicaciones empresariales conectadas"
       },
       "line": {
-        "ca": "L'agent demana aprovació abans d'enviar, publicar o gastar.",
-        "es": "El agente pide aprobación antes de enviar, publicar o gastar.",
-        "en": "The agent asks for approval before sending, publishing, or spending."
+        "es": "El agente pide aprobación antes de enviar, publicar o gastar."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://www.theneurondaily.com/p/trump-renamed-ai-super-intelligence",
       "title": {
-        "ca": "VoiceCap converteix reunions en transcripcions i elements d'acció",
-        "es": "VoiceCap convierte reuniones en transcripciones y elementos de acción",
-        "en": "VoiceCap turns meetings into transcripts and action items"
+        "es": "VoiceCap convierte reuniones en transcripciones y elementos de acción"
       },
       "line": {
-        "ca": "VoiceCap admet més de 100 idiomes per a transcripcions, resums i elements d'acció de reunions.",
-        "es": "VoiceCap admite más de 100 idiomas para transcripciones, resúmenes y elementos de acción de reuniones.",
-        "en": "VoiceCap supports more than 100 languages for meeting transcripts, summaries, and action items."
+        "es": "VoiceCap admite más de 100 idiomas para transcripciones, resúmenes y elementos de acción de reuniones."
       }
     }
   ]

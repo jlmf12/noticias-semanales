@@ -1,4 +1,4 @@
-// tests/build.test.mjs -- construeix la web amb les dades de mostra (i sense setmanes) i en llegeix l'HTML.
+// tests/build.test.mjs — construye la web con datos de muestra y lee el HTML.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
@@ -7,195 +7,157 @@ import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 
 const arrel = path.resolve(import.meta.dirname, '..');
-const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ai-weekly-build-'));
+const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'noticias-semanales-build-'));
 
 function construeix(dades, nom) {
   const out = path.join(tmp, nom);
   const r = spawnSync(process.execPath, [path.join(arrel, 'node_modules/astro/astro.js'), 'build', '--outDir', out],
-    { cwd: arrel, env: { ...process.env, AI_WEEKLY_DATA: dades }, encoding: 'utf8' });
+    { cwd: arrel, env: { ...process.env, NOTICIAS_DATA: dades }, encoding: 'utf8' });
   assert.equal(r.status, 0, r.stdout + r.stderr);
-  return (rel) => fs.readFileSync(path.join(out, rel), 'utf8');
+  return { llegeix: (rel) => fs.readFileSync(path.join(out, rel), 'utf8'), existeix: (rel) => fs.existsSync(path.join(out, rel)) };
 }
 
-const llegeix = construeix(path.join(arrel, 'tests/fixtures/data'), 'mostra');
-const llegeixHot = construeix(path.join(arrel, 'tests/fixtures/data-hot'), 'hot');
+const mostra = construeix(path.join(arrel, 'tests/fixtures/data'), 'mostra');
+const hot = construeix(path.join(arrel, 'tests/fixtures/data-hot'), 'hot');
+const llegeix = mostra.llegeix;
 const compta = (html, re) => (html.match(re) ?? []).length;
-// Sense bolcar l'HTML sencer al missatge d'error.
-const hi = (html, re) => assert.ok(re.test(html), `hi hauria de ser: ${re}`);
-const no = (html, re) => assert.ok(!re.test(html), `no hi hauria de ser: ${re}`);
+const hi = (html, re) => assert.ok(re.test(html), `debería estar: ${re}`);
+const no = (html, re) => assert.ok(!re.test(html), `no debería estar: ${re}`);
 
 test.after(() => fs.rmSync(tmp, { recursive: true, force: true }));
 
-test('la permanent d’una setmana només porta el cos d’aquella setmana; la resta, en resum', () => {
-  const html = llegeix('en/week/2026-40/index.html');
+test('solo se generan rutas en español', () => {
+  for (const dir of ['ca', 'es', 'en', 'setmana', 'week', 'como-se-hace']) assert.ok(!mostra.existeix(dir), dir);
+  for (const rel of ['index.html', 'semana/2026-40/index.html', 'semana/2026-41/index.html',
+    'privacidad/index.html', 'og/2026-41.png', 'og/default.png']) {
+    assert.ok(mostra.existeix(rel), rel);
+  }
+  assert.ok(!mostra.existeix('confirmado/index.html'));
+});
+
+test('la permanente de una semana solo lleva el cuerpo de esa semana; el resto, resumido', () => {
+  const html = llegeix('semana/2026-40/index.html');
   assert.equal(compta(html, /class="cos"/g), 1);
   for (const id of ['2026-40-01', '2026-40-02']) hi(html, new RegExp(`<li[^>]*id="${id}"`));
   for (const id of ['2026-41-01', '2026-41-02', '2026-41-03']) no(html, new RegExp(`id="${id}"`));
-  // La 41 hi és com a resum: enllaç a la seva permanent, amb les empreses que hi surten.
   const resum = html.match(/<a[^>]*class="setmana setmana-resum"[^>]*>/g) ?? [];
   assert.equal(resum.length, 1);
   assert.match(resum[0], /data-week="2026-41"/);
-  assert.match(resum[0], /href="\/ai-weekly\/en\/week\/2026-41\/"/);
+  assert.match(resum[0], /href="\/semana\/2026-41\/"/);
   assert.match(resum[0], /data-cos="Anthropic\|DeepSeek\|Other"/);
 });
 
-test('la permanent d’una setmana que no és la més nova demana fer-hi scroll; la més nova no', () => {
-  hi(llegeix('ca/setmana/2026-40/index.html'), /<div id="setmanes" data-obre="2026-40"/);
-  hi(llegeix('ca/setmana/2026-41/index.html'), /<div id="setmanes">/);
+test('la permanente de una semana que no es la más nueva pide scroll; la más nueva no', () => {
+  hi(llegeix('semana/2026-40/index.html'), /<div id="setmanes" data-obre="2026-40"/);
+  hi(llegeix('semana/2026-41/index.html'), /<div id="setmanes">/);
 });
 
-test('les caselles del mapa d’una altra setmana enllacen a la seva permanent; les de la pròpia, a la setmana', () => {
-  const html = llegeix('en/week/2026-40/index.html');
-  hi(html, /<a class="casella[^"]*" href="\/ai-weekly\/en\/week\/2026-41\/"[^>]*data-week="2026-41"/);
+test('las casillas del mapa de otra semana enlazan a su permanente; las de la propia, a la semana', () => {
+  const html = llegeix('semana/2026-40/index.html');
+  hi(html, /<a class="casella[^"]*" href="\/semana\/2026-41\/"[^>]*data-week="2026-41"/);
   hi(html, /<a class="casella[^"]*" href="#s-2026-40"[^>]*data-week="2026-40"/);
-  no(html, /class="punt"/);
 });
 
-test('mapa de calor: una casella per empresa × setmana, amb nivell i aria-label; a la portada, cap a la setmana', () => {
-  const html = llegeix('ca/index.html');
+test('mapa de calor: una casilla por empresa × semana, con nivel y aria-label en español', () => {
+  const html = llegeix('index.html');
   hi(html, /<section class="caixa mapa"/);
   const caselles = html.match(/<a class="casella[^>]*>/g) ?? [];
-  assert.equal(caselles.length, 2 * 2);  // OpenAI i Anthropic × 2026-40 i 2026-41
-  hi(html, /<a class="casella n1" href="#s-2026-40" aria-label="OpenAI, setmana 40: 1 llançament"/);
-  hi(html, /<a class="casella n0" href="#s-2026-41" aria-label="OpenAI, setmana 41: 0 llançaments"/);
-  // El globus llegeix la setmana i els títols de data-*; mai HTML.
-  hi(html, /data-t="SETMANA 40 · 28 SET–4 OCT 2026" data-ts="\[&#34;OpenAI presenta Sora 3&#34;\]"/);
-  // La llegenda: només els quadradets de l'escala.
+  assert.equal(caselles.length, 4);
+  hi(html, /<a class="casella n1" href="#s-2026-40" aria-label="OpenAI, semana 40: 1 lanzamiento"/);
+  hi(html, /<a class="casella n0" href="#s-2026-41" aria-label="OpenAI, semana 41: 0 lanzamientos"/);
+  hi(html, /data-t="SEMANA 40 · 28 SEPT–4 OCT 2026" data-ts="\[&#34;OpenAI presenta Sora 3&#34;\]"/);
   hi(html, /<div class="llegenda"[^>]*>(?:(?!<\/div>)[\s\S])*>0<(?:(?!<\/div>)[\s\S])*>3\+</);
-  // La cronologia de punts ja no hi és.
-  no(html, /class="(punt|carril|pista|eix)"/);
 });
 
-test('la portada continua amb totes les setmanes senceres', () => {
-  for (const l of ['ca', 'es', 'en']) {
-    const html = llegeix(`${l}/index.html`);
-    assert.equal(compta(html, /class="cos"/g), 2, l);
-    no(html, /setmana-resum/);
-  }
+test('la portada lleva todas las semanas completas', () => {
+  const html = llegeix('index.html');
+  assert.equal(compta(html, /class="cos"/g), 2);
+  no(html, /setmana-resum/);
 });
 
-test('resum d’una setmana: només la setmana i el títol de la principal, sense «novetats» ni «top:»', () => {
-  const top = { ca: 'OpenAI presenta Sora 3', es: 'OpenAI presenta Sora 3', en: 'OpenAI unveils Sora 3' };
-  for (const [pag, l] of [['ca/index.html', 'ca'], ['es/index.html', 'es'], ['en/index.html', 'en'], ['ca/setmana/2026-41/index.html', 'ca']]) {
-    const html = llegeix(pag);
-    no(html, /top:/i);
-    no(html, /novetat|novedad|stories/);
-    const teases = html.match(/<span class="tease">[^<]*<\/span>/g) ?? [];
-    assert.ok(teases.includes(`<span class="tease">${top[l]}</span>`), `${pag}: ${teases}`);
-  }
+test('el resumen de una semana solo muestra la semana y el titular principal, en español', () => {
+  const html = llegeix('semana/2026-40/index.html');
+  no(html, /top:/i);
+  no(html, /novetat|stories/);
+  hi(html, /<span class="tease">Anthropic lanza Claude Opus 5.5<\/span>/);
 });
 
-test('agrupació per mes: a la portada, el mes més nou obert; a la permanent, el de la setmana', () => {
-  // Les dades de mostra són d'octubre; s'hi afegeix una setmana que comença a l'agost però és de SETEMBRE (dijous 3).
+test('agrupación por mes: portada con el mes más nuevo abierto; permanente con el suyo', () => {
   const dades = path.join(tmp, 'dades-mesos');
   fs.cpSync(path.join(arrel, 'tests/fixtures/data'), dades, { recursive: true });
   const s40 = JSON.parse(fs.readFileSync(path.join(dades, 'weeks/2026-40.json'), 'utf8'));
   const s36 = { ...s40, week: '2026-36', from: '2026-08-31', to: '2026-09-06',
     items: s40.items.map((i) => ({ ...i, id: i.id.replace('2026-40', '2026-36') })) };
   fs.writeFileSync(path.join(dades, 'weeks/2026-36.json'), JSON.stringify(s36));
-  const mesos = construeix(dades, 'mesos');
+  const mesos = construeix(dades, 'mesos').llegeix;
   const mesosDe = (html) => (html.match(/<details class="mes"[^>]*>/g) ?? []);
-  const portada = mesos('ca/index.html');
+  const portada = mesos('index.html');
   assert.deepEqual(mesosDe(portada).map((d) => [/data-mes="([^"]+)"/.exec(d)[1], / open/.test(d)]),
     [['2026-10', true], ['2026-09', false]]);
   hi(portada, /<span class="mes-nom">OCTUBRE 2026<\/span>/);
-  hi(portada, /<span class="mes-nom">SETEMBRE 2026<\/span>/);
-  hi(mesos('en/index.html'), /<span class="mes-nom">OCTOBER 2026<\/span>/);
-  hi(mesos('es/index.html'), /<span class="mes-nom">SEPTIEMBRE 2026<\/span>/);
-  // La capçalera de mes no porta cap comptador de setmanes (ni a la portada ni a la permanent).
-  assert.doesNotMatch(portada, /class="mes-n"/);
-  assert.doesNotMatch(mesos('ca/setmana/2026-36/index.html'), /class="mes-n"/);
-  // Només la setmana més nova oberta.
+  hi(portada, /<span class="mes-nom">SEPTIEMBRE 2026<\/span>/);
+  hi(portada, /class="mes-recompte">1 semana<\/span>/);
   assert.deepEqual((portada.match(/<details class="setmana"[^>]*>/g) ?? []).map((d) => / open/.test(d)), [true, false, false]);
-  // La setmana 36 és dins del mes de setembre, encara que comenci a l'agost.
   hi(portada, /<details class="mes" data-mes="2026-09"(?:(?!<details class="mes")[\s\S])*id="s-2026-36"/);
-  const perm = mesos('ca/setmana/2026-36/index.html');
+  const perm = mesos('semana/2026-36/index.html');
   assert.deepEqual(mesosDe(perm).map((d) => / open/.test(d)), [false, true]);
-  // El mapa: tres columnes i dos mesos a sota.
-  assert.equal((portada.match(/<a class="casella/g) ?? []).length, 2 * 3);
+  assert.equal((portada.match(/<a class="casella/g) ?? []).length, 6);
   assert.equal((portada.match(/<span class="mes-mapa"/g) ?? []).length, 2);
 });
 
-test('l’arrel porta description, canonical, og:url, og:description i hreflang (amb x-default)', () => {
+test('metadatos: lang es, canonical, og:url, og:description y sin hreflang', () => {
   const html = llegeix('index.html');
-  const W = 'https://jrbayguade.github.io/ai-weekly';
+  const W = 'http://localhost:4321';
+  hi(html, /<html lang="es">/);
   hi(html, /<meta name="description" content="[^"]+"/);
   hi(html, /<meta property="og:description" content="[^"]+"/);
   hi(html, new RegExp(`<link rel="canonical" href="${W}/"`));
   hi(html, new RegExp(`<meta property="og:url" content="${W}/"`));
-  for (const l of ['ca', 'es', 'en']) hi(html, new RegExp(`<link rel="alternate" hreflang="${l}" href="${W}/${l}/"`));
-  hi(html, new RegExp(`<link rel="alternate" hreflang="x-default" href="${W}/en/"`));
+  hi(html, /<meta property="og:locale" content="es_ES"/);
+  no(html, /hreflang|x-default|location\.replace/);
 });
 
-test('cada pàgina té hreflang x-default cap a la seva versió anglesa', () => {
-  const W = 'https://jrbayguade.github.io/ai-weekly';
-  hi(llegeix('ca/index.html'), new RegExp(`hreflang="x-default" href="${W}/en/"`));
-  hi(llegeix('es/semana/2026-40/index.html'), new RegExp(`hreflang="x-default" href="${W}/en/week/2026-40/"`));
-  hi(llegeix('ca/com-es-fa/index.html'), new RegExp(`hreflang="x-default" href="${W}/en/how-its-made/"`));
-});
-
-test('la portada sense setmanes diu una línia d’estat buit en cada idioma', async () => {
-  const { T } = await import('../src/lib/i18n.js');
+test('la portada sin semanas muestra el estado vacío y la OG por defecto', async () => {
+  const { T } = await import('../src/lib/textos.js');
   const dades = path.join(tmp, 'dades-buides');
   fs.mkdirSync(path.join(dades, 'weeks'), { recursive: true });
-  fs.copyFileSync(path.join(arrel, 'tests/fixtures/data/empreses.json'), path.join(dades, 'empreses.json'));
-  const buida = construeix(dades, 'buida');
-  for (const l of ['ca', 'es', 'en']) {
-    const html = buida(`${l}/index.html`);
-    const linia = `<p class="buit">${T[l].buit.replace(/'/g, '&#39;')}</p>`;
-    assert.ok(html.includes(linia), `${l}: falta ${linia}`);
-  }
-  no(llegeix('ca/index.html'), /class="buit"/);
-  // Sense setmanes, l'OG torna a ser el per defecte (arrel i portades).
-  for (const rel of ['index.html', 'ca/index.html', 'es/index.html', 'en/index.html']) {
-    hi(buida(rel), /<meta property="og:image" content="https:\/\/[^"]*\/og\/default\.png"/);
-  }
+  fs.copyFileSync(path.join(arrel, 'tests/fixtures/data/empresas.json'), path.join(dades, 'empresas.json'));
+  const buida = construeix(dades, 'buida').llegeix;
+  const html = buida('index.html');
+  assert.ok(html.includes(`<p class="buit">${T.buit}</p>`));
+  hi(html, /<meta property="og:image" content="https?:\/\/[^"]*\/og\/default\.png"/);
+  no(llegeix('index.html'), /class="buit"/);
 });
 
-test('les portades i l’arrel porten l’OG de la darrera setmana (arrel: en anglès)', () => {
-  for (const l of ['ca', 'es', 'en']) {
-    const html = llegeix(`${l}/index.html`);
-    hi(html, new RegExp(`<meta property="og:image" content="https://[^"]*/og/${l}/2026-41\.png"`));
-    hi(html, new RegExp(`<meta name="twitter:image" content="https://[^"]*/og/${l}/2026-41\.png"`));
-    hi(html, /<meta property="og:title" content="AI Weekly · [^"]*41[^"]*"/);
-    hi(html, /<meta property="og:image:width" content="1200"/);
-    no(html, /og\/default\.png/);
-  }
-  const arrelHtml = llegeix('index.html');
-  hi(arrelHtml, /<meta property="og:image" content="https:\/\/[^"]*\/og\/en\/2026-41\.png"/);
-  hi(arrelHtml, /<meta name="twitter:image" content="https:\/\/[^"]*\/og\/en\/2026-41\.png"/);
-  hi(arrelHtml, /og:image:width/);
-  hi(arrelHtml, /location\.replace/);
-  hi(arrelHtml, /hreflang="x-default"/);
-  no(arrelHtml, /og\/default\.png/);
+test('las portadas y la raíz llevan la OG de la última semana', () => {
+  const html = llegeix('index.html');
+  hi(html, /<meta property="og:image" content="https?:\/\/[^"]*\/og\/2026-41\.png"/);
+  hi(html, /<meta name="twitter:image" content="https?:\/\/[^"]*\/og\/2026-41\.png"/);
+  hi(html, /<meta property="og:title" content="Noticias Semanales · [^"]*41[^"]*"/);
+  hi(html, /<meta property="og:image:width" content="1200"/);
+  no(html, /og\/default\.png/);
 });
 
-test('accessibilitat: un sol h1, aria-pressed als botons d’empresa i emojis amagats al lector', () => {
-  for (const rel of ['ca/index.html', 'en/week/2026-40/index.html', 'ca/com-es-fa/index.html']) {
+test('accesibilidad: un solo h1, aria-pressed en los botones de empresa y emojis ocultos', () => {
+  for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
     assert.equal(compta(llegeix(rel), /<h1[\s>]/g), 1, rel);
   }
-  const html = llegeix('ca/index.html');
+  const html = llegeix('index.html');
   hi(html, /<h1 class="logo">/);
   const botons = html.match(/<button class="empresa"[^>]*>/g) ?? [];
   assert.ok(botons.length > 0);
   for (const b of botons) assert.match(b, /aria-pressed="false"/);
   for (const e of ['🔥', '🚀']) {
-    assert.ok(html.includes(`<span aria-hidden="true">${e}</span>`), `${e} amagat`);
-    assert.equal(html.split(e).length - 1, compta(html, new RegExp(`<span aria-hidden="true">${e}</span>`, 'g')), `${e} sempre amagat`);
+    assert.ok(html.includes(`<span aria-hidden="true">${e}</span>`), `${e} oculto`);
   }
-  const filtre = fs.readFileSync(path.join(arrel, 'public/filtre.js'), 'utf8');
-  assert.match(filtre, /aria-pressed/);
+  const filtro = fs.readFileSync(path.join(arrel, 'public/filtro.js'), 'utf8');
+  assert.match(filtro, /aria-pressed/);
 });
 
-test('el recompte «×N» no es mostra enlloc: només el 🔥 (amagat al lector) amb el seu text accessible', () => {
-  for (const pag of ['en/index.html', 'ca/index.html', 'es/index.html', 'en/week/2026-41/index.html', 'ca/week/2026-41/index.html']) {
-    let html; try { html = llegeix(pag); } catch { continue; }
-    no(html, /×\s*\d/);
-  }
-  // La flama va a l'esquerra, just abans del títol; l'etiqueta d'empresa és sempre l'última de la fila.
-  const html = llegeix('en/week/2026-41/index.html');
-  hi(html, /<div class="tx"><span class="calent"><span aria-hidden="true">🔥<\/span><span class="sr-only">hot topic<\/span><\/span> <a href="https:\/\/example.com\/opus"/);
-  no(html, /class="n"/);
+test('no se muestra «×N»: solo el 🔥 con su texto accesible en español', () => {
+  for (const pag of ['index.html', 'semana/2026-41/index.html']) no(llegeix(pag), /×\s*\d/);
+  const html = llegeix('semana/2026-41/index.html');
+  hi(html, /<div class="tx"><div class="titular"><span class="calent"><span aria-hidden="true">🔥<\/span><span class="sr-only">tema destacado<\/span><\/span> <a href="https:\/\/example.com\/opus"/);
   const files = html.match(/<li class="item"[\s\S]*?<\/li>/g) ?? [];
   assert.ok(files.length >= 3);
   for (const li of files) {
@@ -204,180 +166,100 @@ test('el recompte «×N» no es mostra enlloc: només el 🔥 (amagat al lector)
   }
 });
 
-test('«Com es fa» ja no explica el «×N»', async () => {
-  const { T, LANGS } = await import('../src/lib/i18n.js');
-  for (const l of LANGS) {
-    assert.ok(!T[l].aboutText.join(' ').includes('×'), l);
-    assert.ok(T[l].aboutText.join(' ').includes('🔥'), l);
+test('el título destaca IA y enlaza a la portada en todas las páginas', () => {
+  for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
+    hi(llegeix(rel), /class="logo">\s*<a href="\/" aria-label="Noticias Semanales, volver al inicio">NOTIC<span class="ia">IA<\/span>S<br>SEMANALES<\/a>/);
   }
 });
 
-test('«Com es fa»: les bromes són meves, i un enllaç per tornar a les setmanes', async () => {
-  const { T } = await import('../src/lib/i18n.js');
-  assert.match(T.ca.aboutText.join(' '), /Les bromes són meves/);
-  assert.match(T.es.aboutText.join(' '), /Los chistes son míos/);
-  assert.match(T.en.aboutText.join(' '), /The jokes are mine/);
-  hi(llegeix('ca/com-es-fa/index.html'), /<a class="tornar" href="\/ai-weekly\/ca\/">← Tornar a les setmanes<\/a>/);
-  hi(llegeix('es/como-se-hace/index.html'), /<a class="tornar" href="\/ai-weekly\/es\/">← Volver a las semanas<\/a>/);
-  hi(llegeix('en/how-its-made/index.html'), /<a class="tornar" href="\/ai-weekly\/en\/">← Back to the weeks<\/a>/);
+test('marca y textos: Noticias Semanales, subtítulo nuevo y enlaces retirados', () => {
+  const html = llegeix('index.html');
+  hi(html, /class="logo">\s*<a[^>]*>NOTIC<span class="ia">IA<\/span>S<br>SEMANALES<\/a>/);
+  hi(html, /Resumen semanal de novedades de Inteligencia Artificial\./);
+  hi(html, /<span><span aria-hidden="true">🚀<\/span> Lanzamientos<\/span>/);
+  for (const re of [/Cómo se hace/, /SUSCRÍBETE/, /Suscríbete/, /data-subscriu/, /#subscriu/,
+    /GitHub/, /Sugerencias/, /Todas las semanas, en un solo lugar/,
+    /NOTA DEL EDITOR/, /Esta semana todo el mundo ha sacado un modelo/]) no(html, re);
 });
 
-test('el logo enllaça a la portada de l’idioma a totes les pàgines', () => {
-  for (const [rel, l] of [['ca/index.html', 'ca'], ['es/semana/2026-40/index.html', 'es'], ['en/how-its-made/index.html', 'en']]) {
-    hi(llegeix(rel), new RegExp(`class="logo"><a href="/ai-weekly/${l}/">AI<br>WEEKLY</a>`));
-  }
-});
-
-test('feedback per GitHub Issues: «Suggeriments» al peu de tot arreu i «Alguna cosa no quadra?» a cada setmana oberta', () => {
-  const ISSUES = 'https://github.com/jrbayguade/ai-weekly/issues';
-  for (const [rel, txt] of [['ca/index.html', 'Suggeriments'], ['es/semana/2026-40/index.html', 'Sugerencias'], ['en/how-its-made/index.html', 'Feedback']]) {
+test('el pie solo conserva privacidad y el copyright exacto', () => {
+  for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
     const html = llegeix(rel);
-    hi(html, new RegExp(`<footer class="peu">[\\s\\S]*<a href="${ISSUES}/new/choose">${txt}</a>`));
-    no(html.split('https://www.linkedin.com/in/jboschayguade/').join(''), /mailto:|@gmail|jbosc/);
+    const peu = html.match(/<footer class="peu">[\s\S]*?<\/footer>/)[0];
+    hi(peu, /<a href="\/privacidad\/">Privacidad<\/a>/);
+    hi(peu, /<p class="copyright">©JAM STUDIO 2026<\/p>/);
+    no(peu, /github|linkedin|sugerencias|suscríbete/i);
   }
-  const html = llegeix('ca/index.html');
-  // Una per setmana amb cos (dues a la portada), amb la plantilla i el títol preomplert.
-  const enllacos = html.match(/<a class="no-quadra"[^>]*>[^<]*<\/a>/g) ?? [];
-  assert.equal(enllacos.length, 2);
-  assert.ok(enllacos[0].includes(`href="${ISSUES}/new?template=feedback.yml&title=Setmana%2041%20(2026-41)&setmana=2026-41"`), enllacos[0]);
-  assert.ok(enllacos[0].endsWith('>Alguna cosa no quadra?</a>'));
-  hi(llegeix('en/week/2026-40/index.html'), /<a class="no-quadra" href="[^"]*title=Week%2040%20\(2026-40\)[^"]*"[^>]*>Something off\?<\/a>/);
-  // La permanent només en porta una: la de la setmana amb cos.
-  assert.equal((llegeix('en/week/2026-40/index.html').match(/class="no-quadra"/g) ?? []).length, 1);
 });
 
-test('el formulari d’issue: tres camps i el desplegable de tipus; issues en blanc permesos', () => {
-  const f = fs.readFileSync(path.join(arrel, '.github/ISSUE_TEMPLATE/feedback.yml'), 'utf8');
-  for (const x of ['id: setmana', 'id: que', 'id: tipus', 'type: dropdown', 'type: textarea', 'type: input']) assert.ok(f.includes(x), x);
-  const c = fs.readFileSync(path.join(arrel, '.github/ISSUE_TEMPLATE/config.yml'), 'utf8');
-  assert.match(c, /blank_issues_enabled: true/);
-});
-
-const LINKEDIN = 'https://www.linkedin.com/in/jboschayguade/';
-
-
-test('autoria: «Jesús Bosch» enllaçat a LinkedIn al peu de totes les pàgines, i a «Com es fa»', async () => {
-  const { T } = await import('../src/lib/i18n.js');
-  const enllac = `<a href="${LINKEDIN}" rel="me noopener" target="_blank">Jesús Bosch</a>`;
-  for (const rel of ['ca/index.html', 'es/index.html', 'en/index.html', 'ca/setmana/2026-40/index.html', 'en/week/2026-40/index.html', 'ca/com-es-fa/index.html', 'es/como-se-hace/index.html', 'en/how-its-made/index.html']) {
-    const html = llegeix(rel);
-    hi(html, /<footer class="peu">[\s\S]*<\/footer>/);
-    assert.ok(html.match(/<footer class="peu">[\s\S]*<\/footer>/)[0].includes(enllac), `peu ${rel}`);
-  }
-  hi(llegeix('ca/com-es-fa/index.html'), new RegExp(`Fet per ${enllac.replace(/[.*+?^${}()|[\]\/]/g, '\$&')}`));
-  hi(llegeix('es/como-se-hace/index.html'), /Hecho por <a href="https:\/\/www\.linkedin\.com\/in\/jboschayguade\/"/);
-  hi(llegeix('en/how-its-made/index.html'), /Made by <a href="https:\/\/www\.linkedin\.com\/in\/jboschayguade\/"/);
-  // Cap altra mostra de nom o contacte: tret d'aquesta URL exacta, res de jbosc, mailto ni gmail.
-  for (const rel of ['ca/index.html', 'ca/com-es-fa/index.html']) {
-    no(llegeix(rel).split(LINKEDIN).join(''), /mailto:|@gmail|jbosc/);
-  }
-  assert.ok(T.ca.autoria && T.es.autoria && T.en.autoria);
-});
-
-test('🔥: el booleà hot mana si hi és; si no, el llindar d’n; un rumor no en porta mai', () => {
-  const html = llegeixHot('en/week/2026-42/index.html');
+test('🔥: manda el booleano hot; sin él, el umbral; un rumor nunca lo lleva', () => {
+  const html = hot.llegeix('semana/2026-42/index.html');
   const li = (id) => html.match(new RegExp(`<li class="item"[^>]*id="${id}".*?</li>`, 's'))[0];
-  hi(li('2026-42-01'), /class="calent"/);      // n=1 però hot
-  no(li('2026-42-02'), /class="calent"/);      // n=7 però hot:false
-  no(li('2026-42-03'), /class="calent"/);      // hot + rumor: res de flama
+  hi(li('2026-42-01'), /class="calent"/);
+  no(li('2026-42-02'), /class="calent"/);
+  no(li('2026-42-03'), /class="calent"/);
   no(li('2026-42-04'), /class="calent"/);
-  // Dades velles (sense hot): la regla d'abans.
-  hi(llegeix('en/week/2026-41/index.html'), /class="calent"/);
+  hi(llegeix('semana/2026-41/index.html'), /class="calent"/);
 });
 
-test('rumor: etiqueta discreta «no confirmat» al costat del títol, en els tres idiomes', () => {
-  for (const [rel, txt] of [['ca/setmana/2026-42/index.html', 'no confirmat'], ['es/semana/2026-42/index.html', 'no confirmado'], ['en/week/2026-42/index.html', 'unconfirmed']]) {
-    const html = llegeixHot(rel);
-    assert.equal(compta(html, /class="rumor"/g), 2, rel);
-    hi(html, new RegExp(`<span class="rumor">${txt}</span>`));
-  }
-  const li = llegeixHot('en/week/2026-42/index.html').match(/<li class="item"[^>]*id="2026-42-03"[\s\S]*?<\/li>/)[0];
-  hi(li, /<a [^>]*>Google is preparing Gemini 4<\/a> <span class="rumor">unconfirmed<\/span>/);
-  no(llegeix('en/week/2026-41/index.html'), /class="rumor"/);
+test('rumor: etiqueta discreta «no confirmado» junto al titular', () => {
+  const html = hot.llegeix('semana/2026-42/index.html');
+  assert.equal(compta(html, /class="rumor"/g), 2);
+  hi(html, /<span class="rumor">no confirmado<\/span>/);
+  const li = html.match(/<li class="item"[^>]*id="2026-42-03"[\s\S]*?<\/li>/)[0];
+  hi(li, /<a [^>]*>Google prepara Gemini 4<\/a> <span class="rumor">no confirmado<\/span>/);
+  no(llegeix('semana/2026-41/index.html'), /class="rumor"/);
 });
 
-test('filtre per categoria: cinc botons amb aria-pressed, i els resums porten els parells empresa-categoria', () => {
-  for (const [rel, txt] of [['ca/index.html', 'MODELS'], ['es/index.html', 'MODELOS'], ['en/index.html', 'MODELS']]) {
-    const html = llegeix(rel);
-    const botons = html.match(/<button class="cat-btn"[^>]*>[^<]*<\/button>/g) ?? [];
-    assert.equal(botons.length, 5, rel);
-    for (const b of botons) assert.match(b, /aria-pressed="false"/);
-    assert.ok(botons[0].includes('data-cat="models"') && botons[0].includes(`>${txt}<`), botons[0]);
-  }
-  const resum = llegeix('en/week/2026-40/index.html').match(/<a[^>]*class="setmana setmana-resum"[^>]*>/)[0];
+test('filtro por categoría: cinco botones con aria-pressed y resúmenes con pares empresa-categoría', () => {
+  const html = llegeix('index.html');
+  const botons = html.match(/<button class="cat-btn"[^>]*>[^<]*<\/button>/g) ?? [];
+  assert.equal(botons.length, 5);
+  for (const b of botons) assert.match(b, /aria-pressed="false"/);
+  assert.ok(botons[0].includes('data-cat="models"') && botons[0].includes('>MODELOS<'), botons[0]);
+  const resum = llegeix('semana/2026-40/index.html').match(/<a[^>]*class="setmana setmana-resum"[^>]*>/)[0];
   assert.match(resum, /data-pars="[^"]*Anthropic~models/);
-  const filtre = fs.readFileSync(path.join(arrel, 'public/filtre.js'), 'utf8');
-  assert.match(filtre, /cat-btn/);
-  assert.match(filtre, /estat\.cat|cat:/);
+  const filtro = fs.readFileSync(path.join(arrel, 'public/filtro.js'), 'utf8');
+  assert.match(filtro, /cat-btn/);
+  assert.match(filtro, /estado\.cat|cat:/);
 });
 
-test('«Com es fa» ampliat: newsletters, cadència, mapa, 🔥, no confirmat i autoria', async () => {
-  const { T, LANGS } = await import('../src/lib/i18n.js');
-  for (const l of LANGS) {
-    const t = T[l].aboutText.join(' ');
-    for (const x of ['The Neuron', 'The Deep View', 'TLDR AI', 'Towards Data Science', 'AI Adopters Club', '🔥', '5']) assert.ok(t.includes(x), `${l}: ${x}`);
-    assert.match(t, new RegExp(l === 'ca' ? 'diumenge' : l === 'es' ? 'domingo' : 'Sunday'));
-    assert.match(t, new RegExp(l === 'ca' ? 'no confirmat' : l === 'es' ? 'no confirmado' : 'unconfirmed', 'i'));
-    assert.ok(t.includes('3'), l);
-    assert.ok(!t.includes('×'), l);
-  }
-});
-
-test('favicon: el robot SVG és a dist i l’enllacen l’arrel, la portada, una setmana i «Com es fa», amb el base /ai-weekly', () => {
+test('favicon: el robot SVG se sirve y se enlaza desde la raíz', () => {
   const svg = llegeix('favicon.svg');
   hi(svg, /<svg[^>]*width="64"[^>]*height="64"/);
-  hi(svg, /fill="#fff35c"/);
+  hi(svg, /fill="#0b1730"/);
   hi(svg, /<text[^>]*>🤖<\/text>/);
-  const LINK = /<link rel="icon" type="image\/svg\+xml" href="\/ai-weekly\/favicon\.svg"\s*\/?>/;
-  for (const pag of ['index.html', 'ca/index.html', 'en/week/2026-40/index.html', 'ca/com-es-fa/index.html']) {
-    hi(llegeix(pag), LINK);
+  const LINK = /<link rel="icon" type="image\/svg\+xml" href="\/favicon\.svg"\s*\/?>/;
+  for (const pag of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) hi(llegeix(pag), LINK);
+});
+
+test('marca: logo de JAM Studio centrado arriba y copyright al final de cada página', () => {
+  for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
+    const html = llegeix(rel);
+    hi(html, /<div class="marca-superior">\s*<img src="\/jam-studio\.png" alt="JAM Studio"/);
+    hi(html, /<p class="copyright">©JAM STUDIO 2026<\/p>/);
   }
+  assert.ok(fs.existsSync(path.join(arrel, 'public/jam-studio.png')));
 });
 
-test('subscripció configurada: botó, enllaç a cada setmana, peu i finestra; Turnstile no es carrega d’entrada', () => {
-  const html = llegeix('ca/index.html');
-  hi(html, /<a class="btn btn-subs" href="#subscriu" data-subscriu>✉ SUBSCRIU-TE<\/a>/);
-  hi(html, /class="subs-link" href="#subscriu" data-subscriu>✉ Rep-ho cada dilluns</);
-  hi(html, /<footer class="peu">[\s\S]*data-subscriu>Subscriu-te<\/a>/);
-  hi(html, /<dialog id="subscriu"[^>]*data-worker="https:\/\/ai-weekly-subs\.prova\.workers\.dev"/);
-  hi(html, /data-sitekey="0x4AAAAAAAprova"/);
-  hi(html, /data-msg-falta="Escriu un correu vàlid\."/);
-  hi(html, /data-msg-espera="Un moment, encara carrega\."/);
-  hi(html, /data-msg-enviant="Enviant…"/);
-  hi(html, /<p class="subs-estat" role="status" tabindex="-1">/);
-  hi(html, /href="\/ai-weekly\/ca\/privacitat\/"/);
-  hi(html, /src="\/ai-weekly\/subscriu\.js"/);
-  no(html, /challenges\.cloudflare\.com/);
-});
-
-test('subscripció sense configurar: cap peça a la web', () => {
-  const html = llegeixHot('ca/index.html');
-  for (const re of [/data-subscriu/, /<dialog/, /subscriu\.js/]) no(html, re);
-});
-
-test('privacitat i confirmació, als tres idiomes', () => {
-  for (const [l, p, c] of [['ca', 'privacitat', 'confirmat'], ['es', 'privacidad', 'confirmado'], ['en', 'privacy', 'confirmed']]) {
-    const priv = llegeix(`${l}/${p}/index.html`);
-    hi(priv, /Sant Cugat del Vallès/);
-    hi(priv, /hi@zinkforge\.com/);
-    hi(priv, /Resend/);
-    no(priv, /@gmail\.com/);
-    const conf = llegeix(`${l}/${c}/index.html`);
-    hi(conf, /data-e="caducat"/);
-    hi(conf, /data-e="invalid"/);
+test('la web ya no muestra ninguna pieza de suscripción', () => {
+  for (const html of [llegeix('index.html'), hot.llegeix('index.html')]) {
+    for (const re of [/data-subscriu/, /<dialog/, /suscripcion\.js/, /Turnstile/]) no(html, re);
   }
+  assert.ok(!fs.existsSync(path.join(arrel, 'public/suscripcion.js')));
 });
 
-test('el formulari de subscripció amagat (form.hidden) no el guanya el display:flex', () => {
-  const css = fs.readFileSync(path.join(arrel, 'src/styles/brutal.css'), 'utf8');
-  hi(css, /\.subs form\[hidden\]\s*\{\s*display:\s*none;?\s*\}/);
+test('privacidad, en español y sin formularios', () => {
+  const priv = llegeix('privacidad/index.html');
+  hi(priv, /No hay formularios de registro ni de suscripción/);
+  hi(priv, /No usa cookies/);
+  no(priv, /@gmail\.com/);
 });
 
-test('al mòbil la finestra cap a la pantalla i el missatge d’estat es veu', () => {
-  const css = fs.readFileSync(path.join(arrel, 'src/styles/brutal.css'), 'utf8');
-  hi(css, /dialog\.subs \{[^}]*max-height:\s*calc\(100dvh - 32px\);\s*overflow:\s*auto;/);
-  const js = fs.readFileSync(path.join(arrel, 'public/subscriu.js'), 'utf8');
-  hi(js, /form\.email\.blur\(\)/);
-  hi(js, /scrollIntoView\(\{ block: 'nearest' \}\)/);
-  hi(js, /AbortSignal\.timeout\(/);
+test('la paleta usa azules oscuros degradados y destaca IA en el título', () => {
+  const css = fs.readFileSync(path.join(arrel, 'src/styles/amable.css'), 'utf8');
+  hi(css, /--fondo: #07101f/);
+  hi(css, /--texto: #e9effb/);
+  hi(css, /linear-gradient\(160deg, #07101f 0%, #0b1730 48%, #060f1d 100%\)/);
+  hi(css, /\.logo \.ia \{[\s\S]*?linear-gradient\(120deg, #60a5fa 8%, #22d3ee 92%\)/);
 });

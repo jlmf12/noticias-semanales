@@ -2,8 +2,8 @@
   "week": "2026-26",
   "from": "2026-06-22",
   "to": "2026-06-28",
-  "newsletters": 8,
-  "candidates": 266,
+  "fuentes": 8,
+  "candidatas": 266,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/introducing-claude-tag",
       "title": {
-        "ca": "Anthropic llança Claude Tag per integrar Claude a Slack com a membre de l'equip",
-        "es": "Anthropic lanza Claude Tag para integrar Claude en Slack como miembro del equipo",
-        "en": "Anthropic launches Claude Tag to embed Claude in Slack as a team member"
+        "es": "Anthropic lanza Claude Tag para integrar Claude en Slack como miembro del equipo"
       },
       "line": {
-        "ca": "Anthropic ha presentat Claude Tag, que permet a Claude unir-se a canals de Slack, construir context i assumir tasques delegades per a clients Enterprise i Team.",
-        "es": "Anthropic presentó Claude Tag, que permite a Claude unirse a canales de Slack, construir contexto y asumir tareas delegadas para clientes Enterprise y Team.",
-        "en": "Anthropic unveiled Claude Tag, which lets Claude join Slack channels, build context, and take on delegated tasks for Enterprise and Team customers."
+        "es": "Anthropic presentó Claude Tag, que permite a Claude unirse a canales de Slack, construir contexto y asumir tareas delegadas para clientes Enterprise y Team."
       },
       "og": {
-        "ca": "Anthropic llança Claude Tag per Slack",
-        "es": "Anthropic lanza Claude Tag para Slack",
-        "en": "Anthropic launches Claude Tag for Slack"
+        "es": "Anthropic lanza Claude Tag para Slack"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-computer-use-gemini-3-5-flash/",
       "title": {
-        "ca": "Google DeepMind afegeix computer-use a Gemini 3.5 Flash",
-        "es": "Google DeepMind añade computer-use a Gemini 3.5 Flash",
-        "en": "Google DeepMind adds computer-use to Gemini 3.5 Flash"
+        "es": "Google DeepMind añade computer-use a Gemini 3.5 Flash"
       },
       "line": {
-        "ca": "Google DeepMind ha afegit funcionalitat computer-use a Gemini 3.5 Flash, permetent que el model impulsi agents que naveguen per navegadors, aplicacions i escriptoris.",
-        "es": "Google DeepMind añadió funcionalidad computer-use a Gemini 3.5 Flash, permitiendo que el modelo impulse agentes que navegan por navegadores, aplicaciones y escritorios.",
-        "en": "Google DeepMind added computer-use functionality into Gemini 3.5 Flash, letting the model power agents that navigate browsers, apps and desktops."
+        "es": "Google DeepMind añadió funcionalidad computer-use a Gemini 3.5 Flash, permitiendo que el modelo impulse agentes que navegan por navegadores, aplicaciones y escritorios."
       },
       "og": {
-        "ca": "Gemini 3.5 Flash ja pot usar ordinadors",
-        "es": "Gemini 3.5 Flash ya puede usar ordenadores",
-        "en": "Gemini 3.5 Flash can now use computers"
+        "es": "Gemini 3.5 Flash ya puede usar ordenadores"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://sakana.ai/fugu-release/",
       "title": {
-        "ca": "Sakana Fugu, sistema multiagent via API compatible amb OpenAI",
-        "es": "Sakana Fugu, sistema multiagente vía API compatible con OpenAI",
-        "en": "Sakana Fugu multi-agent system launches via OpenAI-compatible API"
+        "es": "Sakana Fugu, sistema multiagente vía API compatible con OpenAI"
       },
       "line": {
-        "ca": "Sakana Fugu es comporta com un sol model mentre coordina un equip de models experts per a selecció, delegació, verificació i síntesi.",
-        "es": "Sakana Fugu se comporta como un solo modelo mientras coordina un equipo de modelos expertos para selección, delegación, verificación y síntesis.",
-        "en": "Sakana Fugu behaves like a single model while coordinating a team of expert models for selection, delegation, verification, and synthesis."
+        "es": "Sakana Fugu se comporta como un solo modelo mientras coordina un equipo de modelos expertos para selección, delegación, verificación y síntesis."
       },
       "og": {
-        "ca": "Sakana Fugu: sistema multiagèntic via API",
-        "es": "Sakana Fugu: sistema multiagente vía API",
-        "en": "Sakana Fugu multi-agent system via API"
+        "es": "Sakana Fugu: sistema multiagente vía API"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://www.cnbc.com/2026/06/22/spacex-ai-colossus-data-center-reflection.html",
       "title": {
-        "ca": "SpaceX signa un acord de còmput de 6.300 milions de dòlars amb Reflection AI",
-        "es": "SpaceX firma un acuerdo de cómputo de 6.300 millones de dólares con Reflection AI",
-        "en": "SpaceX signs $6.3B compute deal with Reflection AI"
+        "es": "SpaceX firma un acuerdo de cómputo de 6.300 millones de dólares con Reflection AI"
       },
       "line": {
-        "ca": "SpaceX ha signat un acord de còmput de 6.300 milions de dòlars amb Reflection AI per a accés a NVIDIA GB300 al seu centre de dades Colossus 2 fins al 2029.",
-        "es": "SpaceX firmó un acuerdo de cómputo de 6.300 millones de dólares con Reflection AI para acceso a NVIDIA GB300 en su centro de datos Colossus 2 hasta 2029.",
-        "en": "SpaceX signed a $6.3B compute deal with Reflection AI for NVIDIA GB300 access at its Colossus 2 data center through 2029."
+        "es": "SpaceX firmó un acuerdo de cómputo de 6.300 millones de dólares con Reflection AI para acceso a NVIDIA GB300 en su centro de datos Colossus 2 hasta 2029."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
       "title": {
-        "ca": "OpenAI presenta el xip d'inferència Jalapeño amb Broadcom",
-        "es": "OpenAI presenta el chip de inferencia Jalapeño con Broadcom",
-        "en": "OpenAI unveils Jalapeño inference chip with Broadcom"
+        "es": "OpenAI presenta el chip de inferencia Jalapeño con Broadcom"
       },
       "line": {
-        "ca": "OpenAI ha anunciat Jalapeño, el seu processador d'intel·ligència de primera generació dissenyat per a inferència de LLM, desenvolupat amb Broadcom durant nou mesos.",
-        "es": "OpenAI anunció Jalapeño, su procesador de inteligencia de primera generación diseñado para inferencia de LLM, desarrollado con Broadcom durante nueve meses.",
-        "en": "OpenAI announced Jalapeño, its first-generation intelligence processor designed for LLM inference, developed with Broadcom over nine months."
+        "es": "OpenAI anunció Jalapeño, su procesador de inteligencia de primera generación diseñado para inferencia de LLM, desarrollado con Broadcom durante nueve meses."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://x.com/JohnJumperSci/status/2068001285173834106",
       "title": {
-        "ca": "El premi Nobel de Google DeepMind John Jumper marxa a Anthropic",
-        "es": "El premio Nobel de Google DeepMind John Jumper se va a Anthropic",
-        "en": "Google DeepMind Nobel laureate John Jumper leaves for Anthropic"
+        "es": "El premio Nobel de Google DeepMind John Jumper se va a Anthropic"
       },
       "line": {
-        "ca": "John Jumper, líder d'AlphaFold, deixa Google DeepMind per Anthropic, el segon investigador d'IA destacat de Google a marxar en una setmana.",
-        "es": "John Jumper, líder de AlphaFold, deja Google DeepMind por Anthropic, el segundo investigador de IA destacado de Google en marcharse en una semana.",
-        "en": "AlphaFold lead John Jumper is leaving Google DeepMind for Anthropic, the second top Google AI researcher to defect in a week."
+        "es": "John Jumper, líder de AlphaFold, deja Google DeepMind por Anthropic, el segundo investigador de IA destacado de Google en marcharse en una semana."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://variety.com/2026/film/global/luca-guadagnino-sam-altman-movie-artificial-dropped-amazon-1236785830/",
       "title": {
-        "ca": "Amazon MGM cancel·la la pel·lícula sobre Sam Altman després de la inversió d'Amazon en OpenAI",
-        "es": "Amazon MGM cancela la película sobre Sam Altman tras la inversión de Amazon en OpenAI",
-        "en": "Amazon MGM drops Sam Altman film after Amazon's OpenAI investment"
+        "es": "Amazon MGM cancela la película sobre Sam Altman tras la inversión de Amazon en OpenAI"
       },
       "line": {
-        "ca": "Amazon MGM Studios ja no tirarà endavant la seva pel·lícula 'Artificial' sobre Sam Altman després de la inversió de 50.000 milions de dòlars d'Amazon en OpenAI.",
-        "es": "Amazon MGM Studios ya no seguirá adelante con su película 'Artificial' sobre Sam Altman después de la inversión de 50.000 millones de dólares de Amazon en OpenAI.",
-        "en": "Amazon MGM Studios is no longer moving forward with its Sam Altman 'Artificial' film after Amazon's $50B investment in OpenAI."
+        "es": "Amazon MGM Studios ya no seguirá adelante con su película 'Artificial' sobre Sam Altman después de la inversión de 50.000 millones de dólares de Amazon en OpenAI."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://www.ncsc.gov.uk/news/the-ai-shift-in-cyber-risk-why-leaders-must-act-now",
       "title": {
-        "ca": "Five Eyes adverteix que les ciberamenaces d'IA són a mesos de distància",
-        "es": "Five Eyes advierte que las ciberamenazas de IA están a meses de distancia",
-        "en": "Five Eyes warns AI cyber threats are months away"
+        "es": "Five Eyes advierte que las ciberamenazas de IA están a meses de distancia"
       },
       "line": {
-        "ca": "L'aliança d'intel·ligència ha instat els líders a actuar ara, ja que els models de frontera podrien desmantellar aviat les defenses de ciberseguretat.",
-        "es": "La alianza de inteligencia instó a los líderes a actuar ahora, ya que los modelos de frontera podrían desmantelar pronto las defensas de ciberseguridad.",
-        "en": "The intelligence alliance urged leaders to act now as frontier models could soon dismantle cybersecurity defenses."
+        "es": "La alianza de inteligencia instó a los líderes a actuar ahora, ya que los modelos de frontera podrían desmantelar pronto las defensas de ciberseguridad."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://openai.com/index/daybreak-securing-the-world/",
       "title": {
-        "ca": "OpenAI llança les eines de ciberdefensa Project Daybreak",
-        "es": "OpenAI lanza las herramientas de ciberdefensa Project Daybreak",
-        "en": "OpenAI launches Project Daybreak cyber defense tools"
+        "es": "OpenAI lanza las herramientas de ciberdefensa Project Daybreak"
       },
       "line": {
-        "ca": "OpenAI ha presentat noves eines, com una actualització del connector Codex Security, GPT-5.5-Cyber ampliat i una iniciativa 'patch the planet'.",
-        "es": "OpenAI presentó nuevas herramientas, como una actualización del complemento Codex Security, GPT-5.5-Cyber ampliado y una iniciativa 'patch the planet'.",
-        "en": "OpenAI debuted new tools including a Codex Security plugin update, expanded GPT-5.5-Cyber, and a 'patch the planet' initiative."
+        "es": "OpenAI presentó nuevas herramientas, como una actualización del complemento Codex Security, GPT-5.5-Cyber ampliado y una iniciativa 'patch the planet'."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://about.fb.com/news/2026/06/meta-essilorluxottica-partner-launch-meta-glasses/",
       "title": {
-        "ca": "Meta llança la línia Meta Glasses de 299 dòlars amb Muse Spark AI",
-        "es": "Meta lanza la línea Meta Glasses de 299 dólares con Muse Spark AI",
-        "en": "Meta launches $299 Meta Glasses line with Muse Spark AI"
+        "es": "Meta lanza la línea Meta Glasses de 299 dólares con Muse Spark AI"
       },
       "line": {
-        "ca": "Meta Glasses, fabricades amb EssilorLuxottica i impulsades per Muse Spark AI, volen ampliar el lideratge de Meta en el mercat de wearables d'IA.",
-        "es": "Meta Glasses, fabricadas con EssilorLuxottica e impulsadas por Muse Spark AI, buscan ampliar el liderazgo de Meta en el mercado de wearables de IA.",
-        "en": "Meta Glasses, built with EssilorLuxottica and powered by Muse Spark AI, aim to expand Meta's lead in the AI wearable market."
+        "es": "Meta Glasses, fabricadas con EssilorLuxottica e impulsadas por Muse Spark AI, buscan ampliar el liderazgo de Meta en el mercado de wearables de IA."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://mistral.ai/news/ocr-4/",
       "title": {
-        "ca": "Mistral publica OCR 4 per a intel·ligència documental",
-        "es": "Mistral publica OCR 4 para inteligencia documental",
-        "en": "Mistral releases OCR 4 for document intelligence"
+        "es": "Mistral publica OCR 4 para inteligencia documental"
       },
       "line": {
-        "ca": "OCR 4 ofereix extracció estructurada amb caixes delimitadores i puntuacions de confiança, admet 170 idiomes i s'executa en un sol contenidor.",
-        "es": "OCR 4 ofrece extracción estructurada con cuadros delimitadores y puntuaciones de confianza, admite 170 idiomas y se ejecuta en un solo contenedor.",
-        "en": "OCR 4 offers structured extraction with bounding boxes and confidence scores, supports 170 languages, and runs in a single container."
+        "es": "OCR 4 ofrece extracción estructurada con cuadros delimitadores y puntuaciones de confianza, admite 170 idiomas y se ejecuta en un solo contenedor."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://x.com/krea_ai/status/2069435590995812396?s=20",
       "title": {
-        "ca": "L'informe tècnic de Krea 2 detalla models expressius de generació d'imatges",
-        "es": "El informe técnico de Krea 2 detalla modelos expresivos de generación de imágenes",
-        "en": "Krea 2 technical report details expressive image generation models"
+        "es": "El informe técnico de Krea 2 detalla modelos expresivos de generación de imágenes"
       },
       "line": {
-        "ca": "Krea 2 utilitza entrenament multifase, un expansor de prompts i un sistema de referència d'estil per millorar la diversitat estilística i el control.",
-        "es": "Krea 2 utiliza entrenamiento multifase, un expansor de prompts y un sistema de referencia de estilo para mejorar la diversidad estilística y el control.",
-        "en": "Krea 2 uses multi-stage training, a prompt expander, and a style-reference system to improve stylistic diversity and control."
+        "es": "Krea 2 utiliza entrenamiento multifase, un expansor de prompts y un sistema de referencia de estilo para mejorar la diversidad estilística y el control."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://pandaily.com/bytedance-doubao-2-1-seedance-2-5-jun2026",
       "title": {
-        "ca": "ByteDance anuncia el model de vídeo Seedance 2.5 i tres models d'IA més",
-        "es": "ByteDance anuncia el modelo de vídeo Seedance 2.5 y tres modelos de IA más",
-        "en": "ByteDance announces Seedance 2.5 video model and three other AI models"
+        "es": "ByteDance anuncia el modelo de vídeo Seedance 2.5 y tres modelos de IA más"
       },
       "line": {
-        "ca": "ByteDance ha presentat un model de vídeo que genera clips de 30 segons en una sola passada, a més de nous models de llenguatge, imatge i àudio.",
-        "es": "ByteDance presentó un modelo de vídeo que genera clips de 30 segundos en una sola pasada, además de nuevos modelos de lenguaje, imagen y audio.",
-        "en": "ByteDance unveiled a video model generating 30-second clips in one pass, plus new language, image, and audio models."
+        "es": "ByteDance presentó un modelo de vídeo que genera clips de 30 segundos en una sola pasada, además de nuevos modelos de lenguaje, imagen y audio."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-06-24/google-poised-to-lose-two-more-high-profile-ai-staffers-to-anthropic?srnd=phx-technology",
       "title": {
-        "ca": "Els investigadors de Gemini Jonas Adler i Alexander Pritzel s'uneixen a Anthropic",
-        "es": "Los investigadores de Gemini Jonas Adler y Alexander Pritzel se unen a Anthropic",
-        "en": "Gemini researchers Jonas Adler and Alexander Pritzel join Anthropic"
+        "es": "Los investigadores de Gemini Jonas Adler y Alexander Pritzel se unen a Anthropic"
       },
       "line": {
-        "ca": "Les sortides continuen una onada de destacades marxes de talent d'IA de Google enmig de la competència entre les principals empreses d'IA.",
-        "es": "Las salidas continúan una ola de destacadas marchas de talento de IA de Google en medio de la competencia entre las principales empresas de IA.",
-        "en": "The departures continue a wave of high-profile AI talent exits from Google amid competition between leading AI companies."
+        "es": "Las salidas continúan una ola de destacadas marchas de talento de IA de Google en medio de la competencia entre las principales empresas de IA."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://x.com/OpenAI/status/2069843083701915755",
       "title": {
-        "ca": "OpenAI publica el model GPT-5.5 Instant",
-        "es": "OpenAI publica el modelo GPT-5.5 Instant",
-        "en": "OpenAI releases GPT-5.5 Instant model"
+        "es": "OpenAI publica el modelo GPT-5.5 Instant"
       },
       "line": {
-        "ca": "OpenAI ha publicat una nova versió del seu model Instant amb una millor comprensió de la intenció de les preguntes.",
-        "es": "OpenAI publicó una nueva versión de su modelo Instant con mejor comprensión de la intención de las preguntas.",
-        "en": "OpenAI released a new version of its Instant model with better understanding of question intent."
+        "es": "OpenAI publicó una nueva versión de su modelo Instant con mejor comprensión de la intención de las preguntas."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/articles/trump-administration-asks-openai-stagger-release-new-model-security-concerns",
       "title": {
-        "ca": "La Casa Blanca demana a OpenAI escalonar el llançament de GPT-5.6 per preocupacions de seguretat",
-        "es": "La Casa Blanca pide a OpenAI escalonar el lanzamiento de GPT-5.6 por preocupaciones de seguridad",
-        "en": "White House asks OpenAI to stagger GPT-5.6 release over security concerns"
+        "es": "La Casa Blanca pide a OpenAI escalonar el lanzamiento de GPT-5.6 por preocupaciones de seguridad"
       },
       "line": {
-        "ca": "L'administració Trump ha demanat a OpenAI limitar GPT-5.6 a socis aprovats pel govern abans d'un llançament més ampli, citant les capacitats del model.",
-        "es": "La administración Trump pidió a OpenAI limitar GPT-5.6 a socios aprobados por el gobierno antes de un lanzamiento más amplio, citando las capacidades del modelo.",
-        "en": "The Trump administration asked OpenAI to limit GPT-5.6 to government-approved partners before a wider launch, citing the model's capabilities."
+        "es": "La administración Trump pidió a OpenAI limitar GPT-5.6 a socios aprobados por el gobierno antes de un lanzamiento más amplio, citando las capacidades del modelo."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://www.politico.com/news/2026/06/25/500-million-ai-jobs-push-launches-with-bipartisan-backing-00975439",
       "title": {
-        "ca": "La coalició Raise Us llança una iniciativa de 500 milions de dòlars per a l'adaptació de la força laboral a la IA",
-        "es": "La coalición Raise Us lanza una iniciativa de 500 millones de dólares para la adaptación de la fuerza laboral a la IA",
-        "en": "Raise Us coalition launches $500M initiative for AI workforce adaptation"
+        "es": "La coalición Raise Us lanza una iniciativa de 500 millones de dólares para la adaptación de la fuerza laboral a la IA"
       },
       "line": {
-        "ca": "L'organització bipartidista sense ànim de lucre, recolzada per OpenAI, Anthropic, Amazon, Microsoft i Google, vol ajudar els treballadors a mantenir-se i reubicar-se enmig de la disrupció de la IA.",
-        "es": "La organización bipartidista sin ánimo de lucro, respaldada por OpenAI, Anthropic, Amazon, Microsoft y Google, busca ayudar a los trabajadores a mantenerse y reubicarse en medio de la disrupción de la IA.",
-        "en": "The bipartisan nonprofit backed by OpenAI, Anthropic, Amazon, Microsoft and Google aims to help workers retain and redeploy amid AI disruption."
+        "es": "La organización bipartidista sin ánimo de lucro, respaldada por OpenAI, Anthropic, Amazon, Microsoft y Google, busca ayudar a los trabajadores a mantenerse y reubicarse en medio de la disrupción de la IA."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://openai.com/index/diagnose-rare-childhood-diseases/",
       "title": {
-        "ca": "o3 Deep Research d'OpenAI ajuda a diagnosticar malalties infantils rares",
-        "es": "o3 Deep Research de OpenAI ayuda a diagnosticar enfermedades infantiles raras",
-        "en": "OpenAI's o3 Deep Research helps diagnose rare childhood diseases"
+        "es": "o3 Deep Research de OpenAI ayuda a diagnosticar enfermedades infantiles raras"
       },
       "line": {
-        "ca": "Els investigadors van processar 376 casos genètics pediàtrics no resolts amb o3 Deep Research, obtenint 18 diagnòstics nous confirmats.",
-        "es": "Los investigadores procesaron 376 casos genéticos pediátricos no resueltos con o3 Deep Research, obteniendo 18 diagnósticos nuevos confirmados.",
-        "en": "Researchers ran 376 unsolved pediatric genetic cases through o3 Deep Research, yielding 18 confirmed new diagnoses."
+        "es": "Los investigadores procesaron 376 casos genéticos pediátricos no resueltos con o3 Deep Research, obteniendo 18 diagnósticos nuevos confirmados."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.lesswrong.com/posts/zoYXpdaMgFT43Wc24/how-transparent-is-diffusiongemma-and-why-it-matters",
       "title": {
-        "ca": "Una auditoria de transparència examina la monitorabilitat de DiffusionGemma",
-        "es": "Una auditoría de transparencia examina la monitorabilidad de DiffusionGemma",
-        "en": "Transparency audit examines DiffusionGemma monitorability"
+        "es": "Una auditoría de transparencia examina la monitorabilidad de DiffusionGemma"
       },
       "line": {
-        "ca": "L'auditoria va trobar que DiffusionGemma seguia sent igual de monitorable que Gemma malgrat la seva arquitectura de difusió, destacant una bretxa entre la transparència variable i l'algorítmica.",
-        "es": "La auditoría encontró que DiffusionGemma seguía siendo igual de monitorable que Gemma a pesar de su arquitectura de difusión, destacando una brecha entre la transparencia variable y la algorítmica.",
-        "en": "The audit found DiffusionGemma remained similarly monitorable to Gemma despite its diffusion architecture, highlighting a gap between variable and algorithmic transparency."
+        "es": "La auditoría encontró que DiffusionGemma seguía siendo igual de monitorable que Gemma a pesar de su arquitectura de difusión, destacando una brecha entre la transparencia variable y la algorítmica."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/deepmind-a24-research-partnership/",
       "title": {
-        "ca": "Google inverteix 75 milions de dòlars en A24 per a eines de cineastes amb IA",
-        "es": "Google invierte 75 millones de dólares en A24 para herramientas de cineastas con IA",
-        "en": "Google invests $75M in A24 for AI filmmaker tools"
+        "es": "Google invierte 75 millones de dólares en A24 para herramientas de cineastas con IA"
       },
       "line": {
-        "ca": "Google acompanya la inversió amb suport de recerca de DeepMind per construir fluxos de treball d'IA adaptats als cineastes en lloc de generació completa de pel·lícules amb IA.",
-        "es": "Google acompaña la inversión con apoyo de investigación de DeepMind para construir flujos de trabajo de IA adaptados a los cineastas en lugar de generación completa de películas con IA.",
-        "en": "Google pairs the investment with DeepMind research support to build filmmaker-shaped AI workflows rather than full AI movie generation."
+        "es": "Google acompaña la inversión con apoyo de investigación de DeepMind para construir flujos de trabajo de IA adaptados a los cineastas en lugar de generación completa de películas con IA."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://investors.micron.com/news-releases/news-release-details/micron-and-anthropic-announce-strategic-agreement-scale-next",
       "title": {
-        "ca": "Micron signa un acord estratègic amb Anthropic",
-        "es": "Micron firma un acuerdo estratégico con Anthropic",
-        "en": "Micron signs strategic deal with Anthropic"
+        "es": "Micron firma un acuerdo estratégico con Anthropic"
       },
       "line": {
-        "ca": "Micron subministrarà xips de memòria i emmagatzematge, codissenyarà infraestructura d'IA i invertirà en la ronda Sèrie H d'Anthropic.",
-        "es": "Micron suministrará chips de memoria y almacenamiento, codiseñará infraestructura de IA e invertirá en la ronda Serie H de Anthropic.",
-        "en": "Micron will supply memory and storage chips, co-design AI infrastructure, and invest in Anthropic's Series H round."
+        "es": "Micron suministrará chips de memoria y almacenamiento, codiseñará infraestructura de IA e invertirá en la ronda Serie H de Anthropic."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://x.com/alibaba_cloud/status/2069018466108186728?s=20",
       "title": {
-        "ca": "Alibaba actualitza el model de vídeo amb IA HappyHorse a 1.1",
-        "es": "Alibaba actualiza el modelo de vídeo con IA HappyHorse a 1.1",
-        "en": "Alibaba updates HappyHorse AI video model to 1.1"
+        "es": "Alibaba actualiza el modelo de vídeo con IA HappyHorse a 1.1"
       },
       "line": {
-        "ca": "Alibaba Cloud ha publicat una versió actualitzada del seu model de vídeo amb IA.",
-        "es": "Alibaba Cloud publicó una versión actualizada de su modelo de vídeo con IA.",
-        "en": "Alibaba Cloud released an updated version of its AI video model."
+        "es": "Alibaba Cloud publicó una versión actualizada de su modelo de vídeo con IA."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://newsroom.gettyimages.com/en/getty-images/getty-images-announces-display-partnership-with-openai",
       "title": {
-        "ca": "Getty Images signa un acord plurianual per mostrar contingut amb llicència a ChatGPT",
-        "es": "Getty Images firma un acuerdo plurianual para mostrar contenido con licencia en ChatGPT",
-        "en": "Getty Images signs multi-year deal to display licensed content in ChatGPT"
+        "es": "Getty Images firma un acuerdo plurianual para mostrar contenido con licencia en ChatGPT"
       },
       "line": {
-        "ca": "El contingut de Getty amb llicència apareixerà dins de les experiències de cerca i descobriment de ChatGPT.",
-        "es": "El contenido de Getty con licencia aparecerá dentro de las experiencias de búsqueda y descubrimiento de ChatGPT.",
-        "en": "Licensed Getty content will appear inside ChatGPT search and discovery experiences."
+        "es": "El contenido de Getty con licencia aparecerá dentro de las experiencias de búsqueda y descubrimiento de ChatGPT."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-06-22/groq-raises-650-million-to-help-startup-pivot-after-nvidia-deal",
       "title": {
-        "ca": "Groq aixeca 650 milions de dòlars per ampliar el seu núvol d'inferència d'IA",
-        "es": "Groq levanta 650 millones de dólares para ampliar su nube de inferencia de IA",
-        "en": "Groq raises $650M to expand AI inference cloud"
+        "es": "Groq levanta 650 millones de dólares para ampliar su nube de inferencia de IA"
       },
       "line": {
-        "ca": "Groq ha aixecat 650 milions de dòlars per escalar el seu núvol d'inferència d'IA sis mesos després que Nvidia llicenciés la seva tecnologia de xips.",
-        "es": "Groq levantó 650 millones de dólares para escalar su nube de inferencia de IA seis meses después de que Nvidia licenciara su tecnología de chips.",
-        "en": "Groq raised $650M to scale its AI inference cloud six months after Nvidia licensed its chip technology."
+        "es": "Groq levantó 650 millones de dólares para escalar su nube de inferencia de IA seis meses después de que Nvidia licenciara su tecnología de chips."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://docs.stripe.com/directory",
       "title": {
-        "ca": "Stripe llança Stripe Directory per a agents d'IA",
-        "es": "Stripe lanza Stripe Directory para agentes de IA",
-        "en": "Stripe launches Stripe Directory for AI agents"
+        "es": "Stripe lanza Stripe Directory para agentes de IA"
       },
       "line": {
-        "ca": "Stripe Directory és un catàleg cercable que retorna resultats estructurats que els agents d'IA poden utilitzar per avaluar proveïdors.",
-        "es": "Stripe Directory es un catálogo consultable que devuelve resultados estructurados que los agentes de IA pueden usar para evaluar proveedores.",
-        "en": "Stripe Directory is a searchable catalog returning structured results that AI agents can use to evaluate providers."
+        "es": "Stripe Directory es un catálogo consultable que devuelve resultados estructurados que los agentes de IA pueden usar para evaluar proveedores."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://arcinstitute.org/news/proto",
       "title": {
-        "ca": "Brian Hie publica el marc Proto per a biologia impulsada per IA",
-        "es": "Brian Hie publica el marco Proto para biología impulsada por IA",
-        "en": "Brian Hie releases Proto framework for AI-driven biology"
+        "es": "Brian Hie publica el marco Proto para biología impulsada por IA"
       },
       "line": {
-        "ca": "Proto combina més de 120 models de biologia amb IA en pipelines unificats, millorant tasques com el disseny de patrons d'empalmament específics de línies cel·lulars.",
-        "es": "Proto combina más de 120 modelos de biología con IA en pipelines unificados, mejorando tareas como el diseño de patrones de empalme específicos de líneas celulares.",
-        "en": "Proto composes over 120 AI biology models into unified pipelines, improving tasks like designing cell-line-specific splicing patterns."
+        "es": "Proto combina más de 120 modelos de biología con IA en pipelines unificados, mejorando tareas como el diseño de patrones de empalme específicos de líneas celulares."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://huggingface.co/baidu/Unlimited-OCR",
       "title": {
-        "ca": "El model Unlimited OCR transcriu desenes de pàgines en una sola passada",
-        "es": "El modelo Unlimited OCR transcribe decenas de páginas en una sola pasada",
-        "en": "Unlimited OCR model transcribes dozens of pages in one pass"
+        "es": "El modelo Unlimited OCR transcribe decenas de páginas en una sola pasada"
       },
       "line": {
-        "ca": "Construït sobre DeepSeek OCR amb un disseny de memòria cau KV constant, gestiona documents llargs sota una longitud màxima de 32K.",
-        "es": "Construido sobre DeepSeek OCR con un diseño de caché KV constante, maneja documentos largos bajo una longitud máxima de 32K.",
-        "en": "Built on DeepSeek OCR with a constant KV cache design, it handles long documents under a 32K maximum length."
+        "es": "Construido sobre DeepSeek OCR con un diseño de caché KV constante, maneja documentos largos bajo una longitud máxima de 32K."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.rundown.ai/tools/flow",
       "title": {
-        "ca": "Google Flow integra Maps Street View per a la generació d'escenes",
-        "es": "Google Flow integra Maps Street View para la generación de escenas",
-        "en": "Google Flow integrates Maps Street View for scene generation"
+        "es": "Google Flow integra Maps Street View para la generación de escenas"
       },
       "line": {
-        "ca": "Flow Agent pot utilitzar ubicacions reals de Street View per generar imatges i vídeos més realistes.",
-        "es": "Flow Agent puede usar ubicaciones reales de Street View para generar imágenes y vídeos más realistas.",
-        "en": "Flow Agent can use real Street View locations to generate more realistic images and videos."
+        "es": "Flow Agent puede usar ubicaciones reales de Street View para generar imágenes y vídeos más realistas."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://www.nytimes.com/2026/06/23/business/meta-ai-government-reviews-security.html",
       "title": {
-        "ca": "L'administració Trump pressiona Meta perquè sotmeti els seus models a revisió",
-        "es": "La administración Trump presiona a Meta para que someta sus modelos a revisión",
-        "en": "Trump administration pressures Meta to submit models for review"
+        "es": "La administración Trump presiona a Meta para que someta sus modelos a revisión"
       },
       "line": {
-        "ca": "Els Estats Units augmenten l'escrutini sobre la IA avançada per preocupacions de seguretat, pressionant Meta perquè sotmeti els seus models a revisions governamentals.",
-        "es": "Estados Unidos aumenta el escrutinio sobre la IA avanzada por preocupaciones de seguridad, presionando a Meta para que someta sus modelos a revisiones gubernamentales.",
-        "en": "The U.S. is increasing scrutiny of advanced AI over security concerns, pressuring Meta to submit its models for government reviews."
+        "es": "Estados Unidos aumenta el escrutinio sobre la IA avanzada por preocupaciones de seguridad, presionando a Meta para que someta sus modelos a revisiones gubernamentales."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://developer.nvidia.com/blog/build-an-ai-scientist-for-life-science-discovery-with-nvidia-bionemo-agent-toolkit/?ncid=so-twit-130411",
       "title": {
-        "ca": "Nvidia llança BioNeMo Agent Toolkit",
-        "es": "Nvidia lanza BioNeMo Agent Toolkit",
-        "en": "Nvidia launches BioNeMo Agent Toolkit"
+        "es": "Nvidia lanza BioNeMo Agent Toolkit"
       },
       "line": {
-        "ca": "El toolkit proporciona als agents d'IA eines invocables per a la predicció d'estructures de proteïnes, l'acoblament molecular i la química generativa.",
-        "es": "El toolkit proporciona a los agentes de IA herramientas invocables para la predicción de estructuras de proteínas, el acoplamiento molecular y la química generativa.",
-        "en": "The toolkit gives AI agents callable tools for protein structure prediction, molecular docking, and generative chemistry."
+        "es": "El toolkit proporciona a los agentes de IA herramientas invocables para la predicción de estructuras de proteínas, el acoplamiento molecular y la química generativa."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://x.com/bneyshabur/status/2069860934148079800?s=20",
       "title": {
-        "ca": "Antics empleats d'Anthropic, OpenAI, Google i xAI llancen el laboratori Mirendil",
-        "es": "Exempleados de Anthropic, OpenAI, Google y xAI lanzan el laboratorio Mirendil",
-        "en": "Ex-Anthropic, OpenAI, Google, xAI staff launch Mirendil lab"
+        "es": "Exempleados de Anthropic, OpenAI, Google y xAI lanzan el laboratorio Mirendil"
       },
       "line": {
-        "ca": "Antics empleats d'Anthropic, OpenAI, Google i xAI han llançat Mirendil, un laboratori que construeix IA que executa la seva pròpia R+D per a la recerca científica amb automillora.",
-        "es": "Antiguos empleados de Anthropic, OpenAI, Google y xAI lanzaron Mirendil, un laboratorio que construye IA que ejecuta su propia I+D para la investigación científica con automajora.",
-        "en": "Former employees of Anthropic, OpenAI, Google and xAI launched Mirendil, a lab building AI that runs its own R&D for self-improving science research."
+        "es": "Antiguos empleados de Anthropic, OpenAI, Google y xAI lanzaron Mirendil, un laboratorio que construye IA que ejecuta su propia I+D para la investigación científica con automajora."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/why-figma-sees-teamwork-as-ai-s-next-frontier",
       "title": {
-        "ca": "Figma llança eines de disseny amb IA a l'esdeveniment Config",
-        "es": "Figma lanza herramientas de diseño con IA en el evento Config",
-        "en": "Figma launches AI design tools at Config event"
+        "es": "Figma lanza herramientas de diseño con IA en el evento Config"
       },
       "line": {
-        "ca": "Figma ha publicat Code Layers, Motion, Shader, fluxos de treball Weave i habilitats d'agents per integrar la IA en els processos de disseny d'equip.",
-        "es": "Figma publicó Code Layers, Motion, Shader, flujos de trabajo Weave y habilidades de agentes para integrar la IA en los procesos de diseño de equipo.",
-        "en": "Figma released Code Layers, Motion, Shader, Weave workflows, and agent skills to integrate AI into team design processes."
+        "es": "Figma publicó Code Layers, Motion, Shader, flujos de trabajo Weave y habilidades de agentes para integrar la IA en los procesos de diseño de equipo."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://x.com/runwayml/status/2069796562805440964",
       "title": {
-        "ca": "Runway afegeix una funció de localització d'anuncis",
-        "es": "Runway añade una función de localización de anuncios",
-        "en": "Runway adds ad localization feature"
+        "es": "Runway añade una función de localización de anuncios"
       },
       "line": {
-        "ca": "L'eina de vídeo amb IA de Runway ara permet als usuaris localitzar anuncis canviant els idiomes segons la ubicació.",
-        "es": "La herramienta de vídeo con IA de Runway ahora permite a los usuarios localizar anuncios cambiando los idiomas según la ubicación.",
-        "en": "Runway's AI video tool now allows users to localize ads by changing languages based on location."
+        "es": "La herramienta de vídeo con IA de Runway ahora permite a los usuarios localizar anuncios cambiando los idiomas según la ubicación."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://x.com/perplexity_ai/status/2069866668671766804",
       "title": {
-        "ca": "Perplexity llança Computer for Counsel per a advocats",
-        "es": "Perplexity lanza Computer for Counsel para abogados",
-        "en": "Perplexity launches Computer for Counsel for lawyers"
+        "es": "Perplexity lanza Computer for Counsel para abogados"
       },
       "line": {
-        "ca": "Perplexity ha publicat una eina per a advocats que es connecta a bases de dades de recerca, eines de documents i sistemes de gestió d'assumptes.",
-        "es": "Perplexity publicó una herramienta para abogados que se conecta a bases de datos de investigación, herramientas de documentos y sistemas de gestión de asuntos.",
-        "en": "Perplexity released a tool for lawyers that connects to research databases, document tools, and matter-management systems."
+        "es": "Perplexity publicó una herramienta para abogados que se conecta a bases de datos de investigación, herramientas de documentos y sistemas de gestión de asuntos."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://www.cnn.com/2026/06/25/tech/apple-hikes-the-prices-of-macbooks-and-ipads-because-of-memory-chip-shortage",
       "title": {
-        "ca": "Apple apuja els preus de Mac, iPad i HomePod citant l'escassetat de xips de memòria per a IA",
-        "es": "Apple sube los precios de Mac, iPad y HomePod citando la escasez de chips de memoria para IA",
-        "en": "Apple raises Mac, iPad and HomePod prices citing AI memory chip shortage"
+        "es": "Apple sube los precios de Mac, iPad y HomePod citando la escasez de chips de memoria para IA"
       },
       "line": {
-        "ca": "Apple ha dit que la demanda de centres de dades d'IA ha causat un augment extraordinari dels preus dels xips de memòria i emmagatzematge, elevant els costos dels dispositius entre 100 i 400 dòlars.",
-        "es": "Apple dijo que la demanda de centros de datos de IA ha causado un aumento extraordinario de los precios de los chips de memoria y almacenamiento, elevando los costes de los dispositivos entre 100 y 400 dólares.",
-        "en": "Apple said AI data center demand caused an extraordinary surge in memory and storage chip prices, raising device costs by $100-$400."
+        "es": "Apple dijo que la demanda de centros de datos de IA ha causado un aumento extraordinario de los precios de los chips de memoria y almacenamiento, elevando los costes de los dispositivos entre 100 y 400 dólares."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://x.com/liquidai/status/2070148140368318884",
       "title": {
-        "ca": "Liquid AI publica LFM 2.5 230M, un model no transformer",
-        "es": "Liquid AI publica LFM 2.5 230M, un modelo no transformer",
-        "en": "Liquid AI releases LFM 2.5 230M non-transformer model"
+        "es": "Liquid AI publica LFM 2.5 230M, un modelo no transformer"
       },
       "line": {
-        "ca": "El model de 230 milions de paràmetres iguala models transformer tres vegades més grans en benchmarks de raonament a la vora i generació de seqüències.",
-        "es": "El modelo de 230 millones de parámetros iguala a modelos transformer tres veces más grandes en benchmarks de razonamiento en el borde y generación de secuencias.",
-        "en": "The 230-million-parameter model matches transformer models three times its size on edge reasoning and sequence generation benchmarks."
+        "es": "El modelo de 230 millones de parámetros iguala a modelos transformer tres veces más grandes en benchmarks de razonamiento en el borde y generación de secuencias."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/06/25/meta-hires-virtue-ai-founders-security",
       "title": {
-        "ca": "Meta Superintelligence Labs hauria fitxat els fundadors i l'equip de Virtue AI",
-        "es": "Meta Superintelligence Labs habría fichado a los fundadores y equipo de Virtue AI",
-        "en": "Meta Superintelligence Labs reportedly hires Virtue AI founders and team"
+        "es": "Meta Superintelligence Labs habría fichado a los fundadores y equipo de Virtue AI"
       },
       "line": {
-        "ca": "Meta hauria fitxat els fundadors i l'equip de la startup de seguretat d'IA Virtue AI per reforçar els seus esforços de seguretat d'IA i seguretat d'agents.",
-        "es": "Meta habría fichado a los fundadores y al equipo de la startup de seguridad de IA Virtue AI para reforzar sus esfuerzos de seguridad de IA y seguridad de agentes.",
-        "en": "Meta reportedly hired the founders and team behind AI security startup Virtue AI to strengthen its AI safety and agent security efforts."
+        "es": "Meta habría fichado a los fundadores y al equipo de la startup de seguridad de IA Virtue AI para reforzar sus esfuerzos de seguridad de IA y seguridad de agentes."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://openai.com/index/how-agents-are-transforming-work/",
       "title": {
-        "ca": "La base d'usuaris actius de Codex d'OpenAI va créixer més de 5 vegades el primer semestre del 2026",
-        "es": "La base de usuarios activos de Codex de OpenAI creció más de 5 veces en el primer semestre de 2026",
-        "en": "OpenAI's Codex active user base grew more than 5x in first half of 2026"
+        "es": "La base de usuarios activos de Codex de OpenAI creció más de 5 veces en el primer semestre de 2026"
       },
       "line": {
-        "ca": "Codex d'OpenAI va créixer més de 5 vegades en usuaris actius el primer semestre del 2026, amb l'adopció per part de no desenvolupadors augmentant 137 vegades entre usuaris individuals.",
-        "es": "Codex de OpenAI creció más de 5 veces en usuarios activos en el primer semestre de 2026, con la adopción por parte de no desarrolladores aumentando 137 veces entre usuarios individuales.",
-        "en": "OpenAI's Codex grew its active user base more than 5x in the first half of 2026, with non-developer adoption rising 137x for individual users."
+        "es": "Codex de OpenAI creció más de 5 veces en usuarios activos en el primer semestre de 2026, con la adopción por parte de no desarrolladores aumentando 137 veces entre usuarios individuales."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://deepmind.google/blog/securing-the-future-of-ai-agents/",
       "title": {
-        "ca": "Google DeepMind publica un full de ruta de control d'IA per assegurar agents interns",
-        "es": "Google DeepMind publica una hoja de ruta de control de IA para asegurar agentes internos",
-        "en": "Google DeepMind publishes AI Control Roadmap for securing internal agents"
+        "es": "Google DeepMind publica una hoja de ruta de control de IA para asegurar agentes internos"
       },
       "line": {
-        "ca": "El full de ruta afegeix seguretat a nivell de sistema, com monitoratge i frens d'emergència, a més de l'alineació de models per a potents agents interns d'IA.",
-        "es": "La hoja de ruta añade seguridad a nivel de sistema, como monitorización y frenos de emergencia, además de la alineación de modelos para potentes agentes internos de IA.",
-        "en": "The roadmap adds system-level security like monitoring and emergency brakes on top of model alignment for powerful internal AI agents."
+        "es": "La hoja de ruta añade seguridad a nivel de sistema, como monitorización y frenos de emergencia, además de la alineación de modelos para potentes agentes internos de IA."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/project-fetch-phase-two",
       "title": {
-        "ca": "Anthropic diu que Claude va completar tasques robòtiques compartides 18-37 vegades més ràpid que equips humans",
-        "es": "Anthropic dice que Claude completó tareas robóticas compartidas 18-37 veces más rápido que equipos humanos",
-        "en": "Anthropic says Claude completed shared robot tasks 18-37x faster than human teams"
+        "es": "Anthropic dice que Claude completó tareas robóticas compartidas 18-37 veces más rápido que equipos humanos"
       },
       "line": {
-        "ca": "Anthropic ha informat que Claude va superar els equips humans en 18-37 vegades en tasques de robòtica compartides a l'experiment Project Fetch.",
-        "es": "Anthropic informó que Claude superó a los equipos humanos en 18-37 veces en tareas de robótica compartidas en el experimento Project Fetch.",
-        "en": "Anthropic reported Claude outperformed human teams by 18-37x on shared robotics tasks in the Project Fetch experiment."
+        "es": "Anthropic informó que Claude superó a los equipos humanos en 18-37 veces en tareas de robótica compartidas en el experimento Project Fetch."
       }
     }
   ]

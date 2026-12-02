@@ -2,8 +2,8 @@
   "week": "2026-27",
   "from": "2026-06-29",
   "to": "2026-07-05",
-  "newsletters": 9,
-  "candidates": 256,
+  "fuentes": 9,
+  "candidatas": 256,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/redeploying-fable-5",
       "title": {
-        "ca": "Anthropic fixa el preu de Fable 5 a 10/50 dòlars per milió de tokens després del 7 de juliol",
-        "es": "Anthropic fija el precio de Fable 5 en 10/50 dólares por millón de tokens después del 7 de julio",
-        "en": "Anthropic sets Fable 5 pricing at $10/$50 per million tokens after July 7"
+        "es": "Anthropic fija el precio de Fable 5 en 10/50 dólares por millón de tokens después del 7 de julio"
       },
       "line": {
-        "ca": "Després que la finestra d'accés inclosa acabi el 7 de juliol, els tokens de Fable 5 es facturaran a 10 dòlars per milió d'entrada i 50 dòlars per milió de sortida, el doble de les tarifes d'Opus 4.8.",
-        "es": "Después de que la ventana de acceso incluida termine el 7 de julio, los tokens de Fable 5 se facturarán a 10 dólares por millón de entrada y 50 dólares por millón de salida, el doble de las tarifas de Opus 4.8.",
-        "en": "After the included access window ends on July 7, Fable 5 tokens bill at $10 per million input and $50 per million output, double Opus 4.8 rates."
+        "es": "Después de que la ventana de acceso incluida termine el 7 de julio, los tokens de Fable 5 se facturarán a 10 dólares por millón de entrada y 50 dólares por millón de salida, el doble de las tarifas de Opus 4.8."
       },
       "og": {
-        "ca": "Anthropic fixa el preu de Fable 5",
-        "es": "Anthropic fija el precio de Fable 5",
-        "en": "Anthropic sets Fable 5 pricing"
+        "es": "Anthropic fija el precio de Fable 5"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-omni-flash-nano-banana-2-lite/",
       "title": {
-        "ca": "Google llança Nano Banana 2 Lite i Gemini Omni Flash",
-        "es": "Google lanza Nano Banana 2 Lite y Gemini Omni Flash",
-        "en": "Google launches Nano Banana 2 Lite and Gemini Omni Flash"
+        "es": "Google lanza Nano Banana 2 Lite y Gemini Omni Flash"
       },
       "line": {
-        "ca": "Google va llançar Nano Banana 2 Lite per a una generació d'imatges de Gemini més ràpida i econòmica, i va posar Gemini Omni Flash a disposició per a la generació i edició de vídeo per a desenvolupadors.",
-        "es": "Google lanzó Nano Banana 2 Lite para una generación de imágenes de Gemini más rápida y económica, y puso Gemini Omni Flash a disposición para la generación y edición de vídeo para desarrolladores.",
-        "en": "Google launched Nano Banana 2 Lite for faster, cheaper Gemini image generation and made Gemini Omni Flash available for developer video generation and editing."
+        "es": "Google lanzó Nano Banana 2 Lite para una generación de imágenes de Gemini más rápida y económica, y puso Gemini Omni Flash a disposición para la generación y edición de vídeo para desarrolladores."
       },
       "og": {
-        "ca": "Google llança Nano Banana 2 Lite",
-        "es": "Google lanza Nano Banana 2 Lite",
-        "en": "Google launches Nano Banana 2 Lite"
+        "es": "Google lanza Nano Banana 2 Lite"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://finance.yahoo.com/technology/ai/articles/apple-vision-pro-smart-glasses-193101024.html",
       "title": {
-        "ca": "OpenAI fitxa el responsable de maquinari de Vision Pro d'Apple per a dispositius",
-        "es": "OpenAI ficha al responsable de hardware de Vision Pro de Apple para dispositivos",
-        "en": "OpenAI poaches Apple's Vision Pro hardware lead for device push"
+        "es": "OpenAI ficha al responsable de hardware de Vision Pro de Apple para dispositivos"
       },
       "line": {
-        "ca": "La contractació afegeix un altre exoperador d'Apple a l'impuls de dispositius d'OpenAI liderat per Jony Ive, mentre Apple treballa en el seu propi maquinari d'IA.",
-        "es": "La contratación añade otro exoperador de Apple al impulso de dispositivos de OpenAI liderado por Jony Ive, mientras Apple trabaja en su propio hardware de IA.",
-        "en": "The hire adds another ex-Apple operator to OpenAI's Jony Ive-led device push while Apple works on its own AI hardware."
+        "es": "La contratación añade otro exoperador de Apple al impulso de dispositivos de OpenAI liderado por Jony Ive, mientras Apple trabaja en su propio hardware de IA."
       },
       "og": {
-        "ca": "OpenAI fitxa el cap de Vision Pro",
-        "es": "OpenAI ficha al jefe de Vision Pro",
-        "en": "OpenAI poaches Vision Pro lead"
+        "es": "OpenAI ficha al jefe de Vision Pro"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://cursor.com/blog/ios-mobile-app",
       "title": {
-        "ca": "Cursor llança una aplicació per a iOS per a codificació agèntica",
-        "es": "Cursor lanza una aplicación para iOS para codificación agéntica",
-        "en": "Cursor launches iOS app for agentic coding"
+        "es": "Cursor lanza una aplicación para iOS para codificación agéntica"
       },
       "line": {
-        "ca": "L'aplicació permet als usuaris iniciar i monitorar agents de codificació des de l'iPhone o l'iPad, movent el desenvolupament cap a la supervisió en moviment.",
-        "es": "La aplicación permite a los usuarios iniciar y monitorear agentes de codificación desde el iPhone o el iPad, moviendo el desarrollo hacia la supervisión en movimiento.",
-        "en": "The app lets users start and monitor coding agents from iPhone or iPad, moving development toward supervision on the go."
+        "es": "La aplicación permite a los usuarios iniciar y monitorear agentes de codificación desde el iPhone o el iPad, moviendo el desarrollo hacia la supervisión en movimiento."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/claude-science-ai-workbench",
       "title": {
-        "ca": "Anthropic llança Claude Science, un banc de treball de recerca, en beta",
-        "es": "Anthropic lanza Claude Science, un banco de trabajo de investigación, en beta",
-        "en": "Anthropic launches Claude Science research workbench in beta"
+        "es": "Anthropic lanza Claude Science, un banco de trabajo de investigación, en beta"
       },
       "line": {
-        "ca": "Claude Science és un banc de treball de recerca en beta amb artefactes traçats per codi, entorns sota demanda i més de 60 connectors opcionals de bases de dades científiques.",
-        "es": "Claude Science es un banco de trabajo de investigación en beta con artefactos trazados por código, entornos bajo demanda y más de 60 conectores opcionales de bases de datos científicas.",
-        "en": "Claude Science is a beta research workbench with code-traced artifacts, on-demand environments, and 60+ optional scientific database connectors."
+        "es": "Claude Science es un banco de trabajo de investigación en beta con artefactos trazados por código, entornos bajo demanda y más de 60 conectores opcionales de bases de datos científicas."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/06/30/nvidia-competitor-etched-hits-5b-valuation-1b-in-sales-for-ai-chip/",
       "title": {
-        "ca": "Etched surt de stealth amb una valoració de 5.000 milions de dòlars i 1.000 milions en contractes de xips d'IA",
-        "es": "Etched sale de stealth con una valoración de 5.000 millones de dólares y 1.000 millones en contratos de chips de IA",
-        "en": "Etched exits stealth at $5B valuation with $1B in AI chip contracts"
+        "es": "Etched sale de stealth con una valoración de 5.000 millones de dólares y 1.000 millones en contratos de chips de IA"
       },
       "line": {
-        "ca": "Etched va sortir de stealth amb una valoració de 5.000 milions de dòlars, 800 milions recaptats i 1.000 milions en contractes signats per a xips d'inferència d'IA.",
-        "es": "Etched salió de stealth con una valoración de 5.000 millones de dólares, 800 millones recaudados y 1.000 millones en contratos firmados para chips de inferencia de IA.",
-        "en": "Etched exited stealth with a $5B valuation, $800M raised, and $1B in signed contracts for AI inference chips."
+        "es": "Etched salió de stealth con una valoración de 5.000 millones de dólares, 800 millones recaudados y 1.000 millones en contratos firmados para chips de inferencia de IA."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/claude-sonnet-5",
       "title": {
-        "ca": "Anthropic presenta el model Claude Sonnet 5",
-        "es": "Anthropic presenta el modelo Claude Sonnet 5",
-        "en": "Anthropic introduces Claude Sonnet 5 model"
+        "es": "Anthropic presenta el modelo Claude Sonnet 5"
       },
       "line": {
-        "ca": "Anthropic va llançar Claude Sonnet 5, un model de menor cost amb un rendiment agèntic més fort en planificació, ús d'eines, codificació i treball de coneixement.",
-        "es": "Anthropic lanzó Claude Sonnet 5, un modelo de menor coste con un rendimiento agéntico más fuerte en planificación, uso de herramientas, codificación y trabajo de conocimiento.",
-        "en": "Anthropic launched Claude Sonnet 5, a lower-cost model with stronger agentic performance in planning, tool use, coding, and knowledge work."
+        "es": "Anthropic lanzó Claude Sonnet 5, un modelo de menor coste con un rendimiento agéntico más fuerte en planificación, uso de herramientas, codificación y trabajo de conocimiento."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-07-01/meta-is-building-a-cloud-business-to-sell-excess-ai-compute",
       "title": {
-        "ca": "Meta prepara presumptament un negoci de núvol per vendre còmput d'IA sobrant",
-        "es": "Meta prepara presuntamente un negocio de nube para vender cómputo de IA sobrante",
-        "en": "Meta reportedly preps cloud business to sell spare AI compute"
+        "es": "Meta prepara presuntamente un negocio de nube para vender cómputo de IA sobrante"
       },
       "line": {
-        "ca": "El pla llogaria la capacitat sobrant del centre de dades, donant als inversors una segona via de retorn per a l'aposta d'infraestructura de 182.900 milions de dòlars de Meta.",
-        "es": "El plan alquilaría la capacidad sobrante del centro de datos, dando a los inversores una segunda vía de retorno para la apuesta de infraestructura de 182.900 millones de dólares de Meta.",
-        "en": "The plan would rent out data center spare capacity, giving investors a second path to returns on Meta's $182.9B infrastructure bet."
+        "es": "El plan alquilaría la capacidad sobrante del centro de datos, dando a los inversores una segunda vía de retorno para la apuesta de infraestructura de 182.900 millones de dólares de Meta."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.ap7am.com/en/130091/google-restricts-metas-access-to-gemini-ai-capacity-amid-computing-constraints",
       "title": {
-        "ca": "Google presumptament va limitar l'accés de Meta a la capacitat de Gemini",
-        "es": "Google presuntamente limitó el acceso de Meta a la capacidad de Gemini",
-        "en": "Google reportedly limited Meta's access to Gemini capacity"
+        "es": "Google presuntamente limitó el acceso de Meta a la capacidad de Gemini"
       },
       "line": {
-        "ca": "Es va dir que la mancança va retardar alguns projectes interns d'IA de Meta i va empènyer el personal a utilitzar tokens d'IA de manera més eficient.",
-        "es": "Se dijo que la escasez retrasó algunos proyectos internos de IA de Meta y empujó al personal a utilizar tokens de IA de manera más eficiente.",
-        "en": "The shortfall was said to have delayed some internal Meta AI projects and pushed staff to use AI tokens more efficiently."
+        "es": "Se dijo que la escasez retrasó algunos proyectos internos de IA de Meta y empujó al personal a utilizar tokens de IA de manera más eficiente."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://openai.com/index/previewing-gpt-5-6-sol/",
       "title": {
-        "ca": "OpenAI presenta GPT-5.6 Preview amb els models Sol, Terra i Luna",
-        "es": "OpenAI presenta GPT-5.6 Preview con los modelos Sol, Terra y Luna",
-        "en": "OpenAI introduces GPT-5.6 Preview with Sol, Terra, and Luna models"
+        "es": "OpenAI presenta GPT-5.6 Preview con los modelos Sol, Terra y Luna"
       },
       "line": {
-        "ca": "OpenAI va publicar una família de models en vista prèvia limitada, amb Sol com a insígnia, citant proves més fortes de seguretat cibernètica i biològica.",
-        "es": "OpenAI publicó una familia de modelos en vista previa limitada, con Sol como insignia, citando pruebas más fuertes de seguridad cibernética y biológica.",
-        "en": "OpenAI released a limited preview family of models, with Sol as the flagship, citing stronger cyber and bio safety testing."
+        "es": "OpenAI publicó una familia de modelos en vista previa limitada, con Sol como insignia, citando pruebas más fuertes de seguridad cibernética y biológica."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://ai.meta.com/blog/brain2qwerty-brain-ai-human-communication",
       "title": {
-        "ca": "Meta publica Brain2Qwerty v2, IA d'escaneig cerebral",
-        "es": "Meta publica Brain2Qwerty v2, IA de escaneo cerebral",
-        "en": "Meta releases Brain2Qwerty v2 brain-scanning AI"
+        "es": "Meta publica Brain2Qwerty v2, IA de escaneo cerebral"
       },
       "line": {
-        "ca": "El sistema no invasiu de Meta llegeix frases completes a partir d'escaneigs cerebrals, assolint una precisió mitjana de paraules del 61% i acostant-se als resultats d'implants quirúrgics.",
-        "es": "El sistema no invasivo de Meta lee frases completas a partir de escaneos cerebrales, alcanzando una precisión media de palabras del 61% y acercándose a los resultados de implantes quirúrgicos.",
-        "en": "Meta's non-invasive system reads full sentences from brain scans, reaching 61% average word accuracy and nearing surgical implant results."
+        "es": "El sistema no invasivo de Meta lee frases completas a partir de escaneos cerebrales, alcanzando una precisión media de palabras del 61% y acercándose a los resultados de implantes quirúrgicos."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/personal-intelligence-nano-banana-us-expansion/",
       "title": {
-        "ca": "La generació personalitzada d'imatges amb IA de Gemini ara és gratuïta per als usuaris dels EUA",
-        "es": "La generación personalizada de imágenes con IA de Gemini ahora es gratuita para los usuarios de EE. UU.",
-        "en": "Gemini personalized AI image generation now free for US users"
+        "es": "La generación personalizada de imágenes con IA de Gemini ahora es gratuita para los usuarios de EE. UU."
       },
       "line": {
-        "ca": "Els usuaris elegibles dels EUA obtenen generació d'imatges impulsada per Nano Banana a l'aplicació Gemini de manera gratuïta, basada en les seves preferències.",
-        "es": "Los usuarios elegibles de EE. UU. obtienen generación de imágenes impulsada por Nano Banana en la aplicación Gemini de forma gratuita, basada en sus preferencias.",
-        "en": "Eligible US users get Nano Banana-powered image generation in the Gemini app for free, based on their preferences."
+        "es": "Los usuarios elegibles de EE. UU. obtienen generación de imágenes impulsada por Nano Banana en la aplicación Gemini de forma gratuita, basada en sus preferencias."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://cognition.com/blog/devin-fusion",
       "title": {
-        "ca": "Devin Fusion encamina la feina d'agents de codificació entre models frontier i sidekick",
-        "es": "Devin Fusion encamina el trabajo de agentes de codificación entre modelos frontier y sidekick",
-        "en": "Devin Fusion routes coding-agent work between frontier and sidekick models"
+        "es": "Devin Fusion encamina el trabajo de agentes de codificación entre modelos frontier y sidekick"
       },
       "line": {
-        "ca": "Devin Fusion encamina la feina d'agents de codificació entre un model frontier i un model sidekick més petit per reduir costos mentre preserva la qualitat de revisió.",
-        "es": "Devin Fusion encamina el trabajo de agentes de codificación entre un modelo frontier y un modelo sidekick más pequeño para reducir costes mientras preserva la calidad de revisión.",
-        "en": "Devin Fusion routes coding-agent work between a frontier model and a smaller sidekick model to reduce costs while preserving review quality."
+        "es": "Devin Fusion encamina el trabajo de agentes de codificación entre un modelo frontier y un modelo sidekick más pequeño para reducir costes mientras preserva la calidad de revisión."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://www.aboutamazon.com/news/aws/aws-1-billion-forward-deployed-ai-engineers",
       "title": {
-        "ca": "Amazon llança una organització Forward Deployed Engineering d'1.000 milions de dòlars per a IA",
-        "es": "Amazon lanza una organización Forward Deployed Engineering de 1.000 millones de dólares para IA",
-        "en": "Amazon launches $1B Forward Deployed Engineering org for AI"
+        "es": "Amazon lanza una organización Forward Deployed Engineering de 1.000 millones de dólares para IA"
       },
       "line": {
-        "ca": "Amazon va llançar una organització Forward Deployed Engineering d'1.000 milions de dòlars per integrar enginyers d'IA amb els clients i construir sistemes agèntics de producció més ràpidament.",
-        "es": "Amazon lanzó una organización Forward Deployed Engineering de 1.000 millones de dólares para integrar ingenieros de IA con los clientes y construir sistemas agénticos de producción más rápidamente.",
-        "en": "Amazon launched a $1B Forward Deployed Engineering org to embed AI engineers with customers and build production agentic systems faster."
+        "es": "Amazon lanzó una organización Forward Deployed Engineering de 1.000 millones de dólares para integrar ingenieros de IA con los clientes y construir sistemas agénticos de producción más rápidamente."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-genebench-pro/",
       "title": {
-        "ca": "El benchmark GeneBench-Pro d'OpenAI avalua agents d'IA en biologia computacional",
-        "es": "El benchmark GeneBench-Pro de OpenAI evalúa agentes de IA en biología computacional",
-        "en": "OpenAI's GeneBench-Pro benchmark evaluates AI agents in computational biology"
+        "es": "El benchmark GeneBench-Pro de OpenAI evalúa agentes de IA en biología computacional"
       },
       "line": {
-        "ca": "GeneBench-Pro d'OpenAI avalua com els agents d'IA gestionen l'ambigüitat, revisen supòsits i trien camins d'anàlisi en biologia computacional.",
-        "es": "GeneBench-Pro de OpenAI evalúa cómo los agentes de IA gestionan la ambigüedad, revisan supuestos y eligen caminos de análisis en biología computacional.",
-        "en": "OpenAI's GeneBench-Pro evaluates how AI agents handle ambiguity, revise assumptions, and choose analysis paths in computational biology."
+        "es": "GeneBench-Pro de OpenAI evalúa cómo los agentes de IA gestionan la ambigüedad, revisan supuestos y eligen caminos de análisis en biología computacional."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://www.reuters.com/world/china/chinas-meituan-says-new-ai-model-trained-domestic-chips-2026-06-30/",
       "title": {
-        "ca": "Meituan llança el model LongCat-2.0 d'1,6 bilions de paràmetres a les API",
-        "es": "Meituan lanza el modelo LongCat-2.0 de 1,6 billones de parámetros en las API",
-        "en": "Meituan launches LongCat-2.0 1.6T parameter model on APIs"
+        "es": "Meituan lanza el modelo LongCat-2.0 de 1,6 billones de parámetros en las API"
       },
       "line": {
-        "ca": "Meituan va llançar LongCat-2.0, un model Mixture-of-Experts d'1,6 bilions de paràmetres per a codificació agèntica, fluxos de treball de diversos passos i processament de context llarg.",
-        "es": "Meituan lanzó LongCat-2.0, un modelo Mixture-of-Experts de 1,6 billones de parámetros para codificación agéntica, flujos de trabajo de varios pasos y procesamiento de contexto largo.",
-        "en": "Meituan launched LongCat-2.0, a 1.6 trillion-parameter Mixture-of-Experts model for agentic coding, multi-step workflows, and long-context processing."
+        "es": "Meituan lanzó LongCat-2.0, un modelo Mixture-of-Experts de 1,6 billones de parámetros para codificación agéntica, flujos de trabajo de varios pasos y procesamiento de contexto largo."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://x.com/AnthropicAI/status/2072106151890809341?s=20",
       "title": {
-        "ca": "El Departament de Comerç dels EUA aixeca els controls d'exportació sobre Claude Fable 5 i Mythos 5",
-        "es": "El Departamento de Comercio de EE. UU. levanta los controles de exportación sobre Claude Fable 5 y Mythos 5",
-        "en": "US Commerce Department lifts export controls on Claude Fable 5 and Mythos 5"
+        "es": "El Departamento de Comercio de EE. UU. levanta los controles de exportación sobre Claude Fable 5 y Mythos 5"
       },
       "line": {
-        "ca": "Anthropic va rebre avís que els controls d'exportació sobre Claude Fable 5 i Mythos 5 s'havien aixecat i començarà a restaurar l'accés demà.",
-        "es": "Anthropic recibió aviso de que los controles de exportación sobre Claude Fable 5 y Mythos 5 se habían levantado y comenzará a restaurar el acceso mañana.",
-        "en": "Anthropic received notice that export controls on Claude Fable 5 and Mythos 5 were lifted and will start restoring access tomorrow."
+        "es": "Anthropic recibió aviso de que los controles de exportación sobre Claude Fable 5 y Mythos 5 se habían levantado y comenzará a restaurar el acceso mañana."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/newsletters/ai-agenda/openai-discovers-new-way-cut-inference-costs-half?rc=a8sc5q",
       "title": {
-        "ca": "OpenAI presumptament va reduir més de la meitat els costos de resposta per als usuaris convidats de ChatGPT",
-        "es": "OpenAI presuntamente redujo más de la mitad los costes de respuesta para los usuarios invitados de ChatGPT",
-        "en": "OpenAI reportedly cut response costs for guest ChatGPT users by over half"
+        "es": "OpenAI presuntamente redujo más de la mitad los costes de respuesta para los usuarios invitados de ChatGPT"
       },
       "line": {
-        "ca": "Els usuaris convidats només poden accedir a un conjunt limitat de funcions, de manera que no està clar si els guanys de rendiment es traslladaran al producte complet.",
-        "es": "Los usuarios invitados solo pueden acceder a un conjunto limitado de funciones, por lo que no está claro si las ganancias de rendimiento se trasladarán al producto completo.",
-        "en": "Guest users can only access a limited set of features, so it is unclear whether the performance gains will carry over to the full product."
+        "es": "Los usuarios invitados solo pueden acceder a un conjunto limitado de funciones, por lo que no está claro si las ganancias de rendimiento se trasladarán al producto completo."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "http://www.rundown.ai/tools/zcode",
       "title": {
-        "ca": "L'eina de codificació amb IA ZCode AI es llança per a macOS, Windows i Linux",
-        "es": "La herramienta de codificación con IA ZCode AI se lanza para macOS, Windows y Linux",
-        "en": "ZCode AI coding tool launches on macOS, Windows, and Linux"
+        "es": "La herramienta de codificación con IA ZCode AI se lanza para macOS, Windows y Linux"
       },
       "line": {
-        "ca": "ZCode combina agents d'IA amb eines existents per planificar, codificar, revisar i desplegar, amb GLM-5.2 ajustat per a això.",
-        "es": "ZCode combina agentes de IA con herramientas existentes para planificar, codificar, revisar y desplegar, con GLM-5.2 ajustado para ello.",
-        "en": "ZCode combines AI agents with existing tools for planning, coding, reviewing, and deploying, with GLM-5.2 tuned for it."
+        "es": "ZCode combina agentes de IA con herramientas existentes para planificar, codificar, revisar y desplegar, con GLM-5.2 ajustado para ello."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/07/02/openai-proposes-us-government-own-5percent-stake-to-address-political-blowback.html",
       "title": {
-        "ca": "OpenAI proposa una participació del 5% a l'administració Trump",
-        "es": "OpenAI propone una participación del 5% a la administración Trump",
-        "en": "OpenAI proposes 5% stake to Trump administration"
+        "es": "OpenAI propone una participación del 5% a la administración Trump"
       },
       "line": {
-        "ca": "La proposta forma part d'un acord en què el govern dels EUA tindria el 5% de cada desenvolupador líder d'IA dels EUA a través d'un fons sobirà.",
-        "es": "La propuesta forma parte de un acuerdo en el que el gobierno de EE. UU. tendría el 5% de cada desarrollador líder de IA de EE. UU. a través de un fondo soberano.",
-        "en": "The proposal is part of an arrangement where the US government would hold 5% of each leading US AI developer via a sovereign wealth fund."
+        "es": "La propuesta forma parte de un acuerdo en el que el gobierno de EE. UU. tendría el 5% de cada desarrollador líder de IA de EE. UU. a través de un fondo soberano."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/07/02/anthropic-is-discussing-a-new-custom-chip-with-samsung/",
       "title": {
-        "ca": "Anthropic presumptament va discutir una associació de xips d'IA personalitzats amb Samsung",
-        "es": "Anthropic presuntamente discutió una asociación de chips de IA personalizados con Samsung",
-        "en": "Anthropic reportedly discussed custom AI chip partnership with Samsung"
+        "es": "Anthropic presuntamente discutió una asociación de chips de IA personalizados con Samsung"
       },
       "line": {
-        "ca": "Anthropic va explorar una col·laboració de xips personalitzats amb Samsung per diversificar la seva pila de còmput, mentre els xips de Google, Amazon i Nvidia segueixen sent centrals.",
-        "es": "Anthropic exploró una colaboración de chips personalizados con Samsung para diversificar su pila de cómputo, mientras los chips de Google, Amazon y Nvidia siguen siendo centrales.",
-        "en": "Anthropic explored a custom chip collaboration with Samsung to diversify its compute stack, while Google, Amazon and Nvidia chips remain central."
+        "es": "Anthropic exploró una colaboración de chips personalizados con Samsung para diversificar su pila de cómputo, mientras los chips de Google, Amazon y Nvidia siguen siendo centrales."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://x.com/AnthropicAI/status/2070665903440871779?s=20",
       "title": {
-        "ca": "El govern permet que Mythos d'Anthropic es redistribueixi a algunes organitzacions dels EUA",
-        "es": "El gobierno permite que Mythos de Anthropic se redistribuya a algunas organizaciones de EE. UU.",
-        "en": "Government allows Anthropic's Mythos to redeploy to some US orgs"
+        "es": "El gobierno permite que Mythos de Anthropic se redistribuya a algunas organizaciones de EE. UU."
       },
       "line": {
-        "ca": "Anthropic va dir que el seu model Mythos es pot redistribuir a algunes organitzacions dels EUA després de les restriccions governamentals.",
-        "es": "Anthropic dijo que su modelo Mythos se puede redistribuir a algunas organizaciones de EE. UU. después de las restricciones gubernamentales.",
-        "en": "Anthropic said its Mythos model can be redeployed to some US organizations after government restrictions."
+        "es": "Anthropic dijo que su modelo Mythos se puede redistribuir a algunas organizaciones de EE. UU. después de las restricciones gubernamentales."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://x.com/elonmusk/status/2071184354756477041?s=20",
       "title": {
-        "ca": "Musk diu que Grok 4.5 ha entrat en beta privada a SpaceX i Tesla",
-        "es": "Musk dice que Grok 4.5 ha entrado en beta privada en SpaceX y Tesla",
-        "en": "Musk says Grok 4.5 entered private beta at SpaceX and Tesla"
+        "es": "Musk dice que Grok 4.5 ha entrado en beta privada en SpaceX y Tesla"
       },
       "line": {
-        "ca": "El model es basa en un model de fonament V9 d'1,5T amb dades de Cursor afegides durant l'entrenament suplementari.",
-        "es": "El modelo se basa en un modelo de fundamento V9 de 1,5T con datos de Cursor añadidos durante el entrenamiento suplementario.",
-        "en": "The model is based on a 1.5T V9 foundation model with Cursor data added during supplemental training."
+        "es": "El modelo se basa en un modelo de fundamento V9 de 1,5T con datos de Cursor añadidos durante el entrenamiento suplementario."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://www.reuters.com/business/austria-lobbies-eu-host-anthropic-ai-after-us-curbs-bloomberg-news-reports-2026-06-28/",
       "title": {
-        "ca": "Àustria pressiona la UE per acollir Anthropic després de les restriccions d'accés dels EUA",
-        "es": "Austria presiona a la UE para acoger a Anthropic tras las restricciones de acceso de EE. UU.",
-        "en": "Austria lobbies EU to host Anthropic after US access curbs"
+        "es": "Austria presiona a la UE para acoger a Anthropic tras las restricciones de acceso de EE. UU."
       },
       "line": {
-        "ca": "Els controls d'exportació dels EUA van bloquejar els nacionals estrangers dels models més avançats d'Anthropic, provocant l'impuls d'acollida a la UE.",
-        "es": "Los controles de exportación de EE. UU. bloquearon a los nacionales extranjeros de los modelos más avanzados de Anthropic, provocando el impulso de acogida en la UE.",
-        "en": "US export controls blocked foreign nationals from Anthropic's most advanced models, prompting the EU hosting push."
+        "es": "Los controles de exportación de EE. UU. bloquearon a los nacionales extranjeros de los modelos más avanzados de Anthropic, provocando el impulso de acogida en la UE."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/economic-index-june-2026-report",
       "title": {
-        "ca": "L'Informe de l'Índex Econòmic d'Anthropic de juny de 2026 vincula els costos de còmput amb el valor de les tasques",
-        "es": "El Informe del Índice Económico de Anthropic de junio de 2026 vincula los costes de cómputo con el valor de las tareas",
-        "en": "Anthropic Economic Index June 2026 report links compute costs to task value"
+        "es": "El Informe del Índice Económico de Anthropic de junio de 2026 vincula los costes de cómputo con el valor de las tareas"
       },
       "line": {
-        "ca": "L'informe troba que les ocupacions de salaris més alts consumeixen fins a 2,5 vegades més tokens, correlacionant els costos computacionals de la IA amb el valor econòmic.",
-        "es": "El informe encuentra que las ocupaciones de salarios más altos consumen hasta 2,5 veces más tokens, correlacionando los costes computacionales de la IA con el valor económico.",
-        "en": "The report finds higher-wage occupations consume up to 2.5 times more tokens, correlating AI computational costs with economic value."
+        "es": "El informe encuentra que las ocupaciones de salarios más altos consumen hasta 2,5 veces más tokens, correlacionando los costes computacionales de la IA con el valor económico."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://www.gov.ca.gov/2026/06/29/governor-newsom-announces-a-first-of-its-kind-partnership-providing-anthropic-tools-to-state-agencies-and-improving-services-for-californians/",
       "title": {
-        "ca": "Anthropic i Califòrnia arriben a un acord per a accés a Claude amb descompte",
-        "es": "Anthropic y California llegan a un acuerdo para acceso a Claude con descuento",
-        "en": "Anthropic and California strike deal for discounted Claude access"
+        "es": "Anthropic y California llegan a un acuerdo para acceso a Claude con descuento"
       },
       "line": {
-        "ca": "Anthropic proporcionarà als organismes estatals i locals de Califòrnia models Claude a meitat de preu, a més de formació gratuïta en IA per a la força laboral.",
-        "es": "Anthropic proporcionará a los organismos estatales y locales de California modelos Claude a mitad de precio, además de formación gratuita en IA para la fuerza laboral.",
-        "en": "Anthropic will provide California state and local agencies with Claude models at half price, plus free workforce AI training."
+        "es": "Anthropic proporcionará a los organismos estatales y locales de California modelos Claude a mitad de precio, además de formación gratuita en IA para la fuerza laboral."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-06-25/ford-has-been-rehiring-quality-inspectors-after-ai-fell-short",
       "title": {
-        "ca": "Ford recontracta 350 enginyers després que els sistemes d'IA no estiguessin a l'altura",
-        "es": "Ford recontrata a 350 ingenieros después de que los sistemas de IA no estuvieran a la altura",
-        "en": "Ford rehires 350 engineers after AI systems fell short"
+        "es": "Ford recontrata a 350 ingenieros después de que los sistemas de IA no estuvieran a la altura"
       },
       "line": {
-        "ca": "Ford va tornar a contractar enginyers veterans després que els sistemes de qualitat automatitzats no complissin les expectatives, destacant els límits del reemplaçament per IA.",
-        "es": "Ford volvió a contratar a ingenieros veteranos después de que los sistemas de calidad automatizados no cumplieran las expectativas, destacando los límites del reemplazo por IA.",
-        "en": "Ford brought back veteran engineers after automated quality systems failed to meet expectations, highlighting limits of AI replacement."
+        "es": "Ford volvió a contratar a ingenieros veteranos después de que los sistemas de calidad automatizados no cumplieran las expectativas, destacando los límites del reemplazo por IA."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://claude.com/blog/claude-in-microsoft-foundry",
       "title": {
-        "ca": "Claude està disponible generalment a Microsoft Foundry",
-        "es": "Claude está disponible generalmente en Microsoft Foundry",
-        "en": "Claude becomes generally available in Microsoft Foundry"
+        "es": "Claude está disponible generalmente en Microsoft Foundry"
       },
       "line": {
-        "ca": "Claude d'Anthropic ara està disponible generalment a Microsoft Foundry, donant a les empreses una altra manera d'utilitzar els models d'Anthropic a Azure.",
-        "es": "Claude de Anthropic ahora está disponible generalmente en Microsoft Foundry, dando a las empresas otra forma de utilizar los modelos de Anthropic en Azure.",
-        "en": "Anthropic's Claude is now generally available in Microsoft Foundry, giving enterprises another way to use Anthropic models on Azure."
+        "es": "Claude de Anthropic ahora está disponible generalmente en Microsoft Foundry, dando a las empresas otra forma de utilizar los modelos de Anthropic en Azure."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://tidal.com/ai-policy",
       "title": {
-        "ca": "Tidal restringirà la música generada per IA i bloquejarà les regalies",
-        "es": "Tidal restringirá la música generada por IA y bloqueará las regalías",
-        "en": "Tidal to restrict AI-generated music and block royalties"
+        "es": "Tidal restringirá la música generada por IA y bloqueará las regalías"
       },
       "line": {
-        "ca": "Tidal etiquetarà automàticament la música totalment generada per IA i evitarà que guanyi regalies.",
-        "es": "Tidal etiquetará automáticamente la música totalmente generada por IA y evitará que gane regalías.",
-        "en": "Tidal will automatically tag fully AI-generated music and prevent it from earning royalties."
+        "es": "Tidal etiquetará automáticamente la música totalmente generada por IA y evitará que gane regalías."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://docs.x.com/tools/mcp",
       "title": {
-        "ca": "X llança un servidor MCP que connecta Grok, Cursor i Claude a l'API de X",
-        "es": "X lanza un servidor MCP que conecta Grok, Cursor y Claude a la API de X",
-        "en": "X ships MCP server connecting Grok, Cursor, and Claude to X API"
+        "es": "X lanza un servidor MCP que conecta Grok, Cursor y Claude a la API de X"
       },
       "line": {
-        "ca": "El servidor MCP permet als agents cercar tot l'arxiu de publicacions, comprovar tendències, gestionar marcadors i redactar Articles utilitzant permisos del compte.",
-        "es": "El servidor MCP permite a los agentes buscar todo el archivo de publicaciones, comprobar tendencias, gestionar marcadores y redactar Artículos utilizando permisos de la cuenta.",
-        "en": "The MCP server lets agents search the full post archive, check trends, manage bookmarks, and draft Articles using account permissions."
+        "es": "El servidor MCP permite a los agentes buscar todo el archivo de publicaciones, comprobar tendencias, gestionar marcadores y redactar Artículos utilizando permisos de la cuenta."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://x.com/NotebookLM/status/2071987494799716626",
       "title": {
-        "ca": "NotebookLM de Google desplega Short Video Overviews",
-        "es": "NotebookLM de Google despliega Short Video Overviews",
-        "en": "Google's NotebookLM rolls out Short Video Overviews"
+        "es": "NotebookLM de Google despliega Short Video Overviews"
       },
       "line": {
-        "ca": "La funció permet als usuaris crear vídeos educatius de 60 segons a l'estil de les xarxes socials a partir de qualsevol tema o font.",
-        "es": "La función permite a los usuarios crear vídeos educativos de 60 segundos al estilo de las redes sociales a partir de cualquier tema o fuente.",
-        "en": "The feature lets users create 60-second, social media-style educational videos from any topic or source."
+        "es": "La función permite a los usuarios crear vídeos educativos de 60 segundos al estilo de las redes sociales a partir de cualquier tema o fuente."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://research.google/blog/introducing-tabfm-a-zero-shot-foundation-model-for-tabular-data/",
       "title": {
-        "ca": "Google Research presenta TabFM, un model de fonament zero-shot per a dades tabulars",
-        "es": "Google Research presenta TabFM, un modelo de fundamento zero-shot para datos tabulares",
-        "en": "Google Research introduces TabFM zero-shot foundation model for tabular data"
+        "es": "Google Research presenta TabFM, un modelo de fundamento zero-shot para datos tabulares"
       },
       "line": {
-        "ca": "TabFM supera models supervisats ajustats sense entrenament per taula ni enginyeria manual de característiques.",
-        "es": "TabFM supera modelos supervisados ajustados sin entrenamiento por tabla ni ingeniería manual de características.",
-        "en": "TabFM beats tuned supervised models without per-table training or manual feature engineering."
+        "es": "TabFM supera modelos supervisados ajustados sin entrenamiento por tabla ni ingeniería manual de características."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://thinkingmachines.ai/news/learning-to-replicate-expert-judgment-in-financial-tasks/",
       "title": {
-        "ca": "Thinking Machines Lab i Bridgewater ajusten un model per al judici financer",
-        "es": "Thinking Machines Lab y Bridgewater ajustan un modelo para el juicio financiero",
-        "en": "Thinking Machines Lab and Bridgewater fine-tune model for financial judgment"
+        "es": "Thinking Machines Lab y Bridgewater ajustan un modelo para el juicio financiero"
       },
       "line": {
-        "ca": "Les anotacions d'inversors experts poden ajustar un model més petit per superar els models frontier en tasques reals de judici financer a menor cost.",
-        "es": "Las anotaciones de inversores expertos pueden ajustar un modelo más pequeño para superar los modelos frontier en tareas reales de juicio financiero a menor coste.",
-        "en": "Expert investor annotations can fine-tune a smaller model to beat frontier models on real financial judgment tasks at lower cost."
+        "es": "Las anotaciones de inversores expertos pueden ajustar un modelo más pequeño para superar los modelos frontier en tareas reales de juicio financiero a menor coste."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://ramp.com/data/ai-jobs-impact",
       "title": {
-        "ca": "Un estudi vincula la despesa en IA a nivell d'empresa amb el creixement de la plantilla",
-        "es": "Un estudio vincula el gasto en IA a nivel de empresa con el crecimiento de la plantilla",
-        "en": "Study links firm-level AI spending to headcount growth"
+        "es": "Un estudio vincula el gasto en IA a nivel de empresa con el crecimiento de la plantilla"
       },
       "line": {
-        "ca": "Un estudi de Ramp i Revelio Labs de més de 21.000 empreses dels EUA va trobar que els que gasten intensament en IA van créixer la plantilla un 10,2% en dos anys.",
-        "es": "Un estudio de Ramp y Revelio Labs de más de 21.000 empresas de EE. UU. encontró que los que gastan intensamente en IA crecieron la plantilla un 10,2% en dos años.",
-        "en": "A Ramp and Revelio Labs study of over 21,000 US companies found high-intensity AI spenders grew headcount 10.2% over two years."
+        "es": "Un estudio de Ramp y Revelio Labs de más de 21.000 empresas de EE. UU. encontró que los que gastan intensamente en IA crecieron la plantilla un 10,2% en dos años."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://www.businesswire.com/news/home/20260701243402/en/Together-AI-Raises-%24800-Million-at-%248.3-Billion-Valuation-to-Make-Frontier-AI-Accessible-to-All",
       "title": {
-        "ca": "Together AI recapta 800 milions de dòlars",
-        "es": "Together AI recauda 800 millones de dólares",
-        "en": "Together AI raises $800 million"
+        "es": "Together AI recauda 800 millones de dólares"
       },
       "line": {
-        "ca": "L'empresa d'IA de codi obert Together AI va recaptar 800 milions de dòlars en finançament.",
-        "es": "La empresa de IA de código abierto Together AI recaudó 800 millones de dólares en financiación.",
-        "en": "Open source AI firm Together AI raised $800 million in funding."
+        "es": "La empresa de IA de código abierto Together AI recaudó 800 millones de dólares en financiación."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://x.ai/voice",
       "title": {
-        "ca": "xAI llança Voice Agent Builder per a agents de veu Grok sense codi",
-        "es": "xAI lanza Voice Agent Builder para agentes de voz Grok sin código",
-        "en": "xAI launches Voice Agent Builder for no-code Grok voice agents"
+        "es": "xAI lanza Voice Agent Builder para agentes de voz Grok sin código"
       },
       "line": {
-        "ca": "L'eina construeix agents de Grok Voice per a suport, vendes, programació i transferències de flux de treball a 0,05 dòlars per minut.",
-        "es": "La herramienta construye agentes de Grok Voice para soporte, ventas, programación y transferencias de flujo de trabajo a 0,05 dólares por minuto.",
-        "en": "The tool builds Grok Voice agents for support, sales, scheduling, and workflow handoffs at $0.05 per minute."
+        "es": "La herramienta construye agentes de Grok Voice para soporte, ventas, programación y transferencias de flujo de trabajo a 0,05 dólares por minuto."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://cognition.com/blog/introducing-devin-security-swarm",
       "title": {
-        "ca": "Cognition presenta Devin Security Swarm per a la detecció de vulnerabilitats",
-        "es": "Cognition presenta Devin Security Swarm para la detección de vulnerabilidades",
-        "en": "Cognition introduces Devin Security Swarm for vulnerability detection"
+        "es": "Cognition presenta Devin Security Swarm para la detección de vulnerabilidades"
       },
       "line": {
-        "ca": "Devin Security Swarm utilitza una arquitectura Agentic MapReduce per trobar i verificar vulnerabilitats de seguretat en bases de codi complexes.",
-        "es": "Devin Security Swarm utiliza una arquitectura Agentic MapReduce para encontrar y verificar vulnerabilidades de seguridad en bases de código complejas.",
-        "en": "Devin Security Swarm uses an Agentic MapReduce architecture to find and verify security vulnerabilities across complex codebases."
+        "es": "Devin Security Swarm utiliza una arquitectura Agentic MapReduce para encontrar y verificar vulnerabilidades de seguridad en bases de código complejas."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://safe.ai/blog/significant-increase-in-digital-labor-automation",
       "title": {
-        "ca": "CAIS i Scale informen que Claude Fable 5 puntua un 16,1% a l'Índex de Treball Remot",
-        "es": "CAIS y Scale informan que Claude Fable 5 puntúa un 16,1% en el Índice de Trabajo Remoto",
-        "en": "CAIS and Scale report Claude Fable 5 scores 16.1% on Remote Labor Index"
+        "es": "CAIS y Scale informan que Claude Fable 5 puntúa un 16,1% en el Índice de Trabajo Remoto"
       },
       "line": {
-        "ca": "El benchmark prova si els models poden realitzar treball informàtic real d'estil freelance, amb Fable 5 aproximadament duplicant el següent millor model.",
-        "es": "El benchmark prueba si los modelos pueden realizar trabajo informático real de estilo freelance, con Fable 5 aproximadamente duplicando el siguiente mejor modelo.",
-        "en": "The benchmark tests whether models can perform real freelance-style computer work, with Fable 5 roughly doubling the next-best model."
+        "es": "El benchmark prueba si los modelos pueden realizar trabajo informático real de estilo freelance, con Fable 5 aproximadamente duplicando el siguiente mejor modelo."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://blogs.microsoft.com/blog/2026/07/02/microsoft-frontier-company-ai-engineering-that-amplifies-and-protects-your-intelligence/",
       "title": {
-        "ca": "Microsoft llança Frontier Company amb una inversió de 2.500 milions de dòlars",
-        "es": "Microsoft lanza Frontier Company con una inversión de 2.500 millones de dólares",
-        "en": "Microsoft launches Frontier Company with $2.5B investment"
+        "es": "Microsoft lanza Frontier Company con una inversión de 2.500 millones de dólares"
       },
       "line": {
-        "ca": "Microsoft inverteix 2.500 milions de dòlars per col·locar 6.000 enginyers i especialistes interns en seus de clients per construir i executar sistemes d'IA.",
-        "es": "Microsoft invierte 2.500 millones de dólares para colocar 6.000 ingenieros y especialistas internos en sedes de clientes para construir y ejecutar sistemas de IA.",
-        "en": "Microsoft is investing $2.5B to place 6,000 in-house engineers and specialists at client sites to build and run AI systems."
+        "es": "Microsoft invierte 2.500 millones de dólares para colocar 6.000 ingenieros y especialistas internos en sedes de clientes para construir y ejecutar sistemas de IA."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://ollama.com/library/glm-5.2",
       "title": {
-        "ca": "Ollama afegeix capacitat al núvol GLM-5.2 més ràpida i integracions de codificació",
-        "es": "Ollama añade capacidad en la nube GLM-5.2 más rápida e integraciones de codificación",
-        "en": "Ollama adds faster GLM-5.2 cloud capacity and coding integrations"
+        "es": "Ollama añade capacidad en la nube GLM-5.2 más rápida e integraciones de codificación"
       },
       "line": {
-        "ca": "Ollama diu que el seu GLM-5.2 al núvol s'executa fins a 2 vegades més ràpid que altres proveïdors i afegeix suport d'instal·lació automàtica per a agents de codificació.",
-        "es": "Ollama dice que su GLM-5.2 en la nube se ejecuta hasta 2 veces más rápido que otros proveedores y añade soporte de instalación automática para agentes de codificación.",
-        "en": "Ollama says its cloud GLM-5.2 runs up to 2x faster than other providers and adds auto-install support for coding agents."
+        "es": "Ollama dice que su GLM-5.2 en la nube se ejecuta hasta 2 veces más rápido que otros proveedores y añade soporte de instalación automática para agentes de codificación."
       }
     }
   ]

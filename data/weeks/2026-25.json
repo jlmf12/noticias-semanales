@@ -2,8 +2,8 @@
   "week": "2026-25",
   "from": "2026-06-15",
   "to": "2026-06-21",
-  "newsletters": 7,
-  "candidates": 236,
+  "fuentes": 7,
+  "candidatas": 236,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://www.midjourney.com/medical/blogpost",
       "title": {
-        "ca": "Midjourney revela un escàner d'ultrasons de cos sencer i plans de spa",
-        "es": "Midjourney revela un escáner de ultrasonido de cuerpo completo y planes de spa",
-        "en": "Midjourney reveals full-body ultrasound scanner and spa plans"
+        "es": "Midjourney revela un escáner de ultrasonido de cuerpo completo y planes de spa"
       },
       "line": {
-        "ca": "Midjourney fa un gir de la generació d'imatges al maquinari mèdic amb un escàner d'ultrasons de cos sencer de 60 segons i plans per tenir els seus propis spas a partir del 2027.",
-        "es": "Midjourney pasa de la generación de imágenes al hardware médico con un escáner de ultrasonido de cuerpo completo de 60 segundos y planes para sus propios spas a partir de 2027.",
-        "en": "Midjourney is pivoting from image generation to medical hardware with a 60-second full-body ultrasound scanner and plans for its own spas starting in 2027."
+        "es": "Midjourney pasa de la generación de imágenes al hardware médico con un escáner de ultrasonido de cuerpo completo de 60 segundos y planes para sus propios spas a partir de 2027."
       },
       "og": {
-        "ca": "Midjourney revela escàner d'ecografia de cos sencer",
-        "es": "Midjourney revela escáner de ecografía de cuerpo entero",
-        "en": "Midjourney reveals full-body ultrasound scanner"
+        "es": "Midjourney revela escáner de ecografía de cuerpo entero"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/fable-mythos-access",
       "title": {
-        "ca": "Anthropic desactiva Fable 5 i Mythos 5 per una directiva dels EUA",
-        "es": "Anthropic desactiva Fable 5 y Mythos 5 por una directiva de EE. UU.",
-        "en": "Anthropic disables Fable 5 and Mythos 5 after US export-control directive"
+        "es": "Anthropic desactiva Fable 5 y Mythos 5 por una directiva de EE. UU."
       },
       "line": {
-        "ca": "Anthropic ha dit que va desactivar Fable 5 i Mythos 5 per a tots els usuaris després de rebre una directiva de control d'exportacions del govern dels EUA vinculada a preocupacions de seguretat nacional.",
-        "es": "Anthropic dijo que desactivó Fable 5 y Mythos 5 para todos los usuarios tras recibir una directiva de control de exportaciones del gobierno de EE. UU. vinculada a preocupaciones de seguridad nacional.",
-        "en": "Anthropic said it disabled Fable 5 and Mythos 5 for all users after receiving a US government export-control directive tied to national security concerns."
+        "es": "Anthropic dijo que desactivó Fable 5 y Mythos 5 para todos los usuarios tras recibir una directiva de control de exportaciones del gobierno de EE. UU. vinculada a preocupaciones de seguridad nacional."
       },
       "og": {
-        "ca": "Anthropic desactiva Fable 5 i Mythos 5",
-        "es": "Anthropic desactiva Fable 5 y Mythos 5",
-        "en": "Anthropic disables Fable 5 and Mythos 5"
+        "es": "Anthropic desactiva Fable 5 y Mythos 5"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://www.rundown.ai/tools/glm-5-2",
       "title": {
-        "ca": "Z.ai publica el model insígnia GLM-5.2",
-        "es": "Z.ai publica el modelo insignia GLM-5.2",
-        "en": "Z.ai releases GLM-5.2 flagship model to GLM Coding Plan users"
+        "es": "Z.ai publica el modelo insignia GLM-5.2"
       },
       "line": {
-        "ca": "GLM-5.2 ofereix capacitats de codi, suport utilitzable de context d'1M i fortaleses en tasques de llarg horitzó, amb serveis d'API i xatbot que es llancen la setmana que ve.",
-        "es": "GLM-5.2 ofrece capacidades de código, soporte utilizable de contexto de 1M y fortalezas en tareas de largo horizonte, con servicios de API y chatbot que se lanzan la próxima semana.",
-        "en": "GLM-5.2 delivers coding capabilities, usable 1M-context support, and long-horizon task strengths, with API and chatbot services launching next week."
+        "es": "GLM-5.2 ofrece capacidades de código, soporte utilizable de contexto de 1M y fortalezas en tareas de largo horizonte, con servicios de API y chatbot que se lanzan la próxima semana."
       },
       "og": {
-        "ca": "Z.ai llança el model insígnia GLM-5.2",
-        "es": "Z.ai lanza el modelo insignia GLM-5.2",
-        "en": "Z.ai releases GLM-5.2 flagship model"
+        "es": "Z.ai lanza el modelo insignia GLM-5.2"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://techcrunch.com/2026/06/15/metas-new-ai-mode-on-facebook-pulls-from-public-info-across-its-platforms/",
       "title": {
-        "ca": "Meta llança el mode d'IA al Facebook",
-        "es": "Meta lanza el modo de IA en Facebook",
-        "en": "Meta launches AI Mode on Facebook"
+        "es": "Meta lanza el modo de IA en Facebook"
       },
       "line": {
-        "ca": "Meta ha llançat una cerca d'estil xatbot al Facebook que sintetitza respostes a partir de publicacions públiques, Grups i Reels en lloc de retornar enllaços.",
-        "es": "Meta lanzó una búsqueda estilo chatbot en Facebook que sintetiza respuestas a partir de publicaciones públicas, Grupos y Reels en lugar de devolver enlaces.",
-        "en": "Meta launched a chatbot-style search on Facebook that synthesizes answers from public posts, Groups, and Reels instead of returning links."
+        "es": "Meta lanzó una búsqueda estilo chatbot en Facebook que sintetiza respuestas a partir de publicaciones públicas, Grupos y Reels en lugar de devolver enlaces."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://x.com/ChatGPTapp/status/2067316960875168181",
       "title": {
-        "ca": "ChatGPT millora les tasques programades i retira Pulse",
-        "es": "ChatGPT mejora las tareas programadas y retira Pulse",
-        "en": "ChatGPT improves scheduled tasks and retires Pulse"
+        "es": "ChatGPT mejora las tareas programadas y retira Pulse"
       },
       "line": {
-        "ca": "ChatGPT ha introduït una funció millorada de programació de tasques amb una nova pàgina Scheduled, disponible per als usuaris de Go, Plus, Pro, Business i Enterprise.",
-        "es": "ChatGPT introdujo una función mejorada de programación de tareas con una nueva página Scheduled, disponible para los usuarios de Go, Plus, Pro, Business y Enterprise.",
-        "en": "ChatGPT introduced an improved task scheduling feature with a new Scheduled page, available to Go, Plus, Pro, Business, and Enterprise users."
+        "es": "ChatGPT introdujo una función mejorada de programación de tareas con una nueva página Scheduled, disponible para los usuarios de Go, Plus, Pro, Business y Enterprise."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://x.com/NoamShazeer/status/2067400851438932297",
       "title": {
-        "ca": "Noam Shazeer s'incorpora a OpenAI per liderar la recerca d'arquitectura",
-        "es": "Noam Shazeer se une a OpenAI para liderar la investigación de arquitectura",
-        "en": "Noam Shazeer joined OpenAI to lead architecture research"
+        "es": "Noam Shazeer se une a OpenAI para liderar la investigación de arquitectura"
       },
       "line": {
-        "ca": "Noam Shazeer, coautor del Transformer i antic colíder tècnic de Gemini, s'ha incorporat a OpenAI per liderar la recerca d'arquitectura.",
-        "es": "Noam Shazeer, coautor del Transformer y antiguo colíder técnico de Gemini, se unió a OpenAI para liderar la investigación de arquitectura.",
-        "en": "Transformer co-author and former Gemini technical co-lead Noam Shazeer joined OpenAI to lead architecture research."
+        "es": "Noam Shazeer, coautor del Transformer y antiguo colíder técnico de Gemini, se unió a OpenAI para liderar la investigación de arquitectura."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://www.perplexity.ai/hub/blog/self-improving-memory-for-agents",
       "title": {
-        "ca": "Perplexity llança Brain for Computer, un sistema de memòria",
-        "es": "Perplexity lanza Brain for Computer, un sistema de memoria",
-        "en": "Perplexity launches Brain for Computer memory system"
+        "es": "Perplexity lanza Brain for Computer, un sistema de memoria"
       },
       "line": {
-        "ca": "Perplexity ha llançat Brain for Computer, un sistema de memòria i graf de context que aprèn contínuament, en Research Preview per als subscriptors de Max.",
-        "es": "Perplexity lanzó Brain for Computer, un sistema de memoria y grafo de contexto que aprende continuamente, en Research Preview para los suscriptores de Max.",
-        "en": "Perplexity launched Brain for Computer, a continuously learning memory and context-graph system in Research Preview for Max subscribers."
+        "es": "Perplexity lanzó Brain for Computer, un sistema de memoria y grafo de contexto que aprende continuamente, en Research Preview para los suscriptores de Max."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://huggingface.co/moonshotai/Kimi-K2.7-Code",
       "title": {
-        "ca": "Moonshot publica Kimi K2.7 Code, un model de codi agèntic",
-        "es": "Moonshot publica Kimi K2.7 Code, un modelo de código agéntico",
-        "en": "Moonshot releases Kimi K2.7 Code agentic coding model"
+        "es": "Moonshot publica Kimi K2.7 Code, un modelo de código agéntico"
       },
       "line": {
-        "ca": "Kimi K2.7 Code és un model Mixture-of-Experts d'1 bilió de paràmetres amb una compleció de tasques d'extrem a extrem més forta i una eficiència de tokens millorada respecte a Kimi K2.6.",
-        "es": "Kimi K2.7 Code es un modelo Mixture-of-Experts de 1 billón de parámetros con una finalización de tareas de extremo a extremo más sólida y una eficiencia de tokens mejorada frente a Kimi K2.6.",
-        "en": "Kimi K2.7 Code is a 1-trillion-parameter Mixture-of-Experts model with stronger end-to-end task completion and improved token efficiency over Kimi K2.6."
+        "es": "Kimi K2.7 Code es un modelo Mixture-of-Experts de 1 billón de parámetros con una finalización de tareas de extremo a extremo más sólida y una eficiencia de tokens mejorada frente a Kimi K2.6."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://x.com/krandiash/status/2066559212533190917?s=20",
       "title": {
-        "ca": "Cartesia millora la seva pila de veu amb Sonic 3.5 i Ink 2",
-        "es": "Cartesia mejora su pila de voz con Sonic 3.5 e Ink 2",
-        "en": "Cartesia upgrades voice stack with Sonic 3.5 and Ink 2"
+        "es": "Cartesia mejora su pila de voz con Sonic 3.5 e Ink 2"
       },
       "line": {
-        "ca": "Cartesia ha publicat Sonic 3.5 per a una parla generada més ràpida i Ink 2 per a transcripció que detecta quan un parlant ha acabat.",
-        "es": "Cartesia lanzó Sonic 3.5 para un habla generada más rápida e Ink 2 para transcripción que detecta cuándo un hablante ha terminado.",
-        "en": "Cartesia released Sonic 3.5 for faster generated speech and Ink 2 for transcription that detects when a speaker is done."
+        "es": "Cartesia lanzó Sonic 3.5 para un habla generada más rápida e Ink 2 para transcripción que detecta cuándo un hablante ha terminado."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://x.com/SpaceX/status/2066873915717136548?s=20",
       "title": {
-        "ca": "SpaceX exerceix l'opció de comprar Cursor per 60.000 M$ en accions",
-        "es": "SpaceX ejerce la opción de comprar Cursor por 60.000 M$ en acciones",
-        "en": "SpaceX exercises option to acquire Cursor in $60B all-stock deal"
+        "es": "SpaceX ejerce la opción de comprar Cursor por 60.000 M$ en acciones"
       },
       "line": {
-        "ca": "SpaceX ha completat la seva opció de comprar la startup de codi amb IA Cursor per 60.000 M$ en accions després d'una pujada post-OPV.",
-        "es": "SpaceX completó su opción de comprar la startup de código con IA Cursor por 60.000 M$ en acciones tras un repunte post-OPV.",
-        "en": "SpaceX completed its option to buy AI coding startup Cursor for $60B in stock after a post-IPO rally."
+        "es": "SpaceX completó su opción de comprar la startup de código con IA Cursor por 60.000 M$ en acciones tras un repunte post-OPV."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://www.wsj.com/tech/ai/deepseek-becomes-chinas-most-valuable-ai-startup-after-over-7-4-billion-fundraise-78ef64c0",
       "title": {
-        "ca": "DeepSeek aixeca més de 7.400 M$ amb una valoració de més de 50.000 M$",
-        "es": "DeepSeek recauda más de 7.400 M$ con una valoración de más de 50.000 M$",
-        "en": "DeepSeek raises over $7.4B at $50B+ valuation"
+        "es": "DeepSeek recauda más de 7.400 M$ con una valoración de más de 50.000 M$"
       },
       "line": {
-        "ca": "La ronda de finançament converteix DeepSeek en la startup d'IA més valuosa de la Xina, amb el fundador Liang Wenfeng hi contribueix personalment amb 3.000 M$.",
-        "es": "La ronda de financiación convierte a DeepSeek en la startup de IA más valiosa de China, con el fundador Liang Wenfeng contribuyendo personalmente con 3.000 M$.",
-        "en": "The fundraise makes DeepSeek China's most valuable AI startup, with founder Liang Wenfeng contributing $3B personally."
+        "es": "La ronda de financiación convierte a DeepSeek en la startup de IA más valiosa de China, con el fundador Liang Wenfeng contribuyendo personalmente con 3.000 M$."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://cursor.com/origin",
       "title": {
-        "ca": "Cursor llança Origin, un competidor de GitHub natiu per a agents",
-        "es": "Cursor lanza Origin, un competidor de GitHub nativo para agentes",
-        "en": "Cursor launches Origin, an agent-native GitHub competitor"
+        "es": "Cursor lanza Origin, un competidor de GitHub nativo para agentes"
       },
       "line": {
-        "ca": "La forge compatible amb Git està dissenyada perquè els agents d'IA clonin, ramifiquin, facin commits i revisin en paral·lel.",
-        "es": "La forge compatible con Git está diseñada para que los agentes de IA clonen, ramifiquen, hagan commits y revisen en paralelo.",
-        "en": "The Git-compatible forge is built for AI agents cloning, branching, committing, and reviewing in parallel."
+        "es": "La forge compatible con Git está diseñada para que los agentes de IA clonen, ramifiquen, hagan commits y revisen en paralelo."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/06/17/anthropic-amodei-google-hassabis-us-ai-coalition-g7.html",
       "title": {
-        "ca": "Amodei i Hassabis impulsen una coalició d'IA liderada pels EUA al G7",
-        "es": "Amodei y Hassabis impulsan una coalición de IA liderada por EE. UU. en el G7",
-        "en": "Amodei and Hassabis pushed for U.S.-led AI coalition at G7"
+        "es": "Amodei y Hassabis impulsan una coalición de IA liderada por EE. UU. en el G7"
       },
       "line": {
-        "ca": "Dario Amodei, d'Anthropic, i Demis Hassabis, de Google DeepMind, haurien impulsat una coalició liderada pels EUA sobre regles d'IA, xips, accés a models i riscos de seguretat.",
-        "es": "Dario Amodei, de Anthropic, y Demis Hassabis, de Google DeepMind, habrían impulsado una coalición liderada por EE. UU. sobre reglas de IA, chips, acceso a modelos y riesgos de seguridad.",
-        "en": "Anthropic's Dario Amodei and Google DeepMind's Demis Hassabis reportedly pushed for a U.S.-led coalition on AI rules, chips, model access, and safety risks."
+        "es": "Dario Amodei, de Anthropic, y Demis Hassabis, de Google DeepMind, habrían impulsado una coalición liderada por EE. UU. sobre reglas de IA, chips, acceso a modelos y riesgos de seguridad."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://odyssey.ml/our-series-b",
       "title": {
-        "ca": "Amazon dona suport a la ronda de 310 M$ d'Odyssey per a models del món d'IA",
-        "es": "Amazon respalda la ronda de 310 M$ de Odyssey para modelos del mundo de IA",
-        "en": "Amazon backed Odyssey's $310M round for AI world models"
+        "es": "Amazon respalda la ronda de 310 M$ de Odyssey para modelos del mundo de IA"
       },
       "line": {
-        "ca": "Amazon s'ha sumat a la ronda de 310 M$ d'Odyssey mentre la startup de models del món ha triat AWS i els xips Trainium per construir IA que simula entorns físics.",
-        "es": "Amazon se sumó a la ronda de 310 M$ de Odyssey mientras la startup de modelos del mundo eligió AWS y los chips Trainium para construir IA que simula entornos físicos.",
-        "en": "Amazon joined Odyssey's $310M round as the world-model startup chose AWS and Trainium chips to build AI that simulates physical environments."
+        "es": "Amazon se sumó a la ronda de 310 M$ de Odyssey mientras la startup de modelos del mundo eligió AWS y los chips Trainium para construir IA que simula entornos físicos."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://claude.com/blog/claude-design-stays-on-brand-for-daily-work",
       "title": {
-        "ca": "Anthropic millora Claude Design per a dissenys i prototips de marca",
-        "es": "Anthropic mejora Claude Design para diseños y prototipos de marca",
-        "en": "Anthropic upgraded Claude Design for on-brand designs and prototypes"
+        "es": "Anthropic mejora Claude Design para diseños y prototipos de marca"
       },
       "line": {
-        "ca": "Claude Design pot convertir un prompt en dissenys, diapositives i prototips d'acord amb la marca, i després exportar-los o continuar treballant en eines com Adobe, Canva, Miro, Replit, Vercel i Wix.",
-        "es": "Claude Design puede convertir un prompt en diseños, diapositivas y prototipos acordes con la marca, y luego exportarlos o seguir trabajando en herramientas como Adobe, Canva, Miro, Replit, Vercel y Wix.",
-        "en": "Claude Design can turn a prompt into on-brand designs, slides, and prototypes, then export them or keep working in tools like Adobe, Canva, Miro, Replit, Vercel, and Wix."
+        "es": "Claude Design puede convertir un prompt en diseños, diapositivas y prototipos acordes con la marca, y luego exportarlos o seguir trabajando en herramientas como Adobe, Canva, Miro, Replit, Vercel y Wix."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://vercel.com/blog/introducing-eve",
       "title": {
-        "ca": "Vercel presenta eve, un framework d'agents de codi obert",
-        "es": "Vercel presenta eve, un framework de agentes de código abierto",
-        "en": "Vercel introduces eve open-source agent framework"
+        "es": "Vercel presenta eve, un framework de agentes de código abierto"
       },
       "line": {
-        "ca": "Vercel ha llançat eve, un framework d'agents de codi obert amb execució duradora, còmput en sandbox, aprovacions, subagents i avaluacions.",
-        "es": "Vercel lanzó eve, un framework de agentes de código abierto con ejecución duradera, cómputo en sandbox, aprobaciones, subagentes y evaluaciones.",
-        "en": "Vercel launched eve, an open-source agent framework with durable execution, sandboxed compute, approvals, subagents, and evaluations."
+        "es": "Vercel lanzó eve, un framework de agentes de código abierto con ejecución duradera, cómputo en sandbox, aprobaciones, subagentes y evaluaciones."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://openrouter.ai/blog/announcements/fusion-beats-frontier/",
       "title": {
-        "ca": "OpenRouter llança les funcions Model Fusion i Subagents",
-        "es": "OpenRouter lanza las funciones Model Fusion y Subagents",
-        "en": "OpenRouter launches Model Fusion and Subagents features"
+        "es": "OpenRouter lanza las funciones Model Fusion y Subagents"
       },
       "line": {
-        "ca": "Model Fusion envia prompts a diversos models i combina les millors respostes, mentre que Subagents permet que un model principal delegui tasques més petites a models més barats a mig camí de la resposta.",
-        "es": "Model Fusion envía prompts a varios modelos y combina las mejores respuestas, mientras que Subagents permite que un modelo principal delegue tareas más pequeñas a modelos más baratos a mitad de respuesta.",
-        "en": "Model Fusion sends prompts to several models and blends the best answers, while Subagents lets a main model hand off smaller tasks to cheaper models mid-answer."
+        "es": "Model Fusion envía prompts a varios modelos y combina las mejores respuestas, mientras que Subagents permite que un modelo principal delegue tareas más pequeñas a modelos más baratos a mitad de respuesta."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://www.wired.com/story/mark-zuckerberg-meta-employee-meeting-interrupt-ai/",
       "title": {
-        "ca": "El CTO de Meta promet un reset cultural després de la reestructuració d'IA",
-        "es": "El CTO de Meta promete un reset cultural tras la reorganización de IA",
-        "en": "Meta CTO pledges culture reset after AI reorg backlash"
+        "es": "El CTO de Meta promete un reset cultural tras la reorganización de IA"
       },
       "line": {
-        "ca": "Andrew Bosworth ha promès límits de gestors i avantatges després d'informes de trasllats forçats a Applied AI i una moral en caiguda.",
-        "es": "Andrew Bosworth prometió límites de gerentes y ventajas tras informes de traslados forzados a Applied AI y una moral en caída.",
-        "en": "Andrew Bosworth promised manager caps and perks after reports of forced Applied AI transfers and sinking morale."
+        "es": "Andrew Bosworth prometió límites de gerentes y ventajas tras informes de traslados forzados a Applied AI y una moral en caída."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://developers.openai.com/codex/app/browser#developer-mode",
       "title": {
-        "ca": "OpenAI afegeix un mode de desenvolupador al navegador de Codex",
-        "es": "OpenAI añade un modo de desarrollador al navegador de Codex",
-        "en": "OpenAI adds developer mode to Codex browser"
+        "es": "OpenAI añade un modo de desarrollador al navegador de Codex"
       },
       "line": {
-        "ca": "El mode de desenvolupador de Codex permet als usuaris inspeccionar registres de consola, crides de xarxa i l'estat de la pàgina dins del navegador de Codex mentre depuren aplicacions web.",
-        "es": "El modo de desarrollador de Codex permite a los usuarios inspeccionar registros de consola, llamadas de red y el estado de la página dentro del navegador de Codex mientras depuran aplicaciones web.",
-        "en": "Codex developer mode lets users inspect console logs, network calls, and page state inside Codex's browser while debugging web apps."
+        "es": "El modo de desarrollador de Codex permite a los usuarios inspeccionar registros de consola, llamadas de red y el estado de la página dentro del navegador de Codex mientras depuran aplicaciones web."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/ai-s-safety-gap-has-led-to-new-google-scam-fight",
       "title": {
-        "ca": "Google demanda una xarxa de phishing amb seu a la Xina per mal ús de Gemini",
-        "es": "Google demanda a una red de phishing con sede en China por mal uso de Gemini",
-        "en": "Google sues China-based phishing ring over Gemini misuse"
+        "es": "Google demanda a una red de phishing con sede en China por mal uso de Gemini"
       },
       "line": {
-        "ca": "Google ha presentat la seva primera demanda per mal ús de Gemini, acusant Outsider Enterprise d'utilitzar-lo per produir en massa llocs de phishing i missatges fraudulents.",
-        "es": "Google presentó su primera demanda por mal uso de Gemini, acusando a Outsider Enterprise de utilizarlo para producir en masa sitios de phishing y mensajes fraudulentos.",
-        "en": "Google filed its first lawsuit over misuse of Gemini, accusing Outsider Enterprise of using it to mass-produce phishing sites and scam texts."
+        "es": "Google presentó su primera demanda por mal uso de Gemini, acusando a Outsider Enterprise de utilizarlo para producir en masa sitios de phishing y mensajes fraudulentos."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/06/12/chatgpt-a-billion-monthly-app-users-despite-souring-public-ai-sentiment.html",
       "title": {
-        "ca": "ChatGPT arriba a 1.000 milions d'usuaris mensuals de l'aplicació",
-        "es": "ChatGPT alcanza 1.000 millones de usuarios mensuales de la aplicación",
-        "en": "ChatGPT reaches 1 billion monthly app users"
+        "es": "ChatGPT alcanza 1.000 millones de usuarios mensuales de la aplicación"
       },
       "line": {
-        "ca": "ChatGPT ha assolit uns 1.000 milions d'usuaris mensuals de l'aplicació, tot i que les empreses encara qüestionen la governança, la seguretat i el ROI de la IA abans de comprometre-s'hi.",
-        "es": "ChatGPT alcanzó unos 1.000 millones de usuarios mensuales de la aplicación, aunque las empresas todavía cuestionan la gobernanza, la seguridad y el ROI de la IA antes de comprometerse.",
-        "en": "ChatGPT hit an estimated 1 billion monthly app users, though enterprises still question AI governance, security, and ROI before committing."
+        "es": "ChatGPT alcanzó unos 1.000 millones de usuarios mensuales de la aplicación, aunque las empresas todavía cuestionan la gobernanza, la seguridad y el ROI de la IA antes de comprometerse."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://arxiv.org/abs/2606.12683",
       "title": {
-        "ca": "Un article de Google DeepMind traça el camí de l'AGI a l'ASI",
-        "es": "Un artículo de Google DeepMind traza el camino de la AGI a la ASI",
-        "en": "Google DeepMind paper maps path from AGI to ASI"
+        "es": "Un artículo de Google DeepMind traza el camino de la AGI a la ASI"
       },
       "line": {
-        "ca": "L'article descriu com la IA podria passar de sistemes àmpliament de nivell humà a la superintel·ligència mitjançant escalat, nous paradigmes, automillora recursiva o sistemes multiagent.",
-        "es": "El artículo describe cómo la IA podría pasar de sistemas ampliamente de nivel humano a la superinteligencia mediante escalado, nuevos paradigmas, automejora recursiva o sistemas multiagente.",
-        "en": "The paper outlines how AI could move from broadly human-level systems to superintelligence via scaling, new paradigms, recursive improvement, or multi-agent systems."
+        "es": "El artículo describe cómo la IA podría pasar de sistemas ampliamente de nivel humano a la superinteligencia mediante escalado, nuevos paradigmas, automejora recursiva o sistemas multiagente."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-openai-partner-network/",
       "title": {
-        "ca": "OpenAI llança Partner Network de 150 M$ per formar consultors d'IA",
-        "es": "OpenAI lanza Partner Network de 150 M$ para formar consultores de IA",
-        "en": "OpenAI launches $150M Partner Network to train AI consultants"
+        "es": "OpenAI lanza Partner Network de 150 M$ para formar consultores de IA"
       },
       "line": {
-        "ca": "OpenAI ha llançat una Partner Network de 150 M$ amb Accenture, McKinsey, BCG, Bain i PwC, amb l'objectiu de formar 300.000 consultors d'IA per a finals d'any.",
-        "es": "OpenAI lanzó una Partner Network de 150 M$ con Accenture, McKinsey, BCG, Bain y PwC, con el objetivo de formar 300.000 consultores de IA para finales de año.",
-        "en": "OpenAI launched a $150M Partner Network with Accenture, McKinsey, BCG, Bain, and PwC, aiming to train 300,000 AI consultants by year's end."
+        "es": "OpenAI lanzó una Partner Network de 150 M$ con Accenture, McKinsey, BCG, Bain y PwC, con el objetivo de formar 300.000 consultores de IA para finales de año."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://thenextweb.com/news/apple-siri-extensions-third-party-ai-missing-wwdc",
       "title": {
-        "ca": "Apple amaga a la beta d'iOS 27 una funció per canviar la IA de Siri",
-        "es": "Apple esconde en la beta de iOS 27 una función para cambiar la IA de Siri",
-        "en": "Apple hides Siri AI swap feature in iOS 27 beta"
+        "es": "Apple esconde en la beta de iOS 27 una función para cambiar la IA de Siri"
       },
       "line": {
-        "ca": "Apple ha enterrat una funció no anunciada que permet als usuaris substituir la IA de Siri per ChatGPT, Claude o Gemini; OpenAI estaria explorant opcions legals.",
-        "es": "Apple enterró una función no anunciada que permite a los usuarios sustituir la IA de Siri por ChatGPT, Claude o Gemini; OpenAI estaría explorando opciones legales.",
-        "en": "Apple buried an unannounced feature letting users replace Siri's AI with ChatGPT, Claude, or Gemini; OpenAI is reportedly exploring legal options."
+        "es": "Apple enterró una función no anunciada que permite a los usuarios sustituir la IA de Siri por ChatGPT, Claude o Gemini; OpenAI estaría explorando opciones legales."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://x.com/eoghan/status/2066491567452680202?s=20",
       "title": {
-        "ca": "Salesforce adquireix Fin (abans Intercom) per 3.600 M$",
-        "es": "Salesforce adquiere Fin (antes Intercom) por 3.600 M$",
-        "en": "Salesforce acquires Fin (formerly Intercom) for $3.6B"
+        "es": "Salesforce adquiere Fin (antes Intercom) por 3.600 M$"
       },
       "line": {
-        "ca": "L'adquisició afegeix els agents de suport de Fin i 30.000 clients a la línia Agentforce de Salesforce.",
-        "es": "La adquisición añade los agentes de soporte de Fin y 30.000 clientes a la línea Agentforce de Salesforce.",
-        "en": "The acquisition adds Fin's support agents and 30K customers to Salesforce's Agentforce lineup."
+        "es": "La adquisición añade los agentes de soporte de Fin y 30.000 clientes a la línea Agentforce de Salesforce."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://sakana.ai/marlin-release/",
       "title": {
-        "ca": "Sakana AI desplega Marlin, un agent autònom de recerca",
-        "es": "Sakana AI despliega Marlin, un agente autónomo de investigación",
-        "en": "Sakana AI rolls out Marlin autonomous research agent"
+        "es": "Sakana AI despliega Marlin, un agente autónomo de investigación"
       },
       "line": {
-        "ca": "Marlin és el primer producte comercial de Sakana AI, un agent autònom de recerca capaç de treballar fins a vuit hores en una sola execució.",
-        "es": "Marlin es el primer producto comercial de Sakana AI, un agente autónomo de investigación capaz de trabajar hasta ocho horas en una sola ejecución.",
-        "en": "Marlin is Sakana AI's first commercial product, an autonomous research agent capable of working up to eight hours in a single run."
+        "es": "Marlin es el primer producto comercial de Sakana AI, un agente autónomo de investigación capaz de trabajar hasta ocho horas en una sola ejecución."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.wsj.com/cio-journal/arcade-dev-raises-60-million-to-secure-ai-agents-5d07eff4",
       "title": {
-        "ca": "Arcade aixeca 60 M$ per protegir els agents d'IA",
-        "es": "Arcade recauda 60 M$ para proteger a los agentes de IA",
-        "en": "Arcade raises $60M to secure AI agents"
+        "es": "Arcade recauda 60 M$ para proteger a los agentes de IA"
       },
       "line": {
-        "ca": "Arcade ha aixecat 60 milions de dòlars per a una capa d'acció segura que permet als agents d'IA accedir a eines, aprovar permisos i registrar accions.",
-        "es": "Arcade recaudó 60 millones de dólares para una capa de acción segura que permite a los agentes de IA acceder a herramientas, aprobar permisos y registrar acciones.",
-        "en": "Arcade raised $60 million for a secure action layer letting AI agents access tools, approve permissions, and log actions."
+        "es": "Arcade recaudó 60 millones de dólares para una capa de acción segura que permite a los agentes de IA acceder a herramientas, aprobar permisos y registrar acciones."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://x.com/capcutapp/status/2066551490307907707",
       "title": {
-        "ca": "Dreamina publica el generador de vídeo Seedance 2.0 Mini",
-        "es": "Dreamina publica el generador de vídeo Seedance 2.0 Mini",
-        "en": "Dreamina releases Seedance 2.0 Mini video generator"
+        "es": "Dreamina publica el generador de vídeo Seedance 2.0 Mini"
       },
       "line": {
-        "ca": "Dreamina ha llançat Seedance 2.0 Mini, un generador de vídeo amb IA de baix cost un 30% més eficient en cost que el seu predecessor.",
-        "es": "Dreamina lanzó Seedance 2.0 Mini, un generador de vídeo con IA de bajo coste un 30% más eficiente en coste que su predecesor.",
-        "en": "Dreamina launched Seedance 2.0 Mini, a low-cost AI video generator 30% more cost efficient than its predecessor."
+        "es": "Dreamina lanzó Seedance 2.0 Mini, un generador de vídeo con IA de bajo coste un 30% más eficiente en coste que su predecesor."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://x.com/morganlinton/status/2066946225837109735",
       "title": {
-        "ca": "Cursor avança el model Composer 3 a l'esdeveniment Compile",
-        "es": "Cursor adelanta el modelo Composer 3 en el evento Compile",
-        "en": "Cursor teases Composer 3 model at Compile event"
+        "es": "Cursor adelanta el modelo Composer 3 en el evento Compile"
       },
       "line": {
-        "ca": "Segons els informes, seria de la mateixa classe de mida que Claude Opus i GPT-5.5, entrenat des de zero amb 10-20 vegades més còmput que Composer 1.",
-        "es": "Según los informes, sería de la misma clase de tamaño que Claude Opus y GPT-5.5, entrenado desde cero con 10-20 veces más cómputo que Composer 1.",
-        "en": "Reported to be in the same size class as Claude Opus and GPT-5.5, trained from scratch with 10-20x more compute than Composer 1."
+        "es": "Según los informes, sería de la misma clase de tamaño que Claude Opus y GPT-5.5, entrenado desde cero con 10-20 veces más cómputo que Composer 1."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://openai.com/index/deployment-simulation/",
       "title": {
-        "ca": "OpenAI descriu el mètode d'avaluació prèvia Deployment Simulation",
-        "es": "OpenAI describe el método de evaluación previa Deployment Simulation",
-        "en": "OpenAI describes Deployment Simulation pre-release evaluation method"
+        "es": "OpenAI describe el método de evaluación previa Deployment Simulation"
       },
       "line": {
-        "ca": "El mètode reprodueix contextos de conversa reals amb models candidats per estimar el comportament en el moment del desplegament i detectar problemes de seguretat.",
-        "es": "El método reproduce contextos de conversación reales con modelos candidatos para estimar el comportamiento en el momento del despliegue y detectar problemas de seguridad.",
-        "en": "The method replays real conversation contexts with candidate models to estimate deployment-time behavior and uncover safety issues."
+        "es": "El método reproduce contextos de conversación reales con modelos candidatos para estimar el comportamiento en el momento del despliegue y detectar problemas de seguridad."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://blog.google/products-and-platforms/platforms/android/android-17-features/",
       "title": {
-        "ca": "Google llança Android 17 amb AppFunctions i més funcions de Gemini",
-        "es": "Google lanza Android 17 con AppFunctions y más funciones de Gemini",
-        "en": "Google launches Android 17 with AppFunctions and more Gemini features"
+        "es": "Google lanza Android 17 con AppFunctions y más funciones de Gemini"
       },
       "line": {
-        "ca": "La versió inclou AppFunctions, multitasca amb Bubble Bar, transferència entre dispositius, seguretat post-quàntica i funcions addicionals de Gemini.",
-        "es": "La versión incluye AppFunctions, multitarea con Bubble Bar, transferencia entre dispositivos, seguridad post-cuántica y funciones adicionales de Gemini.",
-        "en": "The release includes AppFunctions, Bubble Bar multitasking, device handoff, post-quantum security, and additional Gemini features."
+        "es": "La versión incluye AppFunctions, multitarea con Bubble Bar, transferencia entre dispositivos, seguridad post-cuántica y funciones adicionales de Gemini."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://qwen.ai/blog?id=qwen-robotsuite",
       "title": {
-        "ca": "Alibaba llança Qwen Robot Suite per a IA física",
-        "es": "Alibaba lanza Qwen Robot Suite para IA física",
-        "en": "Alibaba launches Qwen Robot Suite for physical AI"
+        "es": "Alibaba lanza Qwen Robot Suite para IA física"
       },
       "line": {
-        "ca": "Els models apunten a navegació de robots, manipulació d'objectes i predicció del món mentre Alibaba empeny Qwen cap a la intel·ligència del món físic.",
-        "es": "Los modelos apuntan a navegación de robots, manipulación de objetos y predicción del mundo mientras Alibaba impulsa Qwen hacia la inteligencia del mundo físico.",
-        "en": "The models target robot navigation, object manipulation, and world prediction as Alibaba pushes Qwen into physical world intelligence."
+        "es": "Los modelos apuntan a navegación de robots, manipulación de objetos y predicción del mundo mientras Alibaba impulsa Qwen hacia la inteligencia del mundo físico."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/snap-s-usd2k-ar-glasses-want-to-compete-with-pcs",
       "title": {
-        "ca": "Snap llança unes ulleres AR amb IA anomenades SPECS per 2.195 $",
-        "es": "Snap lanza unas gafas AR con IA llamadas SPECS por 2.195 $",
-        "en": "Snap launched $2,195 AI-powered AR glasses called SPECS"
+        "es": "Snap lanza unas gafas AR con IA llamadas SPECS por 2.195 $"
       },
       "line": {
-        "ca": "Snap SPECS posa un assistent d'IA i lents AR en unes ulleres que poden veure el que veus, amb eines de desenvolupament per a Lens Studio, Claude Code, Codex i Cursor.",
-        "es": "Snap SPECS pone un asistente de IA y lentes AR en unas gafas que pueden ver lo que ves, con herramientas de desarrollo para Lens Studio, Claude Code, Codex y Cursor.",
-        "en": "Snap SPECS puts an AI assistant and AR lenses into glasses that can see what you see, with developer tooling for Lens Studio, Claude Code, Codex, and Cursor."
+        "es": "Snap SPECS pone un asistente de IA y lentes AR en unas gafas que pueden ver lo que ves, con herramientas de desarrollo para Lens Studio, Claude Code, Codex y Cursor."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/qualcomm-chip-reframes-expectations-for-ai-glasses",
       "title": {
-        "ca": "Qualcomm anuncia Snapdragon Reality Elite i el kit AI-Ready",
-        "es": "Qualcomm anuncia Snapdragon Reality Elite y el kit AI-Ready",
-        "en": "Qualcomm announces Snapdragon Reality Elite and AI-Ready toolkit"
+        "es": "Qualcomm anuncia Snapdragon Reality Elite y el kit AI-Ready"
       },
       "line": {
-        "ca": "L'empresa treballa en més de 40 dispositius portables amb IA i vol ser la capa de silici per als dispositius post-smartphone.",
-        "es": "La empresa trabaja en más de 40 dispositivos wearable con IA y quiere ser la capa de silicio para los dispositivos post-smartphone.",
-        "en": "The company is working on over 40 AI wearable devices and aims to be the silicon layer for post-smartphone devices."
+        "es": "La empresa trabaja en más de 40 dispositivos wearable con IA y quiere ser la capa de silicio para los dispositivos post-smartphone."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://arstechnica.com/ai/2026/06/anthropic-pauses-token-based-billing-for-its-claude-agent-sdk/",
       "title": {
-        "ca": "Anthropic atura la facturació per tokens del Claude Agent SDK",
-        "es": "Anthropic pausa la facturación por tokens del Claude Agent SDK",
-        "en": "Anthropic pauses token-based billing for Claude Agent SDK"
+        "es": "Anthropic pausa la facturación por tokens del Claude Agent SDK"
       },
       "line": {
-        "ca": "El canvi de preus hauria tractat l'ús del Claude Agent SDK de manera separada de l'ús estàndard de Claude.",
-        "es": "El cambio de precios habría tratado el uso del Claude Agent SDK de forma separada del uso estándar de Claude.",
-        "en": "The pricing change would have treated Claude Agent SDK usage separately from standard Claude usage."
+        "es": "El cambio de precios habría tratado el uso del Claude Agent SDK de forma separada del uso estándar de Claude."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/06/16/chatgpts-market-share-slips-below-50-for-first-time/",
       "title": {
-        "ca": "La quota de mercat de ChatGPT cau per sota del 50% per primera vegada",
-        "es": "La cuota de mercado de ChatGPT cae por debajo del 50% por primera vez",
-        "en": "ChatGPT's market share slips below 50% for first time"
+        "es": "La cuota de mercado de ChatGPT cae por debajo del 50% por primera vez"
       },
       "line": {
-        "ca": "ChatGPT ha caigut per sota del 50% de quota de mercat mentre els usuaris migren a Gemini, Claude i Grok, tot i que continua sent l'assistent d'IA més popular del món.",
-        "es": "ChatGPT cayó por debajo del 50% de cuota de mercado mientras los usuarios migran a Gemini, Claude y Grok, aunque sigue siendo el asistente de IA más popular del mundo.",
-        "en": "ChatGPT fell below 50% market share as users migrate to Gemini, Claude, and Grok, though it remains the most popular AI assistant worldwide."
+        "es": "ChatGPT cayó por debajo del 50% de cuota de mercado mientras los usuarios migran a Gemini, Claude y Grok, aunque sigue siendo el asistente de IA más popular del mundo."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-life-sci-bench/",
       "title": {
-        "ca": "OpenAI presenta el benchmark de biologia LifeSciBench",
-        "es": "OpenAI presenta el benchmark de biología LifeSciBench",
-        "en": "OpenAI introduced LifeSciBench biology benchmark"
+        "es": "OpenAI presenta el benchmark de biología LifeSciBench"
       },
       "line": {
-        "ca": "OpenAI ha presentat LifeSciBench, un benchmark de biologia de 750 tasques, i després ha mostrat un químic d'IA utilitzant GPT-5.4 per millorar una reacció de química medicinal.",
-        "es": "OpenAI presentó LifeSciBench, un benchmark de biología de 750 tareas, y luego mostró a un químico de IA utilizando GPT-5.4 para mejorar una reacción de química medicinal.",
-        "en": "OpenAI introduced LifeSciBench, a 750-task biology benchmark, then showed an AI chemist using GPT-5.4 to improve a medicinal-chemistry reaction."
+        "es": "OpenAI presentó LifeSciBench, un benchmark de biología de 750 tareas, y luego mostró a un químico de IA utilizando GPT-5.4 para mejorar una reacción de química medicinal."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://www.pewresearch.org/internet/2026/06/17/americans-and-ai-2026-chatbots-smart-devices-and-views-on-impact/",
       "title": {
-        "ca": "Pew Research: el 49% dels adults dels EUA ha utilitzat xatbots d'IA",
-        "es": "Pew Research: el 49% de los adultos de EE. UU. ha usado chatbots de IA",
-        "en": "Pew Research: 49% of U.S. adults have used AI chatbots"
+        "es": "Pew Research: el 49% de los adultos de EE. UU. ha usado chatbots de IA"
       },
       "line": {
-        "ca": "El Pew Research Center ha trobat que el 49% dels adults dels EUA ha utilitzat xatbots d'IA, per sobre del 33% del 2024, mentre que el 63% diu que la IA avança massa de pressa.",
-        "es": "El Pew Research Center encontró que el 49% de los adultos de EE. UU. ha usado chatbots de IA, frente al 33% de 2024, mientras que el 63% dice que la IA avanza demasiado rápido.",
-        "en": "Pew Research Center found 49% of U.S. adults have used AI chatbots, up from 33% in 2024, while 63% say AI is advancing too quickly."
+        "es": "El Pew Research Center encontró que el 49% de los adultos de EE. UU. ha usado chatbots de IA, frente al 33% de 2024, mientras que el 63% dice que la IA avanza demasiado rápido."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://x.com/testingcatalog/status/2067649489293185267",
       "title": {
-        "ca": "OpenAI prepara els models GPT-5.6 per al proper llançament",
-        "es": "OpenAI prepara los modelos GPT-5.6 para su próximo lanzamiento",
-        "en": "OpenAI prepares GPT-5.6 models for upcoming release"
+        "es": "OpenAI prepara los modelos GPT-5.6 para su próximo lanzamiento"
       },
       "line": {
-        "ca": "OpenAI planeja llançar GPT-5.6 amb variants Mini i Pro, una finestra de context d'1,5 milions de tokens i millores en codi.",
-        "es": "OpenAI planea lanzar GPT-5.6 con variantes Mini y Pro, una ventana de contexto de 1,5 millones de tokens y mejoras en código.",
-        "en": "OpenAI plans to launch GPT-5.6 with Mini and Pro variants, a 1.5M token context window, and improved coding."
+        "es": "OpenAI planea lanzar GPT-5.6 con variantes Mini y Pro, una ventana de contexto de 1,5 millones de tokens y mejoras en código."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-06-18/amazon-is-in-talks-to-sell-nvidia-rival-chips-to-other-companies?embedded-checkout=true",
       "title": {
-        "ca": "Amazon negocia vendre xips d'IA Trainium a centres de dades de tercers",
-        "es": "Amazon negocia vender chips de IA Trainium a centros de datos de terceros",
-        "en": "Amazon in talks to sell Trainium AI chips to third-party data centers"
+        "es": "Amazon negocia vender chips de IA Trainium a centros de datos de terceros"
       },
       "line": {
-        "ca": "Amazon estaria negociant vendre els seus xips d'IA Trainium als centres de dades d'altres empreses.",
-        "es": "Amazon estaría negociando vender sus chips de IA Trainium a los centros de datos de otras empresas.",
-        "en": "Amazon is reportedly in talks to sell its Trainium AI chips to other companies' data centers."
+        "es": "Amazon estaría negociando vender sus chips de IA Trainium a los centros de datos de otras empresas."
       }
     }
   ]

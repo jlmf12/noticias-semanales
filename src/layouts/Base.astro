@@ -1,24 +1,23 @@
 ---
-import '../styles/brutal.css';
-import { BASE } from '../lib/i18n.js';
-const { lang, title, description, ogImage, ogAlt, url, alternates = [] } = Astro.props;
+import '../styles/amable.css';
+import { BASE, NOMBRE } from '../lib/textos.js';
+const { title, description, ogImage, ogAlt, url } = Astro.props;
 const abs = (p) => new URL(p, Astro.site).toString();
-// x-default: la versió anglesa de la mateixa pàgina (per a la portada, la portada en anglès).
-const xDefault = alternates.find((a) => a.lang === 'en');
 ---
 <!doctype html>
-<html lang={lang}>
+<html lang="es">
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#0b1730" />
+    <meta name="color-scheme" content="dark" />
     <link rel="icon" type="image/svg+xml" href={`${BASE}/favicon.svg`} />
     <title>{title}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={abs(url)} />
-    {alternates.map((a) => <link rel="alternate" hreflang={a.lang} href={abs(a.url)} />)}
-    {xDefault && <link rel="alternate" hreflang="x-default" href={abs(xDefault.url)} />}
     <meta property="og:type" content="website" />
-    <meta property="og:site_name" content="AI Weekly" />
+    <meta property="og:site_name" content={NOMBRE} />
+    <meta property="og:locale" content="es_ES" />
     <meta property="og:title" content={title} />
     <meta property="og:description" content={description} />
     <meta property="og:url" content={abs(url)} />
@@ -29,5 +28,10 @@ const xDefault = alternates.find((a) => a.lang === 'en');
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:image" content={abs(ogImage)} />
   </head>
-  <body><slot /></body>
+  <body>
+    <div class="marca-superior">
+      <img src={`${BASE}/jam-studio.png`} alt="JAM Studio" width="364" height="216" />
+    </div>
+    <slot />
+  </body>
 </html>

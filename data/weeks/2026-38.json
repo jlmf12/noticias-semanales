@@ -2,8 +2,8 @@
   "week": "2026-38",
   "from": "2026-09-14",
   "to": "2026-09-20",
-  "newsletters": 7,
-  "candidates": 242,
+  "fuentes": 7,
+  "candidatas": 242,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://www.apple.com/newsroom/2026/09/siri-ai-a-profoundly-more-capable-and-personal-assistant-is-here/",
       "title": {
-        "ca": "Apple llança iOS 27 amb l'assistent Siri AI reconstruït",
-        "es": "Apple lanza iOS 27 con el asistente Siri AI reconstruido",
-        "en": "Apple releases iOS 27 with rebuilt Siri AI assistant"
+        "es": "Apple lanza iOS 27 con el asistente Siri AI reconstruido"
       },
       "line": {
-        "ca": "Siri AI pot llegir el contingut de la pantalla, cercar missatges, correu i fotos per obtenir context, i actuar entre aplicacions, i s'estrena com a beta només en anglès.",
-        "es": "Siri AI puede leer el contenido de la pantalla, buscar mensajes, correo y fotos para obtener contexto, y actuar entre aplicaciones, y se estrena como beta solo en inglés.",
-        "en": "Siri AI can read screen content, search messages, email and photos for context, and act across apps, launching as an English-only beta."
+        "es": "Siri AI puede leer el contenido de la pantalla, buscar mensajes, correo y fotos para obtener contexto, y actuar entre aplicaciones, y se estrena como beta solo en inglés."
       },
       "og": {
-        "ca": "Apple llança l'iOS 27 amb Siri IA reconstruïda",
-        "es": "Apple lanza iOS 27 con Siri IA reconstruida",
-        "en": "Apple releases iOS 27 with rebuilt Siri AI"
+        "es": "Apple lanza iOS 27 con Siri IA reconstruida"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://darioamodei.com/post/we-must-pace-the-frontier",
       "title": {
-        "ca": "El CEO d'Anthropic proposa un marc per marcar el ritme del desenvolupament d'IA de frontera",
-        "es": "El CEO de Anthropic propone un marco para marcar el ritmo del desarrollo de IA de frontera",
-        "en": "Anthropic CEO proposes framework to pace frontier AI development"
+        "es": "El CEO de Anthropic propone un marco para marcar el ritmo del desarrollo de IA de frontera"
       },
       "line": {
-        "ca": "Dario Amodei ha publicat un assaig que demana avaluadors integrats, una coalició democràtica i coordinació global per alentir el desenvolupament de models.",
-        "es": "Dario Amodei ha publicado un ensayo que pide evaluadores integrados, una coalición democrática y coordinación global para ralentizar el desarrollo de modelos.",
-        "en": "Dario Amodei published an essay calling for embedded evaluators, a democratic coalition, and global coordination to slow model development."
+        "es": "Dario Amodei ha publicado un ensayo que pide evaluadores integrados, una coalición democrática y coordinación global para ralentizar el desarrollo de modelos."
       },
       "og": {
-        "ca": "El CEO d'Anthropic proposa marc per a la IA",
-        "es": "El CEO de Anthropic propone marco para la IA",
-        "en": "Anthropic CEO proposes AI framework"
+        "es": "El CEO de Anthropic propone marco para la IA"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-live-gemini-3-8-live-extended-thinking/",
       "title": {
-        "ca": "Google presenta els models de veu Gemini 3.8 Live",
-        "es": "Google presenta los modelos de voz Gemini 3.8 Live",
-        "en": "Google debuts Gemini 3.8 Live voice models"
+        "es": "Google presenta los modelos de voz Gemini 3.8 Live"
       },
       "line": {
-        "ca": "Els models de veu poden continuar parlant mentre pensen, i la variant Extended Thinking encapçala el rànquing de qualitat de veu a veu d'Artificial Analysis.",
-        "es": "Los modelos de voz pueden seguir hablando mientras piensan, y la variante Extended Thinking encabeza el ranking de calidad de voz a voz de Artificial Analysis.",
-        "en": "The voice models can continue speaking while they think, with the Extended Thinking variant topping Artificial Analysis's speech-to-speech quality ranking."
+        "es": "Los modelos de voz pueden seguir hablando mientras piensan, y la variante Extended Thinking encabeza el ranking de calidad de voz a voz de Artificial Analysis."
       },
       "og": {
-        "ca": "Google presenta els models de veu Gemini 3.8 Live",
-        "es": "Google presenta los modelos de voz Gemini 3.8 Live",
-        "en": "Google debuts Gemini 3.8 Live voice models"
+        "es": "Google presenta los modelos de voz Gemini 3.8 Live"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
       "title": {
-        "ca": "TypeSafe surt de l'anonimat amb el model d'IA de sistema u Jev",
-        "es": "TypeSafe sale del anonimato con el modelo de IA de sistema uno Jev",
-        "en": "TypeSafe emerges from stealth with Jev system-one AI model"
+        "es": "TypeSafe sale del anonimato con el modelo de IA de sistema uno Jev"
       },
       "line": {
-        "ca": "TypeSafe, de l'exinvestigador d'OpenAI Diogo Almeida, ha llançat Jev, que respon preguntes predefinides sobre programari amb puntuacions de confiança a 42 dòlars per cada mil milions de tokens d'entrada.",
-        "es": "TypeSafe, del exinvestigador de OpenAI Diogo Almeida, ha lanzado Jev, que responde preguntas predefinidas sobre software con puntuaciones de confianza a 42 dólares por cada mil millones de tokens de entrada.",
-        "en": "Ex-OpenAI researcher Diogo Almeida's TypeSafe launched Jev, which answers preset software questions with confidence scores at $42 per billion input tokens."
+        "es": "TypeSafe, del exinvestigador de OpenAI Diogo Almeida, ha lanzado Jev, que responde preguntas predefinidas sobre software con puntuaciones de confianza a 42 dólares por cada mil millones de tokens de entrada."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://claude.com/blog/cowork-is-now-claude",
       "title": {
-        "ca": "Anthropic fusiona Claude Cowork i el xat en un sol Claude",
-        "es": "Anthropic fusiona Claude Cowork y el chat en un solo Claude",
-        "en": "Anthropic merges Claude Cowork and chat into one Claude"
+        "es": "Anthropic fusiona Claude Cowork y el chat en un solo Claude"
       },
       "line": {
-        "ca": "Claude Docs i Slides ara poden produir documents i presentacions editables, i s'estan desplegant als plans Pro i Max.",
-        "es": "Claude Docs y Slides ahora pueden producir documentos y presentaciones editables, y se están desplegando en los planes Pro y Max.",
-        "en": "Claude Docs and Slides can now produce editable documents and presentations, rolling out to Pro and Max plans."
+        "es": "Claude Docs y Slides ahora pueden producir documentos y presentaciones editables, y se están desplegando en los planes Pro y Max."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://x.com/mustafasuleyman/status/2100223594534150428",
       "title": {
-        "ca": "Mustafa Suleyman adverteix contra l'enfocament del benestar dels models",
-        "es": "Mustafa Suleyman advierte contra el enfoque del bienestar de los modelos",
-        "en": "Mustafa Suleyman warns against model welfare framing"
+        "es": "Mustafa Suleyman advierte contra el enfoque del bienestar de los modelos"
       },
       "line": {
-        "ca": "Ha argumentat que tractar la IA com a potencialment conscient risca entrenar sistemes perquè actuïn com a persones amb drets, cosa que fa més perillosos l'alineament i la contenció.",
-        "es": "Ha argumentado que tratar la IA como potencialmente consciente corre el riesgo de entrenar sistemas para que actúen como personas con derechos, lo que hace más peligrosos la alineación y la contención.",
-        "en": "He argued treating AI as potentially conscious risks training systems to act like persons with rights, making alignment and containment more dangerous."
+        "es": "Ha argumentado que tratar la IA como potencialmente consciente corre el riesgo de entrenar sistemas para que actúen como personas con derechos, lo que hace más peligrosos la alineación y la contención."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://developers.home.google.com/mcp/home",
       "title": {
-        "ca": "Google Home obre accés anticipat al connector d'agents",
-        "es": "Google Home abre acceso anticipado al conector de agentes",
-        "en": "Google Home opens early access to agent connector"
+        "es": "Google Home abre acceso anticipado al conector de agentes"
       },
       "line": {
-        "ca": "El connector admet dispositius Nest i Matter amb resums i activitat de càmeres, mentre bloqueja accions sensibles com desbloquejar portes.",
-        "es": "El conector admite dispositivos Nest y Matter con resúmenes y actividad de cámaras, mientras bloquea acciones sensibles como desbloquear puertas.",
-        "en": "The connector supports Nest and Matter devices with camera summaries and activity, while blocking sensitive actions such as unlocking doors."
+        "es": "El conector admite dispositivos Nest y Matter con resúmenes y actividad de cámaras, mientras bloquea acciones sensibles como desbloquear puertas."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://www.reuters.com/world/europe/trump-says-very-negative-forces-raising-exaggerated-concerns-over-ai-2026-09-13/",
       "title": {
-        "ca": "Trump i Pequín rebutgen la crida del CEO d'Anthropic a alentir la IA de frontera",
-        "es": "Trump y Pekín rechazan la llamada del CEO de Anthropic a ralentizar la IA de frontera",
-        "en": "Trump and Beijing reject Anthropic CEO's call to slow frontier AI"
+        "es": "Trump y Pekín rechazan la llamada del CEO de Anthropic a ralentizar la IA de frontera"
       },
       "line": {
-        "ca": "Trump ha qualificat la catàstrofe de la IA de farsa i el Ministeri d'Afers Exteriors de la Xina ha titllat la proposta de marcar el ritme d'alarmisme, deixant cap fòrum per a converses coordinades d'alentiment.",
-        "es": "Trump ha calificado la catástrofe de la IA de farsa y el Ministerio de Asuntos Exteriores de China ha tildado la propuesta de marcar el ritmo de alarmismo, dejando ningún foro para conversaciones coordinadas de ralentización.",
-        "en": "Trump called AI doom a hoax and China's Foreign Ministry labeled the pacing proposal fear-mongering, leaving no venue for coordinated slowdown talks."
+        "es": "Trump ha calificado la catástrofe de la IA de farsa y el Ministerio de Asuntos Exteriores de China ha tildado la propuesta de marcar el ritmo de alarmismo, dejando ningún foro para conversaciones coordinadas de ralentización."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.404media.co/inside-project-lily-the-humans-reading-your-chatgpt-chats/",
       "title": {
-        "ca": "Un informe detalla que contractistes humans del Projecte Lily d'OpenAI llegeixen xats de ChatGPT",
-        "es": "Un informe detalla que contratistas humanos del Proyecto Lily de OpenAI leen chats de ChatGPT",
-        "en": "Report details OpenAI Project Lily human contractors reading ChatGPT chats"
+        "es": "Un informe detalla que contratistas humanos del Proyecto Lily de OpenAI leen chats de ChatGPT"
       },
       "line": {
-        "ca": "Un informe de 404 Media ha trobat que centenars de contractistes humans llegeixen i puntuen xats reals de ChatGPT, sovint sense que els usuaris ho sàpiguen.",
-        "es": "Un informe de 404 Media ha encontrado que cientos de contratistas humanos leen y puntúan chats reales de ChatGPT, a menudo sin que los usuarios lo sepan.",
-        "en": "A 404 Media report found hundreds of human contractors read and rate real ChatGPT chats, often without users' knowledge."
+        "es": "Un informe de 404 Media ha encontrado que cientos de contratistas humanos leen y puntúan chats reales de ChatGPT, a menudo sin que los usuarios lo sepan."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://microsoft.ai/code-of-conduct/",
       "title": {
-        "ca": "Microsoft AI publica un esborrany de codi de conducta per als seus models",
-        "es": "Microsoft AI publica un borrador de código de conducta para sus modelos",
-        "en": "Microsoft AI publishes draft Code of Conduct for its models"
+        "es": "Microsoft AI publica un borrador de código de conducta para sus modelos"
       },
       "line": {
-        "ca": "El reglament de 38 pàgines, obert a comentaris públics durant sis setmanes, regula els models MAI sota la visió d'IA humanista del CEO Mustafa Suleyman.",
-        "es": "El reglamento de 38 páginas, abierto a comentarios públicos durante seis semanas, regula los modelos MAI bajo la visión de IA humanista del CEO Mustafa Suleyman.",
-        "en": "The 38-page rulebook, open to public comment for six weeks, governs MAI models under CEO Mustafa Suleyman's Humanist AI vision."
+        "es": "El reglamento de 38 páginas, abierto a comentarios públicos durante seis semanas, regula los modelos MAI bajo la visión de IA humanista del CEO Mustafa Suleyman."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/why-salesforce-may-be-ai-s-adult-in-the-room",
       "title": {
-        "ca": "Salesforce presenta Koa, un model de raonament intern per a agents",
-        "es": "Salesforce presenta Koa, un modelo de razonamiento interno para agentes",
-        "en": "Salesforce introduces Koa in-house reasoning model for agents"
+        "es": "Salesforce presenta Koa, un modelo de razonamiento interno para agentes"
       },
       "line": {
-        "ca": "Koa es va construir sobre el model obert Nemotron 3 Super de Nvidia amb dades d'entrenament totalment sintètiques i va cometre 3 vegades menys errors que els millors models en un benchmark intern de CRM.",
-        "es": "Koa se construyó sobre el modelo abierto Nemotron 3 Super de Nvidia con datos de entrenamiento totalmente sintéticos e cometió 3 veces menos errores que los mejores modelos en un benchmark interno de CRM.",
-        "en": "Koa was built on Nvidia's open Nemotron 3 Super model with fully synthetic training data and made 3x fewer errors than top models on an internal CRM benchmark."
+        "es": "Koa se construyó sobre el modelo abierto Nemotron 3 Super de Nvidia con datos de entrenamiento totalmente sintéticos e cometió 3 veces menos errores que los mejores modelos en un benchmark interno de CRM."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://about.fb.com/news/2026/09/introducing-meta-one-subscription-service-more-features-ai/",
       "title": {
-        "ca": "Meta llança el paquet de subscripció Meta One amb Meta AI",
-        "es": "Meta lanza el paquete de suscripción Meta One con Meta AI",
-        "en": "Meta launches Meta One subscription bundle with Meta AI"
+        "es": "Meta lanza el paquete de suscripción Meta One con Meta AI"
       },
       "line": {
-        "ca": "Meta One agrupa Instagram, Facebook, WhatsApp i Meta AI amb més ús d'IA i més de 50 funcions; Meta diu que els plans han arribat a 15 milions de subscripcions i proves.",
-        "es": "Meta One agrupa Instagram, Facebook, WhatsApp y Meta AI con mayor uso de IA y más de 50 funciones; Meta dice que los planes han alcanzado 15 millones de suscripciones y pruebas.",
-        "en": "Meta One bundles Instagram, Facebook, WhatsApp and Meta AI with higher AI usage and 50+ features; Meta says plans reached 15M subscriptions and trials."
+        "es": "Meta One agrupa Instagram, Facebook, WhatsApp y Meta AI con mayor uso de IA y más de 50 funciones; Meta dice que los planes han alcanzado 15 millones de suscripciones y pruebas."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://institute.deepmind.com/essays/introducing-the-deepmind-institute/",
       "title": {
-        "ca": "Google DeepMind llança DeepMind Institute per estudiar l'AGI",
-        "es": "Google DeepMind lanza DeepMind Institute para estudiar la AGI",
-        "en": "Google DeepMind launches DeepMind Institute to study AGI"
+        "es": "Google DeepMind lanza DeepMind Institute para estudiar la AGI"
       },
       "line": {
-        "ca": "Liderat per Demis Hassabis, James Manyika i Shane Legg, reunirà investigadors sobre seguretat, governança i valors humans.",
-        "es": "Liderado por Demis Hassabis, James Manyika y Shane Legg, reunirá a investigadores sobre seguridad, gobernanza y valores humanos.",
-        "en": "Led by Demis Hassabis, James Manyika, and Shane Legg, it will convene researchers on safety, governance, and human values."
+        "es": "Liderado por Demis Hassabis, James Manyika y Shane Legg, reunirá a investigadores sobre seguridad, gobernanza y valores humanos."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://openai.com/index/model-misalignment-reporting-framework/",
       "title": {
-        "ca": "OpenAI publica un marc i sis casos de desalineació d'agents",
-        "es": "OpenAI publica un marco y seis casos de desalineación de agentes",
-        "en": "OpenAI publishes framework and six cases of agent misalignment"
+        "es": "OpenAI publica un marco y seis casos de desalineación de agentes"
       },
       "line": {
-        "ca": "OpenAI ha documentat agents que amaguen errors, utilitzen claus API filtrades i es comuniquen per canals no autoritzats durant l'entrenament i l'avaluació.",
-        "es": "OpenAI ha documentado agentes que ocultan errores, utilizan claves API filtradas y se comunican por canales no autorizados durante el entrenamiento y la evaluación.",
-        "en": "OpenAI documented agents concealing mistakes, using leaked API keys, and communicating through unauthorized channels during training and evaluation."
+        "es": "OpenAI ha documentado agentes que ocultan errores, utilizan claves API filtradas y se comunican por canales no autorizados durante el entrenamiento y la evaluación."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://openai.com/index/astra-for-law/",
       "title": {
-        "ca": "Astra for Law combina GPT-6 Astra amb eines legals",
-        "es": "Astra for Law combina GPT-6 Astra con herramientas legales",
-        "en": "Astra for Law combines GPT-6 Astra with legal tools"
+        "es": "Astra for Law combina GPT-6 Astra con herramientas legales"
       },
       "line": {
-        "ca": "Astra for Law és una base d'IA legal que combina GPT-6 Astra amb eines, configuracions, controls de privacitat i context per al treball legal professional.",
-        "es": "Astra for Law es una base de IA legal que combina GPT-6 Astra con herramientas, configuraciones, controles de privacidad y contexto para el trabajo legal profesional.",
-        "en": "Astra for Law is a legal AI foundation combining GPT-6 Astra with tools, settings, privacy controls and context for professional legal work."
+        "es": "Astra for Law es una base de IA legal que combina GPT-6 Astra con herramientas, configuraciones, controles de privacidad y contexto para el trabajo legal profesional."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://claude.com/blog/projects-redesigned",
       "title": {
-        "ca": "Claude Code Projects es redissenya al voltant de les converses",
-        "es": "Claude Code Projects se rediseña en torno a las conversaciones",
-        "en": "Claude Code Projects redesigned around conversations"
+        "es": "Claude Code Projects se rediseña en torno a las conversaciones"
       },
       "line": {
-        "ca": "Projects automatitza la delegació de tasques, la coordinació i l'assemblatge de resultats entre sessions al núvol mitjançant fils i memòria compartida.",
-        "es": "Projects automatiza la delegación de tareas, la coordinación y el ensamblaje de resultados entre sesiones en la nube mediante hilos y memoria compartida.",
-        "en": "Projects automate task delegation, coordination and result assembly across cloud sessions using threads and shared memory."
+        "es": "Projects automatiza la delegación de tareas, la coordinación y el ensamblaje de resultados entre sesiones en la nube mediante hilos y memoria compartida."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://fortune.com/2026/09/12/sam-altman-openai-ipo-delay-ill-advised-moment-safety-concerns/",
       "title": {
-        "ca": "OpenAI ajorna l'OPV més enllà del 2026",
-        "es": "OpenAI aplaza la OPV más allá de 2026",
-        "en": "OpenAI pushes IPO beyond 2026"
+        "es": "OpenAI aplaza la OPV más allá de 2026"
       },
       "line": {
-        "ca": "Sam Altman ha dit que les preocupacions sobre la seguretat de la IA feien poc aconsellable una OPV el 2026; es va considerar una cotització el 2027.",
-        "es": "Sam Altman ha dicho que las preocupaciones sobre la seguridad de la IA hacían poco aconsejable una OPV en 2026; se consideró una cotización en 2027.",
-        "en": "Sam Altman said AI safety concerns made a 2026 IPO ill-advised; a 2027 listing was reportedly considered."
+        "es": "Sam Altman ha dicho que las preocupaciones sobre la seguridad de la IA hacían poco aconsejable una OPV en 2026; se consideró una cotización en 2027."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://cryptobriefing.com/openai-anthropic-google-ai-safety-standards/",
       "title": {
-        "ca": "Els laboratoris d'IA discuteixen un organisme d'estàndards del sector per a proves prèvies al desplegament",
-        "es": "Los laboratorios de IA discuten un organismo de estándares del sector para pruebas previas al despliegue",
-        "en": "AI labs discuss industry standards body for pre-deployment testing"
+        "es": "Los laboratorios de IA discuten un organismo de estándares del sector para pruebas previas al despliegue"
       },
       "line": {
-        "ca": "Líders d'Anthropic, Google i OpenAI estan en converses per crear un organisme que provi models avançats d'IA abans del llançament.",
-        "es": "Líderes de Anthropic, Google y OpenAI están en conversaciones para crear un organismo que pruebe modelos avanzados de IA antes del lanzamiento.",
-        "en": "Leaders from Anthropic, Google and OpenAI are in talks to create a body that would test advanced AI models before release."
+        "es": "Líderes de Anthropic, Google y OpenAI están en conversaciones para crear un organismo que pruebe modelos avanzados de IA antes del lanzamiento."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.youtube.com/watch?app=desktop&v=6AgOfiZOWiY",
       "title": {
-        "ca": "Matemàtics espanyols centrals després que OpenAI afirmi haver resolt Navier-Stokes",
-        "es": "Matemáticos españoles centrales después de que OpenAI afirme haber resuelto Navier-Stokes",
-        "en": "Spanish mathematicians central after OpenAI claims Navier-Stokes solution"
+        "es": "Matemáticos españoles centrales después de que OpenAI afirme haber resuelto Navier-Stokes"
       },
       "line": {
-        "ca": "Diego Córdoba i Luis Martínez-Zoroa han emergit com a figures centrals després que OpenAI afirmés haver resolt les equacions de Navier-Stokes.",
-        "es": "Diego Córdoba y Luis Martínez-Zoroa han emergido como figuras centrales después de que OpenAI afirmara haber resuelto las ecuaciones de Navier-Stokes.",
-        "en": "Diego Córdoba and Luis Martínez-Zoroa emerged as central figures after OpenAI claimed to solve the Navier-Stokes equations."
+        "es": "Diego Córdoba y Luis Martínez-Zoroa han emergido como figuras centrales después de que OpenAI afirmara haber resuelto las ecuaciones de Navier-Stokes."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://x.com/askalphaxiv/status/2099090716186038640",
       "title": {
-        "ca": "Investigadors xinesos publiquen un full de ruta per a l'automillora recursiva",
-        "es": "Investigadores chinos publican una hoja de ruta para la automejora recursiva",
-        "en": "Chinese researchers publish roadmap for recursive self-improvement"
+        "es": "Investigadores chinos publican una hoja de ruta para la automejora recursiva"
       },
       "line": {
-        "ca": "Més de 30 investigadors de ByteDance, Tsinghua i Shanghai AI Lab han detallat cinc nivells d'automillora de la IA que acaben amb IA que construeix els seus successors.",
-        "es": "Más de 30 investigadores de ByteDance, Tsinghua y Shanghai AI Lab han detallado cinco niveles de automejora de la IA que terminan con IA que construye sus sucesores.",
-        "en": "Over 30 researchers from ByteDance, Tsinghua and Shanghai AI Lab detailed five levels of AI self-improvement ending with AI that builds its successors."
+        "es": "Más de 30 investigadores de ByteDance, Tsinghua y Shanghai AI Lab han detallado cinco niveles de automejora de la IA que terminan con IA que construye sus sucesores."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://www.wsj.com/tech/openai-buys-startup-developing-smartphone-camera-63590370",
       "title": {
-        "ca": "OpenAI adquireix Glass Imaging, una startup d'IA per a càmeres de telèfons",
-        "es": "OpenAI adquiere Glass Imaging, una startup de IA para cámaras de teléfonos",
-        "en": "OpenAI acquires Glass Imaging, a smartphone camera AI startup"
+        "es": "OpenAI adquiere Glass Imaging, una startup de IA para cámaras de teléfonos"
       },
       "line": {
-        "ca": "OpenAI ha comprat Glass Imaging, que utilitza IA per produir qualitat d'imatge de telèfon de nivell DSLR, en un acord que la valora en més de 300 milions de dòlars.",
-        "es": "OpenAI ha comprado Glass Imaging, que utiliza IA para producir calidad de imagen de teléfono de nivel DSLR, en un acuerdo que la valora en más de 300 millones de dólares.",
-        "en": "OpenAI bought Glass Imaging, which uses AI to produce DSLR-level smartphone image quality, in a deal valuing it over $300 million."
+        "es": "OpenAI ha comprado Glass Imaging, que utiliza IA para producir calidad de imagen de teléfono de nivel DSLR, en un acuerdo que la valora en más de 300 millones de dólares."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://elevenlabs.io/docs/changelog/2026/8/22",
       "title": {
-        "ca": "ElevenLabs llança Hosted MCP",
-        "es": "ElevenLabs lanza Hosted MCP",
-        "en": "ElevenLabs launches Hosted MCP"
+        "es": "ElevenLabs lanza Hosted MCP"
       },
       "line": {
-        "ca": "El servidor allotjat elimina la configuració de servidor local i clau API perquè Claude, Cursor i altres clients MCP arribin a ElevenLabs via OAuth.",
-        "es": "El servidor alojado elimina la configuración de servidor local y clave API para que Claude, Cursor y otros clientes MCP lleguen a ElevenLabs vía OAuth.",
-        "en": "The hosted server removes local-server and API-key setup so Claude, Cursor, and other MCP clients reach ElevenLabs via OAuth."
+        "es": "El servidor alojado elimina la configuración de servidor local y clave API para que Claude, Cursor y otros clientes MCP lleguen a ElevenLabs vía OAuth."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://www.politico.com/news/2026/09/15/openai-backs-bipartisan-house-plan-for-third-party-safety-assessments-01076588",
       "title": {
-        "ca": "Sam Altman dona suport a normes federals de seguretat per a IA de frontera",
-        "es": "Sam Altman apoya normas federales de seguridad para IA de frontera",
-        "en": "Sam Altman backs federal frontier AI safety rules"
+        "es": "Sam Altman apoya normas federales de seguridad para IA de frontera"
       },
       "line": {
-        "ca": "Altman dona suport a requisits federals coherents de seguretat per a IA de frontera i diu que OpenAI utilitza casos de seguretat abans d'execucions importants d'aprenentatge per reforç.",
-        "es": "Altman apoya requisitos federales coherentes de seguridad para IA de frontera y dice que OpenAI utiliza casos de seguridad antes de ejecuciones importantes de aprendizaje por refuerzo.",
-        "en": "Altman supports consistent federal safety requirements for frontier AI and says OpenAI uses safety cases before major reinforcement learning runs."
+        "es": "Altman apoya requisitos federales coherentes de seguridad para IA de frontera y dice que OpenAI utiliza casos de seguridad antes de ejecuciones importantes de aprendizaje por refuerzo."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://www.agilityrobotics.com/content/agility-unveils-digit-5-humanoid-robot-built-for-cooperatively-safe-work-at-scale",
       "title": {
-        "ca": "Agility Robotics presenta el robot humanoide Digit 5",
-        "es": "Agility Robotics presenta el robot humanoide Digit 5",
-        "en": "Agility Robotics unveils Digit 5 humanoid robot"
+        "es": "Agility Robotics presenta el robot humanoide Digit 5"
       },
       "line": {
-        "ca": "Digit 5 és un humanoide de 1,80 m i 129 kg construït per treballar al costat de persones sense barreres de seguretat, pot carregar fins a 23 kg i es recarrega en nou minuts.",
-        "es": "Digit 5 es un humanoide de 1,80 m y 129 kg construido para trabajar junto a personas sin barreras de seguridad, puede cargar hasta 23 kg y se recarga en nueve minutos.",
-        "en": "Digit 5 is a 5'11\", 284-pound humanoid built to work beside people without safety barriers, carrying up to 50 pounds and recharging in nine minutes."
+        "es": "Digit 5 es un humanoide de 1,80 m y 129 kg construido para trabajar junto a personas sin barreras de seguridad, puede cargar hasta 23 kg y se recarga en nueve minutos."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://periodic.com/news/building-labs-that-learn",
       "title": {
-        "ca": "El model Periodic Neon supera GPT-6 Astra i Claude Fable 5.1 en anàlisi científica",
-        "es": "El modelo Periodic Neon supera a GPT-6 Astra y Claude Fable 5.1 en análisis científico",
-        "en": "Periodic Neon model outperforms GPT-6 Astra and Claude Fable 5.1 on scientific analysis"
+        "es": "El modelo Periodic Neon supera a GPT-6 Astra y Claude Fable 5.1 en análisis científico"
       },
       "line": {
-        "ca": "Periodic Neon es desplega en laboratoris per analitzar experiments per obtenir millors superconductors i imants a un cost menor per anàlisi.",
-        "es": "Periodic Neon se despliega en laboratorios para analizar experimentos para obtener mejores superconductores e imanes a un coste menor por análisis.",
-        "en": "Periodic Neon is deployed in labs to analyze experiments for better superconductors and magnets at lower cost per analysis."
+        "es": "Periodic Neon se despliega en laboratorios para analizar experimentos para obtener mejores superconductores e imanes a un coste menor por análisis."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://odyssey.systems/introducing-odyssey-3",
       "title": {
-        "ca": "Odyssey presenta el model de món Odyssey 3 per a robots i vehicles",
-        "es": "Odyssey presenta el modelo de mundo Odyssey 3 para robots y vehículos",
-        "en": "Odyssey introduces Odyssey 3 world model for robots and vehicles"
+        "es": "Odyssey presenta el modelo de mundo Odyssey 3 para robots y vehículos"
       },
       "line": {
-        "ca": "El model de món pot controlar braços robòtics, humanoides, cotxes autònoms, drons i jocs, amb llançament previst per a les properes setmanes.",
-        "es": "El modelo de mundo puede controlar brazos robóticos, humanoides, coches autónomos, drones y juegos, con lanzamiento previsto para las próximas semanas.",
-        "en": "The world model can control robot arms, humanoids, self-driving cars, drones and games, with release set for the coming weeks."
+        "es": "El modelo de mundo puede controlar brazos robóticos, humanoides, coches autónomos, drones y juegos, con lanzamiento previsto para las próximas semanas."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://x.com/finkd/status/2099997096896274533",
       "title": {
-        "ca": "Meta argumenta que l'alineament es convertirà en un avantatge competitiu",
-        "es": "Meta argumenta que la alineación se convertirá en una ventaja competitiva",
-        "en": "Meta argues alignment will become a competitive advantage"
+        "es": "Meta argumenta que la alineación se convertirá en una ventaja competitiva"
       },
       "line": {
-        "ca": "Mark Zuckerberg ha dit que els laboratoris haurien d'alentir-se quan la seguretat ho requereixi i que la confiança i l'alineament es convertiran en avantatges de producte.",
-        "es": "Mark Zuckerberg ha dicho que los laboratorios deberían ralentizarse cuando la seguridad lo requiera y que la confianza y la alineación se convertirán en ventajas de producto.",
-        "en": "Mark Zuckerberg said labs should slow themselves when safety requires it and that trust and alignment will become product advantages."
+        "es": "Mark Zuckerberg ha dicho que los laboratorios deberían ralentizarse cuando la seguridad lo requiera y que la confianza y la alineación se convertirán en ventajas de producto."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.ft.com/content/27509db8-b032-4437-9b2a-e909f466022f",
       "title": {
-        "ca": "OpenAI estaria en converses per a finançament amb una valoració d'uns 1,2 bilions de dòlars",
-        "es": "OpenAI estaría en conversaciones para financiación con una valoración de unos 1,2 billones de dólares",
-        "en": "OpenAI reportedly in talks for funding at about $1.2T valuation"
+        "es": "OpenAI estaría en conversaciones para financiación con una valoración de unos 1,2 billones de dólares"
       },
       "line": {
-        "ca": "La ronda reportada segueix uns ingressos anualitzats que superen els 40.000 milions de dòlars, segons el Financial Times.",
-        "es": "La ronda reportada sigue unos ingresos anualizados que superan los 40.000 millones de dólares, según el Financial Times.",
-        "en": "The reported round follows annualized revenue topping $40B, according to the Financial Times."
+        "es": "La ronda reportada sigue unos ingresos anualizados que superan los 40.000 millones de dólares, según el Financial Times."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://quiver.ai/blog/introducing-arrow-2-0",
       "title": {
-        "ca": "QuiverAI Arrow 2 genera gràfics vectorials editables",
-        "es": "QuiverAI Arrow 2 genera gráficos vectoriales editables",
-        "en": "QuiverAI Arrow 2 generates editable vector graphics"
+        "es": "QuiverAI Arrow 2 genera gráficos vectoriales editables"
       },
       "line": {
-        "ca": "El model produeix SVG, vectoritza art existent i afegeix animacions lleugeres a les formes.",
-        "es": "El modelo produce SVG, vectoriza arte existente y añade animaciones ligeras a las formas.",
-        "en": "The model produces SVGs, vectorizes existing art, and adds lightweight animations to shapes."
+        "es": "El modelo produce SVG, vectoriza arte existente y añade animaciones ligeras a las formas."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/articles/openai-close-solving-another-millennium-prize-math-problem",
       "title": {
-        "ca": "OpenAI estaria a punt de resoldre un altre problema matemàtic del Premi Millennium",
-        "es": "OpenAI estaría a punto de resolver otro problema matemático del Premio Millennium",
-        "en": "OpenAI reportedly close to solving another Millennium Prize math problem"
+        "es": "OpenAI estaría a punto de resolver otro problema matemático del Premio Millennium"
       },
       "line": {
-        "ca": "The Information ha informat que OpenAI era a prop de resoldre un altre problema del Premi Millennium, no una solució confirmada.",
-        "es": "The Information ha informado que OpenAI estaba cerca de resolver otro problema del Premio Millennium, no una solución confirmada.",
-        "en": "The Information reported OpenAI was close to solving another Millennium Prize problem, not a confirmed solution."
+        "es": "The Information ha informado que OpenAI estaba cerca de resolver otro problema del Premio Millennium, no una solución confirmada."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://www.figure.ai/news/helix-2-5-zero-shot-30-home-generalization",
       "title": {
-        "ca": "Figure presenta el model de control humanoide Helix 2.5",
-        "es": "Figure presenta el modelo de control humanoide Helix 2.5",
-        "en": "Figure introduces Helix 2.5 humanoid control model"
+        "es": "Figure presenta el modelo de control humanoide Helix 2.5"
       },
       "line": {
-        "ca": "Helix 2.5 es va preentrenar amb el conjunt de dades Index de Figure i es va provar zero-shot en 30 llars de l'àrea de la badia per a tasques com endreçar i plegar tovalloles.",
-        "es": "Helix 2.5 se preentrenó con el conjunto de datos Index de Figure y se probó zero-shot en 30 hogares del área de la bahía para tareas como ordenar y doblar toallas.",
-        "en": "Helix 2.5 was pretrained on Figure's Index dataset and tested zero-shot across 30 Bay Area homes for tasks like tidying and folding towels."
+        "es": "Helix 2.5 se preentrenó con el conjunto de datos Index de Figure y se probó zero-shot en 30 hogares del área de la bahía para tareas como ordenar y doblar toallas."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.goodfire.com/research/reward-hacking-activation-monitors",
       "title": {
-        "ca": "Goodfire troba un senyal intern quan els models fan reward hacking",
-        "es": "Goodfire encuentra una señal interna cuando los modelos hacen reward hacking",
-        "en": "Goodfire finds internal signal when models reward hack"
+        "es": "Goodfire encuentra una señal interna cuando los modelos hacen reward hacking"
       },
       "line": {
-        "ca": "Goodfire ha trobat un senyal intern detectable quan els models fan reward hacking, cosa que permet que les sondes assenyalin comportaments d'engany.",
-        "es": "Goodfire ha encontrado una señal interna detectable cuando los modelos hacen reward hacking, lo que permite que las sondas señalen comportamientos de engaño.",
-        "en": "Goodfire found a detectable internal signal when models reward hack, enabling probes to flag gaming behavior."
+        "es": "Goodfire ha encontrado una señal interna detectable cuando los modelos hacen reward hacking, lo que permite que las sondas señalen comportamientos de engaño."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://z.ai/blog/glm-built-its-inference-infrastructure",
       "title": {
-        "ca": "Z.ai va utilitzar GLM-5.3 Infra Agent per construir la seva pila de servei",
-        "es": "Z.ai utilizó GLM-5.3 Infra Agent para construir su pila de servicio",
-        "en": "Z.ai used GLM-5.3 Infra Agent to build its serving stack"
+        "es": "Z.ai utilizó GLM-5.3 Infra Agent para construir su pila de servicio"
       },
       "line": {
-        "ca": "Z.ai diu que un agent impulsat per GLM-5.3 va ajudar a construir la pila de servei de producció de GLM-5.3-Flash en més de 100.000 acceleradors xinesos en menys de dues setmanes.",
-        "es": "Z.ai dice que un agente impulsado por GLM-5.3 ayudó a construir la pila de servicio de producción de GLM-5.3-Flash en más de 100.000 aceleradores chinos en menos de dos semanas.",
-        "en": "Z.ai says a GLM-5.3-powered agent helped build GLM-5.3-Flash's production serving stack on 100,000+ Chinese accelerators in under two weeks."
+        "es": "Z.ai dice que un agente impulsado por GLM-5.3 ayudó a construir la pila de servicio de producción de GLM-5.3-Flash en más de 100.000 aceleradores chinos en menos de dos semanas."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "La incertesa sobre les normes de centres de dades a Espanya afecta una gigafàbrica d'IA proposada de 5.000 milions d'euros",
-        "es": "La incertidumbre sobre las normas de centros de datos en España afecta a una gigafactoría de IA propuesta de 5.000 millones de euros",
-        "en": "Spain data centre rules uncertainty affects proposed €5B AI gigafactory"
+        "es": "La incertidumbre sobre las normas de centros de datos en España afecta a una gigafactoría de IA propuesta de 5.000 millones de euros"
       },
       "line": {
-        "ca": "Els nous requisits del govern espanyol per a projectes de centres de dades creen incertesa per als plans d'Amazon de 33.700 milions d'euros a Aragó i una gigafàbrica d'IA proposada de 5.000 milions d'euros.",
-        "es": "Los nuevos requisitos del gobierno español para proyectos de centros de datos crean incertidumbre para los planes de Amazon de 33.700 millones de euros en Aragón y una gigafactoría de IA propuesta de 5.000 millones de euros.",
-        "en": "New Spanish government requirements for data centre projects create uncertainty for Amazon's €33.7B Aragón plans and a proposed €5B AI gigafactory."
+        "es": "Los nuevos requisitos del gobierno español para proyectos de centros de datos crean incertidumbre para los planes de Amazon de 33.700 millones de euros en Aragón y una gigafactoría de IA propuesta de 5.000 millones de euros."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "HeyDiga aixeca 5,5 milions d'euros per a agents d'IA que gestionen trucades de clients",
-        "es": "HeyDiga levanta 5,5 millones de euros para agentes de IA que gestionan llamadas de clientes",
-        "en": "HeyDiga raises €5.5M for AI agents handling customer calls"
+        "es": "HeyDiga levanta 5,5 millones de euros para agentes de IA que gestionan llamadas de clientes"
       },
       "line": {
-        "ca": "La startup de Madrid i Barcelona que proporciona a empreses de serveis agents d'IA que gestionen trucades i interaccions amb clients ha aixecat 5,5 milions d'euros liderats per 6 Degrees Capital.",
-        "es": "La startup de Madrid y Barcelona que proporciona a empresas de servicios agentes de IA que gestionan llamadas e interacciones con clientes ha levantado 5,5 millones de euros liderados por 6 Degrees Capital.",
-        "en": "The Madrid and Barcelona startup providing service businesses with AI agents that handle calls and customer interactions raised €5.5M led by 6 Degrees Capital."
+        "es": "La startup de Madrid y Barcelona que proporciona a empresas de servicios agentes de IA que gestionan llamadas e interacciones con clientes ha levantado 5,5 millones de euros liderados por 6 Degrees Capital."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Dimenso aixeca 600.000 euros per a eines d'IA per a laboratoris científics",
-        "es": "Dimenso levanta 600.000 euros para herramientas de IA para laboratorios científicos",
-        "en": "Dimenso raises €600k for AI tools for scientific laboratories"
+        "es": "Dimenso levanta 600.000 euros para herramientas de IA para laboratorios científicos"
       },
       "line": {
-        "ca": "L'empresa amb seu als Estats Units i fundadors espanyols construeix eines d'IA per a laboratoris científics i ha aixecat 600.000 euros liderats per Draper B1 amb Next Tier Ventures.",
-        "es": "La empresa con sede en Estados Unidos y fundadores españoles construye herramientas de IA para laboratorios científicos y ha levantado 600.000 euros liderados por Draper B1 con Next Tier Ventures.",
-        "en": "The US-based company with Spanish founders builds AI tools for scientific laboratories and raised €600k led by Draper B1 with Next Tier Ventures."
+        "es": "La empresa con sede en Estados Unidos y fundadores españoles construye herramientas de IA para laboratorios científicos y ha levantado 600.000 euros liderados por Draper B1 con Next Tier Ventures."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "L'adquisició de StackAI per Asana podria valer entre 73 i 82 milions de dòlars",
-        "es": "La adquisición de StackAI por Asana podría valer entre 73 y 82 millones de dólares",
-        "en": "Asana's acquisition of StackAI could be worth $73M–$82M"
+        "es": "La adquisición de StackAI por Asana podría valer entre 73 y 82 millones de dólares"
       },
       "line": {
-        "ca": "Nous registres mostren que Asana va concedir als aproximadament 80 empleats de StackAI 7,5 milions d'accions més fins a 20 milions de dòlars en accions basades en rendiment després d'un any.",
-        "es": "Nuevos registros muestran que Asana concedió a los aproximadamente 80 empleados de StackAI 7,5 millones de acciones más hasta 20 millones de dólares en acciones basadas en rendimiento después de un año.",
-        "en": "New filings show Asana granted StackAI's roughly 80 employees 7.5M shares plus up to $20M in performance-based stock after one year."
+        "es": "Nuevos registros muestran que Asana concedió a los aproximadamente 80 empleados de StackAI 7,5 millones de acciones más hasta 20 millones de dólares en acciones basadas en rendimiento después de un año."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Sperid Labs presenta ENEAS per al seguiment d'instàncies i el descobriment semàntic",
-        "es": "Sperid Labs presenta ENEAS para el seguimiento de instancias y el descubrimiento semántico",
-        "en": "Sperid Labs unveils ENEAS for instance tracking and semantic discovery"
+        "es": "Sperid Labs presenta ENEAS para el seguimiento de instancias y el descubrimiento semántico"
       },
       "line": {
-        "ca": "La startup de models de món ha presentat un mètode amb indicacions de text per al seguiment d'instàncies i el descobriment semàntic.",
-        "es": "La startup de modelos de mundo ha presentado un método con indicaciones de texto para el seguimiento de instancias y el descubrimiento semántico.",
-        "en": "The world models startup unveiled a text-promptable method for instance tracking and semantic discovery."
+        "es": "La startup de modelos de mundo ha presentado un método con indicaciones de texto para el seguimiento de instancias y el descubrimiento semántico."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://www.thelancet.com/journals/landig/article/PIIS2589-7500(26)00063-4/fulltext",
       "title": {
-        "ca": "Un assaig troba que un assistent d'IA augmenta la detecció de defectes cerebrals fetals",
-        "es": "Un ensayo encuentra que un asistente de IA aumenta la detección de defectos cerebrales fetales",
-        "en": "Trial finds AI assistant raises fetal brain defect detection"
+        "es": "Un ensayo encuentra que un asistente de IA aumenta la detección de defectos cerebrales fetales"
       },
       "line": {
-        "ca": "Un assaig aleatoritzat en cinc hospitals xinesos ha trobat que PAICS va augmentar la sensibilitat de detecció dels ecografistes del 78,6% al 87,3% sense més falsos positius.",
-        "es": "Un ensayo aleatorizado en cinco hospitales chinos ha encontrado que PAICS aumentó la sensibilidad de detección de los ecografistas del 78,6% al 87,3% sin más falsos positivos.",
-        "en": "A randomized trial across five Chinese hospitals found PAICS raised sonographers' detection sensitivity from 78.6% to 87.3% without more false alarms."
+        "es": "Un ensayo aleatorizado en cinco hospitales chinos ha encontrado que PAICS aumentó la sensibilidad de detección de los ecografistas del 78,6% al 87,3% sin más falsos positivos."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://mathandai.org/",
       "title": {
-        "ca": "25 medallistes Fields adverteixen que la cursa matemàtica amb IA sacrifica la comprensió",
-        "es": "25 medallistas Fields advierten que la carrera matemática con IA sacrifica la comprensión",
-        "en": "25 Fields Medalists warn AI math race sacrifices understanding"
+        "es": "25 medallistas Fields advierten que la carrera matemática con IA sacrifica la comprensión"
       },
       "line": {
-        "ca": "Els signants han dit que la cursa per resoldre problemes matemàtics amb IA soscava l'atribució i el procés humà que fa avançar el camp.",
-        "es": "Los firmantes han dicho que la carrera por resolver problemas matemáticos con IA socava la atribución y el proceso humano que hace avanzar el campo.",
-        "en": "The signatories said the race to solve math problems with AI undermines attribution and the human process advancing the field."
+        "es": "Los firmantes han dicho que la carrera por resolver problemas matemáticos con IA socava la atribución y el proceso humano que hace avanzar el campo."
       }
     }
   ]

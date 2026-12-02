@@ -1,0 +1,11 @@
+[
+  { "nombre": "Xataka", "url": "https://feeds.weblogssl.com/xataka2", "idioma": "es" },
+  { "nombre": "Genbeta", "url": "https://feeds.weblogssl.com/genbeta", "idioma": "es" },
+  { "nombre": "Hipertextual", "url": "https://hipertextual.com/feed", "idioma": "es" },
+  { "nombre": "WWWhat's new", "url": "https://wwwhatsnew.com/feed/", "idioma": "es" },
+  { "nombre": "El País Tecnología", "url": "https://feeds.elpais.com/mrss-s/pages/ep/site/elpais.com/section/tecnologia/portada", "idioma": "es" },
+  { "nombre": "El Mundo Tecnología", "url": "https://e00-elmundo.uecdn.es/rss/tecnologia.xml", "idioma": "es" },
+  { "nombre": "ABC Tecnología", "url": "https://www.abc.es/rss/feeds/abc_tecnologia.xml", "idioma": "es" },
+  { "nombre": "La Vanguardia Tecnología", "url": "https://www.lavanguardia.com/rss/tecnologia.xml", "idioma": "es" },
+  { "nombre": "Europa Press Tecnología", "url": "https://www.europapress.es/rss/rss.aspx?ch=00068", "idioma": "es" }
+]

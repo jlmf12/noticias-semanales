@@ -1,88 +1,84 @@
-// tests/og.test.mjs
+// tests/og.test.mjs — imágenes OG, solo en español.
 import test from 'node:test';
 import assert from 'node:assert/strict';
 
-process.env.AI_WEEKLY_DATA = 'tests/fixtures/data';
+process.env.NOTICIAS_DATA = 'tests/fixtures/data';
 const { fonts, encaixa, linies, glifsQueFalten, pngSetmana, pngDefecte, fontsSatori, AMPLE_TITOL, ALT_TITOL, ALT_FILA,
   AMPLE_PEU, textPeu, netejaPerFont, titolsOg } = await import('../src/lib/og-encaix.js')
   .then(async (m) => ({ ...m, ...(await import('../src/lib/og.js')) }));
 const { setmanes } = await import('../src/lib/dades.js');
-const { T, LANGS } = await import('../src/lib/i18n.js');
+const { T } = await import('../src/lib/textos.js');
 
 const F = fonts();
-
 const midesPng = (png) => [png.readUInt32BE(16), png.readUInt32BE(20)];
 const esPng = (png) => png.subarray(0, 8).equals(Buffer.from([0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a]));
 
-test('un titular curt hi cap a 46 px en una línia', () => {
-  const r = encaixa(F.text, 'Claude Opus 5.5 ja és aquí', { ample: AMPLE_TITOL, alt: ALT_TITOL });
+test('un titular corto cabe a 46 px en una línea', () => {
+  const r = encaixa(F.text, 'Claude Opus 5.5 ya está aquí', { ample: AMPLE_TITOL, alt: ALT_TITOL });
   assert.equal(r.mida, 46); assert.equal(r.linies.length, 1); assert.equal(r.tallat, false);
 });
 
-test('un titular llarg baixa de mida i mai passa de dues línies ni de l’ample', () => {
-  const llarg = 'L’Agència Espanyola de Supervisió de la IA multa una empresa per primera vegada a la història';
+test('un titular largo baja de tamaño y nunca pasa de dos líneas ni del ancho', () => {
+  const llarg = 'La Agencia Española de Supervisión de la IA multa una empresa por primera vez en la historia';
   const r = encaixa(F.text, llarg, { ample: AMPLE_TITOL, alt: ALT_TITOL });
   assert.ok(r.linies.length <= 2);
   for (const l of r.linies) assert.ok(F.text.getAdvanceWidth(l, r.mida) <= AMPLE_TITOL);
 });
 
-test('un text impossible es talla amb «…»', () => {
-  const r = encaixa(F.text, 'paraula '.repeat(60), { ample: AMPLE_TITOL, alt: ALT_TITOL });
+test('un texto imposible se corta con «…»', () => {
+  const r = encaixa(F.text, 'palabra '.repeat(60), { ample: AMPLE_TITOL, alt: ALT_TITOL });
   assert.equal(r.tallat, true); assert.equal(r.mida, 30); assert.ok(r.linies.at(-1).endsWith('…'));
   for (const l of r.linies) assert.ok(F.text.getAdvanceWidth(l, r.mida) <= AMPLE_TITOL);
 });
 
-test('una sola paraula més ampla que la caixa es talla dins l’ample', () => {
-  const r = encaixa(F.text, 'Supercal·lifragilísticexpialidòcicament'.repeat(3), { ample: AMPLE_TITOL, alt: ALT_TITOL });
+test('una sola palabra más ancha que la caja se corta dentro del ancho', () => {
+  const r = encaixa(F.text, 'Supercalifragilisticoespialidosamente'.repeat(3), { ample: AMPLE_TITOL, alt: ALT_TITOL });
   assert.equal(r.tallat, true);
   for (const l of r.linies) assert.ok(F.text.getAdvanceWidth(l, r.mida) <= AMPLE_TITOL);
 });
 
-test('linies parteix per paraules i cap línia de més d’una paraula passa de l’ample', () => {
-  const l = linies(F.text, 'u dos tres quatre cinc sis set vuit nou deu onze dotze tretze', 40, 300);
+test('linies parte por palabras y ninguna línea de más de una palabra pasa del ancho', () => {
+  const l = linies(F.text, 'uno dos tres cuatro cinco seis siete ocho nueve diez once doce trece', 40, 300);
   assert.ok(l.length > 1);
   for (const x of l) if (x.includes(' ')) assert.ok(F.text.getAdvanceWidth(x, 40) <= 300);
 });
 
-test('les dues línies de 46 px caben dins la fila (el pressupost de franges)', () => {
+test('las dos líneas de 46 px caben en la fila', () => {
   assert.ok(2 * 46 * 1.05 <= ALT_TITOL);
-  assert.ok(ALT_TITOL <= ALT_FILA - 2 * 6, 'el titular no pot ser més alt que l’interior de la fila');
+  assert.ok(ALT_TITOL <= ALT_FILA - 2 * 6);
 });
 
-test('les fonts de l’OG tenen tots els caràcters (català, espanyol)', () => {
+test('las fuentes de la OG tienen todos los caracteres (español)', () => {
   assert.deepEqual(glifsQueFalten(F.text, 'L·LÚGUBRE ÇÀÑ ¿¡ àèéíòóúïü l·l €$×'), []);
-  assert.deepEqual(glifsQueFalten(F.display, 'AI WEEKLY SETMANA SEMANA WEEK KEEP UP WITH IT 0123456789 ×ÇÀÉ'), []);
-  for (const l of LANGS) for (const s of T[l].segells) assert.deepEqual(glifsQueFalten(F.display, s), [], s);
-  for (const l of LANGS) assert.deepEqual(glifsQueFalten(F.mono, T[l].mes(28, 30)), [], l);
-  assert.deepEqual(glifsQueFalten(F.display, 'Weekly AI news from 30 newsletters. In català, español & English.'), []);
+  assert.deepEqual(glifsQueFalten(F.display, 'NOTICIAS SEMANALES SEMANA AL DÍA 0123456789 ×ÇÀÉ'), []);
+  for (const s of T.segells) assert.deepEqual(glifsQueFalten(F.display, s), [], s);
+  assert.deepEqual(glifsQueFalten(F.mono, T.mes(28, 30)), []);
+  assert.deepEqual(glifsQueFalten(F.display, 'Resumen semanal de novedades de Inteligencia Artificial.'), []);
 });
 
-test('glifsQueFalten detecta un caràcter que la font no té', () => {
+test('glifsQueFalten detecta un carácter que la fuente no tiene', () => {
   assert.deepEqual(glifsQueFalten(F.text, 'hola 漢'), ['漢']);
 });
 
-test('el peu sense resta no diu «+0»: només el nombre de newsletters', () => {
-  assert.equal(textPeu('ca', 0, 30), 'de 30 newsletters');
-  assert.equal(textPeu('es', 0, 30), 'de 30 newsletters');
-  assert.equal(textPeu('en', 0, 30), 'from 30 newsletters');
-  for (const l of LANGS) assert.equal(textPeu(l, 5, 30), T[l].mes(5, 30));
+test('el pie sin resta no dice «+0»: solo el número de fuentes', () => {
+  assert.equal(textPeu(0, 30), 'de 30 fuentes');
+  assert.equal(textPeu(5, 30), T.mes(5, 30));
 });
 
-test('el peu hi cap: «+N més» (o només el total) i el segell més llarg no se superposen', () => {
-  for (const l of LANGS) for (const peu of [textPeu(l, 40, 31), textPeu(l, 0, 31), textPeu(l, 999, 999)]) {
+test('el pie cabe: «+N más» (o solo el total) y el sello más largo no se solapan', () => {
+  for (const peu of [textPeu(40, 31), textPeu(0, 31), textPeu(999, 999)]) {
     assert.deepEqual(glifsQueFalten(F.mono, peu), [], peu);
-    for (const s of T[l].segells) {
-      const mes = F.mono.getAdvanceWidth(peu, 24) + 24;
-      const seg = F.display.getAdvanceWidth(s, 28) + 32 + 10;
-      assert.ok(mes + seg + 40 <= AMPLE_PEU, `${l}: ${peu} + ${s}`);
+    for (const s of T.segells) {
+      const mes = F.mono.getAdvanceWidth(peu, 22) + 24;
+      const seg = F.display.getAdvanceWidth(s, 26) + 36 + 10;
+      assert.ok(mes + seg + 40 <= AMPLE_PEU, `${peu} + ${s}`);
     }
   }
 });
 
-// Una font de mentida: només té els caràcters que se li diuen.
 const fontAmb = (cars) => ({ charToGlyphIndex: (c) => (cars.includes(c) ? 1 : 0) });
 
-test('netejaPerFont: substitucions deterministes només si falta el glif', () => {
+test('netejaPerFont: sustituciones deterministas solo si falta el glifo', () => {
   const sense = fontAmb('abc <->\'".');
   assert.deepEqual(netejaPerFont(sense, '‘a’ “b” c → a ← b – c — a… b'),
     { text: '\'a\' "b" c -> a <- b - c - a... b', trets: [] });
@@ -90,80 +86,78 @@ test('netejaPerFont: substitucions deterministes només si falta el glif', () =>
   assert.deepEqual(netejaPerFont(amb, '‘a’ “b” → – — …'), { text: '‘a’ “b” → – — …', trets: [] });
 });
 
-test('netejaPerFont: el que no té glif ni substitut es treu, sense espais dobles', () => {
-  const r = netejaPerFont(F.text, 'Claude 🚀 arriba 漢字 → ja');
-  assert.equal(r.text, 'Claude arriba -> ja');
+test('netejaPerFont: lo que no tiene glifo ni sustituto se quita, sin espacios dobles', () => {
+  const r = netejaPerFont(F.text, 'Claude 🚀 llega 漢字 → ya');
+  assert.equal(r.text, 'Claude llega -> ya');
   assert.deepEqual(r.trets, ['🚀', '漢', '字']);
   assert.deepEqual(glifsQueFalten(F.text, r.text), []);
   assert.deepEqual(netejaPerFont(F.text, 'L·LÚGUBRE ÇÀÑ ¿¡ €'), { text: 'L·LÚGUBRE ÇÀÑ ¿¡ €', trets: [] });
 });
 
-test('titolsOg: els títols surten nets i encaixats (cap glif que falti arriba a la imatge)', () => {
-  const s = { week: '2026-41', newsletters: 30, items: [{ n: 3, og: { ca: 'Nou model 🤖 → més ràpid', es: 'x', en: 'x' } }] };
-  const [t] = titolsOg(s, 'ca');
-  assert.deepEqual(t.linies, ['Nou model -> més ràpid']);
+test('titolsOg: los títulos salen limpios y encajados', () => {
+  const s = { week: '2026-41', fuentes: 30, items: [{ n: 3, og: { es: 'Nuevo modelo 🤖 → más rápido' } }] };
+  const [t] = titolsOg(s);
+  assert.deepEqual(t.linies, ['Nuevo modelo -> más rápido']);
   assert.deepEqual(t.trets, ['🤖']);
 });
 
-test('dades REALS (data/): cada caràcter tret i cada títol curt tallat de l’OG s’avisa (passa si no n’hi ha)', () => {
-  const abans = process.env.AI_WEEKLY_DATA;
-  delete process.env.AI_WEEKLY_DATA;
+test('datos REALES: cada carácter quitado y cada título cortado de la OG se avisa', () => {
+  const abans = process.env.NOTICIAS_DATA;
+  delete process.env.NOTICIAS_DATA;
   try {
-    for (const s of setmanes()) for (const l of LANGS) for (const t of titolsOg(s, l)) {
-      for (const c of t.trets) console.warn(`AVÍS: ${s.week} ${l} «${c}» (U+${c.codePointAt(0).toString(16).toUpperCase()}) tret de l’OG`);
-      if (t.tallat) console.warn(`AVÍS: ${s.week} ${l} «${t.linies.join(' ')}» s'ha tallat a l’OG: refer el títol curt`);
-      assert.deepEqual(glifsQueFalten(F.text, t.linies.join(' ')), [], `${s.week} ${l}`);
+    for (const s of setmanes()) for (const t of titolsOg(s)) {
+      for (const c of t.trets) console.warn(`AVISO: ${s.week} «${c}» (U+${c.codePointAt(0).toString(16).toUpperCase()}) quitado de la OG`);
+      if (t.tallat) console.warn(`AVISO: ${s.week} «${t.linies.join(' ')}» se ha cortado en la OG: rehacer el título corto`);
+      assert.deepEqual(glifsQueFalten(F.text, t.linies.join(' ')), [], s.week);
     }
   } finally {
-    process.env.AI_WEEKLY_DATA = abans;
+    process.env.NOTICIAS_DATA = abans;
   }
 });
 
-test('la capçalera hi cap: logo i etiqueta de setmana', () => {
-  for (const l of LANGS) {
-    const logo = F.display.getAdvanceWidth('AI WEEKLY', 76) - 3 * 8;
-    const wk = F.display.getAdvanceWidth(T[l].setmana(53), 30) + 36;
-    assert.ok(logo + wk + 40 <= AMPLE_PEU, l);
+test('la cabecera cabe: marca y etiqueta de semana', () => {
+  const marca = F.display.getAdvanceWidth('NOTICIAS SEMANALES', 58) - 2 * 8;
+  const wk = F.display.getAdvanceWidth(T.setmana(53), 27) + 40;
+  assert.ok(marca + wk + 40 <= AMPLE_PEU);
+});
+
+test('todas las semanas: glifos y encaje de los títulos cortos', () => {
+  for (const s of setmanes()) for (const it of s.items.filter((i) => i.og)) {
+    assert.deepEqual(glifsQueFalten(F.text, it.og.es), [], s.week);
+    const r = encaixa(F.text, it.og.es, { ample: AMPLE_TITOL, alt: ALT_TITOL });
+    if (r.tallat) console.warn(`AVISO: ${s.week} «${it.og.es}» se ha cortado: rehacer el título corto`);
   }
 });
 
-test('totes les setmanes: glifs i encaix dels títols curts (avís si es talla)', () => {
-  for (const s of setmanes()) for (const l of LANGS) for (const it of s.items.filter((i) => i.og)) {
-    assert.deepEqual(glifsQueFalten(F.text, it.og[l]), [], `${s.week} ${l}`);
-    const r = encaixa(F.text, it.og[l], { ample: AMPLE_TITOL, alt: ALT_TITOL });
-    if (r.tallat) console.warn(`AVÍS: ${s.week} ${l} «${it.og[l]}» s'ha tallat: refer el títol curt`);
-  }
-});
-
-test('fontsSatori dona les tres famílies', () => {
+test('fontsSatori da las tres familias', () => {
   assert.deepEqual(fontsSatori().map((f) => f.name), ['Archivo Black', 'Inter', 'JetBrains Mono']);
 });
 
 test('genera un PNG de 1200×630', async () => {
-  const png = await pngSetmana(setmanes()[0], 'ca');
+  const png = await pngSetmana(setmanes()[0]);
   assert.ok(esPng(png)); assert.deepEqual(midesPng(png), [1200, 630]);
 });
 
-test('una setmana amb un sol item amb og també dona un PNG de 1200×630', async () => {
+test('una semana con un solo item con og también da un PNG de 1200×630', async () => {
   const s = setmanes()[0];
   const una = { ...s, items: [s.items[0], ...s.items.slice(1).map(({ og, ...r }) => r)] };
-  for (const l of LANGS) { const png = await pngSetmana(una, l); assert.ok(esPng(png)); assert.deepEqual(midesPng(png), [1200, 630]); }
+  const png = await pngSetmana(una); assert.ok(esPng(png)); assert.deepEqual(midesPng(png), [1200, 630]);
 });
 
-test('una setmana sense cap og cau al contingut per defecte, i és un PNG de 1200×630', async () => {
+test('una semana sin ningún og cae al contenido por defecto', async () => {
   const s = setmanes()[0];
   const cap = { ...s, items: s.items.map(({ og, ...r }) => r) };
-  for (const l of LANGS) { const png = await pngSetmana(cap, l); assert.ok(esPng(png)); assert.deepEqual(midesPng(png), [1200, 630]); }
+  const png = await pngSetmana(cap); assert.ok(esPng(png)); assert.deepEqual(midesPng(png), [1200, 630]);
 });
 
-test('la imatge per defecte és un PNG de 1200×630', async () => {
+test('la imagen por defecto es un PNG de 1200×630', async () => {
   const png = await pngDefecte();
   assert.ok(esPng(png)); assert.deepEqual(midesPng(png), [1200, 630]);
 });
 
-test('AMPLE_TITOL surt de la caixa fixa de la fila, i el titular més llarg hi cap línia a línia', () => {
+test('AMPLE_TITOL sale de la caja fija de la fila, y el titular más largo cabe línea a línea', () => {
   assert.equal(AMPLE_TITOL, 1048);
-  for (const s of setmanes()) for (const l of LANGS) for (const t of titolsOg(s, l)) {
-    for (const ln of t.linies) assert.ok(F.text.getAdvanceWidth(ln, t.mida) <= AMPLE_TITOL, `${s.week} ${l}`);
+  for (const s of setmanes()) for (const t of titolsOg(s)) {
+    for (const ln of t.linies) assert.ok(F.text.getAdvanceWidth(ln, t.mida) <= AMPLE_TITOL, s.week);
   }
 });

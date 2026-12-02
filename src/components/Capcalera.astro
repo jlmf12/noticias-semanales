@@ -1,21 +1,14 @@
 ---
-import { T, LANGS, urlInici } from '../lib/i18n.js';
-import { subs } from '../lib/dades.js';
-const { lang, alternates, logoNoEsTitol } = Astro.props;  // alternates: {lang, url}[]
-// El logo és el h1 de la pàgina, llevat d'on la pàgina ja en té un de propi (Com es fa).
+import { T, urlInici } from '../lib/textos.js';
+const { logoNoEsTitol } = Astro.props;
+// El logo es el h1 de la portada; en las páginas que ya tienen título propio, es un párrafo.
 const Logo = logoNoEsTitol ? 'p' : 'h1';
 ---
 <header class="dalt">
-  <div>
-    <Logo class="logo"><a href={urlInici(lang)}>AI<br />WEEKLY</a></Logo>
-    <div class="tag">{T[lang].tagline}</div>
+  <div class="dalt-identitat">
+    <Logo class="logo">
+      <a href={urlInici()} aria-label="Noticias Semanales, volver al inicio">NOTIC<span class="ia">IA</span>S<br />SEMANALES</a>
+    </Logo>
+    <p class="tag">{T.tagline}</p>
   </div>
-  <nav class="botons">
-    {LANGS.map((l) => {
-      const a = alternates.find((x) => x.lang === l);
-      return <a class="btn" href={a.url} hreflang={l} aria-current={l === lang ? 'true' : 'false'}>{l.toUpperCase()}</a>;
-    })}
-    <a class="btn" href="https://github.com/jrbayguade/ai-weekly">★ GitHub</a>
-    {subs() && <a class="btn btn-subs" href="#subscriu" data-subscriu>{T[lang].subsCap}</a>}
-  </nav>
 </header>

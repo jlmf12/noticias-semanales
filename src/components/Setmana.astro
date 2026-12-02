@@ -1,48 +1,56 @@
 ---
-import { T, esCalent, numSetmana, rangSetmana, urlSetmana, urlIssue } from '../lib/i18n.js';
-import { CATEGORIES, subs } from '../lib/dades.js';
-// resum: només la capçalera, com un enllaç a la seva permanent (les pàgines permanents no porten el cos de les altres).
-const { setmana: s, lang, oberta, resum } = Astro.props;
-const t = T[lang];
-// De més a menys newsletters que en parlen (com al mockup): la primera és la principal.
+import { T, esCalent, numSetmana, rangSetmana, urlSetmana } from '../lib/textos.js';
+import { CATEGORIES } from '../lib/dades.js';
+// resum: solo la cabecera, como enlace a su permanente (las permanentes no llevan el cuerpo de las demás).
+const { setmana: s, oberta, resum } = Astro.props;
+// De más a menos fuentes que hablan de ello: la primera es la principal.
 const ordenats = [...s.items].sort((a, b) => b.n - a.n);
 const top = ordenats[0];
-// Les empreses que hi surten, perquè el filtre amagui o ensenyi el resum com faria amb la setmana sencera.
+// Empresas y pares empresa-categoría para que el filtro oculte o muestre también los resúmenes.
 const cos = [...new Set(s.items.map((i) => i.company))].join('|');
 const pars = [...new Set(s.items.map((i) => i.company + '~' + i.category))].join('|');
-const capsal = `${t.setmana(numSetmana(s.week))} · ${rangSetmana(s.from, s.to, lang)}`;
+const capsal = `${T.setmana(numSetmana(s.week))} · ${rangSetmana(s.from, s.to)}`;
 ---
 {resum ? (
-<a class="setmana setmana-resum" data-week={s.week} data-cos={cos} data-pars={pars} id={`s-${s.week}`} href={urlSetmana(lang, s.week)}>
+<a class="setmana setmana-resum" data-week={s.week} data-cos={cos} data-pars={pars} id={`s-${s.week}`} href={urlSetmana(s.week)}>
   <span class="capsal">{capsal}</span>
-  {top && <span class="tease">{top.title[lang]}</span>}
+  {top && <span class="tease">{top.title.es}</span>}
+  <span class="fletxa" aria-hidden="true">→</span>
 </a>
 ) : (
 <details class="setmana" data-week={s.week} id={`s-${s.week}`} open={oberta}>
   <summary>
     <span class="capsal">{capsal}</span>
-    {top && <span class="tease">{top.title[lang]}</span>}
+    {top && <span class="tease">{top.title.es}</span>}
+    <span class="fletxa" aria-hidden="true">⌄</span>
   </summary>
   <div class="cos">
-    {s.note
-      ? <div class="nota"><b>{t.nota}</b>{s.note[lang]}</div>
-      : <div class="sense-nota">{t.senseNota}</div>}
     {CATEGORIES.map((c) => {
       const its = ordenats.filter((i) => i.category === c);
       if (!its.length) return null;
       return (
         <section class="categoria" data-cat={c}>
-          <div class="cat">{t.cats[c]}</div>
+          <h3 class="cat">{T.cats[c]}</h3>
           <ul class="items">
             {its.map((i) => (
               <li class="item" data-co={i.company} data-cat={i.category} id={i.id}>
-                <div class="tx">{esCalent(i) && <span class="calent"><span aria-hidden="true">🔥</span><span class="sr-only">{t.calent}</span></span>}{esCalent(i) && ' '}{i.url ? <a href={i.url} rel="noopener nofollow" target="_blank">{i.title[lang]}</a> : <strong>{i.title[lang]}</strong>}{i.rumor === true && ' '}{i.rumor === true && <span class="rumor">{t.rumor}</span>}<div>{i.line[lang]}</div></div>{i.company !== 'Other' && <span class="co">{i.company}</span>}</li>
+                <div class="tx">
+                  <div class="titular">
+                    {esCalent(i) && <span class="calent"><span aria-hidden="true">🔥</span><span class="sr-only">{T.calent}</span></span>}
+                    {esCalent(i) && ' '}
+                    {i.url ? <a href={i.url} rel="noopener nofollow" target="_blank">{i.title.es}</a> : <strong>{i.title.es}</strong>}
+                    {i.rumor === true && ' '}
+                    {i.rumor === true && <span class="rumor">{T.rumor}</span>}
+                  </div>
+                  <div class="linea">{i.line.es}</div>
+                </div>
+                {i.company !== 'Other' && <span class="co">{i.company}</span>}
+              </li>
             ))}
           </ul>
         </section>
       );
     })}
-    <p class="feedback">{subs() && <a class="subs-link" href="#subscriu" data-subscriu>{t.subsSetmana}</a>}<a class="no-quadra" href={urlIssue(lang, s.week)} rel="noopener" target="_blank">{t.noQuadra}</a></p>
   </div>
 </details>
 )}

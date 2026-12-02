@@ -1,0 +1,15 @@
+---
+import Pagina from '../../components/Pagina.astro';
+import { setmanes } from '../../lib/dades.js';
+import { T, NOMBRE, numSetmana, urlSetmana, BASE } from '../../lib/textos.js';
+export function getStaticPaths() {
+  return setmanes().map((s) => ({ params: { week: s.week }, props: { setmana: s } }));
+}
+const { week } = Astro.params;
+const { setmana } = Astro.props;
+const ss = setmanes();
+const titol = `${NOMBRE} · ${T.setmana(numSetmana(week))}`;
+const descripcio = setmana.items.slice(0, 3).map((i) => i.title.es).join(' · ');
+---
+<Pagina setmanes={ss} oberta={week} permanent title={titol} description={descripcio}
+  ogImage={`${BASE}/og/${week}.png`} ogAlt={descripcio} url={urlSetmana(week)} />

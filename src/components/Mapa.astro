@@ -1,12 +1,11 @@
 ---
 import { mapaCalor } from '../lib/mapa.js';
 import { CATEGORIES } from '../lib/dades.js';
-import { T, urlSetmana } from '../lib/i18n.js';
-// propia: a la permanent d'una setmana, les caselles de les ALTRES setmanes enllacen a la seva permanent (aquí no hi tenen cos).
-const { setmanes, empreses, lang, propia } = Astro.props;
-const href = (week) => (propia && week !== propia ? urlSetmana(lang, week) : `#s-${week}`);
-const t = T[lang];
-const m = mapaCalor(setmanes, empreses, lang);
+import { T, urlSetmana } from '../lib/textos.js';
+// propia: en la permanente de una semana, las casillas de las otras enlazan a su permanente.
+const { setmanes, empreses, propia } = Astro.props;
+const href = (week) => (propia && week !== propia ? urlSetmana(week) : `#s-${week}`);
+const m = mapaCalor(setmanes, empreses);
 const n = m.columnes.length;
 const F = m.files.length;
 ---
@@ -14,11 +13,17 @@ const F = m.files.length;
 <section class="caixa mapa" data-setmanes={JSON.stringify(m.columnes.map((c) => c.week))}
   >
   <div class="mapa-cap">
-    <h2 class="h"><span><span aria-hidden="true">🚀</span> {t.quiHaTret}</span></h2>
-    <div class="llegenda" aria-hidden="true">{['0', '1', '2', '3+'].map((x, i) => <span><i class={`q n${i}`}></i>{x}</span>)}</div>
+    <div>
+      <h2 class="h"><span><span aria-hidden="true">🚀</span>{' '}{T.quiHaTret}</span></h2>
+      <p class="mapa-pista">{T.mapaPista}</p>
+    </div>
+    <div class="llegenda" aria-label={T.leyenda}>
+      <span class="llegenda-titol">{T.leyenda}</span>
+      {['0', '1', '2', '3+'].map((x, i) => <span><i class={`q n${i}`}></i>{x}</span>)}
+    </div>
   </div>
-  <div class="cats" role="group" aria-label={t.categories}>
-    {CATEGORIES.map((c) => <button class="cat-btn" type="button" data-cat={c} aria-pressed="false">{t.cats[c]}</button>)}
+  <div class="cats" role="group" aria-label={T.categories}>
+    {CATEGORIES.map((c) => <button class="cat-btn" type="button" data-cat={c} aria-pressed="false">{T.cats[c]}</button>)}
   </div>
   <div class="mapa-scroll">
     <div class="graella" style={`--n:${n}`}>

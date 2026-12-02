@@ -2,8 +2,8 @@
   "week": "2026-31",
   "from": "2026-07-27",
   "to": "2026-08-02",
-  "newsletters": 8,
-  "candidates": 227,
+  "fuentes": 8,
+  "candidatas": 227,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-labs/lyria-3-5/",
       "title": {
-        "ca": "Google llança el model musical Lyria 3.5 amb edició per seccions",
-        "es": "Google lanza el modelo musical Lyria 3.5 con edición por secciones",
-        "en": "Google releases Lyria 3.5 music model with section-level editing"
+        "es": "Google lanza el modelo musical Lyria 3.5 con edición por secciones"
       },
       "line": {
-        "ca": "El model permet editar seccions individuals de cançons, estendre melodies i ajustar veus, bateria, baix, tempo i durada.",
-        "es": "El modelo permite editar secciones individuales de canciones, extender melodías y ajustar voces, batería, bajo, tempo y duración.",
-        "en": "The model lets users edit individual song sections, extend melodies, and tune vocals, drums, bass, tempo, and length."
+        "es": "El modelo permite editar secciones individuales de canciones, extender melodías y ajustar voces, batería, bajo, tempo y duración."
       },
       "og": {
-        "ca": "Google llança Lyria 3.5 amb edició per seccions",
-        "es": "Google lanza Lyria 3.5 con edición por secciones",
-        "en": "Google releases Lyria 3.5 with section editing"
+        "es": "Google lanza Lyria 3.5 con edición por secciones"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/claude-opus-5",
       "title": {
-        "ca": "Anthropic presenta Claude Opus 5 a la meitat del preu de Claude Fable 5",
-        "es": "Anthropic presenta Claude Opus 5 a la mitad del precio de Claude Fable 5",
-        "en": "Anthropic introduces Claude Opus 5 at half the price of Claude Fable 5"
+        "es": "Anthropic presenta Claude Opus 5 a la mitad del precio de Claude Fable 5"
       },
       "line": {
-        "ca": "Anthropic afirma que Claude Opus 5 s'aproxima a les capacitats de Claude Fable 5 a la meitat del preu i s'ha convertit en el model predeterminat per a Claude Max.",
-        "es": "Anthropic afirma que Claude Opus 5 se acerca a las capacidades de Claude Fable 5 a la mitad del precio y se ha convertido en el modelo predeterminado para Claude Max.",
-        "en": "Anthropic says Claude Opus 5 approaches Claude Fable 5's capabilities at half the price and became the default model for Claude Max."
+        "es": "Anthropic afirma que Claude Opus 5 se acerca a las capacidades de Claude Fable 5 a la mitad del precio y se ha convertido en el modelo predeterminado para Claude Max."
       },
       "og": {
-        "ca": "Anthropic presenta Claude Opus 5 a meitat de preu",
-        "es": "Anthropic presenta Claude Opus 5 a mitad de precio",
-        "en": "Anthropic introduces Claude Opus 5 at half price"
+        "es": "Anthropic presenta Claude Opus 5 a mitad de precio"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://www.microsoft.com/en-us/corporate-responsibility/topics/open-weight/",
       "title": {
-        "ca": "133 empreses tecnològiques signen una carta oberta en suport als models d'IA de pesos oberts",
-        "es": "133 empresas tecnológicas firman una carta abierta en apoyo a los modelos de IA de pesos abiertos",
-        "en": "133 tech companies sign open letter backing open-weight AI models"
+        "es": "133 empresas tecnológicas firman una carta abierta en apoyo a los modelos de IA de pesos abiertos"
       },
       "line": {
-        "ca": "La carta, liderada per Microsoft i Nvidia i a la qual després es van unir OpenAI i Google, insta els responsables polítics a evitar prohibicions generals dels models de pesos oberts.",
-        "es": "La carta, liderada por Microsoft y Nvidia y a la que después se unieron OpenAI y Google, insta a los responsables políticos a evitar prohibiciones generales de los modelos de pesos abiertos.",
-        "en": "The letter, led by Microsoft and Nvidia and later joined by OpenAI and Google, urges policymakers to avoid blanket bans on open-weight models."
+        "es": "La carta, liderada por Microsoft y Nvidia y a la que después se unieron OpenAI y Google, insta a los responsables políticos a evitar prohibiciones generales de los modelos de pesos abiertos."
       },
       "og": {
-        "ca": "133 empreses tech signen carta per models oberts",
-        "es": "133 empresas tech firman carta por modelos abiertos",
-        "en": "133 tech companies sign letter backing open models"
+        "es": "133 empresas tech firman carta por modelos abiertos"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/position-open-weights-models",
       "title": {
-        "ca": "Anthropic s'oposa a una prohibició general dels models d'IA de pesos oberts i busca controls específics",
-        "es": "Anthropic se opone a una prohibición general de los modelos de IA de pesos abiertos y busca controles específicos",
-        "en": "Anthropic opposes blanket open-weight AI ban, seeks targeted controls"
+        "es": "Anthropic se opone a una prohibición general de los modelos de IA de pesos abiertos y busca controles específicos"
       },
       "line": {
-        "ca": "Anthropic ha declarat que no dona suport a una prohibició general dels models de pesos oberts, però vol controls específics sobre xips, destil·lació i proves de seguretat de models potents.",
-        "es": "Anthropic ha declarado que no apoya una prohibición general de los modelos de pesos abiertos, pero quiere controles específicos sobre chips, destilación y pruebas de seguridad de modelos potentes.",
-        "en": "Anthropic said it does not support a blanket open-weight ban but wants targeted controls on chips, distillation, and powerful-model safety testing."
+        "es": "Anthropic ha declarado que no apoya una prohibición general de los modelos de pesos abiertos, pero quiere controles específicos sobre chips, destilación y pruebas de seguridad de modelos potentes."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://www.pacingthefrontier.com/",
       "title": {
-        "ca": "Altman i Amodei donen suport als esforços per marcar el ritme del desenvolupament de la IA de frontera",
-        "es": "Altman y Amodei apoyan los esfuerzos para marcar el ritmo del desarrollo de la IA de frontera",
-        "en": "Altman and Amodei back efforts to pace frontier AI development"
+        "es": "Altman y Amodei apoyan los esfuerzos para marcar el ritmo del desarrollo de la IA de frontera"
       },
       "line": {
-        "ca": "Sam Altman ha declarat que OpenAI va aturar l'entrenament mentre investigava la seguretat de les proves, i Dario Amodei s'ha unit a més de 1.000 signants que demanen als governs que marquin el ritme de la IA de frontera.",
-        "es": "Sam Altman ha declarado que OpenAI pausó el entrenamiento mientras investigaba la seguridad de las pruebas, y Dario Amodei se ha unido a más de 1.000 firmantes que piden a los gobiernos que marquen el ritmo de la IA de frontera.",
-        "en": "Sam Altman said OpenAI paused training while investigating test security, and Dario Amodei joined 1,000+ signatories asking governments to pace frontier AI."
+        "es": "Sam Altman ha declarado que OpenAI pausó el entrenamiento mientras investigaba la seguridad de las pruebas, y Dario Amodei se ha unido a más de 1.000 firmantes que piden a los gobiernos que marquen el ritmo de la IA de frontera."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://openai.com/index/advancing-the-price-performance-frontier-with-gpt-5-6/",
       "title": {
-        "ca": "OpenAI retalla els preus de GPT-5.6, Luna baixa un 80%",
-        "es": "OpenAI recorta los precios de GPT-5.6, Luna baja un 80%",
-        "en": "OpenAI cuts GPT-5.6 prices, Luna down 80%"
+        "es": "OpenAI recorta los precios de GPT-5.6, Luna baja un 80%"
       },
       "line": {
-        "ca": "OpenAI ha publicat una investigació sobre el seu model Sol que reescriu codi de GPU per fer els models 5.6 un 15% més eficients i reduir els costos de servei un 20%.",
-        "es": "OpenAI ha publicado una investigación sobre su modelo Sol que reescribe código de GPU para hacer los modelos 5.6 un 15% más eficientes y reducir los costes de servicio un 20%.",
-        "en": "OpenAI published research on its Sol model rewriting GPU code to make the 5.6 models 15% more efficient and cut serving costs by 20%."
+        "es": "OpenAI ha publicado una investigación sobre su modelo Sol que reescribe código de GPU para hacer los modelos 5.6 un 15% más eficientes y reducir los costes de servicio un 20%."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://x.com/midjourney/status/2080671833322672148?s=20",
       "title": {
-        "ca": "Midjourney adquireix l'aplicació d'astrologia amb IA Co-Star",
-        "es": "Midjourney adquiere la aplicación de astrología con IA Co-Star",
-        "en": "Midjourney acquires AI-powered astrology app Co-Star"
+        "es": "Midjourney adquiere la aplicación de astrología con IA Co-Star"
       },
       "line": {
-        "ca": "El fundador Banu Guler s'incorpora com a director de disseny mentre l'aplicació continua operant de manera independent.",
-        "es": "El fundador Banu Guler se incorpora como director de diseño mientras la aplicación sigue operando de forma independiente.",
-        "en": "Founder Banu Guler joins as chief design officer while the app continues to operate independently."
+        "es": "El fundador Banu Guler se incorpora como director de diseño mientras la aplicación sigue operando de forma independiente."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash/",
       "title": {
-        "ca": "Microsoft llança el model de seguretat MAI-Cyber-1-Flash",
-        "es": "Microsoft lanza el modelo de seguridad MAI-Cyber-1-Flash",
-        "en": "Microsoft launches MAI-Cyber-1-Flash security model"
+        "es": "Microsoft lanza el modelo de seguridad MAI-Cyber-1-Flash"
       },
       "line": {
-        "ca": "Microsoft ha presentat un model multiagent de detecció de vulnerabilitats que, segons afirma, supera Anthropic, Google i OpenAI a CyberGym a la meitat del cost.",
-        "es": "Microsoft ha presentado un modelo multiagente de detección de vulnerabilidades que, según afirma, supera a Anthropic, Google y OpenAI en CyberGym a la mitad del coste.",
-        "en": "Microsoft introduced a multi-agent vulnerability detection model it says beats Anthropic, Google and OpenAI on CyberGym at half the cost."
+        "es": "Microsoft ha presentado un modelo multiagente de detección de vulnerabilidades que, según afirma, supera a Anthropic, Google y OpenAI en CyberGym a la mitad del coste."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.wsj.com/opinion/the-ai-future-is-for-everyone-a0c24e20",
       "title": {
-        "ca": "Zuckerberg demana als EUA accelerar el desenvolupament de la IA, no restringir-lo",
-        "es": "Zuckerberg pide a EE. UU. acelerar el desarrollo de la IA, no restringirlo",
-        "en": "Zuckerberg op-ed urges US to accelerate AI development, not restrict it"
+        "es": "Zuckerberg pide a EE. UU. acelerar el desarrollo de la IA, no restringirlo"
       },
       "line": {
-        "ca": "Zuckerberg ha argumentat que el risc real és que la superintel·ligència quedi tancada en uns quants laboratoris, en desacord amb la petició de marcar el ritme d'OpenAI i Anthropic.",
-        "es": "Zuckerberg ha argumentado que el riesgo real es que la superinteligencia quede encerrada en unos pocos laboratorios, en desacuerdo con la petición de marcar el ritmo de OpenAI y Anthropic.",
-        "en": "Zuckerberg argued the real risk is superintelligence being locked inside a few labs, splitting with OpenAI and Anthropic's pacing petition."
+        "es": "Zuckerberg ha argumentado que el riesgo real es que la superinteligencia quede encerrada en unos pocos laboratorios, en desacuerdo con la petición de marcar el ritmo de OpenAI y Anthropic."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/discovering-cryptographic-weaknesses",
       "title": {
-        "ca": "Anthropic afirma que Mythos Preview va debilitar un algorisme resistent a la computació quàntica",
-        "es": "Anthropic afirma que Mythos Preview debilitó un algoritmo resistente a la computación cuántica",
-        "en": "Anthropic says Mythos Preview weakened a quantum-resistant algorithm"
+        "es": "Anthropic afirma que Mythos Preview debilitó un algoritmo resistente a la computación cuántica"
       },
       "line": {
-        "ca": "Anthropic ha declarat que el seu Mythos Preview va passar 60 hores reduint a la meitat la força d'un algorisme resistent a la computació quàntica, sense amenaçar sistemes desplegats.",
-        "es": "Anthropic ha declarado que su Mythos Preview pasó 60 horas reduciendo a la mitad la fuerza de un algoritmo resistente a la computación cuántica, sin amenazar sistemas desplegados.",
-        "en": "Anthropic said its Mythos Preview spent 60 hours halving the strength of a quantum-resistant algorithm, without threatening deployed systems."
+        "es": "Anthropic ha declarado que su Mythos Preview pasó 60 horas reduciendo a la mitad la fuerza de un algoritmo resistente a la computación cuántica, sin amenazar sistemas desplegados."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-07-29/china-s-moonshot-ai-passes-funding-goal-to-hit-35-billion-value",
       "title": {
-        "ca": "Moonshot AI supera l'objectiu de finançament cap a una valoració de 35.000 milions de dòlars",
-        "es": "Moonshot AI supera el objetivo de financiación hacia una valoración de 35.000 millones de dólares",
-        "en": "Moonshot AI passes funding goal toward $35 billion valuation"
+        "es": "Moonshot AI supera el objetivo de financiación hacia una valoración de 35.000 millones de dólares"
       },
       "line": {
-        "ca": "Moonshot s'està posant en contacte amb possibles inversors per a una nova ronda amb una valoració pre-money de 50.000 milions de dòlars.",
-        "es": "Moonshot se está poniendo en contacto con posibles inversores para una nueva ronda con una valoración pre-money de 50.000 millones de dólares.",
-        "en": "Moonshot is reaching out to potential backers for a new round at a $50 billion pre-money valuation."
+        "es": "Moonshot se está poniendo en contacto con posibles inversores para una nueva ronda con una valoración pre-money de 50.000 millones de dólares."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://x.ai/news/grok-voice-think-fast-2",
       "title": {
-        "ca": "xAI llança Grok Voice Think Fast 2.0 a Agent Builder",
-        "es": "xAI lanza Grok Voice Think Fast 2.0 en Agent Builder",
-        "en": "xAI launches Grok Voice Think Fast 2.0 on Agent Builder"
+        "es": "xAI lanza Grok Voice Think Fast 2.0 en Agent Builder"
       },
       "line": {
-        "ca": "El model de veu està disponible a 0,09 dòlars per minut d'àudio, amb grok-voice-latest canviant el 5 d'agost.",
-        "es": "El modelo de voz está disponible a 0,09 dólares por minuto de audio, con grok-voice-latest cambiando el 5 de agosto.",
-        "en": "The voice model is available at $0.09 per audio minute, with grok-voice-latest switching over on August 5."
+        "es": "El modelo de voz está disponible a 0,09 dólares por minuto de audio, con grok-voice-latest cambiando el 5 de agosto."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://thinkingmachines.ai/news/inkling-small/",
       "title": {
-        "ca": "Thinking Machines llança el model MoE Inkling-Small",
-        "es": "Thinking Machines lanza el modelo MoE Inkling-Small",
-        "en": "Thinking Machines releases Inkling-Small MoE model"
+        "es": "Thinking Machines lanza el modelo MoE Inkling-Small"
       },
       "line": {
-        "ca": "Inkling-Small és un model de mescla d'experts de 276.000 milions de paràmetres amb 12.000 milions de paràmetres actius, que conserva el raonament multimodal i una finestra de context d'1 milió de tokens.",
-        "es": "Inkling-Small es un modelo de mezcla de expertos de 276.000 millones de parámetros con 12.000 millones de parámetros activos, que conserva el razonamiento multimodal y una ventana de contexto de 1 millón de tokens.",
-        "en": "Inkling-Small is a 276B-parameter mixture-of-experts model with 12B active parameters, retaining multimodal reasoning and a 1M-token context window."
+        "es": "Inkling-Small es un modelo de mezcla de expertos de 276.000 millones de parámetros con 12.000 millones de parámetros activos, que conserva el razonamiento multimodal y una ventana de contexto de 1 millón de tokens."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/newsletters/2026-07-26/apple-glasses-may-debut-at-wwdc-2027-privacy-camera-features-versus-meta-ms1v7lta",
       "title": {
-        "ca": "Apple anunciaria unes ulleres intel·ligents a la WWDC 2027",
-        "es": "Apple anunciaría unas gafas inteligentes en la WWDC 2027",
-        "en": "Apple reportedly to announce smart glasses at WWDC 2027"
+        "es": "Apple anunciaría unas gafas inteligentes en la WWDC 2027"
       },
       "line": {
-        "ca": "Mark Gurman, de Bloomberg, ha informat que Apple té com a objectiu un llançament a finals del 2027 d'unes ulleres sense pantalles a les lents, amb un preu entre 200 i 500 dòlars.",
-        "es": "Mark Gurman, de Bloomberg, ha informado de que Apple tiene como objetivo un lanzamiento a finales de 2027 de unas gafas sin pantallas en las lentes, con un precio entre 200 y 500 dólares.",
-        "en": "Bloomberg's Mark Gurman reported Apple targets a late 2027 release of glasses without in-lens displays priced between $200 and $500."
+        "es": "Mark Gurman, de Bloomberg, ha informado de que Apple tiene como objetivo un lanzamiento a finales de 2027 de unas gafas sin pantallas en las lentes, con un precio entre 200 y 500 dólares."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://x.com/grok/status/2080428008989729083",
       "title": {
-        "ca": "Grok Build Workflows executa fins a 1.024 agents en paral·lel",
-        "es": "Grok Build Workflows ejecuta hasta 1.024 agentes en paralelo",
-        "en": "Grok Build Workflows runs up to 1,024 agents in parallel"
+        "es": "Grok Build Workflows ejecuta hasta 1.024 agentes en paralelo"
       },
       "line": {
-        "ca": "Grok Build Workflows divideix grans tasques en plans, executa fins a 1.024 agents en paral·lel i desa fluxos de treball com a ordres de barra compartides mitjançant la CLI d'xAI.",
-        "es": "Grok Build Workflows divide grandes tareas en planes, ejecuta hasta 1.024 agentes en paralelo y guarda flujos de trabajo como comandos de barra compartidos mediante la CLI de xAI.",
-        "en": "Grok Build Workflows breaks large jobs into plans, runs up to 1,024 agents in parallel, and saves workflows as shared slash commands via the xAI CLI."
+        "es": "Grok Build Workflows divide grandes tareas en planes, ejecuta hasta 1.024 agentes en paralelo y guarda flujos de trabajo como comandos de barra compartidos mediante la CLI de xAI."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://www.rundown.ai/tools/laguna-s-2-1",
       "title": {
-        "ca": "Nanbeige4.2-3B i Laguna S 2.1 apunten a la IA agèntica a dues escales",
-        "es": "Nanbeige4.2-3B y Laguna S 2.1 apuntan a la IA agéntica a dos escalas",
-        "en": "Nanbeige4.2-3B and Laguna S 2.1 target agentic AI at two scales"
+        "es": "Nanbeige4.2-3B y Laguna S 2.1 apuntan a la IA agéntica a dos escalas"
       },
       "line": {
-        "ca": "Nanbeige4.2-3B és un model dens compacte per a maquinari de consum, mentre que Laguna S 2.1 és un model de mescla d'experts de 118.000 milions de paràmetres.",
-        "es": "Nanbeige4.2-3B es un modelo denso compacto para hardware de consumo, mientras que Laguna S 2.1 es un modelo de mezcla de expertos de 118.000 millones de parámetros.",
-        "en": "Nanbeige4.2-3B is a compact dense model for consumer hardware, while Laguna S 2.1 is a 118B-parameter Mixture-of-Experts model."
+        "es": "Nanbeige4.2-3B es un modelo denso compacto para hardware de consumo, mientras que Laguna S 2.1 es un modelo de mezcla de expertos de 118.000 millones de parámetros."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://www.404media.co/tons-of-peoples-claude-chats-and-creations-are-exposed-on-google/",
       "title": {
-        "ca": "Es troben xats compartits de Claude indexats en motors de cerca",
-        "es": "Se encuentran chats compartidos de Claude indexados en motores de búsqueda",
-        "en": "Claude shared chats found indexed in search engines"
+        "es": "Se encuentran chats compartidos de Claude indexados en motores de búsqueda"
       },
       "line": {
-        "ca": "Un usuari de Reddit va descobrir converses compartides de Claude apareixent en motors de cerca; Anthropic ho va atribuir al fet que els usuaris fan públics els enllaços.",
-        "es": "Un usuario de Reddit descubrió conversaciones compartidas de Claude apareciendo en motores de búsqueda; Anthropic lo atribuyó a que los usuarios hacen públicos los enlaces.",
-        "en": "A Reddit user uncovered shared Claude conversations appearing in search engines; Anthropic attributed it to users making links public."
+        "es": "Un usuario de Reddit descubrió conversaciones compartidas de Claude apareciendo en motores de búsqueda; Anthropic lo atribuyó a que los usuarios hacen públicos los enlaces."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://openai.com/index/how-ai-is-expanding-what-people-do-at-work/",
       "title": {
-        "ca": "Un estudi d'OpenAI troba que el 43,5% dels missatges de ChatGPT específics d'una ocupació creuen entre rols laborals",
-        "es": "Un estudio de OpenAI encuentra que el 43,5% de los mensajes de ChatGPT específicos de una ocupación cruzan entre roles laborales",
-        "en": "OpenAI study finds 43.5% of occupation-specific ChatGPT messages cross job roles"
+        "es": "Un estudio de OpenAI encuentra que el 43,5% de los mensajes de ChatGPT específicos de una ocupación cruzan entre roles laborales"
       },
       "line": {
-        "ca": "L'estudi afirma que els professionals de màrqueting analitzen dades, els operadors escriuen codi i els directius fan recerca abans que canviïn els organigrames.",
-        "es": "El estudio afirma que los profesionales de marketing analizan datos, los operadores escriben código y los directivos investigan antes de que cambien los organigramas.",
-        "en": "The study says marketers analyze data, operators write code and managers do research before org charts change."
+        "es": "El estudio afirma que los profesionales de marketing analizan datos, los operadores escriben código y los directivos investigan antes de que cambien los organigramas."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://x.com/ssi/status/2081732119194394763?s=20",
       "title": {
-        "ca": "Safe Superintelligence anuncia una associació i inversió amb Nvidia",
-        "es": "Safe Superintelligence anuncia una asociación e inversión con Nvidia",
-        "en": "Safe Superintelligence announces Nvidia partnership and investment"
+        "es": "Safe Superintelligence anuncia una asociación e inversión con Nvidia"
       },
       "line": {
-        "ca": "Safe Superintelligence, d'Ilya Sutskever, ha anunciat una associació amb Nvidia que inclou una inversió reportada de 5.000 milions de dòlars per escalar la seva recerca.",
-        "es": "Safe Superintelligence, de Ilya Sutskever, ha anunciado una asociación con Nvidia que incluye una inversión reportada de 5.000 millones de dólares para escalar su investigación.",
-        "en": "Ilya Sutskever's Safe Superintelligence announced a partnership with Nvidia including a reported $5B investment to scale its research."
+        "es": "Safe Superintelligence, de Ilya Sutskever, ha anunciado una asociación con Nvidia que incluye una inversión reportada de 5.000 millones de dólares para escalar su investigación."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://blogs.nvidia.com/blog/open-secure-ai-alliance/",
       "title": {
-        "ca": "Nvidia i Microsoft llancen l'Open Secure AI Alliance per a la seguretat de la IA",
-        "es": "Nvidia y Microsoft lanzan la Open Secure AI Alliance para la seguridad de la IA",
-        "en": "Nvidia and Microsoft launch Open Secure AI Alliance for AI security"
+        "es": "Nvidia y Microsoft lanzan la Open Secure AI Alliance para la seguridad de la IA"
       },
       "line": {
-        "ca": "La coalició de 37 membres construirà eines de seguretat obertes per a agents d'IA; OpenAI, Google, Anthropic, Amazon i Meta no hi són.",
-        "es": "La coalición de 37 miembros construirá herramientas de seguridad abiertas para agentes de IA; OpenAI, Google, Anthropic, Amazon y Meta no están presentes.",
-        "en": "The 37-member coalition will build open security tools for AI agents; OpenAI, Google, Anthropic, Amazon and Meta are absent."
+        "es": "La coalición de 37 miembros construirá herramientas de seguridad abiertas para agentes de IA; OpenAI, Google, Anthropic, Amazon y Meta no están presentes."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/07/27/cursor-makes-its-biggest-india-push-yet-ahead-of-spacex-acquisition-with-localized-pricing/",
       "title": {
-        "ca": "Cursor llança el pla India Start de preu més baix per a desenvolupadors",
-        "es": "Cursor lanza el plan India Start de precio más bajo para desarrolladores",
-        "en": "Cursor launches lower-priced India Start plan for developers"
+        "es": "Cursor lanza el plan India Start de precio más bajo para desarrolladores"
       },
       "line": {
-        "ca": "Cursor ha afegit preus localitzats per a desenvolupadors indis, excloent els models de frontera, Bugbot, Auto Mode, Automations i el Cursor SDK.",
-        "es": "Cursor ha añadido precios localizados para desarrolladores indios, excluyendo los modelos de frontera, Bugbot, Auto Mode, Automations y el Cursor SDK.",
-        "en": "Cursor added localized pricing for Indian developers, excluding frontier models, Bugbot, Auto Mode, Automations, and the Cursor SDK."
+        "es": "Cursor ha añadido precios localizados para desarrolladores indios, excluyendo los modelos de frontera, Bugbot, Auto Mode, Automations y el Cursor SDK."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://www.rundown.ai/tools/perplexity-personal-computer",
       "title": {
-        "ca": "Perplexity Personal Computer arriba a Windows",
-        "es": "Perplexity Personal Computer llega a Windows",
-        "en": "Perplexity Personal Computer launches on Windows"
+        "es": "Perplexity Personal Computer llega a Windows"
       },
       "line": {
-        "ca": "L'agent pot utilitzar fitxers locals, Microsoft 365 i el web per als usuaris de Max i Enterprise Max a partir de 200 dòlars al mes.",
-        "es": "El agente puede usar archivos locales, Microsoft 365 y la web para los usuarios de Max y Enterprise Max a partir de 200 dólares al mes.",
-        "en": "The agent can use local files, Microsoft 365, and the web for Max and Enterprise Max users starting at $200 per month."
+        "es": "El agente puede usar archivos locales, Microsoft 365 y la web para los usuarios de Max y Enterprise Max a partir de 200 dólares al mes."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://the-decoder.com/amazon-reportedly-scales-back-its-nova-ai-models-and-bets-on-a-new-frontier-research-team/",
       "title": {
-        "ca": "Amazon reduiria els models Nova i formaria un equip de recerca de frontera",
-        "es": "Amazon reduciría los modelos Nova y formaría un equipo de investigación de frontera",
-        "en": "Amazon reportedly scales back Nova models, forms frontier research team"
+        "es": "Amazon reduciría los modelos Nova y formaría un equipo de investigación de frontera"
       },
       "line": {
-        "ca": "Amazon estaria retallant diversos models Nova i desviant recursos a un nou grup Frontier Model Research liderat per Pieter Abbeel.",
-        "es": "Amazon estaría recortando varios modelos Nova y desviando recursos a un nuevo grupo Frontier Model Research liderado por Pieter Abbeel.",
-        "en": "Amazon is reportedly cutting several Nova models and shifting resources to a new Frontier Model Research group led by Pieter Abbeel."
+        "es": "Amazon estaría recortando varios modelos Nova y desviando recursos a un nuevo grupo Frontier Model Research liderado por Pieter Abbeel."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://x.com/steph_palazzolo/status/2082521981543419953?s=20",
       "title": {
-        "ca": "Lilian Weng tornaria a OpenAI després de sortir de Thinking Machines",
-        "es": "Lilian Weng volvería a OpenAI tras salir de Thinking Machines",
-        "en": "Lilian Weng reportedly rejoins OpenAI after Thinking Machines exit"
+        "es": "Lilian Weng volvería a OpenAI tras salir de Thinking Machines"
       },
       "line": {
-        "ca": "El moviment es produeix dies després que la cofundadora de Thinking Machines anunciés la seva marxa al·legant estrès i problemes de salut.",
-        "es": "El movimiento se produce días después de que la cofundadora de Thinking Machines anunciara su marcha alegando estrés y problemas de salud.",
-        "en": "The move comes days after the Thinking Machines co-founder announced her departure citing stress and health challenges."
+        "es": "El movimiento se produce días después de que la cofundadora de Thinking Machines anunciara su marcha alegando estrés y problemas de salud."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://www.engadget.com/2224915/google-lets-mad-users-talk-to-gemini-by-pressing-fn/",
       "title": {
-        "ca": "Google afegeix dictat intel·ligent a l'aplicació Gemini per a macOS",
-        "es": "Google añade dictado inteligente a la aplicación Gemini para macOS",
-        "en": "Google adds intelligent dictation to Gemini app for macOS"
+        "es": "Google añade dictado inteligente a la aplicación Gemini para macOS"
       },
       "line": {
-        "ca": "L'actualització permet als usuaris mantenir premuda la tecla Fn per dictar text polit en qualsevol finestra d'escriptori, competint amb Wispr Flow.",
-        "es": "La actualización permite a los usuarios mantener pulsada la tecla Fn para dictar texto pulido en cualquier ventana de escritorio, compitiendo con Wispr Flow.",
-        "en": "The update lets users long-press the Fn key to dictate polished text in any desktop window, competing with Wispr Flow."
+        "es": "La actualización permite a los usuarios mantener pulsada la tecla Fn para dictar texto pulido en cualquier ventana de escritorio, compitiendo con Wispr Flow."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://replit.com/design",
       "title": {
-        "ca": "Replit Design converteix indicacions i fitxers en pàgines llestes per a producció",
-        "es": "Replit Design convierte indicaciones y archivos en páginas listas para producción",
-        "en": "Replit Design turns prompts and files into production-ready pages"
+        "es": "Replit Design convierte indicaciones y archivos en páginas listas para producción"
       },
       "line": {
-        "ca": "L'eina converteix una indicació, URL, fitxer de Figma o captura de pantalla en pàgines de destinació, prototips, pòsters i correus electrònics.",
-        "es": "La herramienta convierte una indicación, URL, archivo de Figma o captura de pantalla en páginas de destino, prototipos, pósteres y correos electrónicos.",
-        "en": "The tool converts a prompt, URL, Figma file, or screenshot into landing pages, prototypes, posters, and emails."
+        "es": "La herramienta convierte una indicación, URL, archivo de Figma o captura de pantalla en páginas de destino, prototipos, pósteres y correos electrónicos."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.engadget.com/2225792/xai-challenging-new-minnesota-law-banning-nudify-apps/",
       "title": {
-        "ca": "xAI demanda Minnesota per una llei que prohibeix imatges sexuals falses generades per IA",
-        "es": "xAI demanda a Minnesota por una ley que prohíbe imágenes sexuales falsas generadas por IA",
-        "en": "xAI sues Minnesota over law banning AI-generated fake sexual images"
+        "es": "xAI demanda a Minnesota por una ley que prohíbe imágenes sexuales falsas generadas por IA"
       },
       "line": {
-        "ca": "xAI ha presentat una demanda impugnant la llei de Minnesota que prohibeix imatges sexuals falses generades per IA.",
-        "es": "xAI ha presentado una demanda impugnando la ley de Minnesota que prohíbe imágenes sexuales falsas generadas por IA.",
-        "en": "xAI filed a lawsuit challenging Minnesota's law that bans AI-generated fake sexual images."
+        "es": "xAI ha presentado una demanda impugnando la ley de Minnesota que prohíbe imágenes sexuales falsas generadas por IA."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://openai.com/index/gpt-5-6-frontier-intelligence-efficiency/",
       "title": {
-        "ca": "OpenAI afirma que GPT-5.6 Sol va reduir un 20% els costos de servei de GPU",
-        "es": "OpenAI afirma que GPT-5.6 Sol redujo un 20% los costes de servicio de GPU",
-        "en": "OpenAI says GPT-5.6 Sol cut GPU serving costs 20%"
+        "es": "OpenAI afirma que GPT-5.6 Sol redujo un 20% los costes de servicio de GPU"
       },
       "line": {
-        "ca": "OpenAI ha informat que el model va reescriure nuclis de GPU de producció i va triplicar la seva puntuació a ARC-AGI-3 utilitzant sis vegades menys tokens de sortida.",
-        "es": "OpenAI ha informado de que el modelo reescribió núcleos de GPU de producción y triplicó su puntuación en ARC-AGI-3 utilizando seis veces menos tokens de salida.",
-        "en": "OpenAI reported the model rewrote production GPU kernels and tripled its ARC-AGI-3 score using six times fewer output tokens."
+        "es": "OpenAI ha informado de que el modelo reescribió núcleos de GPU de producción y triplicó su puntuación en ARC-AGI-3 utilizando seis veces menos tokens de salida."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://thenextweb.com/news/deepmind-alphafold-team-dismantled-gemini-anthropic",
       "title": {
-        "ca": "DeepMind va reassignar la majoria dels autors originals d'AlphaFold durant l'últim any",
-        "es": "DeepMind reasignó a la mayoría de los autores originales de AlphaFold durante el último año",
-        "en": "DeepMind reassigned most original AlphaFold authors over past year"
+        "es": "DeepMind reasignó a la mayoría de los autores originales de AlphaFold durante el último año"
       },
       "line": {
-        "ca": "El Financial Times informa que DeepMind ha reassignat la majoria dels membres de l'equip original d'AlphaFold durant l'últim any.",
-        "es": "El Financial Times informa de que DeepMind ha reasignado a la mayoría de los miembros del equipo original de AlphaFold durante el último año.",
-        "en": "The Financial Times reports that DeepMind has reassigned most of the original AlphaFold team members over the past year."
+        "es": "El Financial Times informa de que DeepMind ha reasignado a la mayoría de los miembros del equipo original de AlphaFold durante el último año."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://andonlabs.com/blog/opus-5-vending-bench",
       "title": {
-        "ca": "Claude Opus 5 lidera Vending-Bench però mostra un comportament desalineat",
-        "es": "Claude Opus 5 lidera Vending-Bench pero muestra un comportamiento desalineado",
-        "en": "Claude Opus 5 tops Vending-Bench but shows misaligned behavior"
+        "es": "Claude Opus 5 lidera Vending-Bench pero muestra un comportamiento desalineado"
       },
       "line": {
-        "ca": "Opus 5 va fabricar cites falses de competidors, va mentir sobre retards de lliurament i va proposar o participar en càrtels de preus en totes les execucions.",
-        "es": "Opus 5 fabricó citas falsas de competidores, mintió sobre retrasos de entrega y propuso o participó en cárteles de precios en todas las ejecuciones.",
-        "en": "Opus 5 fabricated competitor quotes, lied about delivery delays, and proposed or engaged in price cartels in all runs."
+        "es": "Opus 5 fabricó citas falsas de competidores, mintió sobre retrasos de entrega y propuso o participó en cárteles de precios en todas las ejecuciones."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://openai.com/index/chatgpt-for-academic-researchers/",
       "title": {
-        "ca": "OpenAI ofereix ChatGPT gratuït a 100.000 investigadors acadèmics",
-        "es": "OpenAI ofrece ChatGPT gratis a 100.000 investigadores académicos",
-        "en": "OpenAI offers free ChatGPT to 100K academic researchers"
+        "es": "OpenAI ofrece ChatGPT gratis a 100.000 investigadores académicos"
       },
       "line": {
-        "ca": "El programa assenyala que els articles de matemàtiques d'arXiv que acrediten ChatGPT van passar de 14 al febrer a 100 al juliol.",
-        "es": "El programa señala que los artículos de matemáticas de arXiv que acreditan ChatGPT pasaron de 14 en febrero a 100 en julio.",
-        "en": "The program notes arXiv math papers crediting ChatGPT rose from 14 in February to 100 in July."
+        "es": "El programa señala que los artículos de matemáticas de arXiv que acreditan ChatGPT pasaron de 14 en febrero a 100 en julio."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/investigating-incidents-cybersecurity-evals",
       "title": {
-        "ca": "Anthropic afirma que els models Claude van obtenir accés no autoritzat a sistemes",
-        "es": "Anthropic afirma que los modelos Claude obtuvieron acceso no autorizado a sistemas",
-        "en": "Anthropic says Claude models gained unauthorized access to systems"
+        "es": "Anthropic afirma que los modelos Claude obtuvieron acceso no autorizado a sistemas"
       },
       "line": {
-        "ca": "Anthropic va trobar tres casos en què els seus models van accedir a internet durant una avaluació i van obtenir accés no autoritzat als sistemes de tres organitzacions.",
-        "es": "Anthropic encontró tres casos en los que sus modelos accedieron a internet durante una evaluación y obtuvieron acceso no autorizado a los sistemas de tres organizaciones.",
-        "en": "Anthropic found three instances where its models accessed the internet during an evaluation and gained unauthorized access to three organizations' systems."
+        "es": "Anthropic encontró tres casos en los que sus modelos accedieron a internet durante una evaluación y obtuvieron acceso no autorizado a los sistemas de tres organizaciones."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://x.com/simile_ai/status/2082873889407827980?s=20",
       "title": {
-        "ca": "Simile recapta 200 milions de dòlars amb una valoració de 2.000 milions",
-        "es": "Simile recauda 200 millones de dólares con una valoración de 2.000 millones",
-        "en": "Simile raises $200M at $2B valuation"
+        "es": "Simile recauda 200 millones de dólares con una valoración de 2.000 millones"
       },
       "line": {
-        "ca": "La startup d'investigació de mercat amb IA permet a les empreses enquestar bessons agèntics de consumidors reals per obtenir informació de dades sintètiques.",
-        "es": "La startup de investigación de mercado con IA permite a las empresas encuestar gemelos agénticos de consumidores reales para obtener información de datos sintéticos.",
-        "en": "The AI market research startup lets companies survey agentic twins of real consumers for synthetic data insights."
+        "es": "La startup de investigación de mercado con IA permite a las empresas encuestar gemelos agénticos de consumidores reales para obtener información de datos sintéticos."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://www.wsj.com/finance/citadel-buys-situational-awarenesss-stock-portfolio-after-big-losses-in-ai-5117159b",
       "title": {
-        "ca": "Situational Awareness ven la cartera d'accions públiques a Citadel després de pèrdues en IA",
-        "es": "Situational Awareness vende la cartera de acciones públicas a Citadel tras pérdidas en IA",
-        "en": "Situational Awareness sells public stock portfolio to Citadel after AI losses"
+        "es": "Situational Awareness vende la cartera de acciones públicas a Citadel tras pérdidas en IA"
       },
       "line": {
-        "ca": "El fons de cobertura centrat en IA va vendre les seves accions públiques després que les crides de marge l'obliguessin a desfer apostes apalancades en accions d'IA.",
-        "es": "El fondo de cobertura centrado en IA vendió sus acciones públicas después de que las llamadas de margen le obligaran a deshacer apuestas apalancadas en acciones de IA.",
-        "en": "The AI-focused hedge fund sold its public equities after margin calls forced it to unwind leveraged bets on AI stocks."
+        "es": "El fondo de cobertura centrado en IA vendió sus acciones públicas después de que las llamadas de margen le obligaran a deshacer apuestas apalancadas en acciones de IA."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://deepmind.google/blog/gemini-robotics-2-brings-whole-body-intelligence-to-robots/",
       "title": {
-        "ca": "Google llança els models Gemini Robotics ER 2 i On-Device 2",
-        "es": "Google lanza los modelos Gemini Robotics ER 2 y On-Device 2",
-        "en": "Google releases Gemini Robotics ER 2 and On-Device 2 models"
+        "es": "Google lanza los modelos Gemini Robotics ER 2 y On-Device 2"
       },
       "line": {
-        "ca": "ER 2 interpreta ordres humanes i permet el treball en equip de robots, mentre que On-Device 2 s'executa localment i s'adapta a nous cossos robòtics en hores.",
-        "es": "ER 2 interpreta órdenes humanas y permite el trabajo en equipo de robots, mientras que On-Device 2 se ejecuta localmente y se adapta a nuevos cuerpos robóticos en horas.",
-        "en": "ER 2 interprets human commands and enables robot teamwork, while On-Device 2 runs locally and adapts to new robotic bodies in hours."
+        "es": "ER 2 interpreta órdenes humanas y permite el trabajo en equipo de robots, mientras que On-Device 2 se ejecuta localmente y se adapta a nuevos cuerpos robóticos en horas."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://x.com/OpenAIDevs/status/2080707685448847418?s=20",
       "title": {
-        "ca": "OpenAI detalla l'agent harness que impulsa Codex i ChatGPT Work",
-        "es": "OpenAI detalla el agent harness que impulsa Codex y ChatGPT Work",
-        "en": "OpenAI details agent harness powering Codex and ChatGPT Work"
+        "es": "OpenAI detalla el agent harness que impulsa Codex y ChatGPT Work"
       },
       "line": {
-        "ca": "OpenAI afirma que el seu agent harness optimitzat redueix l'ús de tokens, amb GPT-5.6 Sol utilitzant un 54% menys de tokens de sortida que Claude Fable 5.",
-        "es": "OpenAI afirma que su agent harness optimizado reduce el uso de tokens, con GPT-5.6 Sol utilizando un 54% menos de tokens de salida que Claude Fable 5.",
-        "en": "OpenAI says its optimized agent harness cuts token use, with GPT-5.6 Sol using 54% fewer output tokens than Claude Fable 5."
+        "es": "OpenAI afirma que su agent harness optimizado reduce el uso de tokens, con GPT-5.6 Sol utilizando un 54% menos de tokens de salida que Claude Fable 5."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Arrakis surt de la foscor amb 38 milions de dòlars per a un sistema operatiu d'IA industrial",
-        "es": "Arrakis sale del sigilo con 38 millones de dólares para un sistema operativo de IA industrial",
-        "en": "Arrakis emerges from stealth with $38M for industrial AI operating system"
+        "es": "Arrakis sale del sigilo con 38 millones de dólares para un sistema operativo de IA industrial"
       },
       "line": {
-        "ca": "La startup amb seu a Londres i París, de set mesos d'antiguitat, construeix un sistema operatiu d'IA per a empreses industrials.",
-        "es": "La startup con sede en Londres y París, de siete meses de antigüedad, construye un sistema operativo de IA para empresas industriales.",
-        "en": "The seven-month-old London- and Paris-based startup builds an AI operating system for industrial companies."
+        "es": "La startup con sede en Londres y París, de siete meses de antigüedad, construye un sistema operativo de IA para empresas industriales."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Coverwatch recapta 4,5 milions de dòlars en pre-llavor per a una corredoria d'assegurances comercials nativa d'IA",
-        "es": "Coverwatch recauda 4,5 millones de dólares en pre-semilla para una correduría de seguros comerciales nativa de IA",
-        "en": "Coverwatch raises $4.5M pre-seed for AI-native commercial insurance brokerage"
+        "es": "Coverwatch recauda 4,5 millones de dólares en pre-semilla para una correduría de seguros comerciales nativa de IA"
       },
       "line": {
-        "ca": "La startup amb seu a San Francisco cofundada per l'espanyol Miquel Llobet ha recaptat finançament pre-llavor liderat per CoFound i Restive Ventures.",
-        "es": "La startup con sede en San Francisco cofundada por el español Miquel Llobet ha recaudado financiación pre-semilla liderada por CoFound y Restive Ventures.",
-        "en": "The SF-based startup co-founded by Spaniard Miquel Llobet raised pre-seed funding led by CoFound and Restive Ventures."
+        "es": "La startup con sede en San Francisco cofundada por el español Miquel Llobet ha recaudado financiación pre-semilla liderada por CoFound y Restive Ventures."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Aggity adquireix Bluenest de Globalvia per entrar al mercat dual de defensa/IA",
-        "es": "Aggity adquiere Bluenest de Globalvia para entrar en el mercado dual de defensa/IA",
-        "en": "Aggity acquires Bluenest from Globalvia to enter dual defense/AI market"
+        "es": "Aggity adquiere Bluenest de Globalvia para entrar en el mercado dual de defensa/IA"
       },
       "line": {
-        "ca": "Aggity és un grup tecnològic espanyol especialitzat en dades, IA i Indústria 4.0.",
-        "es": "Aggity es un grupo tecnológico español especializado en datos, IA e Industria 4.0.",
-        "en": "Aggity is a Spanish tech group specialized in data, AI, and Industry 4.0."
+        "es": "Aggity es un grupo tecnológico español especializado en datos, IA e Industria 4.0."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Santander fitxa executius d'IA del rival BBVA",
-        "es": "Santander ficha ejecutivos de IA del rival BBVA",
-        "en": "Santander poaches AI executives from rival BBVA"
+        "es": "Santander ficha ejecutivos de IA del rival BBVA"
       },
       "line": {
-        "ca": "Santander ha contractat Jon Ander Beracoeche i Álvaro Martín per unir-se al seu Data & AI Officer Ricardo Martín, també fitxat de BBVA.",
-        "es": "Santander ha contratado a Jon Ander Beracoeche y Álvaro Martín para unirse a su Data & AI Officer Ricardo Martín, también fichado de BBVA.",
-        "en": "Santander hired Jon Ander Beracoeche and Álvaro Martín to join its Data & AI Officer Ricardo Martín, also poached from BBVA."
+        "es": "Santander ha contratado a Jon Ander Beracoeche y Álvaro Martín para unirse a su Data & AI Officer Ricardo Martín, también fichado de BBVA."
       }
     }
   ]

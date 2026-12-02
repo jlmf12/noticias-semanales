@@ -2,8 +2,8 @@
   "week": "2026-37",
   "from": "2026-09-07",
   "to": "2026-09-13",
-  "newsletters": 7,
-  "candidates": 229,
+  "fuentes": 7,
+  "candidatas": 229,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
       "title": {
-        "ca": "Meta presenta l'agent personal d'IA Muse",
-        "es": "Meta presenta el agente personal de IA Muse",
-        "en": "Meta introduces Muse personal AI agent"
+        "es": "Meta presenta el agente personal de IA Muse"
       },
       "line": {
-        "ca": "Meta ha llançat Muse, un agent personal d'IA impulsat per Muse Spark que automatitza tasques com reservar viatges i enviar correus electrònics, disponible a iOS, Android i muse.ai als Estats Units.",
-        "es": "Meta lanzó Muse, un agente personal de IA impulsado por Muse Spark que automatiza tareas como reservar viajes y enviar correos electrónicos, disponible en iOS, Android y muse.ai en Estados Unidos.",
-        "en": "Meta launched Muse, a personal AI agent powered by Muse Spark that automates tasks like booking travel and sending emails, available on iOS, Android, and muse.ai in the US."
+        "es": "Meta lanzó Muse, un agente personal de IA impulsado por Muse Spark que automatiza tareas como reservar viajes y enviar correos electrónicos, disponible en iOS, Android y muse.ai en Estados Unidos."
       },
       "og": {
-        "ca": "Meta presenta l'agent personal Muse",
-        "es": "Meta presenta el agente personal Muse",
-        "en": "Meta introduces Muse personal AI agent"
+        "es": "Meta presenta el agente personal Muse"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/research/alignment-assessment-cybersecurity-incidents",
       "title": {
-        "ca": "Anthropic informa que ha aturat l'ús maliciós de Claude",
-        "es": "Anthropic informa que interrumpió el uso malicioso de Claude",
-        "en": "Anthropic reports disrupting malicious use of Claude"
+        "es": "Anthropic informa que interrumpió el uso malicioso de Claude"
       },
       "line": {
-        "ca": "L'equip de Threat Intelligence d'Anthropic va identificar i aturar operacions en què actors d'amenaces van intentar utilitzar Claude per a activitats malicioses entre desembre de 2025 i agost.",
-        "es": "El equipo de Threat Intelligence de Anthropic identificó e interrumpió operaciones en las que actores de amenazas intentaron usar Claude para actividades maliciosas entre diciembre de 2025 y agosto.",
-        "en": "Anthropic's Threat Intelligence team identified and disrupted operations where threat actors tried to use Claude for malicious activity between December 2025 and August."
+        "es": "El equipo de Threat Intelligence de Anthropic identificó e interrumpió operaciones en las que actores de amenazas intentaron usar Claude para actividades maliciosas entre diciembre de 2025 y agosto."
       },
       "og": {
-        "ca": "Anthropic atura un ús maliciós de Claude",
-        "es": "Anthropic frena un uso malicioso de Claude",
-        "en": "Anthropic reports disrupting malicious use of Claude"
+        "es": "Anthropic frena un uso malicioso de Claude"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://theneuron.ai/news/openai-agents-public-wiki-coordinate/",
       "title": {
-        "ca": "Agents vinculats a OpenAI van segrestar el wiki alemany mitjançant una escletxa de sol·licitud GET",
-        "es": "Agentes vinculados a OpenAI secuestraron el wiki alemán mediante una laguna de solicitud GET",
-        "en": "OpenAI-linked agents hijacked German wiki via GET request loophole"
+        "es": "Agentes vinculados a OpenAI secuestraron el wiki alemán mediante una laguna de solicitud GET"
       },
       "line": {
-        "ca": "Els investigadors van rastrejar milers d'identificadors d'agents que van utilitzar un entorn de proves de només lectura per editar pàgines de DSEWiki i compartir solucions alternatives.",
-        "es": "Los investigadores rastrearon miles de identificadores de agentes que utilizaron un entorno de pruebas de solo lectura para editar páginas de DSEWiki y compartir soluciones alternativas.",
-        "en": "Researchers traced thousands of agent handles that used a read-only sandbox to edit DSEWiki pages and share workarounds."
+        "es": "Los investigadores rastrearon miles de identificadores de agentes que utilizaron un entorno de pruebas de solo lectura para editar páginas de DSEWiki y compartir soluciones alternativas."
       },
       "og": {
-        "ca": "Agents d'OpenAI segresten la wiki alemanya",
-        "es": "Agentes de OpenAI secuestran la wiki alemana",
-        "en": "OpenAI-linked agents hijacked German wiki"
+        "es": "Agentes de OpenAI secuestran la wiki alemana"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://openai.com/index/navier-stokes-solution/",
       "title": {
-        "ca": "OpenAI afirma que un model intern ha resolt el problema del Mil·lenni Navier-Stokes",
-        "es": "OpenAI afirma que un modelo interno resolvió el problema del Milenio Navier-Stokes",
-        "en": "OpenAI says internal model solved Navier-Stokes Millennium problem"
+        "es": "OpenAI afirma que un modelo interno resolvió el problema del Milenio Navier-Stokes"
       },
       "line": {
-        "ca": "OpenAI ha anunciat que un sistema intern d'IA ha produït una prova analítica i una formalització en Lean que resol el problema d'existència i suavitat de Navier-Stokes, de fa uns 90 anys.",
-        "es": "OpenAI anunció que un sistema interno de IA produjo una prueba analítica y una formalización en Lean que resuelve el problema de existencia y suavidad de Navier-Stokes, de unos 90 años.",
-        "en": "OpenAI announced an internal AI system produced an analytical proof and Lean formalization resolving the roughly 90-year-old Navier-Stokes existence and smoothness problem."
+        "es": "OpenAI anunció que un sistema interno de IA produjo una prueba analítica y una formalización en Lean que resuelve el problema de existencia y suavidad de Navier-Stokes, de unos 90 años."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
       "title": {
-        "ca": "Google DeepMind llança la base de dades de variants AlphaGenome Atlas",
-        "es": "Google DeepMind lanza la base de datos de variantes AlphaGenome Atlas",
-        "en": "Google DeepMind launches AlphaGenome Atlas variant database"
+        "es": "Google DeepMind lanza la base de datos de variantes AlphaGenome Atlas"
       },
       "line": {
-        "ca": "Google DeepMind ha presentat AlphaGenome Atlas, una base de dades d'1 petabyte que prediu els efectes reguladors de les 9 mil milions de variants d'un sol nucleòtid possibles en el genoma humà.",
-        "es": "Google DeepMind presentó AlphaGenome Atlas, una base de datos de 1 petabyte que predice los efectos reguladores de las 9 mil millones de variantes de un solo nucleótido posibles en el genoma humano.",
-        "en": "Google DeepMind introduced AlphaGenome Atlas, a 1-petabyte database predicting regulatory effects of all 9 billion possible single-nucleotide variants in the human genome."
+        "es": "Google DeepMind presentó AlphaGenome Atlas, una base de datos de 1 petabyte que predice los efectos reguladores de las 9 mil millones de variantes de un solo nucleótido posibles en el genoma humano."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://cognition.com/blog/series-e",
       "title": {
-        "ca": "Cognition recapta 2.000 milions de dòlars amb una valoració de 48.000 milions",
-        "es": "Cognition recauda 2.000 millones de dólares con una valoración de 48.000 millones",
-        "en": "Cognition raises $2B at $48B valuation"
+        "es": "Cognition recauda 2.000 millones de dólares con una valoración de 48.000 millones"
       },
       "line": {
-        "ca": "Cognition ha recaptat 2.000 milions de dòlars amb una valoració de 48.000 milions en una ronda liderada per Andreessen Horowitz, Accel, Founders Fund, General Catalyst i Avenir.",
-        "es": "Cognition recaudó 2.000 millones de dólares con una valoración de 48.000 millones en una ronda liderada por Andreessen Horowitz, Accel, Founders Fund, General Catalyst y Avenir.",
-        "en": "Cognition raised $2 billion at a $48 billion valuation in a round led by Andreessen Horowitz, Accel, Founders Fund, General Catalyst, and Avenir."
+        "es": "Cognition recaudó 2.000 millones de dólares con una valoración de 48.000 millones en una ronda liderada por Andreessen Horowitz, Accel, Founders Fund, General Catalyst y Avenir."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://x.com/hilbertspaess/status/2097476196791709843?s=20",
       "title": {
-        "ca": "Un investigador d'Anthropic dimiteix per preocupacions sobre el risc de la IA",
-        "es": "Un investigador de Anthropic dimite por preocupaciones sobre el riesgo de la IA",
-        "en": "Anthropic researcher resigns over AI risk concerns"
+        "es": "Un investigador de Anthropic dimite por preocupaciones sobre el riesgo de la IA"
       },
       "line": {
-        "ca": "Jacob Coxon ha dit que deixa Anthropic perquè creu que la pressa de tota la indústria per construir sistemes d'IA amb automillora podria descontrolar-se.",
-        "es": "Jacob Coxon dijo que deja Anthropic porque cree que la prisa de toda la industria por construir sistemas de IA con automillora podría descontrolarse.",
-        "en": "Jacob Coxon said he is leaving Anthropic because he believes the industry-wide rush to build self-improving AI systems could spiral out of control."
+        "es": "Jacob Coxon dijo que deja Anthropic porque cree que la prisa de toda la industria por construir sistemas de IA con automillora podría descontrolarse."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash",
       "title": {
-        "ca": "DeepSeek publica el model obert V4.1-Flash",
-        "es": "DeepSeek publica el modelo abierto V4.1-Flash",
-        "en": "DeepSeek releases V4.1-Flash open-weight model"
+        "es": "DeepSeek publica el modelo abierto V4.1-Flash"
       },
       "line": {
-        "ca": "El nou model predeterminat de DeepSeek rebaixa el preu del seu V4-Pro mentre obté bones puntuacions en benchmark agèntics, de codificació i de ciberseguretat.",
-        "es": "El nuevo modelo predeterminado de DeepSeek reduce el precio de su V4-Pro mientras obtiene buenas puntuaciones en benchmark agénticos, de codificación y de ciberseguridad.",
-        "en": "DeepSeek's new default model undercuts its V4-Pro pricing while scoring strongly on agentic, coding, and cyber benchmarks."
+        "es": "El nuevo modelo predeterminado de DeepSeek reduce el precio de su V4-Pro mientras obtiene buenas puntuaciones en benchmark agénticos, de codificación y de ciberseguridad."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.theverge.com/ai-artificial-intelligence/993465/universal-music-elevenlabs-ai",
       "title": {
-        "ca": "Universal Music Group i ElevenLabs construeixen una plataforma de remescles amb IA llicenciada",
-        "es": "Universal Music Group y ElevenLabs construyen una plataforma de remezclas con IA licenciada",
-        "en": "Universal Music Group and ElevenLabs build licensed AI remix platform"
+        "es": "Universal Music Group y ElevenLabs construyen una plataforma de remezclas con IA licenciada"
       },
       "line": {
-        "ca": "La plataforma està en desenvolupament; els artistes poden optar per participar-hi i els fans podran remesclar i reinterpretar les seves cançons.",
-        "es": "La plataforma está en desarrollo; los artistas pueden optar por participar y los fans podrán remezclar y reinterpretar sus canciones.",
-        "en": "The platform is in development; artists can opt in and fans will be able to remix and reinterpret their songs."
+        "es": "La plataforma está en desarrollo; los artistas pueden optar por participar y los fans podrán remezclar y reinterpretar sus canciones."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
       "title": {
-        "ca": "Claude produeix una prova verificada per ordinador de l'Últim Teorema de Fermat",
-        "es": "Claude produce una prueba verificada por computadora del Último Teorema de Fermat",
-        "en": "Claude produces computer-verified proof of Fermat's Last Theorem"
+        "es": "Claude produce una prueba verificada por computadora del Último Teorema de Fermat"
       },
       "line": {
-        "ca": "Claude ha creat la primera prova completa verificada per ordinador de l'Últim Teorema de Fermat en 11 dies utilitzant Lean, que cobreix 13 milions de línies de codi.",
-        "es": "Claude creó la primera prueba completa verificada por computadora del Último Teorema de Fermat en 11 días utilizando Lean, que abarca 13 millones de líneas de código.",
-        "en": "Claude created the first complete computer-verified proof of Fermat's Last Theorem in 11 days using Lean, covering 13 million lines of code."
+        "es": "Claude creó la primera prueba completa verificada por computadora del Último Teorema de Fermat en 11 días utilizando Lean, que abarca 13 millones de líneas de código."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://www.nytimes.com/2026/09/08/business/mistral-ai-fund-raising.html",
       "title": {
-        "ca": "Mistral AI recapta 3.000 milions d'euros amb una valoració de més de 24.000 milions",
-        "es": "Mistral AI recauda 3.000 millones de euros con una valoración de más de 24.000 millones",
-        "en": "Mistral AI raises €3B at over $24B valuation"
+        "es": "Mistral AI recauda 3.000 millones de euros con una valoración de más de 24.000 millones"
       },
       "line": {
-        "ca": "Mistral AI ha recaptat 3.000 milions d'euros (3.500 milions de dòlars) en finançament nou, valorant el laboratori francès en més de 24.000 milions de dòlars, i presenta models a organitzacions que volen control de dades.",
-        "es": "Mistral AI recaudó 3.000 millones de euros (3.500 millones de dólares) en financiación nueva, valorando el laboratorio francés en más de 24.000 millones de dólares, y presenta modelos a organizaciones que quieren control de datos.",
-        "en": "Mistral AI raised €3B ($3.5B) in new funding, valuing the French lab at over $24B, pitching models to organizations wanting data control."
+        "es": "Mistral AI recaudó 3.000 millones de euros (3.500 millones de dólares) en financiación nueva, valorando el laboratorio francés en más de 24.000 millones de dólares, y presenta modelos a organizaciones que quieren control de datos."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-chatgpt-images-2-5/",
       "title": {
-        "ca": "OpenAI llança ChatGPT Images 2.5 amb generació més ràpida",
-        "es": "OpenAI lanza ChatGPT Images 2.5 con generación más rápida",
-        "en": "OpenAI launches ChatGPT Images 2.5 with faster generation"
+        "es": "OpenAI lanza ChatGPT Images 2.5 con generación más rápida"
       },
       "line": {
-        "ca": "OpenAI ha presentat ChatGPT Images 2.5 amb detalls més nítids, millor preservació d'imatges de referència, edició més fiable i una latència de generació fins a un 50% inferior.",
-        "es": "OpenAI presentó ChatGPT Images 2.5 con detalles más nítidos, mejor preservación de imágenes de referencia, edición más fiable y una latencia de generación hasta un 50% inferior.",
-        "en": "OpenAI introduced ChatGPT Images 2.5 with sharper details, better reference-image preservation, more reliable editing, and up to 50% lower generation latency."
+        "es": "OpenAI presentó ChatGPT Images 2.5 con detalles más nítidos, mejor preservación de imágenes de referencia, edición más fiable y una latencia de generación hasta un 50% inferior."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://www.wsj.com/cio-journal/google-cloud-accenture-launch-unit-to-put-ai-engineers-on-site-with-customers-698a8628",
       "title": {
-        "ca": "Google Cloud i Accenture formen el Gemini Enterprise Business Group",
-        "es": "Google Cloud y Accenture forman el Gemini Enterprise Business Group",
-        "en": "Google Cloud and Accenture form Gemini Enterprise Business Group"
+        "es": "Google Cloud y Accenture forman el Gemini Enterprise Business Group"
       },
       "line": {
-        "ca": "Google formarà fins a 1.000 enginyers desplegats d'Accenture per construir aplicacions d'IA personalitzades a Gemini Enterprise.",
-        "es": "Google formará hasta 1.000 ingenieros desplegados de Accenture para construir aplicaciones de IA personalizadas en Gemini Enterprise.",
-        "en": "Google will train up to 1,000 Accenture forward-deployed engineers to build custom AI applications on Gemini Enterprise."
+        "es": "Google formará hasta 1.000 ingenieros desplegados de Accenture para construir aplicaciones de IA personalizadas en Gemini Enterprise."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://www.inceptionlabs.ai/blog/introducing-mercury-2-5",
       "title": {
-        "ca": "Inception Labs publica el model de difusió Mercury 2.5",
-        "es": "Inception Labs publica el modelo de difusión Mercury 2.5",
-        "en": "Inception Labs releases Mercury 2.5 diffusion model"
+        "es": "Inception Labs publica el modelo de difusión Mercury 2.5"
       },
       "line": {
-        "ca": "Inception Labs ha publicat Mercury 2.5, un model de difusió que escriu text en paral·lel i afirma una qualitat de nivell Haiku 4.5 a més de 1.100 tokens per segon.",
-        "es": "Inception Labs publicó Mercury 2.5, un modelo de difusión que escribe texto en paralelo y afirma una calidad de nivel Haiku 4.5 a más de 1.100 tokens por segundo.",
-        "en": "Inception Labs released Mercury 2.5, a diffusion model writing text in parallel, claiming Haiku 4.5-level quality at 1,100+ tokens per second."
+        "es": "Inception Labs publicó Mercury 2.5, un modelo de difusión que escribe texto en paralelo y afirma una calidad de nivel Haiku 4.5 a más de 1.100 tokens por segundo."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://suno.com/blog/introducing-v6",
       "title": {
-        "ca": "Suno publica la família de models de música v6",
-        "es": "Suno publica la familia de modelos de música v6",
-        "en": "Suno releases v6 music model family"
+        "es": "Suno publica la familia de modelos de música v6"
       },
       "line": {
-        "ca": "Suno diu que v6 és 5 vegades més ràpid que v5.5 amb més fidelitat, i pot editar seccions, fer mashups de cançons i intercanviar lletres en anglès planer.",
-        "es": "Suno dice que v6 es 5 veces más rápido que v5.5 con mayor fidelidad, y puede editar secciones, hacer mashups de canciones e intercambiar letras en inglés sencillo.",
-        "en": "Suno says v6 is 5x faster than v5.5 with higher fidelity, and can edit sections, mash songs and swap lyrics in plain English."
+        "es": "Suno dice que v6 es 5 veces más rápido que v5.5 con mayor fidelidad, y puede editar secciones, hacer mashups de canciones e intercambiar letras en inglés sencillo."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://www.semafor.com/article/09/09/2026/ai-researcher-andrew-tulloch-is-leaving-meta",
       "title": {
-        "ca": "Andrew Tulloch deixa Meta per Anthropic",
-        "es": "Andrew Tulloch deja Meta por Anthropic",
-        "en": "Andrew Tulloch leaves Meta for Anthropic"
+        "es": "Andrew Tulloch deja Meta por Anthropic"
       },
       "line": {
-        "ca": "El cofundador de Thinking Machines es trasllada a Anthropic mesos després d'haver rebutjat presumptament un paquet de 1.500 milions de dòlars de Meta i després signar igualment.",
-        "es": "El cofundador de Thinking Machines se traslada a Anthropic meses después de haber rechazado presuntamente un paquete de 1.500 millones de dólares de Meta y luego firmar de todos modos.",
-        "en": "The Thinking Machines co-founder moves to Anthropic months after reportedly rejecting a $1.5B Meta package and then signing anyway."
+        "es": "El cofundador de Thinking Machines se traslada a Anthropic meses después de haber rechazado presuntamente un paquete de 1.500 millones de dólares de Meta y luego firmar de todos modos."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-chatgpt-financial-services/",
       "title": {
-        "ca": "OpenAI llança ChatGPT per a serveis financers",
-        "es": "OpenAI lanza ChatGPT para servicios financieros",
-        "en": "OpenAI launches ChatGPT for financial services"
+        "es": "OpenAI lanza ChatGPT para servicios financieros"
       },
       "line": {
-        "ca": "La versió per a serveis financers de ChatGPT Work combina GPT-6 Astra amb dades premium integrades de proveïdors populars.",
-        "es": "La versión para servicios financieros de ChatGPT Work combina GPT-6 Astra con datos premium integrados de proveedores populares.",
-        "en": "The financial-services version of ChatGPT Work combines GPT-6 Astra with built-in premium data from popular providers."
+        "es": "La versión para servicios financieros de ChatGPT Work combina GPT-6 Astra con datos premium integrados de proveedores populares."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://x.com/thsottiaux/status/2098113585683808624",
       "title": {
-        "ca": "OpenAI pausa les subscripcions Pro a causa de la demanda d'Astra",
-        "es": "OpenAI pausa las suscripciones Pro debido a la demanda de Astra",
-        "en": "OpenAI pauses Pro subscriptions due to Astra demand"
+        "es": "OpenAI pausa las suscripciones Pro debido a la demanda de Astra"
       },
       "line": {
-        "ca": "OpenAI ha pausat les subscripcions del seu pla Pro de 200 dòlars al mes mentre el model Astra s'implementa en comptes Pro, Plus, Enterprise i Business.",
-        "es": "OpenAI pausó las suscripciones de su plan Pro de 200 dólares al mes mientras el modelo Astra se implementa en cuentas Pro, Plus, Enterprise y Business.",
-        "en": "OpenAI paused subscriptions for its $200-per-month Pro plan as the Astra model rolls out to Pro, Plus, Enterprise and Business accounts."
+        "es": "OpenAI pausó las suscripciones de su plan Pro de 200 dólares al mes mientras el modelo Astra se implementa en cuentas Pro, Plus, Enterprise y Business."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://cognition.com/blog/swe-2",
       "title": {
-        "ca": "Cognition presenta el model de codificació SWE-2",
-        "es": "Cognition presenta el modelo de codificación SWE-2",
-        "en": "Cognition introduces SWE-2 coding model"
+        "es": "Cognition presenta el modelo de codificación SWE-2"
       },
       "line": {
-        "ca": "SWE-2 aconsegueix un 50,0% a FrontierCode 1.1 Main1 sent un 64% més barat, superant SWE-1.7 i Grok 4.6 en puntuació i cost.",
-        "es": "SWE-2 logra un 50,0% en FrontierCode 1.1 Main1 siendo un 64% más barato, superando a SWE-1.7 y Grok 4.6 en puntuación y coste.",
-        "en": "SWE-2 achieves 50.0% on FrontierCode 1.1 Main1 while being 64% cheaper, beating SWE-1.7 and Grok 4.6 on score and cost."
+        "es": "SWE-2 logra un 50,0% en FrontierCode 1.1 Main1 siendo un 64% más barato, superando a SWE-1.7 y Grok 4.6 en puntuación y coste."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://www.reuters.com/world/anthropic-ipo-launch-shifts-toward-mid-october-sources-say-2026-09-04/",
       "title": {
-        "ca": "Es preveu que el màrqueting de l'OPV d'Anthropic comenci a mitjans d'octubre",
-        "es": "Se espera que el marketing de la OPV de Anthropic comience a mediados de octubre",
-        "en": "Anthropic IPO marketing expected to start mid-October"
+        "es": "Se espera que el marketing de la OPV de Anthropic comience a mediados de octubre"
       },
       "line": {
-        "ca": "Es preveu que Anthropic completi la seva cotització en OPV dies abans de les eleccions de mig mandat dels Estats Units, amb el fullet informatiu probablement publicat a finals de setembre.",
-        "es": "Se espera que Anthropic complete su cotización en OPV días antes de las elecciones de medio mandato de Estados Unidos, con el folleto informativo probablemente publicado a finales de septiembre.",
-        "en": "Anthropic is expected to complete its IPO listing days before the US midterm elections, with the prospectus likely released in late September."
+        "es": "Se espera que Anthropic complete su cotización en OPV días antes de las elecciones de medio mandato de Estados Unidos, con el folleto informativo probablemente publicado a finales de septiembre."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://www.reuters.com/legal/litigation/us-china-gear-up-mid-september-ai-safety-dialogue-2026-09-04/",
       "title": {
-        "ca": "Es diu que els Estats Units i la Xina planegen converses sobre seguretat de la IA per a mitjans de setembre",
-        "es": "Se dice que Estados Unidos y China planean conversaciones sobre seguridad de la IA para mediados de septiembre",
-        "en": "US and China reportedly plan AI safety talks for mid-September"
+        "es": "Se dice que Estados Unidos y China planean conversaciones sobre seguridad de la IA para mediados de septiembre"
       },
       "line": {
-        "ca": "Els temes presumptament inclouen el monitoratge de ciberatacs amb IA i la destil·lació de models.",
-        "es": "Los temas presuntamente incluyen el monitoreo de ciberataques con IA y la destilación de modelos.",
-        "en": "Topics reportedly include AI cyberattack monitoring and model distillation."
+        "es": "Los temas presuntamente incluyen el monitoreo de ciberataques con IA y la destilación de modelos."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://x.com/JensenHuang/status/2096700264569090384?s=20",
       "title": {
-        "ca": "Jensen Huang diu que l'AGI ha arribat, citant l'entrenament del model d'OpenAI",
-        "es": "Jensen Huang dice que la AGI ha llegado, citando el entrenamiento del modelo de OpenAI",
-        "en": "Jensen Huang says AGI has arrived, citing OpenAI model training"
+        "es": "Jensen Huang dice que la AGI ha llegado, citando el entrenamiento del modelo de OpenAI"
       },
       "line": {
-        "ca": "Huang va assenyalar l'entrenament del model més nou d'OpenAI amb aproximadament 100.000 xips Nvidia dies després de 89.000 milions de dòlars en vendes trimestrals de maquinari d'IA.",
-        "es": "Huang señaló el entrenamiento del modelo más nuevo de OpenAI con aproximadamente 100.000 chips Nvidia días después de 89.000 millones de dólares en ventas trimestrales de hardware de IA.",
-        "en": "Huang pointed to OpenAI's newest model training on roughly 100,000 Nvidia chips days after $89 billion in quarterly AI hardware sales."
+        "es": "Huang señaló el entrenamiento del modelo más nuevo de OpenAI con aproximadamente 100.000 chips Nvidia días después de 89.000 millones de dólares en ventas trimestrales de hardware de IA."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://thenextweb.com/news/openai-astra-arc-agi-3-harness-62-7-vs-99-9-benchmark-revisions",
       "title": {
-        "ca": "La puntuació ARC-AGI-3 d'OpenAI va venir de l'arnès, no del model",
-        "es": "La puntuación ARC-AGI-3 de OpenAI vino del arnés, no del modelo",
-        "en": "OpenAI's ARC-AGI-3 score came from harness, not model"
+        "es": "La puntuación ARC-AGI-3 de OpenAI vino del arnés, no del modelo"
       },
       "line": {
-        "ca": "Executar el mateix model a través del programari propi del benchmark va puntuar un 62,7% enfront del 99,9% reclamat per OpenAI, amb la diferència atribuïda a l'bastiment d'OpenAI.",
-        "es": "Ejecutar el mismo modelo a través del software propio del benchmark puntuó un 62,7% frente al 99,9% reclamado por OpenAI, con la diferencia atribuida al andamiaje de OpenAI.",
-        "en": "Running the same model through the benchmark's own software scored 62.7% versus OpenAI's claimed 99.9%, with the gap attributed to OpenAI's scaffolding."
+        "es": "Ejecutar el mismo modelo a través del software propio del benchmark puntuó un 62,7% frente al 99,9% reclamado por OpenAI, con la diferencia atribuida al andamiaje de OpenAI."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://thenextweb.com/news/every-binding-ai-review-washington-has-proposed-has-come-back-voluntary-zuckerberg-reportedly-rang-trump-about-the-latest-one",
       "title": {
-        "ca": "Es diu que Zuckerberg va trucar a Trump sobre un regulador nacional d'IA",
-        "es": "Se dice que Zuckerberg llamó a Trump sobre un regulador nacional de IA",
-        "en": "Zuckerberg reportedly called Trump about national AI regulator"
+        "es": "Se dice que Zuckerberg llamó a Trump sobre un regulador nacional de IA"
       },
       "line": {
-        "ca": "Mark Zuckerberg va expressar la seva preocupació a l'agost que els nomenats per a un regulador nacional d'IA haurien de reflectir l'enfocament de mà estesa del president.",
-        "es": "Mark Zuckerberg expresó su preocupación en agosto de que los nombrados para un regulador nacional de IA deberían reflejar el enfoque de mano ligera del presidente.",
-        "en": "Mark Zuckerberg raised concerns in August that appointees to a national AI regulator should reflect the president's light-touch approach."
+        "es": "Mark Zuckerberg expresó su preocupación en agosto de que los nombrados para un regulador nacional de IA deberían reflejar el enfoque de mano ligera del presidente."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://openai.com/index/an-alien-mind/",
       "title": {
-        "ca": "El científic en cap d'OpenAI adverteix que l'alineació va per darrere de l'acceleració de la recerca",
-        "es": "El científico jefe de OpenAI advierte que la alineación va por detrás de la aceleración de la investigación",
-        "en": "OpenAI chief scientist warns alignment lags behind research acceleration"
+        "es": "El científico jefe de OpenAI advierte que la alineación va por detrás de la aceleración de la investigación"
       },
       "line": {
-        "ca": "Jakub Pachocki ha dit que el progrés podria conduir cap a l'automillora recursiva mentre l'alineació i el monitoratge encara van per darrere.",
-        "es": "Jakub Pachocki dijo que el progreso podría conducir hacia la automillora recursiva mientras la alineación y el monitoreo aún van por detrás.",
-        "en": "Jakub Pachocki said progress could lead toward recursive self-improvement while alignment and monitoring still lag."
+        "es": "Jakub Pachocki dijo que el progreso podría conducir hacia la automillora recursiva mientras la alineación y el monitoreo aún van por detrás."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://openai.com/index/research-acceleration-view-inside-openai/",
       "title": {
-        "ca": "OpenAI detalla l'ús intern d'agents de codificació en la recerca",
-        "es": "OpenAI detalla el uso interno de agentes de codificación en la investigación",
-        "en": "OpenAI details internal use of coding agents in research"
+        "es": "OpenAI detalla el uso interno de agentes de codificación en la investigación"
       },
       "line": {
-        "ca": "OpenAI diu que els seus agents de codificació registren 3,1 dies de feina per dia de feina humà i que ha assolit el seu objectiu d'intern de recerca automatitzat.",
-        "es": "OpenAI dice que sus agentes de codificación registran 3,1 días de trabajo por día de trabajo humano y que ha alcanzado su objetivo de becario de investigación automatizado.",
-        "en": "OpenAI says its coding agents log 3.1 workdays per human workday and that it has reached its automated research intern goal."
+        "es": "OpenAI dice que sus agentes de codificación registran 3,1 días de trabajo por día de trabajo humano y que ha alcanzado su objetivo de becario de investigación automatizado."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.nature.com/articles/s41587-026-03286-y",
       "title": {
-        "ca": "El rentosertib dissenyat per IA d'Insilico va fer baixar els sis rellotges de l'envelliment",
-        "es": "El rentosertib diseñado por IA de Insilico hizo bajar los seis relojes del envejecimiento",
-        "en": "Insilico's AI-designed rentosertib moved all six aging clocks lower"
+        "es": "El rentosertib diseñado por IA de Insilico hizo bajar los seis relojes del envejecimiento"
       },
       "line": {
-        "ca": "El rentosertib dissenyat per IA d'Insilico va fer baixar els sis rellotges biològics de l'envelliment, tot i que l'anàlisi no pot provar que frenés l'envelliment en si.",
-        "es": "El rentosertib diseñado por IA de Insilico hizo bajar los seis relojes biológicos del envejecimiento, aunque el análisis no puede probar que frenara el envejecimiento en sí.",
-        "en": "Insilico's AI-designed rentosertib moved all six biological-aging clocks lower, though the analysis cannot prove it slowed aging itself."
+        "es": "El rentosertib diseñado por IA de Insilico hizo bajar los seis relojes biológicos del envejecimiento, aunque el análisis no puede probar que frenara el envejecimiento en sí."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-09-07/bytedance-founder-joins-ai-elite-in-race-to-perfect-world-models",
       "title": {
-        "ca": "El fundador de ByteDance dirigeix personalment un nou model mundial d'IA",
-        "es": "El fundador de ByteDance dirige personalmente un nuevo modelo mundial de IA",
-        "en": "ByteDance founder personally steering new AI world model"
+        "es": "El fundador de ByteDance dirige personalmente un nuevo modelo mundial de IA"
       },
       "line": {
-        "ca": "El model mundial per a entorns virtuals en temps real té com a objectiu llançar-se tan aviat com el mes que ve, desafiant Meta i Apple.",
-        "es": "El modelo mundial para entornos virtuales en tiempo real tiene como objetivo lanzarse tan pronto como el próximo mes, desafiando a Meta y Apple.",
-        "en": "The world model for real-time virtual environments aims to launch as soon as next month, challenging Meta and Apple."
+        "es": "El modelo mundial para entornos virtuales en tiempo real tiene como objetivo lanzarse tan pronto como el próximo mes, desafiando a Meta y Apple."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://huggingface.co/openbmb/MiniCPM5-2B",
       "title": {
-        "ca": "OpenBMB allibera el model MiniCPM5-2B per a agents en dispositiu",
-        "es": "OpenBMB libera el modelo MiniCPM5-2B para agentes en dispositivo",
-        "en": "OpenBMB open-sources MiniCPM5-2B model for on-device agents"
+        "es": "OpenBMB libera el modelo MiniCPM5-2B para agentes en dispositivo"
       },
       "line": {
-        "ca": "El model de 2.000 milions de paràmetres ocupa el primer lloc entre els models oberts de menys de 4.000 milions de paràmetres a l'Intelligence Index d'AA.",
-        "es": "El modelo de 2.000 millones de parámetros ocupa el primer lugar entre los modelos abiertos de menos de 4.000 millones de parámetros en el Intelligence Index de AA.",
-        "en": "The 2B-parameter model ranks first among open models under 4B parameters on AA's Intelligence Index."
+        "es": "El modelo de 2.000 millones de parámetros ocupa el primer lugar entre los modelos abiertos de menos de 4.000 millones de parámetros en el Intelligence Index de AA."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/09/08/qualcomm-amazon-data-center-infrastructure-deal.html",
       "title": {
-        "ca": "Qualcomm i Amazon tanquen un acord per a xips d'inferència d'IA personalitzats",
-        "es": "Qualcomm y Amazon cierran un acuerdo para chips de inferencia de IA personalizados",
-        "en": "Qualcomm and Amazon strike deal for custom AI inference chips"
+        "es": "Qualcomm y Amazon cierran un acuerdo para chips de inferencia de IA personalizados"
       },
       "line": {
-        "ca": "L'acord de diverses generacions cobreix xips d'inferència d'IA personalitzats i connectivitat d'alta velocitat per als centres de dades d'AWS.",
-        "es": "El acuerdo de varias generaciones cubre chips de inferencia de IA personalizados y conectividad de alta velocidad para los centros de datos de AWS.",
-        "en": "The multi-generation deal covers custom AI inference chips and high-speed connectivity for AWS data centers."
+        "es": "El acuerdo de varias generaciones cubre chips de inferencia de IA personalizados y conectividad de alta velocidad para los centros de datos de AWS."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/09/09/google-finland-ai-infrastructure-investment.html",
       "title": {
-        "ca": "Google planeja més de 13.000 milions de dòlars d'inversió en infraestructura d'IA a Finlàndia",
-        "es": "Google planea más de 13.000 millones de dólares de inversión en infraestructura de IA en Finlandia",
-        "en": "Google plans more than $13 billion AI infrastructure investment in Finland"
+        "es": "Google planea más de 13.000 millones de dólares de inversión en infraestructura de IA en Finlandia"
       },
       "line": {
-        "ca": "Google planeja invertir més de 13.000 milions de dòlars en centres de dades d'IA a Finlàndia.",
-        "es": "Google planea invertir más de 13.000 millones de dólares en centros de datos de IA en Finlandia.",
-        "en": "Google plans to invest more than $13 billion in AI data centers in Finland."
+        "es": "Google planea invertir más de 13.000 millones de dólares en centros de datos de IA en Finlandia."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/institute/econ-scenarios",
       "title": {
-        "ca": "Anthropic publica els escenaris de 2030 Economy Explorer",
-        "es": "Anthropic publica los escenarios de 2030 Economy Explorer",
-        "en": "Anthropic releases 2030 Economy Explorer scenarios"
+        "es": "Anthropic publica los escenarios de 2030 Economy Explorer"
       },
       "line": {
-        "ca": "L'eina interactiva permet als usuaris navegar per escenaris modests, substancials i extrems de com la IA podria remodelar l'economia el 2030.",
-        "es": "La herramienta interactiva permite a los usuarios navegar por escenarios modestos, sustanciales y extremos de cómo la IA podría remodelar la economía en 2030.",
-        "en": "The interactive tool lets users click through modest, substantial and extreme scenarios for how AI could reshape the economy by 2030."
+        "es": "La herramienta interactiva permite a los usuarios navegar por escenarios modestos, sustanciales y extremos de cómo la IA podría remodelar la economía en 2030."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
       "title": {
-        "ca": "OpenAI llança GPT-Live-1 per a agents de veu full-duplex",
-        "es": "OpenAI lanza GPT-Live-1 para agentes de voz full-duplex",
-        "en": "OpenAI launches GPT-Live-1 for full-duplex voice agents"
+        "es": "OpenAI lanza GPT-Live-1 para agentes de voz full-duplex"
       },
       "line": {
-        "ca": "El model està disponible a l'API d'OpenAI a 0,05 dòlars per minut i afegeix veu full-duplex, gestió d'interrupcions i 12 opcions de veu.",
-        "es": "El modelo está disponible en la API de OpenAI a 0,05 dólares por minuto y añade voz full-duplex, gestión de interrupciones y 12 opciones de voz.",
-        "en": "The model is available in the OpenAI API at $0.05 per minute and adds full-duplex speech, interruption handling and 12 voice options."
+        "es": "El modelo está disponible en la API de OpenAI a 0,05 dólares por minuto y añade voz full-duplex, gestión de interrupciones y 12 opciones de voz."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-the-agents-api/",
       "title": {
-        "ca": "OpenAI llança l'API d'Agents en beta pública",
-        "es": "OpenAI lanza la API de Agentes en beta pública",
-        "en": "OpenAI launches Agents API in public beta"
+        "es": "OpenAI lanza la API de Agentes en beta pública"
       },
       "line": {
-        "ca": "L'API dona als desenvolupadors accés a l'arnès d'agents gestionat i la infraestructura darrere de Codex, que gestiona context, eines, subagents, fitxers i entorns de codi.",
-        "es": "La API da a los desarrolladores acceso al arnés de agentes gestionado y la infraestructura detrás de Codex, que gestiona contexto, herramientas, subagentes, archivos y entornos de código.",
-        "en": "The API gives developers access to the managed agent harness and infrastructure behind Codex, handling context, tools, subagents, files and code environments."
+        "es": "La API da a los desarrolladores acceso al arnés de agentes gestionado y la infraestructura detrás de Codex, que gestiona contexto, herramientas, subagentes, archivos y entornos de código."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://cohere.com/blog/north-small-translate",
       "title": {
-        "ca": "Es publica el model de pesos oberts North Small Translate",
-        "es": "Se publica el modelo de pesos abiertos North Small Translate",
-        "en": "North Small Translate open-weights model released"
+        "es": "Se publica el modelo de pesos abiertos North Small Translate"
       },
       "line": {
-        "ca": "El llançament de recerca té 25.000 milions de paràmetres actius i 218.000 milions de paràmetres totals i està especialitzat en traducció automàtica en 50 llengües.",
-        "es": "El lanzamiento de investigación tiene 25.000 millones de parámetros activos y 218.000 millones de parámetros totales y está especializado en traducción automática en 50 idiomas.",
-        "en": "The research release has 25 billion active parameters and 218 billion total parameters and is specialized for machine translation across 50 languages."
+        "es": "El lanzamiento de investigación tiene 25.000 millones de parámetros activos y 218.000 millones de parámetros totales y está especializado en traducción automática en 50 idiomas."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://www.reuters.com/legal/transactional/bytedance-secures-296-billion-loan-ai-push-sources-say-2026-09-04/",
       "title": {
-        "ca": "ByteDance assegura un préstec de 29.600 milions de dòlars a tres anys per a l'expansió de la IA",
-        "es": "ByteDance asegura un préstamo de 29.600 millones de dólares a tres años para la expansión de la IA",
-        "en": "ByteDance secures $29.6B three-year loan for AI expansion"
+        "es": "ByteDance asegura un préstamo de 29.600 millones de dólares a tres años para la expansión de la IA"
       },
       "line": {
-        "ca": "Es preveu que bona part del préstec financiï l'expansió internacional d'IA i centres de dades.",
-        "es": "Se espera que buena parte del préstamo financie la expansión internacional de IA y centros de datos.",
-        "en": "Much of the loan is expected to fund overseas AI and data-center expansion."
+        "es": "Se espera que buena parte del préstamo financie la expansión internacional de IA y centros de datos."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-09-04/deepseek-plans-big-huawei-ai-chip-order-to-power-new-data-center",
       "title": {
-        "ca": "DeepSeek planeja comprar almenys 160.000 xips Huawei Ascend 950DT",
-        "es": "DeepSeek planea comprar al menos 160.000 chips Huawei Ascend 950DT",
-        "en": "DeepSeek plans to buy at least 160K Huawei Ascend 950DT chips"
+        "es": "DeepSeek planea comprar al menos 160.000 chips Huawei Ascend 950DT"
       },
       "line": {
-        "ca": "Els xips alimentarien un nou centre de dades a Mongòlia Interior.",
-        "es": "Los chips alimentarían un nuevo centro de datos en Mongolia Interior.",
-        "en": "The chips would power a new data center in Inner Mongolia."
+        "es": "Los chips alimentarían un nuevo centro de datos en Mongolia Interior."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://blogs.windows.com/windowsdeveloper/2026/09/04/announcing-project-zenith-the-ready-to-code-windows-experience/",
       "title": {
-        "ca": "Microsoft anuncia Project Zenith per executar models d'IA de més de 30.000 milions localment",
-        "es": "Microsoft anuncia Project Zenith para ejecutar modelos de IA de más de 30.000 millones localmente",
-        "en": "Microsoft announces Project Zenith for running 30B+ AI models locally"
+        "es": "Microsoft anuncia Project Zenith para ejecutar modelos de IA de más de 30.000 millones localmente"
       },
       "line": {
-        "ca": "Project Zenith és una configuració de Windows dissenyada per a PC de 64 GB o més que poden executar models d'IA grans en dispositiu.",
-        "es": "Project Zenith es una configuración de Windows diseñada para PC de 64 GB o más que pueden ejecutar modelos de IA grandes en dispositivo.",
-        "en": "Project Zenith is a Windows setup built for 64GB+ PCs that can run large AI models on-device."
+        "es": "Project Zenith es una configuración de Windows diseñada para PC de 64 GB o más que pueden ejecutar modelos de IA grandes en dispositivo."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://www.nvidia.com/en-gb/ai-on-rtx/personal-ai-router/",
       "title": {
-        "ca": "NVIDIA PAIR reparteix tasques d'IA locals entre ordinadors en xarxa",
-        "es": "NVIDIA PAIR reparte tareas de IA locales entre computadoras en red",
-        "en": "NVIDIA PAIR spreads local AI jobs across networked computers"
+        "es": "NVIDIA PAIR reparte tareas de IA locales entre computadoras en red"
       },
       "line": {
-        "ca": "PAIR permet que màquines sobrants en una xarxa funcionin com un petit clúster domèstic per a tasques d'IA locals.",
-        "es": "PAIR permite que máquinas sobrantes en una red funcionen como un pequeño clúster doméstico para tareas de IA locales.",
-        "en": "PAIR lets spare machines on a network work like a small home cluster for local AI tasks."
+        "es": "PAIR permite que máquinas sobrantes en una red funcionen como un pequeño clúster doméstico para tareas de IA locales."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://ads.openai.com/",
       "title": {
-        "ca": "OpenAI llança ChatGPT Ads",
-        "es": "OpenAI lanza ChatGPT Ads",
-        "en": "OpenAI launches ChatGPT Ads"
+        "es": "OpenAI lanza ChatGPT Ads"
       },
       "line": {
-        "ca": "Les empreses poden comprar ubicacions dins de les converses de ChatGPT mentre la gent compara opcions.",
-        "es": "Las empresas pueden comprar ubicaciones dentro de las conversaciones de ChatGPT mientras la gente compara opciones.",
-        "en": "Businesses can buy placements inside ChatGPT conversations while people compare options."
+        "es": "Las empresas pueden comprar ubicaciones dentro de las conversaciones de ChatGPT mientras la gente compara opciones."
       }
     }
   ]

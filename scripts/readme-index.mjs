@@ -1,16 +1,15 @@
-// Regenera l'índex de setmanes del README. Només en local (`npm run index`):
-// Actions no pot fer commit i la canonada no el necessita.
+// Regenera el índice de semanas del README. Solo en local (`npm run index`).
 import fs from 'node:fs';
 import { setmanes } from '../src/lib/dades.js';
 
 const linies = setmanes().map(
   (s) =>
-    `- [${s.week} · ${s.from} – ${s.to}](https://jrbayguade.github.io/ai-weekly/ca/setmana/${s.week}/) — ${s.items[0]?.title.en ?? ''}`,
+    `- [${s.week} · ${s.from} – ${s.to}](semana/${s.week}/) — ${s.items[0]?.title.es ?? ''}`,
 );
 const cos = linies.length ? `${linies.join('\n')}\n` : '';
 const r = fs.readFileSync('README.md', 'utf8');
 if (!/<!-- index -->[\s\S]*<!-- \/index -->/.test(r)) {
-  throw new Error('README.md no té els marcadors <!-- index --> / <!-- /index -->');
+  throw new Error('README.md no tiene los marcadores <!-- index --> / <!-- /index -->');
 }
 fs.writeFileSync(
   'README.md',

@@ -1,13 +1,9 @@
 ---
-import { T, urlAbout, ISSUES, AUTOR, BASE } from '../lib/i18n.js';
-import { subs } from '../lib/dades.js';
-import Subscriu from './Subscriu.astro';
-const { lang } = Astro.props;
-const config = subs();
+import { T, COPYRIGHT, urlPrivacitat } from '../lib/textos.js';
 ---
 <footer class="peu">
-  <span>{T[lang].peu}</span>
-  <span><a href={urlAbout(lang)}>{T[lang].aboutTitol}</a> · <a href={`${ISSUES}/new/choose`}>{T[lang].suggeriments}</a> · {config && <><a href="#subscriu" data-subscriu>{T[lang].subsPeu}</a> · </>}<a href="https://github.com/jrbayguade/ai-weekly">GitHub</a> · <a href={AUTOR.url} rel="me noopener" target="_blank">{AUTOR.nom}</a></span>
+  <nav aria-label="Enlaces del pie">
+    <a href={urlPrivacitat()}>{T.privacitatTitol}</a>
+  </nav>
+  <p class="copyright">{COPYRIGHT}</p>
 </footer>
-{config && <Subscriu {lang} {config} />}
-{config && <script is:inline src={`${BASE}/subscriu.js`} defer></script>}

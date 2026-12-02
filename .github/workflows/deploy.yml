@@ -2,6 +2,16 @@ name: Deploy
 on:
   push:
     branches: [main]
+    paths:
+      - 'src/**'
+      - 'public/**'
+      - 'data/weeks/**'
+      - 'data/empresas.json'
+      - 'data/fuentes.json'
+      - 'astro.config.mjs'
+      - 'package.json'
+      - 'package-lock.json'
+      - '.github/workflows/deploy.yml'
   workflow_dispatch:
 permissions:
   contents: read
@@ -18,6 +28,29 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - name: Configurar rutas de Pages
+        shell: bash
+        env:
+          REPO: ${{ github.event.repository.name }}
+          OWNER: ${{ github.repository_owner }}
+          BASE_OVERRIDE: ${{ vars.ASTRO_BASE }}
+          SITE_OVERRIDE: ${{ vars.ASTRO_SITE }}
+        run: |
+          set -euo pipefail
+          if [[ -n "${BASE_OVERRIDE:-}" ]]; then
+            base="$BASE_OVERRIDE"
+          elif [[ "$REPO" == *.github.io ]]; then
+            base="/"
+          else
+            base="/$REPO"
+          fi
+          if [[ -n "${SITE_OVERRIDE:-}" ]]; then
+            site="$SITE_OVERRIDE"
+          else
+            site="https://${OWNER}.github.io"
+          fi
+          echo "ASTRO_BASE=$base" >> "$GITHUB_ENV"
+          echo "ASTRO_SITE=$site" >> "$GITHUB_ENV"
       - run: npm test
       - run: npm run build
       - uses: actions/upload-pages-artifact@v3

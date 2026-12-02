@@ -2,8 +2,8 @@
   "week": "2026-28",
   "from": "2026-07-06",
   "to": "2026-07-12",
-  "newsletters": 7,
-  "candidates": 253,
+  "fuentes": 7,
+  "candidatas": 253,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://about.fb.com/news/2026/07/introducing-muse-image-meta-ai/",
       "title": {
-        "ca": "Meta llança Muse Image per a la generació d'imatges amb IA",
-        "es": "Meta lanza Muse Image para la generación de imágenes con IA",
-        "en": "Meta launches Muse Image for AI image generation"
+        "es": "Meta lanza Muse Image para la generación de imágenes con IA"
       },
       "line": {
-        "ca": "Meta ha llançat Muse Image, un model d'IA per generar imatges, disponible a Meta AI i integrat amb Instagram i WhatsApp.",
-        "es": "Meta ha lanzado Muse Image, un modelo de IA para generar imágenes, disponible en Meta AI e integrado con Instagram y WhatsApp.",
-        "en": "Meta launched Muse Image, an AI model for generating visuals, available in Meta AI and integrated with Instagram and WhatsApp."
+        "es": "Meta ha lanzado Muse Image, un modelo de IA para generar imágenes, disponible en Meta AI e integrado con Instagram y WhatsApp."
       },
       "og": {
-        "ca": "Meta llança Muse Image per generar imatges",
-        "es": "Meta lanza Muse Image para generar imágenes",
-        "en": "Meta launches Muse Image for AI image generation"
+        "es": "Meta lanza Muse Image para generar imágenes"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://x.ai/news/grok-4-5",
       "title": {
-        "ca": "xAI publica Grok 4.5, model de codi i oficina",
-        "es": "xAI publica Grok 4.5, modelo de código y oficina",
-        "en": "xAI releases Grok 4.5 coding and office-work model"
+        "es": "xAI publica Grok 4.5, modelo de código y oficina"
       },
       "line": {
-        "ca": "Grok 4.5 és el nou model insígnia de codificació i treball d'oficina de xAI, creat amb Cursor, i es pot provar gratuïtament a Grok Build durant un temps limitat.",
-        "es": "Grok 4.5 es el nuevo modelo insignia de codificación y trabajo de oficina de xAI, creado con Cursor, y se puede probar gratis en Grok Build durante un tiempo limitado.",
-        "en": "Grok 4.5 is xAI's new flagship coding and office-work model, built with Cursor, and it's free to try in Grok Build for a limited time."
+        "es": "Grok 4.5 es el nuevo modelo insignia de codificación y trabajo de oficina de xAI, creado con Cursor, y se puede probar gratis en Grok Build durante un tiempo limitado."
       },
       "og": {
-        "ca": "xAI publica Grok 4.5 per codi i oficina",
-        "es": "xAI lanza Grok 4.5 para código y oficina",
-        "en": "xAI releases Grok 4.5 coding and office-work model"
+        "es": "xAI lanza Grok 4.5 para código y oficina"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://openai.com/index/introducing-gpt-live/",
       "title": {
-        "ca": "GPT-Live d'OpenAI fa full-duplex ChatGPT Voice",
-        "es": "GPT-Live de OpenAI hace full-duplex ChatGPT Voice",
-        "en": "OpenAI's GPT-Live makes ChatGPT Voice full-duplex"
+        "es": "GPT-Live de OpenAI hace full-duplex ChatGPT Voice"
       },
       "line": {
-        "ca": "ChatGPT Voice pot escoltar mentre parla, cosa que fa que les tutories, el joc de rol, la traducció i les pluges d'idees en directe se sentin com una interfície sempre activa.",
-        "es": "ChatGPT Voice puede escuchar mientras habla, lo que hace que las tutorías, el juego de rol, la traducción y las lluvias de ideas en directo se sientan como una interfaz siempre activa.",
-        "en": "ChatGPT Voice can listen while it talks, making tutoring, role-play, translation, and live brainstorming feel like an always-on interface."
+        "es": "ChatGPT Voice puede escuchar mientras habla, lo que hace que las tutorías, el juego de rol, la traducción y las lluvias de ideas en directo se sientan como una interfaz siempre activa."
       },
       "og": {
-        "ca": "GPT-Live fa ChatGPT Voice full-duplex",
-        "es": "GPT-Live hace ChatGPT Voice full-duplex",
-        "en": "OpenAI's GPT-Live makes ChatGPT Voice full-duplex"
+        "es": "GPT-Live hace ChatGPT Voice full-duplex"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://x.com/trq212/status/2072814903170408784?s=20",
       "title": {
-        "ca": "Anthropic ofereix accés promocional a Claude Fable 5 fins al 12 de juliol",
-        "es": "Anthropic ofrece acceso promocional a Claude Fable 5 hasta el 12 de julio",
-        "en": "Anthropic offers Claude Fable 5 promotional access until July 12"
+        "es": "Anthropic ofrece acceso promocional a Claude Fable 5 hasta el 12 de julio"
       },
       "line": {
-        "ca": "Anthropic ofereix Claude Fable 5 sense cost addicional en els plans Pro, Max, Team i seients Enterprise premium fins al 12 de juliol.",
-        "es": "Anthropic ofrece Claude Fable 5 sin coste adicional en los planes Pro, Max, Team y asientos Enterprise premium hasta el 12 de julio.",
-        "en": "Anthropic is offering Claude Fable 5 at no extra cost on Pro, Max, Team, and premium Enterprise seats until July 12."
+        "es": "Anthropic ofrece Claude Fable 5 sin coste adicional en los planes Pro, Max, Team y asientos Enterprise premium hasta el 12 de julio."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://openai.com/index/gpt-5-6/",
       "title": {
-        "ca": "OpenAI publica GPT-5.6 i l'agent d'escriptori ChatGPT Work",
-        "es": "OpenAI publica GPT-5.6 y el agente de escritorio ChatGPT Work",
-        "en": "OpenAI releases GPT-5.6 and ChatGPT Work desktop agent"
+        "es": "OpenAI publica GPT-5.6 y el agente de escritorio ChatGPT Work"
       },
       "line": {
-        "ca": "OpenAI ha llançat GPT-5.6 en les variants Sol, Terra i Luna i ha reconstruït ChatGPT com un agent de treball d'escriptori per planificar, navegar, gestionar fitxers i produir lliuraments.",
-        "es": "OpenAI ha lanzado GPT-5.6 en las variantes Sol, Terra y Luna y ha reconstruido ChatGPT como un agente de trabajo de escritorio para planificar, navegar, gestionar archivos y producir entregables.",
-        "en": "OpenAI launched GPT-5.6 in Sol, Terra, and Luna variants and rebuilt ChatGPT as a desktop work agent for planning, browsing, files, and deliverables."
+        "es": "OpenAI ha lanzado GPT-5.6 en las variantes Sol, Terra y Luna y ha reconstruido ChatGPT como un agente de trabajo de escritorio para planificar, navegar, gestionar archivos y producir entregables."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://hy.tencent.com/research/hy3",
       "title": {
-        "ca": "Tencent publica Hy3, un model Mixture-of-Experts de 295B paràmetres",
-        "es": "Tencent publica Hy3, un modelo Mixture-of-Experts de 295B parámetros",
-        "en": "Tencent releases Hy3 295B-parameter Mixture-of-Experts model"
+        "es": "Tencent publica Hy3, un modelo Mixture-of-Experts de 295B parámetros"
       },
       "line": {
-        "ca": "Hy3 té 21.000 milions de paràmetres actius i supera models de mida similar; està disponible a Hugging Face i és gratuït a OpenRouter fins al 21 de juliol.",
-        "es": "Hy3 tiene 21.000 millones de parámetros activos y supera a modelos de tamaño similar; está disponible en Hugging Face y es gratis en OpenRouter hasta el 21 de julio.",
-        "en": "Hy3 has 21 billion active parameters and outperforms similar-sized models, available on Hugging Face and free on OpenRouter until July 21."
+        "es": "Hy3 tiene 21.000 millones de parámetros activos y supera a modelos de tamaño similar; está disponible en Hugging Face y es gratis en OpenRouter hasta el 21 de julio."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "http://www.rundown.ai/tools/gemini-managed-agents",
       "title": {
-        "ca": "Google amplia Managed Agents a l'API de Gemini",
-        "es": "Google amplía Managed Agents en la API de Gemini",
-        "en": "Google expands Managed Agents in Gemini API"
+        "es": "Google amplía Managed Agents en la API de Gemini"
       },
       "line": {
-        "ca": "Google ha afegit execució en segon pla, integració remota de servidors MCP, crides a funcions personalitzades i renovació de credencials a Managed Agents de l'API de Gemini.",
-        "es": "Google ha añadido ejecución en segundo plano, integración remota de servidores MCP, llamadas a funciones personalizadas y renovación de credenciales a Managed Agents en la API de Gemini.",
-        "en": "Google added background execution, remote MCP server integration, custom function calling, and credential refreshing to Managed Agents in the Gemini API."
+        "es": "Google ha añadido ejecución en segundo plano, integración remota de servidores MCP, llamadas a funciones personalizadas y renovación de credenciales a Managed Agents en la API de Gemini."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://x.com/claudeai/status/2074525815820169320?s=20",
       "title": {
-        "ca": "Anthropic porta les sessions de Claude Cowork al web i al mòbil",
-        "es": "Anthropic lleva las sesiones de Claude Cowork a la web y al móvil",
-        "en": "Anthropic brings Claude Cowork sessions to web and mobile"
+        "es": "Anthropic lleva las sesiones de Claude Cowork a la web y al móvil"
       },
       "line": {
-        "ca": "Anthropic ha anunciat que les sessions i els fitxers de Claude Cowork seran accessibles des del web i el mòbil, cosa que permet que les tasques de llarga durada continuïn sense un ordinador obert.",
-        "es": "Anthropic ha anunciado que las sesiones y los archivos de Claude Cowork serán accesibles desde la web y el móvil, lo que permite que las tareas de larga duración continúen sin un ordenador abierto.",
-        "en": "Anthropic announced Claude Cowork sessions and files will be accessible across web and mobile, letting long-running tasks continue without an open computer."
+        "es": "Anthropic ha anunciado que las sesiones y los archivos de Claude Cowork serán accesibles desde la web y el móvil, lo que permite que las tareas de larga duración continúen sin un ordenador abierto."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-07-07/microsoft-replaces-openai-anthropic-with-own-ai-in-some-apps",
       "title": {
-        "ca": "Microsoft substitueix els models d'OpenAI i Anthropic pels seus models MAI a les aplicacions d'Office",
-        "es": "Microsoft sustituye los modelos de OpenAI y Anthropic por sus modelos MAI en las aplicaciones de Office",
-        "en": "Microsoft replaces OpenAI and Anthropic models with in-house MAI models in Office apps"
+        "es": "Microsoft sustituye los modelos de OpenAI y Anthropic por sus modelos MAI en las aplicaciones de Office"
       },
       "line": {
-        "ca": "Microsoft utilitza models MAI desenvolupats internament per gestionar desenes de milers de prompts d'IA setmanals en aplicacions com Excel i Outlook per reduir costos.",
-        "es": "Microsoft utiliza modelos MAI desarrollados internamente para gestionar decenas de miles de prompts de IA semanales en aplicaciones como Excel y Outlook para reducir costes.",
-        "en": "Microsoft is using internally built MAI models to handle tens of thousands of weekly AI prompts in apps like Excel and Outlook to cut costs."
+        "es": "Microsoft utiliza modelos MAI desarrollados internamente para gestionar decenas de miles de prompts de IA semanales en aplicaciones como Excel y Outlook para reducir costes."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
       "title": {
-        "ca": "ByteDance presenta el model d'imatge Seedream 5.0 Pro",
-        "es": "ByteDance presenta el modelo de imagen Seedream 5.0 Pro",
-        "en": "ByteDance introduces Seedream 5.0 Pro image model"
+        "es": "ByteDance presenta el modelo de imagen Seedream 5.0 Pro"
       },
       "line": {
-        "ca": "Seedream 5.0 Pro s'adreça al treball de disseny professional amb una representació de text més potent, control de maquetació i edició de precisió.",
-        "es": "Seedream 5.0 Pro se dirige al trabajo de diseño profesional con una representación de texto más potente, control de maquetación y edición de precisión.",
-        "en": "Seedream 5.0 Pro targets professional design work with stronger text rendering, layout control and precision editing."
+        "es": "Seedream 5.0 Pro se dirige al trabajo de diseño profesional con una representación de texto más potente, control de maquetación y edición de precisión."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
       "title": {
-        "ca": "Meta publica Muse Spark 1.1 amb context d'1M de tokens",
-        "es": "Meta publica Muse Spark 1.1 con contexto de 1M de tokens",
-        "en": "Meta releases Muse Spark 1.1 with 1M-token context"
+        "es": "Meta publica Muse Spark 1.1 con contexto de 1M de tokens"
       },
       "line": {
-        "ca": "Meta ha publicat Muse Spark 1.1 a través de la seva nova API pública Meta Model amb context d'1M de tokens, ús d'eines i ordinador, millores en codificació i raonament multimodal.",
-        "es": "Meta ha publicado Muse Spark 1.1 a través de su nueva API pública Meta Model con contexto de 1M de tokens, uso de herramientas y ordenador, mejoras en codificación y razonamiento multimodal.",
-        "en": "Meta released Muse Spark 1.1 through its new public Meta Model API with 1M-token context, tool and computer use, coding gains, and multimodal reasoning."
+        "es": "Meta ha publicado Muse Spark 1.1 a través de su nueva API pública Meta Model con contexto de 1M de tokens, uso de herramientas y ordenador, mejoras en codificación y razonamiento multimodal."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/07/04/alibaba-reportedly-bans-employees-from-using-claude-code/",
       "title": {
-        "ca": "Alibaba presumptament prohibeix als empleats usar Claude Code",
-        "es": "Alibaba presuntamente prohíbe a sus empleados usar Claude Code",
-        "en": "Alibaba reportedly bans employees from using Claude Code"
+        "es": "Alibaba presuntamente prohíbe a sus empleados usar Claude Code"
       },
       "line": {
-        "ca": "Alibaba presumptament ha prohibit al personal l'ús de Claude Code mentre les grans empreses endureixen les normes sobre eines d'IA per a codificació.",
-        "es": "Alibaba presuntamente ha prohibido al personal el uso de Claude Code mientras las grandes empresas endurecen las normas sobre herramientas de IA para codificación.",
-        "en": "Alibaba reportedly barred staff from using Claude Code as large companies tightened rules on AI coding tools."
+        "es": "Alibaba presuntamente ha prohibido al personal el uso de Claude Code mientras las grandes empresas endurecen las normas sobre herramientas de IA para codificación."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/global-workspace",
       "title": {
-        "ca": "Un article de recerca d'Anthropic introdueix l'\"J-space\" en models de llenguatge",
-        "es": "Un artículo de investigación de Anthropic introduce el \"J-space\" en modelos de lenguaje",
-        "en": "Anthropic research paper introduces \"J-space\" in language models"
+        "es": "Un artículo de investigación de Anthropic introduce el \"J-space\" en modelos de lenguaje"
       },
       "line": {
-        "ca": "L'article descriu patrons neuronals interns en Claude que emergeixen durant l'entrenament i permeten monitorar pensaments interns per detectar mal comportament de la IA.",
-        "es": "El artículo describe patrones neuronales internos en Claude que emergen durante el entrenamiento y permiten monitorizar pensamientos internos para detectar mal comportamiento de la IA.",
-        "en": "The paper describes internal neural patterns in Claude that emerge during training and enable monitoring of internal thoughts for AI misbehavior."
+        "es": "El artículo describe patrones neuronales internos en Claude que emergen durante el entrenamiento y permiten monitorizar pensamientos internos para detectar mal comportamiento de la IA."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://x.com/SpaceXAI/status/2074214064746832060?s=20",
       "title": {
-        "ca": "xAI canvia de marca a SpaceXAI",
-        "es": "xAI cambia de marca a SpaceXAI",
-        "en": "xAI rebrands to SpaceXAI"
+        "es": "xAI cambia de marca a SpaceXAI"
       },
       "line": {
-        "ca": "El canvi de marca vincula la divisió d'IA amb la narrativa d'Elon Musk sobre el futur de SpaceX, unint infraestructura espacial i IA.",
-        "es": "El cambio de marca vincula la división de IA con la narrativa de Elon Musk sobre el futuro de SpaceX, uniendo infraestructura espacial e IA.",
-        "en": "The rebranding links the AI division to Elon Musk's narrative about SpaceX's future, tying space infrastructure to AI."
+        "es": "El cambio de marca vincula la división de IA con la narrativa de Elon Musk sobre el futuro de SpaceX, uniendo infraestructura espacial e IA."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://investors.terawulf.com/news-events/press-releases/detail/142/terawulf-announces-anthropic-lease-at-justified-data-campus-and-sale-of-majority-interest-in-abernathy-joint-venture-to-fluidstack",
       "title": {
-        "ca": "TeraWulf signa un arrendament de centre de dades amb Anthropic per 20 anys a Kentucky",
-        "es": "TeraWulf firma un arrendamiento de centro de datos con Anthropic por 20 años en Kentucky",
-        "en": "TeraWulf signs 20-year Anthropic data center lease in Kentucky"
+        "es": "TeraWulf firma un arrendamiento de centro de datos con Anthropic por 20 años en Kentucky"
       },
       "line": {
-        "ca": "S'espera que l'arrendament del campus Justified Data generi uns 19.000 milions de dòlars en ingressos contractats, amb la primera capacitat en línia a finals de 2027.",
-        "es": "Se espera que el arrendamiento del campus Justified Data genere unos 19.000 millones de dólares en ingresos contratados, con la primera capacidad en línea a finales de 2027.",
-        "en": "The Justified Data campus lease is expected to generate roughly $19B in contracted revenue with first capacity online in late 2027."
+        "es": "Se espera que el arrendamiento del campus Justified Data genere unos 19.000 millones de dólares en ingresos contratados, con la primera capacidad en línea a finales de 2027."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://gov-pritzker-newsroom.prezly.com/gov-pritzker-signs-nation-leading-artificial-intelligence-safety-law",
       "title": {
-        "ca": "Illinois signa una llei estatal de seguretat per a IA fronterera",
-        "es": "Illinois firma una ley estatal de seguridad para IA fronteriza",
-        "en": "Illinois signs state frontier AI safety law"
+        "es": "Illinois firma una ley estatal de seguridad para IA fronteriza"
       },
       "line": {
-        "ca": "La llei obliga els grans desenvolupadors a divulgar pràctiques de seguretat, informar d'incidents i sotmetre's a auditories independents a partir de l'1 de gener de 2027.",
-        "es": "La ley obliga a los grandes desarrolladores a divulgar prácticas de seguridad, informar de incidentes y someterse a auditorías independientes a partir del 1 de enero de 2027.",
-        "en": "The law requires major developers to disclose safety practices, report incidents, and face independent audits starting January 1, 2027."
+        "es": "La ley obliga a los grandes desarrolladores a divulgar prácticas de seguridad, informar de incidentes y someterse a auditorías independientes a partir del 1 de enero de 2027."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://www.reuters.com/world/beijing-is-looking-curbing-overseas-access-chinas-top-ai-models-sources-say-2026-07-07/",
       "title": {
-        "ca": "La Xina presumptament estudia restringir l'accés exterior als seus millors models d'IA",
-        "es": "China presuntamente estudia restringir el acceso exterior a sus mejores modelos de IA",
-        "en": "China reportedly weighs restricting overseas access to top AI models"
+        "es": "China presuntamente estudia restringir el acceso exterior a sus mejores modelos de IA"
       },
       "line": {
-        "ca": "Pequín ha discutit limitar l'accés estranger als seus models més avançats, cosa que podria imitar controls d'IA fronterera a l'estil dels Estats Units.",
-        "es": "Pekín ha discutido limitar el acceso extranjero a sus modelos más avanzados, lo que podría imitar controles de IA fronteriza al estilo de Estados Unidos.",
-        "en": "Beijing discussed curbing foreign access to its most advanced models, potentially mirroring U.S.-style frontier AI controls."
+        "es": "Pekín ha discutido limitar el acceso extranjero a sus modelos más avanzados, lo que podría imitar controles de IA fronteriza al estilo de Estados Unidos."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://www.reuters.com/world/china/chinas-deepseek-developing-its-own-ai-chip-sources-say-2026-07-07/",
       "title": {
-        "ca": "DeepSeek planeja fabricar els seus propis xips enmig dels controls d'exportació dels EUA",
-        "es": "DeepSeek planea fabricar sus propios chips en medio de los controles de exportación de EE. UU.",
-        "en": "DeepSeek plans to make its own chips amid US export controls"
+        "es": "DeepSeek planea fabricar sus propios chips en medio de los controles de exportación de EE. UU."
       },
       "line": {
-        "ca": "DeepSeek planeja entrar al negoci del silici, centrant-se en xips d'inferència per a centres de dades per reduir la dependència de Huawei i Nvidia.",
-        "es": "DeepSeek planea entrar en el negocio del silicio, centrándose en chips de inferencia para centros de datos para reducir la dependencia de Huawei y Nvidia.",
-        "en": "DeepSeek is planning to enter the silicon business, focusing on data center inference chips to reduce reliance on Huawei and Nvidia."
+        "es": "DeepSeek planea entrar en el negocio del silicio, centrándose en chips de inferencia para centros de datos para reducir la dependencia de Huawei y Nvidia."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/briefings/exclusive-chinas-minimax-plans-launch-2-7-trillion-parameter-model?rc=a8sc5q",
       "title": {
-        "ca": "MiniMax presumptament treballa en un model de codi obert de 2,7T paràmetres",
-        "es": "MiniMax presuntamente trabaja en un modelo de código abierto de 2,7T parámetros",
-        "en": "MiniMax reportedly working on 2.7T-parameter open-source model"
+        "es": "MiniMax presuntamente trabaja en un modelo de código abierto de 2,7T parámetros"
       },
       "line": {
-        "ca": "MiniMax presumptament treballa en un model de codi obert de 2,7T paràmetres, cosa que afegiria més pressió als preus de la frontera tancada.",
-        "es": "MiniMax presuntamente trabaja en un modelo de código abierto de 2,7T parámetros, lo que añadiría más presión a los precios de la frontera cerrada.",
-        "en": "MiniMax is reportedly working on a 2.7T-parameter open-source model, which would add more pressure to closed frontier pricing."
+        "es": "MiniMax presuntamente trabaja en un modelo de código abierto de 2,7T parámetros, lo que añadiría más presión a los precios de la frontera cerrada."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/07/08/openai-deployment-company-northslope-acquisition",
       "title": {
-        "ca": "Deployment Company d'OpenAI adquirirà Northslope",
-        "es": "Deployment Company de OpenAI adquirirá Northslope",
-        "en": "OpenAI's Deployment Company to acquire Northslope"
+        "es": "Deployment Company de OpenAI adquirirá Northslope"
       },
       "line": {
-        "ca": "Deployment Company d'OpenAI ha acordat comprar Northslope, cosa que dona al laboratori més múscul d'implementació empresarial.",
-        "es": "Deployment Company de OpenAI ha acordado comprar Northslope, lo que da al laboratorio más músculo de implementación empresarial.",
-        "en": "OpenAI's Deployment Company agreed to buy Northslope, giving the lab more enterprise implementation muscle."
+        "es": "Deployment Company de OpenAI ha acordado comprar Northslope, lo que da al laboratorio más músculo de implementación empresarial."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://openai.com/index/separating-signal-from-noise-coding-evaluations/",
       "title": {
-        "ca": "OpenAI troba que un 30% de les tasques de SWE-Bench Pro estan trencades",
-        "es": "OpenAI encuentra que un 30% de las tareas de SWE-Bench Pro están rotas",
-        "en": "OpenAI finds about 30% of SWE-Bench Pro tasks broken"
+        "es": "OpenAI encuentra que un 30% de las tareas de SWE-Bench Pro están rotas"
       },
       "line": {
-        "ca": "L'auditoria d'OpenAI de SWE-Bench Pro va concloure que aproximadament un 30% de les tasques públiques estaven trencades, cosa que distorsiona les avaluacions de codificació.",
-        "es": "La auditoría de OpenAI de SWE-Bench Pro concluyó que aproximadamente un 30% de las tareas públicas estaban rotas, lo que distorsiona las evaluaciones de codificación.",
-        "en": "OpenAI's audit of SWE-Bench Pro concluded roughly 30% of public tasks were broken, distorting coding evaluations."
+        "es": "La auditoría de OpenAI de SWE-Bench Pro concluyó que aproximadamente un 30% de las tareas públicas estaban rotas, lo que distorsiona las evaluaciones de codificación."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://www.rundown.ai/tools/chatgpt-work",
       "title": {
-        "ca": "OpenAI llança l'espai de treball ChatGPT Work amb GPT-5.6",
-        "es": "OpenAI lanza el espacio de trabajo ChatGPT Work con GPT-5.6",
-        "en": "OpenAI launches ChatGPT Work workspace powered by GPT-5.6"
+        "es": "OpenAI lanza el espacio de trabajo ChatGPT Work con GPT-5.6"
       },
       "line": {
-        "ca": "ChatGPT Work reuneix context de les eines d'equip i actua sobre fitxers i aplicacions d'escriptori per produir documents, fulls de càlcul i presentacions.",
-        "es": "ChatGPT Work reúne contexto de las herramientas de equipo y actúa sobre archivos y aplicaciones de escritorio para producir documentos, hojas de cálculo y presentaciones.",
-        "en": "ChatGPT Work gathers context from team tools and acts across files and desktop apps to produce documents, spreadsheets, and presentations."
+        "es": "ChatGPT Work reúne contexto de las herramientas de equipo y actúa sobre archivos y aplicaciones de escritorio para producir documentos, hojas de cálculo y presentaciones."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/reflect-with-claude",
       "title": {
-        "ca": "Anthropic llança els informes d'ús Claude Reflect en beta",
-        "es": "Anthropic lanza los informes de uso Claude Reflect en beta",
-        "en": "Anthropic launches Claude Reflect usage reports in beta"
+        "es": "Anthropic lanza los informes de uso Claude Reflect en beta"
       },
       "line": {
-        "ca": "Claude Reflect mostra informes privats d'ús de Claude i visualitzacions en finestres d'1/3/6/12 mesos, mapeja hàbits al 4D AI Fluency Framework i afegeix recordatoris d'hores de silenci.",
-        "es": "Claude Reflect muestra informes privados de uso de Claude y visualizaciones en ventanas de 1/3/6/12 meses, mapea hábitos al 4D AI Fluency Framework y añade recordatorios de horas de silencio.",
-        "en": "Claude Reflect shows private Claude usage reports and visualizations across 1/3/6/12-month windows, maps habits to the 4D AI Fluency Framework, and adds quiet-hours nudges."
+        "es": "Claude Reflect muestra informes privados de uso de Claude y visualizaciones en ventanas de 1/3/6/12 meses, mapea hábitos al 4D AI Fluency Framework y añade recordatorios de horas de silencio."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://storage.courtlistener.com/recap/gov.uscourts.cacd.973999/gov.uscourts.cacd.973999.112.0.pdf",
       "title": {
-        "ca": "Midjourney pressiona els estudis d'Hollywood perquè revelin el seu ús d'IA",
-        "es": "Midjourney presiona a los estudios de Hollywood para que revelen su uso de IA",
-        "en": "Midjourney pushes Hollywood studios to disclose their own AI usage"
+        "es": "Midjourney presiona a los estudios de Hollywood para que revelen su uso de IA"
       },
       "line": {
-        "ca": "Midjourney ha pressionat Disney, Universal i Warner Bros. perquè revelin el seu ús d'IA en la seva disputa de drets d'autor amb els estudis.",
-        "es": "Midjourney ha presionado a Disney, Universal y Warner Bros. para que revelen su uso de IA en su disputa de derechos de autor con los estudios.",
-        "en": "Midjourney pressed Disney, Universal and Warner Bros. to reveal their AI usage in its copyright fight with the studios."
+        "es": "Midjourney ha presionado a Disney, Universal y Warner Bros. para que revelen su uso de IA en su disputa de derechos de autor con los estudios."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://redditinc.com/news/how-were-keeping-reddit-real-and-safe-in-the-ai-era",
       "title": {
-        "ca": "Reddit diu que les defenses assistides per IA bloquen 23M de visualitzacions de correu brossa diàries",
-        "es": "Reddit dice que las defensas asistidas por IA bloquean 23M de visualizaciones de spam diarias",
-        "en": "Reddit says AI-assisted defenses block 23M spam views daily"
+        "es": "Reddit dice que las defensas asistidas por IA bloquean 23M de visualizaciones de spam diarias"
       },
       "line": {
-        "ca": "Reddit ha dit que les seves defenses assistides per IA revoquen gairebé 2M de vots falsos diaris i bloquen 23M de visualitzacions de correu brossa al dia.",
-        "es": "Reddit ha dicho que sus defensas asistidas por IA revocan casi 2M de votos falsos diarios y bloquean 23M de visualizaciones de spam al día.",
-        "en": "Reddit said its AI-assisted defenses revoke nearly 2M fake votes daily and block 23M spam views per day."
+        "es": "Reddit ha dicho que sus defensas asistidas por IA revocan casi 2M de votos falsos diarios y bloquean 23M de visualizaciones de spam al día."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://x.com/OpenAIDevs/status/2074255408013955466",
       "title": {
-        "ca": "GPT-Realtime-2.1-mini ja està disponible a l'API",
-        "es": "GPT-Realtime-2.1-mini ya está disponible en la API",
-        "en": "GPT-Realtime-2.1-mini now available in the API"
+        "es": "GPT-Realtime-2.1-mini ya está disponible en la API"
       },
       "line": {
-        "ca": "GPT-Realtime-2.1-mini aporta raonament i ús d'eines a la línia mini Realtime d'OpenAI al mateix cost que GPT-Realtime-mini.",
-        "es": "GPT-Realtime-2.1-mini aporta razonamiento y uso de herramientas a la línea mini Realtime de OpenAI al mismo coste que GPT-Realtime-mini.",
-        "en": "GPT-Realtime-2.1-mini brings reasoning and tool use to OpenAI's Realtime mini lineup at the same cost as GPT-Realtime-mini."
+        "es": "GPT-Realtime-2.1-mini aporta razonamiento y uso de herramientas a la línea mini Realtime de OpenAI al mismo coste que GPT-Realtime-mini."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.primeintellect.ai/blog/series-a",
       "title": {
-        "ca": "Prime Intellect aixeca 130M$ amb una valoració de 1B$",
-        "es": "Prime Intellect levanta 130M$ con una valoración de 1B$",
-        "en": "Prime Intellect raises $130M at $1B valuation"
+        "es": "Prime Intellect levanta 130M$ con una valoración de 1B$"
       },
       "line": {
-        "ca": "Prime Intellect ha aixecat 130M$ amb una valoració de 1B$ per ajudar les empreses a entrenar els seus propis sistemes agèntics.",
-        "es": "Prime Intellect ha levantado 130M$ con una valoración de 1B$ para ayudar a las empresas a entrenar sus propios sistemas agénticos.",
-        "en": "Prime Intellect raised $130M at a $1B valuation to help companies train their own agentic systems."
+        "es": "Prime Intellect ha levantado 130M$ con una valoración de 1B$ para ayudar a las empresas a entrenar sus propios sistemas agénticos."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-07-08/mistral-ai-releases-robotics-model-to-support-physical-ai-push",
       "title": {
-        "ca": "Mistral publica Robostral Navigate per a navegació de robots",
-        "es": "Mistral publica Robostral Navigate para navegación de robots",
-        "en": "Mistral releases Robostral Navigate for robot navigation"
+        "es": "Mistral publica Robostral Navigate para navegación de robots"
       },
       "line": {
-        "ca": "Robostral Navigate és un model de 8B que permet als robots navegar autònomament amb una sola càmera RGB.",
-        "es": "Robostral Navigate es un modelo de 8B que permite a los robots navegar autónomamente con una sola cámara RGB.",
-        "en": "Robostral Navigate is an 8B model that lets robots autonomously navigate using a single RGB camera."
+        "es": "Robostral Navigate es un modelo de 8B que permite a los robots navegar autónomamente con una sola cámara RGB."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://blog.google/products-and-platforms/products/photos/video-remix/",
       "title": {
-        "ca": "Google Photos afegeix remescla de vídeo amb IA",
-        "es": "Google Photos añade remezcla de vídeo con IA",
-        "en": "Google Photos adds AI-powered video remixing"
+        "es": "Google Photos añade remezcla de vídeo con IA"
       },
       "line": {
-        "ca": "Una eina impulsada per Gemini Omni pot reil·luminar clips, substituir fons i aplicar estils com aquarel·la i pintura a l'oli.",
-        "es": "Una herramienta impulsada por Gemini Omni puede reiluminar clips, sustituir fondos y aplicar estilos como acuarela y pintura al óleo.",
-        "en": "A Gemini Omni-powered tool can relight clips, replace backgrounds, and apply styles like watercolor and oil painting."
+        "es": "Una herramienta impulsada por Gemini Omni puede reiluminar clips, sustituir fondos y aplicar estilos como acuarela y pintura al óleo."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://ollama.com/blog/all-aboard-open-models",
       "title": {
-        "ca": "Ollama aixeca 65 milions de dòlars en una Sèrie B",
-        "es": "Ollama levanta 65 millones de dólares en una Serie B",
-        "en": "Ollama raises $65 million Series B"
+        "es": "Ollama levanta 65 millones de dólares en una Serie B"
       },
       "line": {
-        "ca": "L'eina d'IA de codi obert Ollama ha aixecat 65 milions de dòlars en una Sèrie B i ha arribat a gairebé 9 milions d'usuaris.",
-        "es": "La herramienta de IA de código abierto Ollama ha levantado 65 millones de dólares en una Serie B y ha llegado a casi 9 millones de usuarios.",
-        "en": "Open-source AI tool Ollama raised a $65 million Series B and has grown to nearly 9 million users."
+        "es": "La herramienta de IA de código abierto Ollama ha levantado 65 millones de dólares en una Serie B y ha llegado a casi 9 millones de usuarios."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://cognition.com/blog/swe-1-7",
       "title": {
-        "ca": "Cognition publica el model SWE-1.7 a Devin",
-        "es": "Cognition publica el modelo SWE-1.7 en Devin",
-        "en": "Cognition releases SWE-1.7 model in Devin"
+        "es": "Cognition publica el modelo SWE-1.7 en Devin"
       },
       "line": {
-        "ca": "SWE-1.7 assoleix intel·ligència de nivell fronterer a un cost més baix i està disponible a Devin al web, escriptori i CLI.",
-        "es": "SWE-1.7 alcanza inteligencia de nivel fronterizo a un coste más bajo y está disponible en Devin en web, escritorio y CLI.",
-        "en": "SWE-1.7 reaches frontier-level intelligence at lower cost and is available in Devin on web, desktop, and CLI."
+        "es": "SWE-1.7 alcanza inteligencia de nivel fronterizo a un coste más bajo y está disponible en Devin en web, escritorio y CLI."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.reuters.com/world/asia-pacific/meta-put-ai-chip-into-production-september-it-looks-double-computing-capacity-2026-07-09/",
       "title": {
-        "ca": "Els nous xips d'IA de Meta començaran a produir-se al setembre",
-        "es": "Los nuevos chips de IA de Meta empezarán a producirse en septiembre",
-        "en": "Meta's new AI chips to begin production in September"
+        "es": "Los nuevos chips de IA de Meta empezarán a producirse en septiembre"
       },
       "line": {
-        "ca": "Netta i Broadcom treballen en el disseny del xip, i TSMC el fabricarà.",
-        "es": "Netta y Broadcom trabajan en el diseño del chip, y TSMC lo fabricará.",
-        "en": "Netta and Broadcom are working on the chip design, with TSMC set to manufacture it."
+        "es": "Netta y Broadcom trabajan en el diseño del chip, y TSMC lo fabricará."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://9to5mac.com/2026/07/09/openai-is-discontinuing-chatgpt-atlas-its-standalone-desktop-browser/",
       "title": {
-        "ca": "OpenAI descontinua el navegador independent Atlas i integra les funcions a ChatGPT",
-        "es": "OpenAI descontinúa el navegador independiente Atlas e integra las funciones en ChatGPT",
-        "en": "OpenAI discontinues standalone Atlas browser, folds features into ChatGPT"
+        "es": "OpenAI descontinúa el navegador independiente Atlas e integra las funciones en ChatGPT"
       },
       "line": {
-        "ca": "OpenAI retira el seu primer experiment de navegador Atlas i trasllada aquestes funcions de navegador a l'aplicació d'escriptori ChatGPT i a una barra lateral de Chrome.",
-        "es": "OpenAI retira su primer experimento de navegador Atlas y traslada esas funciones de navegador a la aplicación de escritorio ChatGPT y a una barra lateral de Chrome.",
-        "en": "OpenAI is sunsetting its early browser experiment Atlas and shifting those browser features into the ChatGPT desktop app and a Chrome sidebar."
+        "es": "OpenAI retira su primer experimento de navegador Atlas y traslada esas funciones de navegador a la aplicación de escritorio ChatGPT y a una barra lateral de Chrome."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/07/09/ai-companies-election-spending.html",
       "title": {
-        "ca": "Els super PAC d'IA aixequen més de 200M$ per modelar la regulació de la IA",
-        "es": "Los super PAC de IA levantan más de 200M$ para modelar la regulación de la IA",
-        "en": "AI super PACs raise over $200M to shape AI regulation"
+        "es": "Los super PAC de IA levantan más de 200M$ para modelar la regulación de la IA"
       },
       "line": {
-        "ca": "Els super PAC d'IA han aixecat més de 200M$ per modelar la regulació nacional de la IA, mentre Marc Andreessen s'ha unit a un grup de treball d'IA de la Reserva Federal que examina productivitat, ocupació i economia.",
-        "es": "Los super PAC de IA han levantado más de 200M$ para modelar la regulación nacional de la IA, mientras Marc Andreessen se ha unido a un grupo de trabajo de IA de la Reserva Federal que examina productividad, empleo y economía.",
-        "en": "AI super PACs raised more than $200M to shape national AI regulation, while Marc Andreessen joined a Federal Reserve AI task force examining productivity, jobs, and the economy."
+        "es": "Los super PAC de IA han levantado más de 200M$ para modelar la regulación nacional de la IA, mientras Marc Andreessen se ha unido a un grupo de trabajo de IA de la Reserva Federal que examina productividad, empleo y economía."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://blog.cloudflare.com/content-independence-day-ai-options/",
       "title": {
-        "ca": "Cloudflare introdueix controls de rastrejadors d'IA que separen cercadors, agents i entrenament",
-        "es": "Cloudflare introduce controles de rastreadores de IA que separan buscadores, agentes y entrenamiento",
-        "en": "Cloudflare introduces AI crawler controls separating search, agent, and training bots"
+        "es": "Cloudflare introduce controles de rastreadores de IA que separan buscadores, agentes y entrenamiento"
       },
       "line": {
-        "ca": "A partir del 15 de setembre de 2026, els nous dominis de Cloudflare bloquejaran per defecte els bots d'agents i d'entrenament a les pàgines amb publicitat, tot permetent els bots de cerca.",
-        "es": "A partir del 15 de septiembre de 2026, los nuevos dominios de Cloudflare bloquearán por defecto los bots de agentes y de entrenamiento en las páginas con publicidad, permitiendo los bots de búsqueda.",
-        "en": "Starting September 15, 2026, new Cloudflare domains will block agent and training bots by default on ad-supported pages while allowing search bots."
+        "es": "A partir del 15 de septiembre de 2026, los nuevos dominios de Cloudflare bloquearán por defecto los bots de agentes y de entrenamiento en las páginas con publicidad, permitiendo los bots de búsqueda."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Substrate AI tanca una ampliació de capital de 39M€",
-        "es": "Substrate AI cierra una ampliación de capital de 39M€",
-        "en": "Substrate AI closes €39M capital increase"
+        "es": "Substrate AI cierra una ampliación de capital de 39M€"
       },
       "line": {
-        "ca": "Substrate AI, empresa amb seu a Madrid de programari agèntic i infraestructura de GPU, ha aixecat 39M€, incloent-hi 19,1M€ de SETT.",
-        "es": "Substrate AI, empresa con sede en Madrid de software agéntico e infraestructura de GPU, ha levantado 39M€, incluyendo 19,1M€ de SETT.",
-        "en": "Madrid-based agentic software and GPU infrastructure company Substrate AI raised €39M, including €19.1M from SETT."
+        "es": "Substrate AI, empresa con sede en Madrid de software agéntico e infraestructura de GPU, ha levantado 39M€, incluyendo 19,1M€ de SETT."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Flyboard aixeca 1,9M€ en pre-llavor per a agents de veu amb IA",
-        "es": "Flyboard levanta 1,9M€ en pre-semilla para agentes de voz con IA",
-        "en": "Flyboard raises €1.9M pre-seed for AI voice agents"
+        "es": "Flyboard levanta 1,9M€ en pre-semilla para agentes de voz con IA"
       },
       "line": {
-        "ca": "Flyboard, amb seu a Barcelona, que desenvolupa agents de veu amb IA per a vendes i operacions, ha aixecat 1,9M€ liderats per b2venture.",
-        "es": "Flyboard, con sede en Barcelona, que desarrolla agentes de voz con IA para ventas y operaciones, ha levantado 1,9M€ liderados por b2venture.",
-        "en": "Barcelona-based Flyboard, building AI voice agents for sales and operations, raised €1.9M led by b2venture."
+        "es": "Flyboard, con sede en Barcelona, que desarrolla agentes de voz con IA para ventas y operaciones, ha levantado 1,9M€ liderados por b2venture."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Baker aixeca 525k€ per a una agència de màrqueting operada per agents d'IA",
-        "es": "Baker levanta 525k€ para una agencia de marketing operada por agentes de IA",
-        "en": "Baker raises €525k for AI-agent-run marketing agency"
+        "es": "Baker levanta 525k€ para una agencia de marketing operada por agentes de IA"
       },
       "line": {
-        "ca": "Baker, amb seu a Barcelona, una agència de màrqueting de rendiment operada per agents d'IA, ha aixecat 525k€ liderats per Draper B1.",
-        "es": "Baker, con sede en Barcelona, una agencia de marketing de rendimiento operada por agentes de IA, ha levantado 525k€ liderados por Draper B1.",
-        "en": "Barcelona-based Baker, a performance marketing agency operated by AI agents, raised €525k led by Draper B1."
+        "es": "Baker, con sede en Barcelona, una agencia de marketing de rendimiento operada por agentes de IA, ha levantado 525k€ liderados por Draper B1."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "Agrikola AI aixeca una ronda de pre-llavor",
-        "es": "Agrikola AI levanta una ronda de pre-semilla",
-        "en": "Agrikola AI raises pre-seed round"
+        "es": "Agrikola AI levanta una ronda de pre-semilla"
       },
       "line": {
-        "ca": "La startup agritech amb seu a Barcelona Agrikola AI ha aixecat una ronda de pre-llavor de Zubi Capital, Norrsken VC, Masia VC i Ona Capital.",
-        "es": "La startup agritech con sede en Barcelona Agrikola AI ha levantado una ronda de pre-semilla de Zubi Capital, Norrsken VC, Masia VC y Ona Capital.",
-        "en": "Barcelona-based agritech startup Agrikola AI raised a pre-seed round from Zubi Capital, Norrsken VC, Masia VC and Ona Capital."
+        "es": "La startup agritech con sede en Barcelona Agrikola AI ha levantado una ronda de pre-semilla de Zubi Capital, Norrsken VC, Masia VC y Ona Capital."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "CommerceClarity adquireix Katalogo.ai",
-        "es": "CommerceClarity adquiere Katalogo.ai",
-        "en": "CommerceClarity acquires Katalogo.ai"
+        "es": "CommerceClarity adquiere Katalogo.ai"
       },
       "line": {
-        "ca": "CommerceClarity, una plataforma d'agents d'IA per a operacions de catàleg d'ecommerce, ha adquirit la startup amb seu a Barcelona Katalogo.ai.",
-        "es": "CommerceClarity, una plataforma de agentes de IA para operaciones de catálogo de ecommerce, ha adquirido la startup con sede en Barcelona Katalogo.ai.",
-        "en": "CommerceClarity, an AI agent platform for ecommerce catalogue ops, acquired Barcelona-based startup Katalogo.ai."
+        "es": "CommerceClarity, una plataforma de agentes de IA para operaciones de catálogo de ecommerce, ha adquirido la startup con sede en Barcelona Katalogo.ai."
       }
     }
   ]

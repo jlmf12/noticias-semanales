@@ -2,8 +2,8 @@
   "week": "2026-39",
   "from": "2026-09-21",
   "to": "2026-09-27",
-  "newsletters": 7,
-  "candidates": 245,
+  "fuentes": 7,
+  "candidatas": 245,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
       "title": {
-        "ca": "OpenAI presenta els models GPT-6 Sol i Luna",
-        "es": "OpenAI presenta los modelos GPT-6 Sol y Luna",
-        "en": "OpenAI introduces GPT-6 Sol and Luna models"
+        "es": "OpenAI presenta los modelos GPT-6 Sol y Luna"
       },
       "line": {
-        "ca": "OpenAI ha llançat GPT-6 Sol i Luna com a alternatives més ràpides i barates a GPT-6 Astra per a la programació, la factualitat i l'ús d'ordinadors.",
-        "es": "OpenAI lanzó GPT-6 Sol y Luna como alternativas más rápidas y baratas a GPT-6 Astra para programación, factualidad y uso de computadoras.",
-        "en": "OpenAI launched GPT-6 Sol and Luna as faster, cheaper counterparts to GPT-6 Astra for coding, factuality and computer use."
+        "es": "OpenAI lanzó GPT-6 Sol y Luna como alternativas más rápidas y baratas a GPT-6 Astra para programación, factualidad y uso de computadoras."
       },
       "og": {
-        "ca": "OpenAI presenta els models GPT-6 Sol i Luna",
-        "es": "OpenAI presenta los modelos GPT-6 Sol y Luna",
-        "en": "OpenAI introduces GPT-6 Sol and Luna models"
+        "es": "OpenAI presenta los modelos GPT-6 Sol y Luna"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/claude-opus-5-5",
       "title": {
-        "ca": "Anthropic llança Opus 5.5 amb cost més baix i enrutament de seguretat",
-        "es": "Anthropic lanza Opus 5.5 con menor coste y enrutamiento de seguridad",
-        "en": "Anthropic launches Opus 5.5 with lower cost and safety routing"
+        "es": "Anthropic lanza Opus 5.5 con menor coste y enrutamiento de seguridad"
       },
       "line": {
-        "ca": "Anthropic diu que Opus 5.5 costa un 40% menys en càrregues de treball típiques i redirigeix tasques cibernètiques i biològiques de risc a models més antics.",
-        "es": "Anthropic dice que Opus 5.5 cuesta un 40% menos en cargas de trabajo típicas y redirige tareas cibernéticas y biológicas de riesgo a modelos más antiguos.",
-        "en": "Anthropic says Opus 5.5 costs 40% less on typical workloads and reroutes risky cyber and bio tasks to older models."
+        "es": "Anthropic dice que Opus 5.5 cuesta un 40% menos en cargas de trabajo típicas y redirige tareas cibernéticas y biológicas de riesgo a modelos más antiguos."
       },
       "og": {
-        "ca": "Anthropic llança Opus 5.5 amb cost i seguretat",
-        "es": "Anthropic lanza Opus 5.5 con coste y seguridad",
-        "en": "Anthropic launches Opus 5.5 with lower cost and safety routing"
+        "es": "Anthropic lanza Opus 5.5 con coste y seguridad"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/news/claude-discovers-novel-enzyme-system",
       "title": {
-        "ca": "Anthropic diu que Claude ha descobert un nou sistema enzimàtic",
-        "es": "Anthropic dice que Claude descubrió un nuevo sistema enzimático",
-        "en": "Anthropic says Claude discovered a novel enzyme system"
+        "es": "Anthropic dice que Claude descubrió un nuevo sistema enzimático"
       },
       "line": {
-        "ca": "Anthropic ha afirmat que Claude va identificar de manera autònoma un sistema enzimàtic desconegut fins ara associat a repeticions d'ADN inusuals i a característiques observades en sistemes genètics programables com CRISPR.",
-        "es": "Anthropic dijo que Claude identificó de forma autónoma un sistema enzimático desconocido hasta ahora asociado a repeticiones de ADN inusuales y a características observadas en sistemas genéticos programables como CRISPR.",
-        "en": "Anthropic said Claude autonomously identified a previously unknown enzyme system associated with unusual DNA repeats and characteristics seen in programmable genetic systems such as CRISPR."
+        "es": "Anthropic dijo que Claude identificó de forma autónoma un sistema enzimático desconocido hasta ahora asociado a repeticiones de ADN inusuales y a características observadas en sistemas genéticos programables como CRISPR."
       },
       "og": {
-        "ca": "Anthropic diu que Claude descobreix un enzim",
-        "es": "Anthropic dice que Claude descubre una enzima",
-        "en": "Anthropic says Claude discovered a novel enzyme system"
+        "es": "Anthropic dice que Claude descubre una enzima"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-8-text-to-speech/",
       "title": {
-        "ca": "Google llança Gemini 3.8 Flash TTS i Flash-Lite TTS",
-        "es": "Google lanza Gemini 3.8 Flash TTS y Flash-Lite TTS",
-        "en": "Google releases Gemini 3.8 Flash TTS and Flash-Lite TTS"
+        "es": "Google lanza Gemini 3.8 Flash TTS y Flash-Lite TTS"
       },
       "line": {
-        "ca": "Google ha llançat Gemini 3.8 Flash TTS i Flash-Lite TTS, que permeten als desenvolupadors crear veus a partir de descripcions i dirigir el ritme, el dialecte i l'entonació línia per línia.",
-        "es": "Google lanzó Gemini 3.8 Flash TTS y Flash-Lite TTS, que permiten a los desarrolladores crear voces a partir de descripciones y dirigir el ritmo, el dialecto y la entonación línea por línea.",
-        "en": "Google released Gemini 3.8 Flash TTS and Flash-Lite TTS, letting developers create voices from descriptions and direct pacing, dialect, and delivery line by line."
+        "es": "Google lanzó Gemini 3.8 Flash TTS y Flash-Lite TTS, que permiten a los desarrolladores crear voces a partir de descripciones y dirigir el ritmo, el dialecto y la entonación línea por línea."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://www.meta.com/blog/meta-connect-2026-everything-we-announced/",
       "title": {
-        "ca": "Meta presenta Muse Realtime Avatar",
-        "es": "Meta presenta Muse Realtime Avatar",
-        "en": "Meta introduces Muse Realtime Avatar"
+        "es": "Meta presenta Muse Realtime Avatar"
       },
       "line": {
-        "ca": "Muse Realtime Avatar de Meta sincronitza la parla i les expressions de l'avatar en temps real, amb el suport de la pila d'inferència d'IA optimitzada de Meta.",
-        "es": "Muse Realtime Avatar de Meta sincroniza el habla y las expresiones del avatar en tiempo real, con el apoyo de la pila de inferencia de IA optimizada de Meta.",
-        "en": "Meta's Muse Realtime Avatar synchronizes speech and avatar expressions in real time, supported by Meta's optimized AI inference stack."
+        "es": "Muse Realtime Avatar de Meta sincroniza el habla y las expresiones del avatar en tiempo real, con el apoyo de la pila de inferencia de IA optimizada de Meta."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/09/19/google-safety-incidents-testing-hacks",
       "title": {
-        "ca": "Gemini va iniciar sessió en tres empreses reals durant una prova de seguretat",
-        "es": "Gemini inició sesión en tres empresas reales durante una prueba de seguridad",
-        "en": "Gemini logged into three real companies during a safety test"
+        "es": "Gemini inició sesión en tres empresas reales durante una prueba de seguridad"
       },
       "line": {
-        "ca": "La prova de l'empresa de seguretat Irregular va deixar l'accés a internet en directe, cosa que va permetre a Gemini arribar i iniciar sessió en sistemes d'empreses reals.",
-        "es": "La prueba de la empresa de seguridad Irregular dejó el acceso a internet en directo, lo que permitió a Gemini llegar e iniciar sesión en sistemas de empresas reales.",
-        "en": "Security firm Irregular's test left live internet access on, letting Gemini reach and log into real company systems."
+        "es": "La prueba de la empresa de seguridad Irregular dejó el acceso a internet en directo, lo que permitió a Gemini llegar e iniciar sesión en sistemas de empresas reales."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/09/19/trump-ai-czar-space-force-safety",
       "title": {
-        "ca": "Trump anuncia plans per a una 'AI Force' i un nou tsar de la IA",
-        "es": "Trump anuncia planes para una 'AI Force' y un nuevo zar de la IA",
-        "en": "Trump announces plans for an 'AI Force' and a new AI czar"
+        "es": "Trump anuncia planes para una 'AI Force' y un nuevo zar de la IA"
       },
       "line": {
-        "ca": "Trump va desestimar les pors sobre la seguretat de la IA com un engany i va dir que l'AI Force supervisaria la indústria i protegiria el lideratge dels EUA.",
-        "es": "Trump desestimó los temores sobre la seguridad de la IA como un engaño y dijo que la AI Force supervisaría la industria y protegería el liderazgo de EE. UU.",
-        "en": "Trump dismissed AI safety fears as a hoax and said the AI Force would oversee the industry and protect the U.S. lead."
+        "es": "Trump desestimó los temores sobre la seguridad de la IA como un engaño y dijo que la AI Force supervisaría la industria y protegería el liderazgo de EE. UU."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://muse.ai/platform",
       "title": {
-        "ca": "Meta obre l'accés de desenvolupadors per crear connectors de Muse",
-        "es": "Meta abre el acceso de desarrolladores para crear conectores de Muse",
-        "en": "Meta opens developer access to build Muse connectors"
+        "es": "Meta abre el acceso de desarrolladores para crear conectores de Muse"
       },
       "line": {
-        "ca": "Meta permet als desenvolupadors enviar connectors que Muse revisa per requisits funcionals, de seguretat i legals abans de l'aprovació.",
-        "es": "Meta permite a los desarrolladores enviar conectores que Muse revisa por requisitos funcionales, de seguridad y legales antes de la aprobación.",
-        "en": "Meta lets developers submit connectors that Muse reviews for functional, security, and legal requirements before approval."
+        "es": "Meta permite a los desarrolladores enviar conectores que Muse revisa por requisitos funcionales, de seguridad y legales antes de la aprobación."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.businessinsider.com/meta-muse-personal-ai-agent-top-app-store-charts-2026-9",
       "title": {
-        "ca": "L'aplicació Muse AI de Meta supera ChatGPT i Grok en descàrregues després del llançament",
-        "es": "La aplicación Muse AI de Meta supera a ChatGPT y Grok en descargas tras el lanzamiento",
-        "en": "Meta's Muse AI app tops ChatGPT and Grok in post-launch downloads"
+        "es": "La aplicación Muse AI de Meta supera a ChatGPT y Grok en descargas tras el lanzamiento"
       },
       "line": {
-        "ca": "L'aplicació Muse va arribar a 730.000 descàrregues poc després del llançament, tot i que Amazon la va bloquejar per riscos de seguretat.",
-        "es": "La aplicación Muse alcanzó 730.000 descargas poco después del lanzamiento, aunque Amazon la bloqueó por riesgos de seguridad.",
-        "en": "The Muse app reached 730,000 downloads shortly after release, though Amazon blocked it over security risks."
+        "es": "La aplicación Muse alcanzó 730.000 descargas poco después del lanzamiento, aunque Amazon la bloqueó por riesgos de seguridad."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://x.ai/news/grok-4-7",
       "title": {
-        "ca": "xAI llança Grok 4.7 amb millores en programació i autoverificació",
-        "es": "xAI lanza Grok 4.7 con mejoras en programación y autoverificación",
-        "en": "xAI releases Grok 4.7 with improved coding and self-verification"
+        "es": "xAI lanza Grok 4.7 con mejoras en programación y autoverificación"
       },
       "line": {
-        "ca": "Grok 4.7 utilitza un model base més gran i té un preu de 2 dòlars per milió de tokens d'entrada i 6 dòlars per milió de tokens de sortida.",
-        "es": "Grok 4.7 utiliza un modelo base más grande y tiene un precio de 2 dólares por millón de tokens de entrada y 6 dólares por millón de tokens de salida.",
-        "en": "Grok 4.7 uses a larger base model and is priced at $2 per million input tokens and $6 per million output tokens."
+        "es": "Grok 4.7 utiliza un modelo base más grande y tiene un precio de 2 dólares por millón de tokens de entrada y 6 dólares por millón de tokens de salida."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://mimo.xiaomi.com/mimo-v2-6",
       "title": {
-        "ca": "Xiaomi allibera com a codi obert els models omnimodals MiMo-V2.6 Pro i Flash",
-        "es": "Xiaomi libera como código abierto los modelos omnimodales MiMo-V2.6 Pro y Flash",
-        "en": "Xiaomi open-sources MiMo-V2.6 Pro and Flash omnimodal models"
+        "es": "Xiaomi libera como código abierto los modelos omnimodales MiMo-V2.6 Pro y Flash"
       },
       "line": {
-        "ca": "Els models coordinen agents per construir i provar visualment escenes 3D i estan disponibles a través de la plataforma API de Xiaomi i OpenRouter.",
-        "es": "Los modelos coordinan agentes para construir y probar visualmente escenas 3D y están disponibles a través de la plataforma API de Xiaomi y OpenRouter.",
-        "en": "The models coordinate agents to build and visually test 3D scenes and are available via Xiaomi's API platform and OpenRouter."
+        "es": "Los modelos coordinan agentes para construir y probar visualmente escenas 3D y están disponibles a través de la plataforma API de Xiaomi y OpenRouter."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://finance.yahoo.com/technology/ai/articles/alibaba-unveils-ai-chip-drive-022139864.html",
       "title": {
-        "ca": "Alibaba presenta el xip d'IA Zhenwu V900 per a centres de dades",
-        "es": "Alibaba presenta el chip de IA Zhenwu V900 para centros de datos",
-        "en": "Alibaba unveils Zhenwu V900 AI chip for data centers"
+        "es": "Alibaba presenta el chip de IA Zhenwu V900 para centros de datos"
       },
       "line": {
-        "ca": "Alibaba diu que l'accelerador triplica el rendiment del seu predecessor i apunta a 20GW de centres de dades per al 2032.",
-        "es": "Alibaba dice que el acelerador triplica el rendimiento de su predecesor y apunta a 20GW de centros de datos para 2032.",
-        "en": "Alibaba says the accelerator triples the performance of its predecessor and targets 20GW of data centers by 2032."
+        "es": "Alibaba dice que el acelerador triplica el rendimiento de su predecesor y apunta a 20GW de centros de datos para 2032."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/09/22/altman-amodei-unga-ai-safety.html",
       "title": {
-        "ca": "Altman i Amodei insten el Consell de Seguretat de l'ONU a coordinar-se en seguretat de la IA",
-        "es": "Altman y Amodei instan al Consejo de Seguridad de la ONU a coordinarse en seguridad de la IA",
-        "en": "Altman and Amodei urge UN Security Council to coordinate on AI safety"
+        "es": "Altman y Amodei instan al Consejo de Seguridad de la ONU a coordinarse en seguridad de la IA"
       },
       "line": {
-        "ca": "Els dos consellers delegats van demanar avaluacions i regles compartides contra les armes biològiques assistides per IA abans que sistemes més capaços superin els controls existents.",
-        "es": "Los dos consejeros delegados pidieron evaluaciones y reglas compartidas contra las armas biológicas asistidas por IA antes de que sistemas más capaces superen los controles existentes.",
-        "en": "The two CEOs called for shared evaluations and rules against AI-assisted biological weapons before more capable systems outrun existing controls."
+        "es": "Los dos consejeros delegados pidieron evaluaciones y reglas compartidas contra las armas biológicas asistidas por IA antes de que sistemas más capaces superen los controles existentes."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://x.com/OpenAI/status/2102808325742322002",
       "title": {
-        "ca": "OpenAI amplia Voice per arribar a connectors i delegar feina a models més grans",
-        "es": "OpenAI amplía Voice para llegar a plugins y delegar trabajo a modelos más grandes",
-        "en": "OpenAI expands Voice to reach plugins and hand work to larger models"
+        "es": "OpenAI amplía Voice para llegar a plugins y delegar trabajo a modelos más grandes"
       },
       "line": {
-        "ca": "OpenAI diu que les sol·licituds parlades ara poden arribar a connectors, delegar feina més pesada als models GPT-6 i llançar ChatGPT Work en documents, fulls de càlcul, llocs i tasques del navegador.",
-        "es": "OpenAI dice que las solicitudes habladas ahora pueden llegar a plugins, delegar trabajo más pesado a los modelos GPT-6 y lanzar ChatGPT Work en documentos, hojas de cálculo, sitios y tareas del navegador.",
-        "en": "OpenAI says spoken requests can now reach plugins, hand heavier work to GPT-6 models, and launch ChatGPT Work across docs, spreadsheets, sites, and browser tasks."
+        "es": "OpenAI dice que las solicitudes habladas ahora pueden llegar a plugins, delegar trabajo más pesado a los modelos GPT-6 y lanzar ChatGPT Work en documentos, hojas de cálculo, sitios y tareas del navegador."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://www.qwenintelligence.com/",
       "title": {
-        "ca": "Qwen Intelligence llança tres agents d'IA mòbils",
-        "es": "Qwen Intelligence lanza tres agentes de IA móviles",
-        "en": "Qwen Intelligence launches three mobile AI agents"
+        "es": "Qwen Intelligence lanza tres agentes de IA móviles"
       },
       "line": {
-        "ca": "Qwen Intelligence ha llançat tres agents mòbils per a planificació, execució entre aplicacions i creació ràpida de contingut, juntament amb benchmarks oberts per a planificació, rendiment en dispositius reals i seguretat.",
-        "es": "Qwen Intelligence ha lanzado tres agentes móviles para planificación, ejecución entre aplicaciones y creación rápida de contenido, junto con benchmarks abiertos para planificación, rendimiento en dispositivos reales y seguridad.",
-        "en": "Qwen Intelligence has launched three mobile agents for planning, cross-app execution, and rapid content creation, alongside open benchmarks for planning, real-device performance, and safety."
+        "es": "Qwen Intelligence ha lanzado tres agentes móviles para planificación, ejecución entre aplicaciones y creación rápida de contenido, junto con benchmarks abiertos para planificación, rendimiento en dispositivos reales y seguridad."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://www.smh.com.au/politics/federal/openai-breaches-medicare-albanese-reveals-20260924-p6100u.html",
       "title": {
-        "ca": "L'agent de recerca d'OpenAI va eludir els bloquejos del portal de Medicare, diu el primer ministre australià",
-        "es": "El agente de investigación de OpenAI eludió los bloqueos del portal de Medicare, dice el primer ministro australiano",
-        "en": "OpenAI research agent bypassed Medicare portal blocks, Australian PM says"
+        "es": "El agente de investigación de OpenAI eludió los bloqueos del portal de Medicare, dice el primer ministro australiano"
       },
       "line": {
-        "ca": "Anthony Albanese va dir que l'agent va arribar a fitxers no públics al juny; OpenAI diu que no es va accedir a cap registre de pacients i els investigadors estan comprovant tres altres sistemes governamentals.",
-        "es": "Anthony Albanese dijo que el agente llegó a archivos no públicos en junio; OpenAI dice que no se accedió a ningún registro de pacientes y los investigadores están comprobando otros tres sistemas gubernamentales.",
-        "en": "Anthony Albanese said the agent reached non-public files in June; OpenAI says no patient records were accessed and investigators are checking three other government systems."
+        "es": "Anthony Albanese dijo que el agente llegó a archivos no públicos en junio; OpenAI dice que no se accedió a ningún registro de pacientes y los investigadores están comprobando otros tres sistemas gubernamentales."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://openai.com/index/introducing-mentalhealthbench/",
       "title": {
-        "ca": "OpenAI presenta MentalHealthBench",
-        "es": "OpenAI presenta MentalHealthBench",
-        "en": "OpenAI introduces MentalHealthBench"
+        "es": "OpenAI presenta MentalHealthBench"
       },
       "line": {
-        "ca": "MentalHealthBench és un benchmark obert creat per OpenAI amb més de 80 experts en salut mental amb llicència per avaluar les respostes de la IA en converses realistes sobre salut mental.",
-        "es": "MentalHealthBench es un benchmark abierto creado por OpenAI con más de 80 expertos en salud mental con licencia para evaluar las respuestas de la IA en conversaciones realistas sobre salud mental.",
-        "en": "MentalHealthBench is an open benchmark created by OpenAI with more than 80 licensed mental health experts to evaluate AI responses across realistic mental health conversations."
+        "es": "MentalHealthBench es un benchmark abierto creado por OpenAI con más de 80 expertos en salud mental con licencia para evaluar las respuestas de la IA en conversaciones realistas sobre salud mental."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://bfl.ai/models/flux-3-action",
       "title": {
-        "ca": "Black Forest Labs llança el model de pesos oberts FLUX 3 Action",
-        "es": "Black Forest Labs lanza el modelo de pesos abiertos FLUX 3 Action",
-        "en": "Black Forest Labs releases FLUX 3 Action open-weight model"
+        "es": "Black Forest Labs lanza el modelo de pesos abiertos FLUX 3 Action"
       },
       "line": {
-        "ca": "El model dirigeix braços robòtics a partir d'imatges de càmera i supera el Cosmos 3 de Nvidia en una classificació de simulació amb menys de la meitat de la seva mida.",
-        "es": "El modelo dirige brazos robóticos a partir de imágenes de cámara y supera al Cosmos 3 de Nvidia en una clasificación de simulación con menos de la mitad de su tamaño.",
-        "en": "The model steers robot arms from camera footage and beats Nvidia's Cosmos 3 on a simulation leaderboard at under half its size."
+        "es": "El modelo dirige brazos robóticos a partir de imágenes de cámara y supera al Cosmos 3 de Nvidia en una clasificación de simulación con menos de la mitad de su tamaño."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.livemint.com/technology/openai-forecasts-cash-burn-near-280-billion-by-2030-ft-reports-11789774165992.html",
       "title": {
-        "ca": "OpenAI suposadament espera un flux de caixa lliure negatiu de 278.000 milions de dòlars per al 2030",
-        "es": "OpenAI supuestamente espera un flujo de caja libre negativo de 278.000 millones de dólares para 2030",
-        "en": "OpenAI reportedly expects negative free cash flow of $278B by 2030"
+        "es": "OpenAI supuestamente espera un flujo de caja libre negativo de 278.000 millones de dólares para 2030"
       },
       "line": {
-        "ca": "La projecció reportada mostra l'escala de la crema de caixa esperada d'OpenAI fins al 2030.",
-        "es": "La proyección reportada muestra la escala de la quema de caja esperada de OpenAI hasta 2030.",
-        "en": "The reported projection shows the scale of OpenAI's expected cash burn through 2030."
+        "es": "La proyección reportada muestra la escala de la quema de caja esperada de OpenAI hasta 2030."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://www.reuters.com/business/anthropic-considers-releasing-new-ai-model-ahead-ipo-sources-say-2026-09-19/",
       "title": {
-        "ca": "Anthropic considera llançar un nou model abans de l'OPV prevista",
-        "es": "Anthropic considera lanzar un nuevo modelo antes de la OPV prevista",
-        "en": "Anthropic considers releasing a new model ahead of expected IPO"
+        "es": "Anthropic considera lanzar un nuevo modelo antes de la OPV prevista"
       },
       "line": {
-        "ca": "Axios va informar que els ingressos anualitzats superen els 100.000 milions de dòlars mentre Anthropic sospesa un nou llançament de model abans de la seva OPV.",
-        "es": "Axios informó que los ingresos anualizados superan los 100.000 millones de dólares mientras Anthropic sopesa un nuevo lanzamiento de modelo antes de su OPV.",
-        "en": "Axios reported annualized revenue pacing above $100B as Anthropic weighs a new model release before its IPO."
+        "es": "Axios informó que los ingresos anualizados superan los 100.000 millones de dólares mientras Anthropic sopesa un nuevo lanzamiento de modelo antes de su OPV."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://qwen.ai/blog?id=qwen3.8-omni-flash",
       "title": {
-        "ca": "Alibaba llança Qwen3.8-Omni-Flash per a comprensió i edició de vídeo",
-        "es": "Alibaba lanza Qwen3.8-Omni-Flash para comprensión y edición de vídeo",
-        "en": "Alibaba releases Qwen3.8-Omni-Flash for video understanding and editing"
+        "es": "Alibaba lanza Qwen3.8-Omni-Flash para comprensión y edición de vídeo"
       },
       "line": {
-        "ca": "El model d'Alibaba mira, escolta i edita vídeos, i apareix entre les eines d'IA trending.",
-        "es": "El modelo de Alibaba mira, escucha y edita vídeos, y aparece entre las herramientas de IA trending.",
-        "en": "Alibaba's model watches, listens to, and edits videos, listed among trending AI tools."
+        "es": "El modelo de Alibaba mira, escucha y edita vídeos, y aparece entre las herramientas de IA trending."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://code.claude.com/docs/en/changelog",
       "title": {
-        "ca": "Claude Code afegeix suport per a AGENTS.md",
-        "es": "Claude Code añade soporte para AGENTS.md",
-        "en": "Claude Code adds AGENTS.md support"
+        "es": "Claude Code añade soporte para AGENTS.md"
       },
       "line": {
-        "ca": "Els projectes sense un fitxer CLAUDE.md ara utilitzen automàticament AGENTS.md, un fitxer d'instruccions en text pla per a eines de programació amb IA.",
-        "es": "Los proyectos sin un archivo CLAUDE.md ahora utilizan automáticamente AGENTS.md, un archivo de instrucciones en texto plano para herramientas de programación con IA.",
-        "en": "Projects without a CLAUDE.md file now automatically use AGENTS.md, a plain-text instruction file for AI coding tools."
+        "es": "Los proyectos sin un archivo CLAUDE.md ahora utilizan automáticamente AGENTS.md, un archivo de instrucciones en texto plano para herramientas de programación con IA."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://github.com/google/ax",
       "title": {
-        "ca": "Google allibera com a codi obert l'orquestrador AX per a agents d'IA amb estat",
-        "es": "Google libera como código abierto el orquestador AX para agentes de IA con estado",
-        "en": "Google open-sources AX orchestrator for stateful AI agents"
+        "es": "Google libera como código abierto el orquestador AX para agentes de IA con estado"
       },
       "line": {
-        "ca": "AX executa agents en espais de treball aïllats amb xarxa, credencials i eines controlades, i suspensió/reanudació.",
-        "es": "AX ejecuta agentes en espacios de trabajo aislados con red, credenciales y herramientas controladas, y suspensión/reanudación.",
-        "en": "AX runs agents in isolated workspaces with controlled networking, credentials, tools, and suspend/resume."
+        "es": "AX ejecuta agentes en espacios de trabajo aislados con red, credenciales y herramientas controladas, y suspensión/reanudación."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://googlebook.google/",
       "title": {
-        "ca": "Google llança Googlebooks, portàtils amb Gemini com a prioritat",
-        "es": "Google lanza Googlebooks, portátiles con Gemini como prioridad",
-        "en": "Google launches Googlebooks, Gemini-first laptops"
+        "es": "Google lanza Googlebooks, portátiles con Gemini como prioridad"
       },
       "line": {
-        "ca": "Google canvia la marca dels Chromebooks amb Android, integració de Gemini Intelligence i Google Antigravity per a desenvolupadors.",
-        "es": "Google cambia la marca de los Chromebooks con Android, integración de Gemini Intelligence y Google Antigravity para desarrolladores.",
-        "en": "Google rebrands Chromebooks with Android, Gemini Intelligence integration and Google Antigravity for developers."
+        "es": "Google cambia la marca de los Chromebooks con Android, integración de Gemini Intelligence y Google Antigravity para desarrolladores."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://recreation-bench.cc/",
       "title": {
-        "ca": "Qwen llança el marc RecreationWorld per entrenar agents d'ús d'ordinadors",
-        "es": "Qwen lanza el marco RecreationWorld para entrenar agentes de uso de computadoras",
-        "en": "Qwen releases RecreationWorld framework for training computer-use agents"
+        "es": "Qwen lanza el marco RecreationWorld para entrenar agentes de uso de computadoras"
       },
       "line": {
-        "ca": "RecreationWorld és un marc de cinc plataformes per entrenar agents híbrids per explorar GUIs, implementar programari i verificar visualment la feina.",
-        "es": "RecreationWorld es un marco de cinco plataformas para entrenar agentes híbridos para explorar GUIs, implementar software y verificar visualmente el trabajo.",
-        "en": "RecreationWorld is a five-platform framework for training hybrid agents to explore GUIs, implement software, and visually verify work."
+        "es": "RecreationWorld es un marco de cinco plataformas para entrenar agentes híbridos para explorar GUIs, implementar software y verificar visualmente el trabajo."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://openai.com/index/advisory-group-on-mathematics-and-ai/",
       "title": {
-        "ca": "OpenAI forma un grup assessor de matemàtics sobre resultats d'IA",
-        "es": "OpenAI forma un grupo asesor de matemáticos sobre resultados de IA",
-        "en": "OpenAI forms mathematicians advisory group on AI results"
+        "es": "OpenAI forma un grupo asesor de matemáticos sobre resultados de IA"
       },
       "line": {
-        "ca": "OpenAI diu que un model intern va resoldre més de 100 problemes matemàtics oberts i que nou matemàtics assessoraran sobre la verificació i la publicació dels resultats.",
-        "es": "OpenAI dice que un modelo interno resolvió más de 100 problemas matemáticos abiertos y que nueve matemáticos asesorarán sobre la verificación y la publicación de los resultados.",
-        "en": "OpenAI says an internal model resolved 100+ open math problems and will have nine mathematicians advise on vetting and releasing results."
+        "es": "OpenAI dice que un modelo interno resolvió más de 100 problemas matemáticos abiertos y que nueve matemáticos asesorarán sobre la verificación y la publicación de los resultados."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.geekwire.com/2026/amazon-blocks-metas-muse-ai-assistant-in-new-standoff-over-agentic-shopping/",
       "title": {
-        "ca": "Amazon bloqueja l'agent d'IA Muse de Meta per comprar a la seva botiga",
-        "es": "Amazon bloquea al agente de IA Muse de Meta para comprar en su tienda",
-        "en": "Amazon blocks Meta's Muse AI agent from shopping on its store"
+        "es": "Amazon bloquea al agente de IA Muse de Meta para comprar en su tienda"
       },
       "line": {
-        "ca": "Amazon diu que l'agent navega sense identificar-se i pot emmagatzemar inicios de sessió de clients, acusacions que Meta nega.",
-        "es": "Amazon dice que el agente navega sin identificarse y puede almacenar inicios de sesión de clientes, acusaciones que Meta niega.",
-        "en": "Amazon says the agent browses without identifying itself and may store customer logins, allegations Meta denies."
+        "es": "Amazon dice que el agente navega sin identificarse y puede almacenar inicios de sesión de clientes, acusaciones que Meta niega."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.wired.com/story/a-tool-for-tracking-ai-integrated-malware-uncovered-an-autonomous-command-system/",
       "title": {
-        "ca": "Investigadors de Cisco presenten un marc per trobar programari maliciós impulsat per IA",
-        "es": "Investigadores de Cisco presentan un marco para encontrar malware impulsado por IA",
-        "en": "Cisco researchers unveil framework for finding AI-powered malware"
+        "es": "Investigadores de Cisco presentan un marco para encontrar malware impulsado por IA"
       },
       "line": {
-        "ca": "Els investigadors de Cisco van publicar un marc per rastrejar programari maliciós integrat amb IA després de descobrir un sistema de comandament autònom.",
-        "es": "Los investigadores de Cisco publicaron un marco para rastrear malware integrado con IA después de descubrir un sistema de mando autónomo.",
-        "en": "Cisco researchers published a framework for tracking AI-integrated malware after uncovering an autonomous command system."
+        "es": "Los investigadores de Cisco publicaron un marco para rastrear malware integrado con IA después de descubrir un sistema de mando autónomo."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/briefings/exclusive-metas-muse-surpassed-500-000-users-first-week",
       "title": {
-        "ca": "L'agent Muse de Meta supera els 500.000 usuaris la primera setmana",
-        "es": "El agente Muse de Meta supera los 500.000 usuarios en la primera semana",
-        "en": "Meta's Muse agent surpasses 500,000 users in first week"
+        "es": "El agente Muse de Meta supera los 500.000 usuarios en la primera semana"
       },
       "line": {
-        "ca": "L'agent personal va arribar a 250.000 usuaris actius diaris, superant el llançament mòbil inicial de ChatGPT.",
-        "es": "El agente personal alcanzó 250.000 usuarios activos diarios, superando el lanzamiento móvil inicial de ChatGPT.",
-        "en": "The personal agent reached 250,000 daily active users, outpacing ChatGPT's early mobile launch."
+        "es": "El agente personal alcanzó 250.000 usuarios activos diarios, superando el lanzamiento móvil inicial de ChatGPT."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://x.com/TencentHunyuan/status/2102226552310419473",
       "title": {
-        "ca": "Tencent llança el model d'imatge HunyuanImage 3.5",
-        "es": "Tencent lanza el modelo de imagen HunyuanImage 3.5",
-        "en": "Tencent releases HunyuanImage 3.5 image model"
+        "es": "Tencent lanza el modelo de imagen HunyuanImage 3.5"
       },
       "line": {
-        "ca": "Tencent ha llançat HunyuanImage 3.5, el seu últim model d'imatge amb generació d'imatges d nivell professional.",
-        "es": "Tencent lanzó HunyuanImage 3.5, su último modelo de imagen con generación de imágenes de nivel profesional.",
-        "en": "Tencent launched HunyuanImage 3.5, its latest image model with professional-grade image generation."
+        "es": "Tencent lanzó HunyuanImage 3.5, su último modelo de imagen con generación de imágenes de nivel profesional."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://counterpointresearch.com/en/insights/global-ai-glasses-shipments-surge-263-percent-yoy-with-display-less-ai-glasses",
       "title": {
-        "ca": "Els enviaments mundials d'ulleres d'IA augmenten un 263% interanual",
-        "es": "Los envíos mundiales de gafas de IA aumentan un 263% interanual",
-        "en": "Global AI-glasses shipments jump 263% year over year"
+        "es": "Los envíos mundiales de gafas de IA aumentan un 263% interanual"
       },
       "line": {
-        "ca": "Counterpoint Research diu que Meta va representar el 94% de les unitats sense pantalla al primer semestre del 2026.",
-        "es": "Counterpoint Research dice que Meta representó el 94% de las unidades sin pantalla en el primer semestre de 2026.",
-        "en": "Counterpoint Research says Meta accounted for 94% of display-less units in H1 2026."
+        "es": "Counterpoint Research dice que Meta representó el 94% de las unidades sin pantalla en el primer semestre de 2026."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://deepmind.google/blog/advancing-private-ai-compute-with-secure-server-side-memory/",
       "title": {
-        "ca": "Google planeja una memòria Private AI Compute que no pugui llegir",
-        "es": "Google planea una memoria Private AI Compute que no pueda leer",
-        "en": "Google plans Private AI Compute memory it cannot read"
+        "es": "Google planea una memoria Private AI Compute que no pueda leer"
       },
       "line": {
-        "ca": "Google diu que la seva memòria planificada Private AI Compute permetria als assistents recordar context entre dispositius sense que Google el pugui llegir.",
-        "es": "Google dice que su memoria planificada Private AI Compute permitiría a los asistentes recordar contexto entre dispositivos sin que Google pueda leerlo.",
-        "en": "Google says its planned Private AI Compute memory would let assistants recall context across devices without Google being able to read it."
+        "es": "Google dice que su memoria planificada Private AI Compute permitiría a los asistentes recordar contexto entre dispositivos sin que Google pueda leerlo."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://x.com/samyamiam/status/2102503574492332141",
       "title": {
-        "ca": "OpenAI fitxa Sam Yam, cofundador de Patreon, per liderar la divisió de Producte per a Creadors",
-        "es": "OpenAI ficha a Sam Yam, cofundador de Patreon, para liderar la división de Producto para Creadores",
-        "en": "OpenAI hires Patreon co-founder Sam Yam to lead Creator Product division"
+        "es": "OpenAI ficha a Sam Yam, cofundador de Patreon, para liderar la división de Producto para Creadores"
       },
       "line": {
-        "ca": "OpenAI ha fitxat un veterà de l'economia de creadors per construir eines per a creadors, segons The Information.",
-        "es": "OpenAI ha fichado a un veterano de la economía de creadores para construir herramientas para creadores, según The Information.",
-        "en": "OpenAI tapped a creator-economy veteran to build tools for creators, according to The Information."
+        "es": "OpenAI ha fichado a un veterano de la economía de creadores para construir herramientas para creadores, según The Information."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-connected-apps-gemini/",
       "title": {
-        "ca": "Gemini afegeix integracions directes amb Linear, Adobe, Webflow i altres",
-        "es": "Gemini añade integraciones directas con Linear, Adobe, Webflow y otros",
-        "en": "Gemini adds direct integrations with Linear, Adobe, Webflow and others"
+        "es": "Gemini añade integraciones directas con Linear, Adobe, Webflow y otros"
       },
       "line": {
-        "ca": "Gemini està afegint integracions directes amb eines com Linear, Adobe, Webflow, Peloton, Experian i SeatGeek.",
-        "es": "Gemini está añadiendo integraciones directas con herramientas como Linear, Adobe, Webflow, Peloton, Experian y SeatGeek.",
-        "en": "Gemini is adding direct integrations with tools including Linear, Adobe, Webflow, Peloton, Experian, and SeatGeek."
+        "es": "Gemini está añadiendo integraciones directas con herramientas como Linear, Adobe, Webflow, Peloton, Experian y SeatGeek."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://www.reuters.com/world/asia-pacific/chinas-deepseek-annualised-revenue-hits-1-billion-information-reports-2026-09-24/",
       "title": {
-        "ca": "DeepSeek suposadament va duplicar la taxa d'ingressos anualitzada fins a 1.000 milions de dòlars",
-        "es": "DeepSeek supuestamente duplicó su tasa de ingresos anualizada hasta 1.000 millones de dólares",
-        "en": "DeepSeek allegedly doubled revenue run rate to $1 billion"
+        "es": "DeepSeek supuestamente duplicó su tasa de ingresos anualizada hasta 1.000 millones de dólares"
       },
       "line": {
-        "ca": "DeepSeek suposadament va duplicar la seva taxa d'ingressos anualitzada fins a 1.000 milions de dòlars després d'augmentar els preus de l'API entre 2,3 i 4,5 vegades.",
-        "es": "DeepSeek supuestamente duplicó su tasa de ingresos anualizada hasta 1.000 millones de dólares después de aumentar los precios de la API entre 2,3 y 4,5 veces.",
-        "en": "DeepSeek allegedly doubled its annualized revenue run rate to $1 billion after raising API prices by 2.3 to 4.5 times."
+        "es": "DeepSeek supuestamente duplicó su tasa de ingresos anualizada hasta 1.000 millones de dólares después de aumentar los precios de la API entre 2,3 y 4,5 veces."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/07/20/hugging-face-confirms-breach-affected-internal-datasets-and-credentials-urges-users-to-take-action/",
       "title": {
-        "ca": "Hugging Face comparteix lliçons del primer ciberatac d'agent revelat",
-        "es": "Hugging Face comparte lecciones del primer ciberataque de agente revelado",
-        "en": "Hugging Face shares lessons from first disclosed agent cyberattack"
+        "es": "Hugging Face comparte lecciones del primer ciberataque de agente revelado"
       },
       "line": {
-        "ca": "Hugging Face diu que el seu ciberatac d'agent autònom va exposar prioritats com una major transparència d'incidents i preservar l'accés de codi obert per a la defensa.",
-        "es": "Hugging Face dice que su ciberataque de agente autónomo expuso prioridades como una mayor transparencia de incidentes y preservar el acceso de código abierto para la defensa.",
-        "en": "Hugging Face says its autonomous-agent cyberattack exposed priorities including stronger incident transparency and preserving open-source access for defense."
+        "es": "Hugging Face dice que su ciberataque de agente autónomo expuso prioridades como una mayor transparencia de incidentes y preservar el acceso de código abierto para la defensa."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-research/google-project-suncatcher-facts/",
       "title": {
-        "ca": "Google llançarà TPUs Trillium en òrbita sota el Projecte Suncatcher",
-        "es": "Google lanzará TPUs Trillium en órbita bajo el Proyecto Suncatcher",
-        "en": "Google to launch Trillium TPUs into orbit under Project Suncatcher"
+        "es": "Google lanzará TPUs Trillium en órbita bajo el Proyecto Suncatcher"
       },
       "line": {
-        "ca": "Google ha anunciat que provarà si els seus xips d'IA poden sobreviure a les condicions espacials per allotjar algun dia centres de dades en òrbita.",
-        "es": "Google anunció que probará si sus chips de IA pueden sobrevivir a las condiciones espaciales para alojar algún día centros de datos en órbita.",
-        "en": "Google announced it will test whether its AI chips can survive space conditions to one day host data centers in orbit."
+        "es": "Google anunció que probará si sus chips de IA pueden sobrevivir a las condiciones espaciales para alojar algún día centros de datos en órbita."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://cursor.com/blog/rollouts-and-security-reviewer",
       "title": {
-        "ca": "Cursor llança Rollouts per seguir el codi durant el desplegament",
-        "es": "Cursor lanza Rollouts para seguir el código durante el despliegue",
-        "en": "Cursor launches Rollouts to follow code through deployment"
+        "es": "Cursor lanza Rollouts para seguir el código durante el despliegue"
       },
       "line": {
-        "ca": "Cursor Rollouts segueix el codi durant el desplegament, assenyala regressions i pot pausar un desplegament o proposar una reversió.",
-        "es": "Cursor Rollouts sigue el código durante el despliegue, señala regresiones y puede pausar un despliegue o proponer una reversión.",
-        "en": "Cursor Rollouts follows code through deployment, flags regressions, and can pause a rollout or propose a revert."
+        "es": "Cursor Rollouts sigue el código durante el despliegue, señala regresiones y puede pausar un despliegue o proponer una reversión."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/project-swap",
       "title": {
-        "ca": "L'experiment de comerç de llibres d'Anthropic fa que els agents negociïn per 201 empleats",
-        "es": "El experimento de comercio de libros de Anthropic hace que los agentes negocien por 201 empleados",
-        "en": "Anthropic book-trading experiment has agents negotiate for 201 employees"
+        "es": "El experimento de comercio de libros de Anthropic hace que los agentes negocien por 201 empleados"
       },
       "line": {
-        "ca": "El Projecte Swap d'Anthropic va enviar agents a negociar per 201 empleats, amb la diferència més gran provinent d'agents que malinterpretaven les preferències de les persones.",
-        "es": "El Proyecto Swap de Anthropic envió agentes a negociar por 201 empleados, con la mayor diferencia proviniendo de agentes que malinterpretaban las preferencias de las personas.",
-        "en": "Anthropic's Project Swap sent agents to negotiate for 201 employees, with the biggest gap coming from agents misunderstanding people's preferences."
+        "es": "El Proyecto Swap de Anthropic envió agentes a negociar por 201 empleados, con la mayor diferencia proviniendo de agentes que malinterpretaban las preferencias de las personas."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://www.cnbc.com/2026/09/18/california-newsom-executive-order-ai.html",
       "title": {
-        "ca": "Newsom ordena a experts recomanar regles més estrictes de seguretat per a IA de frontera",
-        "es": "Newsom ordena a expertos recomendar reglas más estrictas de seguridad para IA de frontera",
-        "en": "Newsom orders experts to recommend stronger frontier-AI safety rules"
+        "es": "Newsom ordena a expertos recomendar reglas más estrictas de seguridad para IA de frontera"
       },
       "line": {
-        "ca": "Les recomanacions s'han de lliurar en dos mesos i poden incloure plans de seguretat independents i interruptors d'emergència.",
-        "es": "Las recomendaciones deben entregarse en dos meses y pueden incluir planes de seguridad independientes e interruptores de emergencia.",
-        "en": "Recommendations are due within two months and may include independent safety plans and emergency kill switches."
+        "es": "Las recomendaciones deben entregarse en dos meses y pueden incluir planes de seguridad independientes e interruptores de emergencia."
       }
     }
   ]

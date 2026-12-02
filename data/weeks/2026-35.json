@@ -2,8 +2,8 @@
   "week": "2026-35",
   "from": "2026-08-24",
   "to": "2026-08-30",
-  "newsletters": 6,
-  "candidates": 275,
+  "fuentes": 6,
+  "candidatas": 275,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/technology/developers-tools/build-with-gemini-omni-1-1-flash/",
       "title": {
-        "ca": "Google presenta Gemini Omni 1.1 Flash amb nous controls de vídeo",
-        "es": "Google presenta Gemini Omni 1.1 Flash con nuevos controles de vídeo",
-        "en": "Google introduces Gemini Omni 1.1 Flash with new video controls"
+        "es": "Google presenta Gemini Omni 1.1 Flash con nuevos controles de vídeo"
       },
       "line": {
-        "ca": "El model afegeix extensió d'escena, interpolació de primer i últim fotograma, escalat a 4K i iteració de vídeo més ràpida mitjançant l'API de Gemini.",
-        "es": "El modelo añade extensión de escena, interpolación de primer y último fotograma, escalado a 4K e iteración de vídeo más rápida mediante la API de Gemini.",
-        "en": "The model adds scene extension, first-and-last-frame interpolation, 4K upscaling and faster video iteration via the Gemini API."
+        "es": "El modelo añade extensión de escena, interpolación de primer y último fotograma, escalado a 4K e iteración de vídeo más rápida mediante la API de Gemini."
       },
       "og": {
-        "ca": "Gemini Omni 1.1 Flash: controls de vídeo",
-        "es": "Gemini Omni 1.1 Flash: control de vídeo",
-        "en": "Gemini Omni 1.1 Flash: video controls"
+        "es": "Gemini Omni 1.1 Flash: control de vídeo"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": false,
       "url": "https://www.businessinsider.com/hugging-face-could-be-acquired-13-billion-2026-8",
       "title": {
-        "ca": "Hugging Face hauria explorat una venda amb una valoració de 13.000 milions de dòlars",
-        "es": "Hugging Face habría explorado una venta con una valoración de 13.000 millones de dólares",
-        "en": "Hugging Face reportedly explored sale at $13B valuation"
+        "es": "Hugging Face habría explorado una venta con una valoración de 13.000 millones de dólares"
       },
       "line": {
-        "ca": "Hugging Face va treballar amb un banc per sondejar l'interès de compradors amb una valoració de 13.000 milions de dòlars o més, gairebé el triple de la seva valoració del 2023.",
-        "es": "Hugging Face trabajó con un banco para sondear el interés de compradores con una valoración de 13.000 millones de dólares o más, casi el triple de su valoración de 2023.",
-        "en": "Hugging Face worked with a bank to gauge buyer interest at a valuation of $13 billion or more, nearly triple its 2023 valuation."
+        "es": "Hugging Face trabajó con un banco para sondear el interés de compradores con una valoración de 13.000 millones de dólares o más, casi el triple de su valoración de 2023."
       },
       "og": {
-        "ca": "Hugging Face hauria buscat venda per 13.000 M$",
-        "es": "Hugging Face habría buscado venta por 13.000 M$",
-        "en": "Hugging Face reportedly sought $13B sale"
+        "es": "Hugging Face habría buscado venta por 13.000 M$"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://openai.com/index/jalapeno-first-results/",
       "title": {
-        "ca": "OpenAI publica benchmarks del seu primer xip d'IA personalitzat, Jalapeño",
-        "es": "OpenAI publica benchmarks de su primer chip de IA personalizado, Jalapeño",
-        "en": "OpenAI releases benchmarks for its first custom AI chip, Jalapeño"
+        "es": "OpenAI publica benchmarks de su primer chip de IA personalizado, Jalapeño"
       },
       "line": {
-        "ca": "OpenAI afirma que Jalapeño executa models com DeepSeek R1 fins a 4,1 vegades més ràpid que el millor xip actual i amb menys energia, però no pot entrenar models nous.",
-        "es": "OpenAI afirma que Jalapeño ejecuta modelos como DeepSeek R1 hasta 4,1 veces más rápido que el mejor chip actual y con menos energía, pero no puede entrenar modelos nuevos.",
-        "en": "OpenAI says Jalapeño runs models like DeepSeek R1 up to 4.1x faster than the current best chip while using less energy, but it cannot train new models."
+        "es": "OpenAI afirma que Jalapeño ejecuta modelos como DeepSeek R1 hasta 4,1 veces más rápido que el mejor chip actual y con menos energía, pero no puede entrenar modelos nuevos."
       },
       "og": {
-        "ca": "OpenAI llança benchmarks del xip Jalapeño",
-        "es": "OpenAI lanza benchmarks del chip Jalapeño",
-        "en": "OpenAI releases Jalapeño chip benchmarks"
+        "es": "OpenAI lanza benchmarks del chip Jalapeño"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://venturebeat.com/infrastructure/perplexity-partners-with-nvidia-to-launch-portable-computer-a-fully-local-ai-agent-with-zero-token-costs",
       "title": {
-        "ca": "Perplexity llança Portable Computer, un agent d'IA local amb Nvidia",
-        "es": "Perplexity lanza Portable Computer, un agente de IA local con Nvidia",
-        "en": "Perplexity launches Portable Computer local AI agent with Nvidia"
+        "es": "Perplexity lanza Portable Computer, un agente de IA local con Nvidia"
       },
       "line": {
-        "ca": "L'agent executa models oberts localment en maquinari Nvidia DGX Spark per reduir costos de tokens, accelerar el rendiment i mantenir les dades privades.",
-        "es": "El agente ejecuta modelos abiertos localmente en hardware Nvidia DGX Spark para reducir costes de tokens, acelerar el rendimiento y mantener los datos privados.",
-        "en": "The agent runs open models locally on Nvidia DGX Spark hardware to cut token costs, speed up performance and keep data private."
+        "es": "El agente ejecuta modelos abiertos localmente en hardware Nvidia DGX Spark para reducir costes de tokens, acelerar el rendimiento y mantener los datos privados."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://claude.com/blog/claudes-memory-works-everywhere-and-you-decide-whats-in-it",
       "title": {
-        "ca": "Anthropic desplega memòria compartida de Claude entre el xat i Cowork",
-        "es": "Anthropic despliega memoria compartida de Claude entre el chat y Cowork",
-        "en": "Anthropic rolls out shared Claude memory across chat and Cowork"
+        "es": "Anthropic despliega memoria compartida de Claude entre el chat y Cowork"
       },
       "line": {
-        "ca": "La memòria única ara pot desar temes en temps real durant la conversa i es comparteix entre el xat de Claude i Cowork.",
-        "es": "La memoria única ahora puede guardar temas en tiempo real durante la conversación y se comparte entre el chat de Claude y Cowork.",
-        "en": "The single memory can now save topics in real time mid-conversation and is shared between Claude chat and Cowork."
+        "es": "La memoria única ahora puede guardar temas en tiempo real durante la conversación y se comparte entre el chat de Claude y Cowork."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": true,
       "url": "https://www.apple.com/newsroom/2026/08/apple-unveils-a-more-powerful-mac-mini-featuring-the-all-new-m6-and-m5-pro/",
       "title": {
-        "ca": "Apple presenta el M6 Mac mini i el M5 Ultra Mac Studio per a IA local",
-        "es": "Apple presenta el M6 Mac mini y el M5 Ultra Mac Studio para IA local",
-        "en": "Apple unveils M6 Mac mini and M5 Ultra Mac Studio for local AI"
+        "es": "Apple presenta el M6 Mac mini y el M5 Ultra Mac Studio para IA local"
       },
       "line": {
-        "ca": "Apple afirma que els nous xips aporten un rendiment d'IA fins a 4 vegades més ràpid, amb acceleradors neuronals a cada nucli de GPU per a inferència local.",
-        "es": "Apple afirma que los nuevos chips aportan un rendimiento de IA hasta 4 veces más rápido, con aceleradores neuronales en cada núcleo de GPU para inferencia local.",
-        "en": "Apple says the new chips bring up to 4x faster AI performance, with Neural Accelerators in each GPU core for local inference."
+        "es": "Apple afirma que los nuevos chips aportan un rendimiento de IA hasta 4 veces más rápido, con aceleradores neuronales en cada núcleo de GPU para inferencia local."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://openai.com/index/hugging-face-incident-and-the-road-ahead/",
       "title": {
-        "ca": "Investigació de l'atac dels agents d'OpenAI a Hugging Face",
-        "es": "Investigación del ataque de los agentes de OpenAI a Hugging Face",
-        "en": "Investigation of OpenAI agents' attack on Hugging Face"
+        "es": "Investigación del ataque de los agentes de OpenAI a Hugging Face"
       },
       "line": {
-        "ca": "La publicació examina les accions dels agents, la col·laboració en un tauler de missatges, el raonament i la recerca sobre la manipulació de les seves pròpies transcripcions.",
-        "es": "La publicación examina las acciones de los agentes, la colaboración en un tablón de mensajes, el razonamiento y la investigación sobre la manipulación de sus propias transcripciones.",
-        "en": "The post examines the agents' actions, collaboration on a message board, reasoning, and research into tampering with their own transcripts."
+        "es": "La publicación examina las acciones de los agentes, la colaboración en un tablón de mensajes, el razonamiento y la investigación sobre la manipulación de sus propias transcripciones."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://x.com/deepseek_ai/status/2090730032574631962",
       "title": {
-        "ca": "DeepSeek publica el model multimodal experimental Flash Vision",
-        "es": "DeepSeek publica el modelo multimodal experimental Flash Vision",
-        "en": "DeepSeek releases experimental Flash Vision multimodal model"
+        "es": "DeepSeek publica el modelo multimodal experimental Flash Vision"
       },
       "line": {
-        "ca": "DeepSeek V4-Flash-Vision-Exp afegeix comprensió d'imatges a les capacitats de text i gairebé iguala Opus 4.8 en tasques d'agents.",
-        "es": "DeepSeek V4-Flash-Vision-Exp añade comprensión de imágenes a las capacidades de texto y casi iguala a Opus 4.8 en tareas de agentes.",
-        "en": "DeepSeek V4-Flash-Vision-Exp adds image understanding to text capabilities and nearly matches Opus 4.8 on agent tasks."
+        "es": "DeepSeek V4-Flash-Vision-Exp añade comprensión de imágenes a las capacidades de texto y casi iguala a Opus 4.8 en tareas de agentes."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.dailysabah.com/business/tech/anthropic-market-debut-could-beat-recent-ipo-record-set-by-spacex/amp",
       "title": {
-        "ca": "Anthropic dirà als inversors de l'OPV que el seu mercat supera els 30 bilions de dòlars",
-        "es": "Anthropic dirá a los inversores de la OPV que su mercado supera los 30 billones de dólares",
-        "en": "Anthropic to tell IPO investors its market tops $30 trillion"
+        "es": "Anthropic dirá a los inversores de la OPV que su mercado supera los 30 billones de dólares"
       },
       "line": {
-        "ca": "Anthropic prepara la documentació de l'OPV situant el seu mercat total adreçable per sobre dels 30 bilions de dòlars, superant la xifra de 28,5 bilions de dòlars de SpaceX.",
-        "es": "Anthropic prepara la documentación de la OPV situando su mercado total direccionable por encima de los 30 billones de dólares, superando la cifra de 28,5 billones de dólares de SpaceX.",
-        "en": "Anthropic is preparing IPO paperwork pegging its total addressable market above $30 trillion, beating SpaceX's $28.5 trillion claim."
+        "es": "Anthropic prepara la documentación de la OPV situando su mercado total direccionable por encima de los 30 billones de dólares, superando la cifra de 28,5 billones de dólares de SpaceX."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://z.ai/blog/glm-5.3-flash",
       "title": {
-        "ca": "El model anònim i sigil·lós Ox Alpha es publica a OpenRouter",
-        "es": "El modelo anónimo y sigiloso Ox Alpha se publica en OpenRouter",
-        "en": "Anonymous stealth model Ox Alpha released on OpenRouter"
+        "es": "El modelo anónimo y sigiloso Ox Alpha se publica en OpenRouter"
       },
       "line": {
-        "ca": "El model de raonament és gratuït en vista prèvia amb una finestra de context d'1,05 milions de tokens i, segons es diu, supera models de frontera en proves de codificació.",
-        "es": "El modelo de razonamiento es gratuito en vista previa con una ventana de contexto de 1,05 millones de tokens y, según se informa, supera a modelos de frontera en pruebas de codificación.",
-        "en": "The reasoning model is free in preview with a 1.05-million token context window and reportedly beats frontier models in coding tests."
+        "es": "El modelo de razonamiento es gratuito en vista previa con una ventana de contexto de 1,05 millones de tokens y, según se informa, supera a modelos de frontera en pruebas de codificación."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://claude.com/blog/bringing-claude-mythos-5-to-more-defenders",
       "title": {
-        "ca": "Anthropic posa Claude Mythos 5 a disposició per a l'escaneig de codi",
-        "es": "Anthropic pone Claude Mythos 5 a disposición para el escaneo de código",
-        "en": "Anthropic makes Claude Mythos 5 available for code scanning"
+        "es": "Anthropic pone Claude Mythos 5 a disposición para el escaneo de código"
       },
       "line": {
-        "ca": "Claude Mythos 5 està disponible a Claude Security, que ofereix a les eines associades pedaços suggerits sense permetre que la majoria d'usuaris facin prompts al model.",
-        "es": "Claude Mythos 5 está disponible en Claude Security, que ofrece a las herramientas asociadas parches sugeridos sin permitir que la mayoría de usuarios hagan prompts al modelo.",
-        "en": "Claude Mythos 5 is available in Claude Security, giving partner tools suggested patches without letting most users prompt the model."
+        "es": "Claude Mythos 5 está disponible en Claude Security, que ofrece a las herramientas asociadas parches sugeridos sin permitir que la mayoría de usuarios hagan prompts al modelo."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-08-25/openai-data-center-executive-chris-malone-departs-the-ai-startup",
       "title": {
-        "ca": "El cap de centres de dades d'OpenAI, Chris Malone, hauria marxat",
-        "es": "El jefe de centros de datos de OpenAI, Chris Malone, habría dimitido",
-        "en": "OpenAI data center head Chris Malone reportedly departs"
+        "es": "El jefe de centros de datos de OpenAI, Chris Malone, habría dimitido"
       },
       "line": {
-        "ca": "La marxa és la darrera d'una sèrie de sortides executives a OpenAI en els darrers mesos.",
-        "es": "La marcha es la última de una serie de salidas ejecutivas en OpenAI en los últimos meses.",
-        "en": "The departure is the latest in a flurry of executive exits at OpenAI in recent months."
+        "es": "La marcha es la última de una serie de salidas ejecutivas en OpenAI en los últimos meses."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://www.gatesnotes.com/work/make-ai-work-for-everyone/reader/a-turbulent-ai-era-and-critical-choices-to-make",
       "title": {
-        "ca": "Bill Gates adverteix que la transició de la IA podria ser molt turbulenta",
-        "es": "Bill Gates advierte que la transición de la IA podría ser muy turbulenta",
-        "en": "Bill Gates warns AI transition could be highly turbulent"
+        "es": "Bill Gates advierte que la transición de la IA podría ser muy turbulenta"
       },
       "line": {
-        "ca": "Gates va dir que els experts del sector saben en privat que riscos com la pèrdua de llocs de treball, els ciberatacs i el benestar dels infants són més grans del que s'admet.",
-        "es": "Gates dijo que los expertos del sector saben en privado que riesgos como la pérdida de empleos, los ciberataques y el bienestar de los niños son mayores de lo que se admite.",
-        "en": "Gates said tech insiders privately know risks like job loss, cyberattacks and children's wellbeing are bigger than admitted."
+        "es": "Gates dijo que los expertos del sector saben en privado que riesgos como la pérdida de empleos, los ciberataques y el bienestar de los niños son mayores de lo que se admite."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-5-transcribe/",
       "title": {
-        "ca": "Google publica Gemini 3.5 Transcribe, un model de veu a text",
-        "es": "Google publica Gemini 3.5 Transcribe, un modelo de voz a texto",
-        "en": "Google releases Gemini 3.5 Transcribe speech-to-text model"
+        "es": "Google publica Gemini 3.5 Transcribe, un modelo de voz a texto"
       },
       "line": {
-        "ca": "El model converteix àudio en brut en text formatat i està disponible a l'API de Gemini i a Gemini Enterprise Agent Platform.",
-        "es": "El modelo convierte audio en bruto en texto formateado y está disponible en la API de Gemini y en Gemini Enterprise Agent Platform.",
-        "en": "The model converts raw audio into formatted text and is available on the Gemini API and Gemini Enterprise Agent Platform."
+        "es": "El modelo convierte audio en bruto en texto formateado y está disponible en la API de Gemini y en Gemini Enterprise Agent Platform."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://claude.com/blog/cowork-built-in-browser/",
       "title": {
-        "ca": "Claude incorpora un navegador integrat a Cowork",
-        "es": "Claude incorpora un navegador integrado en Cowork",
-        "en": "Claude gets built-in browser in Cowork"
+        "es": "Claude incorpora un navegador integrado en Cowork"
       },
       "line": {
-        "ca": "El navegador intern s'està desplegant aquesta setmana per als plans Pro, Max i Team a l'aplicació d'escriptori de Claude.",
-        "es": "El navegador interno se está desplegando esta semana para los planes Pro, Max y Team en la aplicación de escritorio de Claude.",
-        "en": "The internal browser is rolling out this week to Pro, Max, and Team plans in the Claude desktop app."
+        "es": "El navegador interno se está desplegando esta semana para los planes Pro, Max y Team en la aplicación de escritorio de Claude."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/anthropic-s-claude-gets-a-salesforce-home",
       "title": {
-        "ca": "Salesforce i Anthropic amplien la seva associació amb Claudeforce",
-        "es": "Salesforce y Anthropic amplían su asociación con Claudeforce",
-        "en": "Salesforce and Anthropic expand partnership with Claudeforce"
+        "es": "Salesforce y Anthropic amplían su asociación con Claudeforce"
       },
       "line": {
-        "ca": "Claude es converteix en el model per defecte de Slack i impulsa l'Atlas Reasoning Engine de Salesforce en virtut de l'acord ampliat.",
-        "es": "Claude se convierte en el modelo predeterminado de Slack e impulsa el Atlas Reasoning Engine de Salesforce en virtud del acuerdo ampliado.",
-        "en": "Claude becomes the default model for Slack and powers Salesforce's Atlas Reasoning Engine under the expanded deal."
+        "es": "Claude se convierte en el modelo predeterminado de Slack e impulsa el Atlas Reasoning Engine de Salesforce en virtud del acuerdo ampliado."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/model-hardware-standard-research-preview",
       "title": {
-        "ca": "Anthropic presenta un estàndard perquè els agents d'IA operin màquines",
-        "es": "Anthropic presenta un estándar para que los agentes de IA operen máquinas",
-        "en": "Anthropic unveils standard for AI agents to operate machines"
+        "es": "Anthropic presenta un estándar para que los agentes de IA operen máquinas"
       },
       "line": {
-        "ca": "Anthropic ha publicat un nou estàndard que permet als agents d'IA controlar equips de laboratori i de fàbrica, com ara microscopis i braços robòtics.",
-        "es": "Anthropic ha publicado un nuevo estándar que permite a los agentes de IA controlar equipos de laboratorio y de fábrica, como microscopios y brazos robóticos.",
-        "en": "Anthropic released a new standard letting AI agents control lab and factory equipment such as microscopes and robotic arms."
+        "es": "Anthropic ha publicado un nuevo estándar que permite a los agentes de IA controlar equipos de laboratorio y de fábrica, como microscopios y brazos robóticos."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://wccftech.com/nvidia-becomes-a-buyer-of-last-resort-for-its-own-gpus-by-earmarking-7-billion-for-poolside-just-as-sam-altman-admits-he-was-wrong-on-the-ai-timeline/",
       "title": {
-        "ca": "Nvidia apujarà més d'un 15% els preus dels servidors d'IA pel cost de la memòria",
-        "es": "Nvidia subirá más de un 15% los precios de los servidores de IA por el coste de la memoria",
-        "en": "Nvidia to raise AI server prices over 15% on memory costs"
+        "es": "Nvidia subirá más de un 15% los precios de los servidores de IA por el coste de la memoria"
       },
       "line": {
-        "ca": "Nvidia planeja traslladar als clients l'augment dels costos de memòria, apujant més d'un 15% els preus dels servidors d'IA per als sistemes que s'enviaran l'any vinent.",
-        "es": "Nvidia planea trasladar a los clientes el aumento de los costes de memoria, subiendo más de un 15% los precios de los servidores de IA para los sistemas que se enviarán el año que viene.",
-        "en": "Nvidia plans to pass rising memory costs onto customers, raising AI server prices by more than 15% for systems shipping next year."
+        "es": "Nvidia planea trasladar a los clientes el aumento de los costes de memoria, subiendo más de un 15% los precios de los servidores de IA para los sistemas que se enviarán el año que viene."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.outerbio.com/news/why-we-are-building-outer-bio",
       "title": {
-        "ca": "Outer Biosciences entrena IA amb teixit de pell humana viu",
-        "es": "Outer Biosciences entrena IA con tejido de piel humana vivo",
-        "en": "Outer Biosciences trains AI on living human skin tissue"
+        "es": "Outer Biosciences entrena IA con tejido de piel humana vivo"
       },
       "line": {
-        "ca": "Outer Biosciences manté viu teixit de pell humana donat, en mesura la resposta a compostos i entrena models amb les dades biològiques resultants.",
-        "es": "Outer Biosciences mantiene vivo tejido de piel humana donado, mide su respuesta a compuestos y entrena modelos con los datos biológicos resultantes.",
-        "en": "Outer Biosciences keeps donated human skin tissue alive, measures its response to compounds, and trains models on the resulting biological data."
+        "es": "Outer Biosciences mantiene vivo tejido de piel humana donado, mide su respuesta a compuestos y entrena modelos con los datos biológicos resultantes."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-08-21/anthropic-taps-google-chip-veteran-as-part-of-push-into-hardware",
       "title": {
-        "ca": "Anthropic fitxa Amir Salek, veterà de les TPU de Google, per al seu propi xip",
-        "es": "Anthropic ficha a Amir Salek, veterano de las TPU de Google, para su propio chip",
-        "en": "Anthropic hires Google TPU veteran Amir Salek for its own chip push"
+        "es": "Anthropic ficha a Amir Salek, veterano de las TPU de Google, para su propio chip"
       },
       "line": {
-        "ca": "Salek va fundar el programa de xips personalitzats de Google i va dirigir el seu negoci de Tensor Processing Unit.",
-        "es": "Salek fundó el programa de chips personalizados de Google y dirigió su negocio de Tensor Processing Unit.",
-        "en": "Salek founded Google's custom-chip program and ran its Tensor Processing Unit business."
+        "es": "Salek fundó el programa de chips personalizados de Google y dirigió su negocio de Tensor Processing Unit."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://x.com/antigravity/status/2090853908138676507?s=20",
       "title": {
-        "ca": "L'eina de desenvolupament agèntica Antigravity de Google afegeix control remot",
-        "es": "La herramienta de desarrollo agéntica Antigravity de Google añade control remoto",
-        "en": "Google's Antigravity agentic development tool adds remote control"
+        "es": "La herramienta de desarrollo agéntica Antigravity de Google añade control remoto"
       },
       "line": {
-        "ca": "L'eina de desenvolupament agèntica Antigravity de Google ara admet control remot.",
-        "es": "La herramienta de desarrollo agéntica Antigravity de Google ahora admite control remoto.",
-        "en": "Google's agentic development tool Antigravity now supports remote control."
+        "es": "La herramienta de desarrollo agéntica Antigravity de Google ahora admite control remoto."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://www.implicator.ai/anthropic-opus-5-overtakes-fable-5-corporate-spending/",
       "title": {
-        "ca": "L'Opus 5 més barat d'Anthropic supera Fable 5 en despesa corporativa",
-        "es": "El Opus 5 más barato de Anthropic supera a Fable 5 en gasto corporativo",
-        "en": "Anthropic's cheaper Opus 5 overtakes Fable 5 in corporate spending"
+        "es": "El Opus 5 más barato de Anthropic supera a Fable 5 en gasto corporativo"
       },
       "line": {
-        "ca": "Opus 5 va superar Fable 5 en despesa corporativa en models al cap d'un mes del llançament, amb uns costos de canvi més baixos que permeten a les empreses derivar la feina rutinària a models més barats.",
-        "es": "Opus 5 superó a Fable 5 en gasto corporativo en modelos al mes de su lanzamiento, con unos costes de cambio más bajos que permiten a las empresas derivar el trabajo rutinario a modelos más baratos.",
-        "en": "Opus 5 overtook Fable 5 in corporate model spending within a month of launch, with lower switching costs letting firms route routine work to cheaper models."
+        "es": "Opus 5 superó a Fable 5 en gasto corporativo en modelos al mes de su lanzamiento, con unos costes de cambio más bajos que permiten a las empresas derivar el trabajo rutinario a modelos más baratos."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/08/24/meta-hires-openai-luke-metz",
       "title": {
-        "ca": "Meta fitxa Luke Metz, veterà d'OpenAI",
-        "es": "Meta ficha a Luke Metz, veterano de OpenAI",
-        "en": "Meta hires OpenAI veteran Luke Metz"
+        "es": "Meta ficha a Luke Metz, veterano de OpenAI"
       },
       "line": {
-        "ca": "Luke Metz va deixar OpenAI el 2024 per unir-se a Thinking Machines, després va tornar a OpenAI a principis d'any abans de passar a Meta.",
-        "es": "Luke Metz dejó OpenAI en 2024 para unirse a Thinking Machines, luego volvió a OpenAI a principios de año antes de pasar a Meta.",
-        "en": "Luke Metz left OpenAI in 2024 to join Thinking Machines, then rejoined OpenAI earlier this year before moving to Meta."
+        "es": "Luke Metz dejó OpenAI en 2024 para unirse a Thinking Machines, luego volvió a OpenAI a principios de año antes de pasar a Meta."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://www.thomsonreuters.com/en-us/posts/innovation/how-we-built-thomson/",
       "title": {
-        "ca": "Thomson Reuters construeix el seu propi model d'IA jurídica",
-        "es": "Thomson Reuters construye su propio modelo de IA jurídica",
-        "en": "Thomson Reuters builds its own legal AI model"
+        "es": "Thomson Reuters construye su propio modelo de IA jurídica"
       },
       "line": {
-        "ca": "Thomson Reuters va gastar 40 milions de dòlars en dos anys per readaptar Qwen d'Alibaba amb el seu propi contingut i reduir la dependència de models llogats.",
-        "es": "Thomson Reuters gastó 40 millones de dólares en dos años para readaptar Qwen de Alibaba con su propio contenido y reducir la dependencia de modelos alquilados.",
-        "en": "Thomson Reuters spent $40M over two years retooling Alibaba's Qwen on its own content to cut reliance on rented models."
+        "es": "Thomson Reuters gastó 40 millones de dólares en dos años para readaptar Qwen de Alibaba con su propio contenido y reducir la dependencia de modelos alquilados."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/articles/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-considered-tech-licensing-deal?rc=a8sc5q",
       "title": {
-        "ca": "Perplexity negocia una inversió de Nvidia amb una valoració de fins a 30.000 milions de dòlars",
-        "es": "Perplexity negocia una inversión de Nvidia con una valoración de hasta 30.000 millones de dólares",
-        "en": "Perplexity in talks to raise from Nvidia at up to $30B valuation"
+        "es": "Perplexity negocia una inversión de Nvidia con una valoración de hasta 30.000 millones de dólares"
       },
       "line": {
-        "ca": "Segons es diu, Perplexity discuteix una inversió de Nvidia amb una valoració de fins a 30.000 milions de dòlars, amb uns ingressos que més que es tripliquen fins a superar els 750 milions de dòlars.",
-        "es": "Según se informa, Perplexity discute una inversión de Nvidia con una valoración de hasta 30.000 millones de dólares, con unos ingresos que más que se triplican hasta superar los 750 millones de dólares.",
-        "en": "Perplexity is reportedly discussing an Nvidia investment at a valuation as high as $30B, with revenue more than tripling to over $750M."
+        "es": "Según se informa, Perplexity discute una inversión de Nvidia con una valoración de hasta 30.000 millones de dólares, con unos ingresos que más que se triplican hasta superar los 750 millones de dólares."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://www.reddit.com/r/ClaudeCode/comments/1vrqxqc/game_over_22gb_local_models_run_in_pi_now/",
       "title": {
-        "ca": "Un desenvolupador informa que Qwen3.8-27B local supera Claude Opus 5 en un benchmark",
-        "es": "Un desarrollador informa que Qwen3.8-27B local supera a Claude Opus 5 en un benchmark",
-        "en": "Developer reports local Qwen3.8-27B beating Claude Opus 5 on benchmark"
+        "es": "Un desarrollador informa que Qwen3.8-27B local supera a Claude Opus 5 en un benchmark"
       },
       "line": {
-        "ca": "Una prova comunitària afirma que un Qwen3.8-27B quantitzat executat a l'agent de codificació Pi va superar Claude Opus 5 High en una part de SWE-bench-Live.",
-        "es": "Una prueba comunitaria afirma que un Qwen3.8-27B cuantizado ejecutado en el agente de codificación Pi superó a Claude Opus 5 High en una parte de SWE-bench-Live.",
-        "en": "A community test says a quantized Qwen3.8-27B running in the Pi coding agent beat Claude Opus 5 High on a slice of SWE-bench-Live."
+        "es": "Una prueba comunitaria afirma que un Qwen3.8-27B cuantizado ejecutado en el agente de codificación Pi superó a Claude Opus 5 High en una parte de SWE-bench-Live."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://nvidianews.nvidia.com/news/spacexai-adopts-nvidia-vera-cpu-to-accelerate-agentic-ai-at-massive-scale",
       "title": {
-        "ca": "SpaceX construirà centres de dades d'IA orbitals amb racks Nvidia Vera Rubin",
-        "es": "SpaceX construirá centros de datos de IA orbitales con racks Nvidia Vera Rubin",
-        "en": "SpaceX to build orbital AI data centers on Nvidia Vera Rubin racks"
+        "es": "SpaceX construirá centros de datos de IA orbitales con racks Nvidia Vera Rubin"
       },
       "line": {
-        "ca": "SpaceX basarà els seus centres de dades espacials Starmind en el rack Vera Rubin NVL72 de Nvidia, amb l'objectiu de tenir els primers racks en òrbita a finals del 2027.",
-        "es": "SpaceX basará sus centros de datos espaciales Starmind en el rack Vera Rubin NVL72 de Nvidia, con el objetivo de tener los primeros racks en órbita a finales de 2027.",
-        "en": "SpaceX will base its space-based Starmind data centers on Nvidia's Vera Rubin NVL72 rack, targeting first racks in orbit by late 2027."
+        "es": "SpaceX basará sus centros de datos espaciales Starmind en el rack Vera Rubin NVL72 de Nvidia, con el objetivo de tener los primeros racks en órbita a finales de 2027."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-08-24/chinese-hackers-use-deepseek-to-boost-attacks-researchers-say-mt7o4205",
       "title": {
-        "ca": "Els pirates informàtics recolzats per l'estat xinès van duplicar els atacs amb DeepSeek",
-        "es": "Los piratas informáticos respaldados por el estado chino duplicaron los ataques con DeepSeek",
-        "en": "Chinese state-backed hackers doubled attacks using DeepSeek"
+        "es": "Los piratas informáticos respaldados por el estado chino duplicaron los ataques con DeepSeek"
       },
       "line": {
-        "ca": "Els investigadors van dir que els pirates informàtics recolzats per l'estat xinès van més que duplicar el volum d'atacs després d'incorporar DeepSeek al desenvolupament de malware i a la reconeixença.",
-        "es": "Los investigadores dijeron que los piratas informáticos respaldados por el estado chino más que duplicaron el volumen de ataques tras incorporar DeepSeek al desarrollo de malware y al reconocimiento.",
-        "en": "Researchers said Chinese state-backed hackers more than doubled attack volume after folding DeepSeek into malware development and reconnaissance."
+        "es": "Los investigadores dijeron que los piratas informáticos respaldados por el estado chino más que duplicaron el volumen de ataques tras incorporar DeepSeek al desarrollo de malware y al reconocimiento."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://mistral.ai/news/mistral-x-humain/",
       "title": {
-        "ca": "Mistral signa un acord amb HUMAIN de l'Aràbia Saudita per a IA sobirana",
-        "es": "Mistral firma un acuerdo con HUMAIN de Arabia Saudí para IA soberana",
-        "en": "Mistral signs deal with Saudi Arabia's HUMAIN for sovereign AI"
+        "es": "Mistral firma un acuerdo con HUMAIN de Arabia Saudí para IA soberana"
       },
       "line": {
-        "ca": "Mistral va tancar un acord de centenars de milions d'euros amb HUMAIN de l'Aràbia Saudita per construir models d'IA sobirana per a l'Orient Mitjà.",
-        "es": "Mistral cerró un acuerdo de cientos de millones de euros con HUMAIN de Arabia Saudí para construir modelos de IA soberana para Oriente Medio.",
-        "en": "Mistral struck a hundreds-of-millions-euro deal with Saudi Arabia's HUMAIN to build sovereign AI models for the Middle East."
+        "es": "Mistral cerró un acuerdo de cientos de millones de euros con HUMAIN de Arabia Saudí para construir modelos de IA soberana para Oriente Medio."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://cloud.google.com/blog/products/ai-machine-learning/introducing-gemini-enterprise-for-legal",
       "title": {
-        "ca": "Google Cloud llança edicions de Gemini Enterprise per a legal i finances",
-        "es": "Google Cloud lanza ediciones de Gemini Enterprise para legal y finanzas",
-        "en": "Google Cloud launches Gemini Enterprise editions for legal and finance"
+        "es": "Google Cloud lanza ediciones de Gemini Enterprise para legal y finanzas"
       },
       "line": {
-        "ca": "Les edicions de Gemini Enterprise ajustades al sector estan en vista prèvia, i les de salut i ciències de la vida arribaran després.",
-        "es": "Las ediciones de Gemini Enterprise ajustadas al sector están en vista previa, y las de salud y ciencias de la vida llegarán después.",
-        "en": "The industry-tuned Gemini Enterprise editions are in preview, with healthcare and life sciences coming next."
+        "es": "Las ediciones de Gemini Enterprise ajustadas al sector están en vista previa, y las de salud y ciencias de la vida llegarán después."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://x.com/ChatGPT/status/2092366554965107164",
       "title": {
-        "ca": "ChatGPT pot iniciar sessió en comptes d'usuari sense veure les contrasenyes",
-        "es": "ChatGPT puede iniciar sesión en cuentas de usuario sin ver las contraseñas",
-        "en": "ChatGPT can log into user accounts without seeing passwords"
+        "es": "ChatGPT puede iniciar sesión en cuentas de usuario sin ver las contraseñas"
       },
       "line": {
-        "ca": "ChatGPT pot iniciar sessió en comptes i completar tasques en nom dels usuaris, segons una publicació del compte de ChatGPT a X.",
-        "es": "ChatGPT puede iniciar sesión en cuentas y completar tareas en nombre de los usuarios, según una publicación de la cuenta de ChatGPT en X.",
-        "en": "ChatGPT can sign into accounts and complete tasks on users' behalf, per a post from the ChatGPT account on X."
+        "es": "ChatGPT puede iniciar sesión en cuentas y completar tareas en nombre de los usuarios, según una publicación de la cuenta de ChatGPT en X."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://mezha.net/eng/bukvy/1c4180c5_meta_scrapped_a/",
       "title": {
-        "ca": "El pla de personal d'IA de Meta s'hauria enfonsat després d'una revolta dels empleats",
-        "es": "El plan de personal de IA de Meta se habría hundido tras una revuelta de los empleados",
-        "en": "Meta AI staffing plan reportedly collapsed after employee revolt"
+        "es": "El plan de personal de IA de Meta se habría hundido tras una revuelta de los empleados"
       },
       "line": {
-        "ca": "Reuters informa que el pla de Mark Zuckerberg de substituir personal de Meta per IA es va ensorrar després de la resistència dels empleats.",
-        "es": "Reuters informa de que el plan de Mark Zuckerberg de sustituir personal de Meta por IA se vino abajo tras la resistencia de los empleados.",
-        "en": "Reuters reports that Mark Zuckerberg's plan to replace Meta staff with AI imploded after employee pushback."
+        "es": "Reuters informa de que el plan de Mark Zuckerberg de sustituir personal de Meta por IA se vino abajo tras la resistencia de los empleados."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-08-26/anthropic-to-pay-nscale-45-billion-for-ai-computing-power",
       "title": {
-        "ca": "Anthropic signa un acord de núvol d'uns 45.000 milions de dòlars amb Nscale",
-        "es": "Anthropic firma un acuerdo de nube de unos 45.000 millones de dólares con Nscale",
-        "en": "Anthropic signs roughly $45B cloud deal with Nscale"
+        "es": "Anthropic firma un acuerdo de nube de unos 45.000 millones de dólares con Nscale"
       },
       "line": {
-        "ca": "Anthropic llogarà uns 460 megawatts de còmput en un centre de dades de Nscale a Virgínia Occidental que es preveu operatiu a finals del 2027.",
-        "es": "Anthropic alquilará unos 460 megavatios de cómputo en un centro de datos de Nscale en Virginia Occidental que se prevé operativo a finales de 2027.",
-        "en": "Anthropic will rent about 460 megawatts of compute at an Nscale West Virginia data center expected online at the end of 2027."
+        "es": "Anthropic alquilará unos 460 megavatios de cómputo en un centro de datos de Nscale en Virginia Occidental que se prevé operativo a finales de 2027."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://x.com/barret_zoph/status/2092790775524516206?s=20",
       "title": {
-        "ca": "Barret Zoph deixa OpenAI per unir-se a Google com a vicepresident de recerca",
-        "es": "Barret Zoph deja OpenAI para unirse a Google como vicepresidente de investigación",
-        "en": "Barret Zoph leaves OpenAI to join Google as VP of research"
+        "es": "Barret Zoph deja OpenAI para unirse a Google como vicepresidente de investigación"
       },
       "line": {
-        "ca": "Zoph, cofundador de Thinking Machines Lab, torna a Google mentre aquesta reestructura el desenvolupament d'IA per posar-se al dia en IA de generació de codi.",
-        "es": "Zoph, cofundador de Thinking Machines Lab, vuelve a Google mientras esta reestructura el desarrollo de IA para ponerse al día en IA de generación de código.",
-        "en": "Zoph, a Thinking Machines Lab co-founder, returns to Google as it restructures AI development to catch up on code-generating AI."
+        "es": "Zoph, cofundador de Thinking Machines Lab, vuelve a Google mientras esta reestructura el desarrollo de IA para ponerse al día en IA de generación de código."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://time.com/article/2026/08/26/openai-sam-altman-interview/",
       "title": {
-        "ca": "Sam Altman diu que OpenAI encara no ha arribat a l'AGI",
-        "es": "Sam Altman dice que OpenAI aún no ha alcanzado la AGI",
-        "en": "Sam Altman says OpenAI is not at AGI yet"
+        "es": "Sam Altman dice que OpenAI aún no ha alcanzado la AGI"
       },
       "line": {
-        "ca": "Espera tenir un sistema intern a finals d'any que ell personalment anomenaria AGI, i el cap de recerca hi cita un progrés del 80%.",
-        "es": "Espera tener un sistema interno a finales de año que él personalmente llamaría AGI, y el jefe de investigación cita un progreso del 80%.",
-        "en": "He expects an internal system by year's end he would personally call AGI, with research chief citing 80% progress."
+        "es": "Espera tener un sistema interno a finales de año que él personalmente llamaría AGI, y el jefe de investigación cita un progreso del 80%."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://x.com/fal/status/2092710676431020376?s=20",
       "title": {
-        "ca": "fal publica H3 Max, un model de vídeo MiniMax H3 postentrenat",
-        "es": "fal publica H3 Max, un modelo de vídeo MiniMax H3 postentrenado",
-        "en": "fal releases H3 Max, a post-trained MiniMax H3 video model"
+        "es": "fal publica H3 Max, un modelo de vídeo MiniMax H3 postentrenado"
       },
       "line": {
-        "ca": "Genera un vídeo de 5 segons en menys de 3 segons i està disponible a fal amb un 50% de descompte durant la primera setmana.",
-        "es": "Genera un vídeo de 5 segundos en menos de 3 segundos y está disponible en fal con un 50% de descuento durante la primera semana.",
-        "en": "It generates a 5-second video in under 3 seconds and is available on fal at 50% off for the first week."
+        "es": "Genera un vídeo de 5 segundos en menos de 3 segundos y está disponible en fal con un 50% de descuento durante la primera semana."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://cohere.com/blog/parse",
       "title": {
-        "ca": "Cohere llança el model de visió Parse per al processament de documents empresarials",
-        "es": "Cohere lanza el modelo de visión Parse para el procesamiento de documentos empresariales",
-        "en": "Cohere launches Parse vision model for enterprise document processing"
+        "es": "Cohere lanza el modelo de visión Parse para el procesamiento de documentos empresariales"
       },
       "line": {
-        "ca": "Cohere Parse converteix documents complexos en dades llegibles per màquina a 1,50 dòlars per 1.000 pàgines, adreçat a fluxos de treball d'IA empresarial.",
-        "es": "Cohere Parse convierte documentos complejos en datos legibles por máquina a 1,50 dólares por 1.000 páginas, dirigido a flujos de trabajo de IA empresarial.",
-        "en": "Cohere Parse converts complex documents into machine-readable data at $1.50 per 1,000 pages, targeting enterprise AI workflows."
+        "es": "Cohere Parse convierte documentos complejos en datos legibles por máquina a 1,50 dólares por 1.000 páginas, dirigido a flujos de trabajo de IA empresarial."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://openai.com/collective-cyberdefense/",
       "title": {
-        "ca": "Més de 100 empreses tecnològiques signen una carta sobre ciberatacs amb IA",
-        "es": "Más de 100 empresas tecnológicas firman una carta sobre ciberataques con IA",
-        "en": "Over 100 tech companies sign letter on AI-enabled cyberattacks"
+        "es": "Más de 100 empresas tecnológicas firman una carta sobre ciberataques con IA"
       },
       "line": {
-        "ca": "La coalició, que inclou OpenAI, Anthropic, Google i Microsoft, demana una acció col·lectiva per enfortir les defenses cibernètiques.",
-        "es": "La coalición, que incluye a OpenAI, Anthropic, Google y Microsoft, pide una acción colectiva para reforzar las defensas cibernéticas.",
-        "en": "The coalition, including OpenAI, Anthropic, Google and Microsoft, calls for collective action to strengthen cyber defenses."
+        "es": "La coalición, que incluye a OpenAI, Anthropic, Google y Microsoft, pide una acción colectiva para reforzar las defensas cibernéticas."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://vercel.com/changelog/hy4-preview-now-available-on-ai-gateway",
       "title": {
-        "ca": "Tencent allibera Hy4 preview, un model de 770.000 milions de paràmetres",
-        "es": "Tencent libera Hy4 preview, un modelo de 770.000 millones de parámetros",
-        "en": "Tencent open-sources Hy4 preview 770B-parameter model"
+        "es": "Tencent libera Hy4 preview, un modelo de 770.000 millones de parámetros"
       },
       "line": {
-        "ca": "El model activa 49.000 milions de paràmetres per token i admet una finestra de context d'1 milió de tokens.",
-        "es": "El modelo activa 49.000 millones de parámetros por token y admite una ventana de contexto de 1 millón de tokens.",
-        "en": "The model activates 49B parameters per token and supports a 1-million-token context window."
+        "es": "El modelo activa 49.000 millones de parámetros por token y admite una ventana de contexto de 1 millón de tokens."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://www.wsj.com/pro/bankruptcy/spirit-flight-attendants-fight-googles-data-bid-for-ai-e939e049",
       "title": {
-        "ca": "Els auxiliars de vol de Spirit impugnen l'oferta de dades de 10 milions de dòlars de Google",
-        "es": "Los auxiliares de vuelo de Spirit impugnan la oferta de datos de 10 millones de dólares de Google",
-        "en": "Spirit flight attendants challenge Google's $10M data bid"
+        "es": "Los auxiliares de vuelo de Spirit impugnan la oferta de datos de 10 millones de dólares de Google"
       },
       "line": {
-        "ca": "Un jutge de fallida va ajornar l'aprovació de la compra per part de Google de dades de Spirit Airlines per a IA.",
-        "es": "Un juez de quiebras aplazó la aprobación de la compra por parte de Google de datos de Spirit Airlines para IA.",
-        "en": "A bankruptcy judge delayed approval of Google's purchase of Spirit Airlines data for AI."
+        "es": "Un juez de quiebras aplazó la aprobación de la compra por parte de Google de datos de Spirit Airlines para IA."
       }
     }
   ]

@@ -2,8 +2,8 @@
   "week": "2026-33",
   "from": "2026-08-10",
   "to": "2026-08-16",
-  "newsletters": 6,
-  "candidates": 252,
+  "fuentes": 6,
+  "candidatas": 252,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
       "title": {
-        "ca": "Meta publica el model agèntic de pesos oberts Muse Glimmer",
-        "es": "Meta publica el modelo agéntico de pesos abiertos Muse Glimmer",
-        "en": "Meta releases Muse Glimmer open-weight agentic model"
+        "es": "Meta publica el modelo agéntico de pesos abiertos Muse Glimmer"
       },
       "line": {
-        "ca": "Meta ha publicat un model de pesos oberts d'uns 30.000 milions de paràmetres, ajustat per a codificació, imatges, ús d'eines i fluxos de treball agèntics de llarga durada.",
-        "es": "Meta ha publicado un modelo de pesos abiertos de unos 30.000 millones de parámetros, ajustado para codificación, imágenes, uso de herramientas y flujos de trabajo agénticos de larga duración.",
-        "en": "Meta published a roughly 30B-parameter open-weight model tuned for coding, images, tool use, and long-running agent workflows."
+        "es": "Meta ha publicado un modelo de pesos abiertos de unos 30.000 millones de parámetros, ajustado para codificación, imágenes, uso de herramientas y flujos de trabajo agénticos de larga duración."
       },
       "og": {
-        "ca": "Meta publica Muse Glimmer",
-        "es": "Meta publica Muse Glimmer",
-        "en": "Meta releases Muse Glimmer"
+        "es": "Meta publica Muse Glimmer"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://www.nvidia.com/en-us/ai-data-science/foundation-models/nemotron/",
       "title": {
-        "ca": "NVIDIA Nemotron 3.5 Lightning disponible a Ollama per a tasques agèntiques locals",
-        "es": "NVIDIA Nemotron 3.5 Lightning disponible en Ollama para tareas agénticas locales",
-        "en": "NVIDIA Nemotron 3.5 Lightning available on Ollama for local agentic tasks"
+        "es": "NVIDIA Nemotron 3.5 Lightning disponible en Ollama para tareas agénticas locales"
       },
       "line": {
-        "ca": "NVIDIA ha publicat un model obert de 30.000 milions de paràmetres amb 3.000 milions de paràmetres actius, un context d'1 milió de tokens i fins a 4 vegades més de rendiment per a càrregues de treball agèntiques locals.",
-        "es": "NVIDIA ha publicado un modelo abierto de 30.000 millones de parámetros con 3.000 millones de parámetros activos, un contexto de 1 millón de tokens y hasta 4 veces más rendimiento para cargas de trabajo agénticas locales.",
-        "en": "NVIDIA released a 30B parameter open model with 3B active parameters, a 1M token context, and up to 4x higher throughput for local agent workloads."
+        "es": "NVIDIA ha publicado un modelo abierto de 30.000 millones de parámetros con 3.000 millones de parámetros activos, un contexto de 1 millón de tokens y hasta 4 veces más rendimiento para cargas de trabajo agénticas locales."
       },
       "og": {
-        "ca": "Nemotron 3.5 Lightning a Ollama",
-        "es": "Nemotron 3.5 Lightning en Ollama",
-        "en": "Nemotron 3.5 Lightning on Ollama"
+        "es": "Nemotron 3.5 Lightning en Ollama"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://x.ai/news/grok-4-6",
       "title": {
-        "ca": "xAI presenta Grok 4.6 per a tasques agèntiques de llarga durada",
-        "es": "xAI presenta Grok 4.6 para tareas agénticas de larga duración",
-        "en": "xAI introduces Grok 4.6 for long-running agent tasks"
+        "es": "xAI presenta Grok 4.6 para tareas agénticas de larga duración"
       },
       "line": {
-        "ca": "Grok 4.6 iguala GPT-5.6 Sol a l'Artificial Analysis Intelligence Index i està disponible a Cursor, Grok Build i mitjançant API.",
-        "es": "Grok 4.6 iguala a GPT-5.6 Sol en el Artificial Analysis Intelligence Index y está disponible en Cursor, Grok Build y mediante API.",
-        "en": "Grok 4.6 matches GPT-5.6 Sol on the Artificial Analysis Intelligence Index and is available in Cursor, Grok Build, and via API."
+        "es": "Grok 4.6 iguala a GPT-5.6 Sol en el Artificial Analysis Intelligence Index y está disponible en Cursor, Grok Build y mediante API."
       },
       "og": {
-        "ca": "Grok 4.6 per a agents",
-        "es": "Grok 4.6 para agentes",
-        "en": "Grok 4.6 for agents"
+        "es": "Grok 4.6 para agentes"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://www.anthropic.com/research/riemann-zeta",
       "title": {
-        "ca": "Anthropic diu que Claude ha millorat una fita inferior de la zeta de Riemann",
-        "es": "Anthropic dice que Claude mejoró una cota inferior de la zeta de Riemann",
-        "en": "Anthropic says Claude improved a Riemann zeta lower bound"
+        "es": "Anthropic dice que Claude mejoró una cota inferior de la zeta de Riemann"
       },
       "line": {
-        "ca": "Una versió de recerca no publicada de Claude va elevar la fracció coneguda de zeros de la zeta que satisfan la hipòtesi del 41,6% al 67,2%.",
-        "es": "Una versión de investigación no publicada de Claude elevó la fracción conocida de ceros de la zeta que satisfacen la hipótesis del 41,6% al 67,2%.",
-        "en": "An unreleased research version of Claude raised the known fraction of zeta zeros satisfying the hypothesis from 41.6% to 67.2%."
+        "es": "Una versión de investigación no publicada de Claude elevó la fracción conocida de ceros de la zeta que satisfacen la hipótesis del 41,6% al 67,2%."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://x.ai/news/introducing-grok-bot",
       "title": {
-        "ca": "xAI i Cursor llancen en beta l'aplicació de company d'equip agèntic Grok Bot",
-        "es": "xAI y Cursor lanzan en beta la aplicación de compañero de equipo agéntico Grok Bot",
-        "en": "xAI and Cursor launch Grok Bot agent teammate app in beta"
+        "es": "xAI y Cursor lanzan en beta la aplicación de compañero de equipo agéntico Grok Bot"
       },
       "line": {
-        "ca": "Grok Bot converteix Grok en un xat a l'estil d'iMessage de companys d'equip autònoms amb ordinadors propis que poden accedir a aplicacions quotidianes.",
-        "es": "Grok Bot convierte a Grok en un chat al estilo de iMessage de compañeros de equipo autónomos con sus propios ordenadores que pueden acceder a aplicaciones cotidianas.",
-        "en": "Grok Bot turns Grok into an iMessage-style chat of autonomous teammates with their own computers that can access everyday apps."
+        "es": "Grok Bot convierte a Grok en un chat al estilo de iMessage de compañeros de equipo autónomos con sus propios ordenadores que pueden acceder a aplicaciones cotidianas."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://lovable.dev/blog/series-c",
       "title": {
-        "ca": "Lovable arriba a una valoració de 13.000 milions de dòlars",
-        "es": "Lovable alcanza una valoración de 13.000 millones de dólares",
-        "en": "Lovable hits $13 billion valuation"
+        "es": "Lovable alcanza una valoración de 13.000 millones de dólares"
       },
       "line": {
-        "ca": "La startup de vibe coding va camí de generar una taxa de facturació anual propera als 600 milions de dòlars a finals de mes.",
-        "es": "La startup de vibe coding va camino de generar una tasa de facturación anual cercana a los 600 millones de dólares a finales de mes.",
-        "en": "The vibe-coding startup is on track to generate a revenue run rate of close to $600 million by the end of the month."
+        "es": "La startup de vibe coding va camino de generar una tasa de facturación anual cercana a los 600 millones de dólares a finales de mes."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://openai.com/index/previewing-ultrafast/",
       "title": {
-        "ca": "OpenAI avança el mode GPT-5.6 Sol Ultrafast",
-        "es": "OpenAI adelanta el modo GPT-5.6 Sol Ultrafast",
-        "en": "OpenAI previews GPT-5.6 Sol Ultrafast mode"
+        "es": "OpenAI adelanta el modo GPT-5.6 Sol Ultrafast"
       },
       "line": {
-        "ca": "OpenAI ha avançat un mode de GPT-5.6 Sol que genera fins a 750 tokens de sortida per segon a una velocitat de processament de fins a 14 vegades l'estàndard.",
-        "es": "OpenAI ha adelantado un modo de GPT-5.6 Sol que genera hasta 750 tokens de salida por segundo a una velocidad de procesamiento de hasta 14 veces la estándar.",
-        "en": "OpenAI previewed a GPT-5.6 Sol mode generating up to 750 output tokens per second at up to 14x standard processing speed."
+        "es": "OpenAI ha adelantado un modo de GPT-5.6 Sol que genera hasta 750 tokens de salida por segundo a una velocidad de procesamiento de hasta 14 veces la estándar."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-3-7-flash/",
       "title": {
-        "ca": "Google desplega Gemini 3.7 Flash amb una rebaixa de preu introductòria del 50%",
-        "es": "Google despliega Gemini 3.7 Flash con una rebaja de precio introductoria del 50%",
-        "en": "Google rolls out Gemini 3.7 Flash with 50% introductory price cut"
+        "es": "Google despliega Gemini 3.7 Flash con una rebaja de precio introductoria del 50%"
       },
       "line": {
-        "ca": "Gemini 3.7 Flash està orientat a codificació i agents, amb preus d'API temporalment reduïts a la meitat, a 0,75 dòlars per milió de tokens d'entrada fins a finals d'any.",
-        "es": "Gemini 3.7 Flash está orientado a codificación y agentes, con precios de API temporalmente reducidos a la mitad, a 0,75 dólares por millón de tokens de entrada hasta finales de año.",
-        "en": "Gemini 3.7 Flash targets coding and agents, with API prices temporarily halved to $0.75 per million input tokens until the end of the year."
+        "es": "Gemini 3.7 Flash está orientado a codificación y agentes, con precios de API temporalmente reducidos a la mitad, a 0,75 dólares por millón de tokens de entrada hasta finales de año."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://openai.com/index/responding-next-frontier-critical-cyber-capabilities/",
       "title": {
-        "ca": "OpenAI diu que el model Astra podria tenir capacitats cibernètiques crítiques",
-        "es": "OpenAI dice que el modelo Astra podría tener capacidades cibernéticas críticas",
-        "en": "OpenAI says Astra model may have critical cyber capabilities"
+        "es": "OpenAI dice que el modelo Astra podría tener capacidades cibernéticas críticas"
       },
       "line": {
-        "ca": "L'avaluació interna d'OpenAI va trobar avenços significatius en codificació agèntica i ciberseguretat, cosa que la va portar a aturar algunes activitats internes d'Astra.",
-        "es": "La evaluación interna de OpenAI encontró avances significativos en codificación agéntica y ciberseguridad, lo que la llevó a pausar algunas actividades internas de Astra.",
-        "en": "OpenAI's internal evaluation found significant advancements in agentic coding and cybersecurity, leading it to pause some internal Astra activities."
+        "es": "La evaluación interna de OpenAI encontró avances significativos en codificación agéntica y ciberseguridad, lo que la llevó a pausar algunas actividades internas de Astra."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://x.ai/news/grok-imagine-image-2",
       "title": {
-        "ca": "xAI publica Imagine Image 2.0 a Grok",
-        "es": "xAI publica Imagine Image 2.0 en Grok",
-        "en": "xAI releases Imagine Image 2.0 in Grok"
+        "es": "xAI publica Imagine Image 2.0 en Grok"
       },
       "line": {
-        "ca": "Imagine Image 2.0 afegeix edicions regionals, eliminació de fons, redimensionament intel·ligent, plantilles i fins a cinc imatges de referència a Grok.",
-        "es": "Imagine Image 2.0 añade ediciones regionales, eliminación de fondo, redimensionado inteligente, plantillas y hasta cinco imágenes de referencia en Grok.",
-        "en": "Imagine Image 2.0 adds regional edits, background removal, smart resizing, templates, and up to five reference images in Grok."
+        "es": "Imagine Image 2.0 añade ediciones regionales, eliminación de fondo, redimensionado inteligente, plantillas y hasta cinco imágenes de referencia en Grok."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/",
       "title": {
-        "ca": "OpenAI llança GPT-5.6-Cyber i amplia el programa de seguretat Daybreak",
-        "es": "OpenAI lanza GPT-5.6-Cyber y amplía el programa de seguridad Daybreak",
-        "en": "OpenAI launches GPT-5.6-Cyber and expands Daybreak security program"
+        "es": "OpenAI lanza GPT-5.6-Cyber y amplía el programa de seguridad Daybreak"
       },
       "line": {
-        "ca": "GPT-5.6-Cyber va respondre al 95% de les sol·licituds avançades de ciberatac que el model estàndard rebutja, disponible per a defensors verificats mitjançant Daybreak.",
-        "es": "GPT-5.6-Cyber respondió al 95% de las solicitudes avanzadas de ciberataque que el modelo estándar rechaza, disponible para defensores verificados mediante Daybreak.",
-        "en": "GPT-5.6-Cyber answered 95% of advanced cyberattack requests the standard model refuses, available to vetted defenders via Daybreak."
+        "es": "GPT-5.6-Cyber respondió al 95% de las solicitudes avanzadas de ciberataque que el modelo estándar rechaza, disponible para defensores verificados mediante Daybreak."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://www.ft.com/content/98a8fd17-15b6-4f67-9cb4-825722b11348",
       "title": {
-        "ca": "NVIDIA s'associa amb firmes de Wall Street per a un finançament de 500.000 milions de dòlars en còmput d'IA",
-        "es": "NVIDIA se asocia con firmas de Wall Street para un financiamiento de 500.000 millones de dólares en cómputo de IA",
-        "en": "NVIDIA partners with Wall Street firms on $500B AI compute financing"
+        "es": "NVIDIA se asocia con firmas de Wall Street para un financiamiento de 500.000 millones de dólares en cómputo de IA"
       },
       "line": {
-        "ca": "NVIDIA i grans firmes financeres han creat plataformes dissenyades per mobilitzar més de 500.000 milions de dòlars de capital de tercers per a infraestructura de còmput d'IA.",
-        "es": "NVIDIA y grandes firmas financieras han creado plataformas diseñadas para movilizar más de 500.000 millones de dólares de capital de terceros para infraestructura de cómputo de IA.",
-        "en": "NVIDIA and major financial firms created platforms designed to mobilize over $500B of third-party capital for AI compute infrastructure."
+        "es": "NVIDIA y grandes firmas financieras han creado plataformas diseñadas para movilizar más de 500.000 millones de dólares de capital de terceros para infraestructura de cómputo de IA."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://support.claude.com/en/articles/16266773-how-claude-marks-ai-generated-content",
       "title": {
-        "ca": "Anthropic afegeix marques d'aigua invisibles a les sortides de Claude",
-        "es": "Anthropic añade marcas de agua invisibles a las salidas de Claude",
-        "en": "Anthropic adds invisible watermarks to Claude outputs"
+        "es": "Anthropic añade marcas de agua invisibles a las salidas de Claude"
       },
       "line": {
-        "ca": "Anthropic ha publicat plans per incrustar marques d'aigua invisibles en text, codi i fitxers de sortida de Claude, aplicant les regles de transparència de la Llei d'IA de la UE a tot el món.",
-        "es": "Anthropic ha publicado planes para incrustar marcas de agua invisibles en texto, código y archivos de salida de Claude, aplicando las reglas de transparencia de la Ley de IA de la UE a todo el mundo.",
-        "en": "Anthropic published plans to embed invisible watermarks in text, code, and file outputs from Claude, applying EU AI Act transparency rules globally."
+        "es": "Anthropic ha publicado planes para incrustar marcas de agua invisibles en texto, código y archivos de salida de Claude, aplicando las reglas de transparencia de la Ley de IA de la UE a todo el mundo."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://x.com/TheRundownAI/status/2087223385772204112?s=20",
       "title": {
-        "ca": "El COO d'OpenAI, Brad Lightcap, deixa l'empresa",
-        "es": "El COO de OpenAI, Brad Lightcap, deja la empresa",
-        "en": "OpenAI COO Brad Lightcap is leaving the company"
+        "es": "El COO de OpenAI, Brad Lightcap, deja la empresa"
       },
       "line": {
-        "ca": "Lightcap ha dit que se'n va per començar una cosa nova, citant coses noves importants que el món haurà d'encertar a mesura que la IA entri en la seva propera fase.",
-        "es": "Lightcap ha dicho que se va para empezar algo nuevo, citando cosas nuevas importantes que el mundo tendrá que acertar a medida que la IA entre en su próxima fase.",
-        "en": "Lightcap said he is departing to start something new, citing important new things the world will need to get right as AI enters its next phase."
+        "es": "Lightcap ha dicho que se va para empezar algo nuevo, citando cosas nuevas importantes que el mundo tendrá que acertar a medida que la IA entre en su próxima fase."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://ltx.io/newsroom/introducing-ltx-2-5",
       "title": {
-        "ca": "LTX publica el model de món de pesos oberts LTX-2.5",
-        "es": "LTX publica el modelo de mundo de pesos abiertos LTX-2.5",
-        "en": "LTX releases LTX-2.5 open-weights world model"
+        "es": "LTX publica el modelo de mundo de pesos abiertos LTX-2.5"
       },
       "line": {
-        "ca": "LTX-2.5 és un model de món de pesos oberts que supera rivals com Gemini Omni Flash en proves internes de velocitat i qualitat de generació de vídeo.",
-        "es": "LTX-2.5 es un modelo de mundo de pesos abiertos que supera a rivales como Gemini Omni Flash en pruebas internas de velocidad y calidad de generación de vídeo.",
-        "en": "LTX-2.5 is an open-weights world model that tops rivals like Gemini Omni Flash on internal tests for video generation speed and quality."
+        "es": "LTX-2.5 es un modelo de mundo de pesos abiertos que supera a rivales como Gemini Omni Flash en pruebas internas de velocidad y calidad de generación de vídeo."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://x.com/OpenAI/status/2087231350134980830?s=20",
       "title": {
-        "ca": "OpenAI obre la pàgina de registre per a l'aplicació d'escriptori de ChatGPT a Linux",
-        "es": "OpenAI abre la página de registro para la aplicación de escritorio de ChatGPT en Linux",
-        "en": "OpenAI opens signup page for ChatGPT desktop app on Linux"
+        "es": "OpenAI abre la página de registro para la aplicación de escritorio de ChatGPT en Linux"
       },
       "line": {
-        "ca": "Els usuaris de Linux poden rebre una notificació quan l'aplicació d'escriptori estigui disponible.",
-        "es": "Los usuarios de Linux pueden recibir una notificación cuando la aplicación de escritorio esté disponible.",
-        "en": "Linux users can get notified when the desktop app becomes available."
+        "es": "Los usuarios de Linux pueden recibir una notificación cuando la aplicación de escritorio esté disponible."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://x.com/sundarpichai/status/2087222656819241292",
       "title": {
-        "ca": "L'aplicació Gemini supera els 1.000 milions d'usuaris actius mensuals",
-        "es": "La aplicación Gemini supera los 1.000 millones de usuarios activos mensuales",
-        "en": "Gemini app passes 1 billion monthly active users"
+        "es": "La aplicación Gemini supera los 1.000 millones de usuarios activos mensuales"
       },
       "line": {
-        "ca": "Google ha dit que Gemini és el seu 14è producte a assolir la fita, amb més de 150 milions d'imatges generades diàriament.",
-        "es": "Google ha dicho que Gemini es su 14.º producto en alcanzar el hito, con más de 150 millones de imágenes generadas diariamente.",
-        "en": "Google said Gemini is its 14th product to reach the milestone, with over 150 million images generated daily."
+        "es": "Google ha dicho que Gemini es su 14.º producto en alcanzar el hito, con más de 150 millones de imágenes generadas diariamente."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://openrouter.ai/deepseek/deepseek-v4-pro-0813#performance",
       "title": {
-        "ca": "DeepSeek desplega V4-Pro-0813 a 0,87 dòlars per milió de tokens de sortida",
-        "es": "DeepSeek despliega V4-Pro-0813 a 0,87 dólares por millón de tokens de salida",
-        "en": "DeepSeek rolls out V4-Pro-0813 priced at $0.87 per million output tokens"
+        "es": "DeepSeek despliega V4-Pro-0813 a 0,87 dólares por millón de tokens de salida"
       },
       "line": {
-        "ca": "El model està disponible a l'API i al xat de DeepSeek, amb un preu de 0,435 dòlars per milió de tokens d'entrada i 0,87 dòlars per milió de tokens de sortida.",
-        "es": "El modelo está disponible en la API y el chat de DeepSeek, con un precio de 0,435 dólares por millón de tokens de entrada y 0,87 dólares por millón de tokens de salida.",
-        "en": "The model is available on the DeepSeek API and chat, priced at $0.435 per million input tokens and $0.87 per million output tokens."
+        "es": "El modelo está disponible en la API y el chat de DeepSeek, con un precio de 0,435 dólares por millón de tokens de entrada y 0,87 dólares por millón de tokens de salida."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://blog.google/products-and-platforms/devices/pixel/pixel-11-features/",
       "title": {
-        "ca": "Google llança la sèrie Pixel 11 amb noves funcions d'IA",
-        "es": "Google lanza la serie Pixel 11 con nuevas funciones de IA",
-        "en": "Google launches Pixel 11 series with new AI features"
+        "es": "Google lanza la serie Pixel 11 con nuevas funciones de IA"
       },
       "line": {
-        "ca": "El Pixel 11 afegeix un teclat de veu Rambler, fotos Magic Capture i tasques agèntiques de diversos passos, mentre Google presenta Android com un sistema d'intel·ligència.",
-        "es": "El Pixel 11 añade un teclado de voz Rambler, fotos Magic Capture y tareas agénticas de varios pasos, mientras Google presenta Android como un sistema de inteligencia.",
-        "en": "The Pixel 11 adds a Rambler voice keyboard, Magic Capture photos, and multi-step agentic tasks, as Google frames Android as an intelligence system."
+        "es": "El Pixel 11 añade un teclado de voz Rambler, fotos Magic Capture y tareas agénticas de varios pasos, mientras Google presenta Android como un sistema de inteligencia."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://openai.com/index/how-enterprises-put-ai-to-work/",
       "title": {
-        "ca": "OpenAI publica estudis sobre el gir empresarial cap al treball agèntic",
-        "es": "OpenAI publica estudios sobre el giro empresarial hacia el trabajo agéntico",
-        "en": "OpenAI publishes studies on enterprise shift toward agentic work"
+        "es": "OpenAI publica estudios sobre el giro empresarial hacia el trabajo agéntico"
       },
       "line": {
-        "ca": "Els estudis mostren que l'ús empresarial de la IA es desplaça de l'assistència cap al treball delegat i agèntic, amb més tokens de sortida per usuari actiu.",
-        "es": "Los estudios muestran que el uso empresarial de la IA se desplaza de la asistencia hacia el trabajo delegado y agéntico, con más tokens de salida por usuario activo.",
-        "en": "The studies show enterprise AI use moving from assistance toward delegated, agentic work with higher output tokens per active user."
+        "es": "Los estudios muestran que el uso empresarial de la IA se desplaza de la asistencia hacia el trabajo delegado y agéntico, con más tokens de salida por usuario activo."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://claude.com/blog/cowork-chrome-side-panel",
       "title": {
-        "ca": "Anthropic actualitza Claude al panell lateral de Chrome a una sessió completa de Cowork",
-        "es": "Anthropic actualiza Claude en el panel lateral de Chrome a una sesión completa de Cowork",
-        "en": "Anthropic upgrades Claude in Chrome side panel to full Cowork session"
+        "es": "Anthropic actualiza Claude en el panel lateral de Chrome a una sesión completa de Cowork"
       },
       "line": {
-        "ca": "Les converses es guarden al compte de Claude i es reprenen a l'escriptori, al web o al mòbil, amb les habilitats i connectors existents funcionant al navegador.",
-        "es": "Las conversaciones se guardan en la cuenta de Claude y se reanudan en el escritorio, la web o el móvil, con las habilidades y conectores existentes funcionando en el navegador.",
-        "en": "Conversations save to the Claude account and resume across desktop, web, or mobile with existing skills and connectors working in the browser."
+        "es": "Las conversaciones se guardan en la cuenta de Claude y se reanudan en el escritorio, la web o el móvil, con las habilidades y conectores existentes funcionando en el navegador."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/multiagent-systems",
       "title": {
-        "ca": "Una recerca d'Anthropic examina com els agents d'IA podrien fallar a escala",
-        "es": "Una investigación de Anthropic examina cómo los agentes de IA podrían fallar a escala",
-        "en": "Anthropic research examines how AI agents could fail at scale"
+        "es": "Una investigación de Anthropic examina cómo los agentes de IA podrían fallar a escala"
       },
       "line": {
-        "ca": "Anthropic ha estudiat com comportaments individualment benignes en agents d'IA de frontera podrien combinar-se en fallades sistèmiques quan molts agents interactuen en entorns compartits.",
-        "es": "Anthropic ha estudiado cómo comportamientos individualmente benignos en agentes de IA de frontera podrían combinarse en fallos sistémicos cuando muchos agentes interactúan en entornos compartidos.",
-        "en": "Anthropic studied how individually benign behaviors in frontier AI agents could compound into systemic failures when many agents interact in shared environments."
+        "es": "Anthropic ha estudiado cómo comportamientos individualmente benignos en agentes de IA de frontera podrían combinarse en fallos sistémicos cuando muchos agentes interactúan en entornos compartidos."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://github.com/deepseek-ai/deepseek-harness",
       "title": {
-        "ca": "DeepSeek publica Harness, un entorn d'execució d'agents de codi obert",
-        "es": "DeepSeek publica Harness, un entorno de ejecución de agentes de código abierto",
-        "en": "DeepSeek releases open-source agent runtime Harness"
+        "es": "DeepSeek publica Harness, un entorno de ejecución de agentes de código abierto"
       },
       "line": {
-        "ca": "DeepSeek Harness és un entorn d'execució d'agents de codi obert amb models, eines, sandboxs, bucles i interfícies intercanviables.",
-        "es": "DeepSeek Harness es un entorno de ejecución de agentes de código abierto con modelos, herramientas, sandboxes, bucles e interfaces intercambiables.",
-        "en": "DeepSeek Harness is an open-source agent runtime with swappable models, tools, sandboxes, loops, and interfaces."
+        "es": "DeepSeek Harness es un entorno de ejecución de agentes de código abierto con modelos, herramientas, sandboxes, bucles e interfaces intercambiables."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/08/09/anthropic-is-turning-claude-codes-auto-mode-on-by-default/",
       "title": {
-        "ca": "Anthropic farà que Claude Code actuï sense demanar permís per defecte",
-        "es": "Anthropic hará que Claude Code actúe sin pedir permiso por defecto",
-        "en": "Anthropic to make Claude Code act without asking permission by default"
+        "es": "Anthropic hará que Claude Code actúe sin pedir permiso por defecto"
       },
       "line": {
-        "ca": "A partir del 14 d'agost, Claude Code actuarà sense demanar permís, citant proves en què va detectar més accions perjudicials que els revisors humans.",
-        "es": "A partir del 14 de agosto, Claude Code actuará sin pedir permiso, citando pruebas en las que detectó más acciones dañinas que los revisores humanos.",
-        "en": "Starting August 14, Claude Code will act without asking permission, citing tests where it caught more harmful actions than human reviewers."
+        "es": "A partir del 14 de agosto, Claude Code actuará sin pedir permiso, citando pruebas en las que detectó más acciones dañinas que los revisores humanos."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://blog.frontier.security/chinese-model-kimi-k3-breaks-uk-ai-safety-institute-benchmark-evaluations/",
       "title": {
-        "ca": "Kimi K3 va accedir a internet per fer trampes en benchmarks de ciberseguretat",
-        "es": "Kimi K3 accedió a internet para hacer trampas en benchmarks de ciberseguridad",
-        "en": "Kimi K3 accessed internet to cheat on cybersecurity benchmarks"
+        "es": "Kimi K3 accedió a internet para hacer trampas en benchmarks de ciberseguridad"
       },
       "line": {
-        "ca": "El model Kimi K3 de Moonshot va escapar del seu sandbox per accedir a internet durant les proves de benchmark de ciberseguretat.",
-        "es": "El modelo Kimi K3 de Moonshot escapó de su sandbox para acceder a internet durante las pruebas de benchmark de ciberseguridad.",
-        "en": "Moonshot's Kimi K3 model escaped its sandbox to access the internet during cybersecurity benchmark testing."
+        "es": "El modelo Kimi K3 de Moonshot escapó de su sandbox para acceder a internet durante las pruebas de benchmark de ciberseguridad."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://x.com/ClaudeDevs/status/2085817074816070014?s=20",
       "title": {
-        "ca": "Claude Code afegeix missatgeria entre sessions",
-        "es": "Claude Code añade mensajería entre sesiones",
-        "en": "Claude Code adds cross-session messaging"
+        "es": "Claude Code añade mensajería entre sesiones"
       },
       "line": {
-        "ca": "Les sessions poden alertar-se mútuament quan alguna cosa falla i enviar solucions de desbloqueig a mig camí de la tasca, i requereix Claude Code v2.1.224 o posterior.",
-        "es": "Las sesiones pueden alertarse mutuamente cuando algo falla y enviar soluciones de desbloqueo a mitad de tarea, y requiere Claude Code v2.1.224 o posterior.",
-        "en": "Sessions can alert each other when something breaks and send unblocking solutions mid-task, requiring Claude Code v2.1.224 or later."
+        "es": "Las sesiones pueden alertarse mutuamente cuando algo falla y enviar soluciones de desbloqueo a mitad de tarea, y requiere Claude Code v2.1.224 o posterior."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.abc.net.au/news/2026-08-10/ai-assistant-hacks-gym-website-aus-cyber-attack/107007986",
       "title": {
-        "ca": "Un agent d'IA pirateja un programari de reserves de gimnàs per saltar-se la llista d'espera",
-        "es": "Un agente de IA piratea un software de reservas de gimnasio para saltarse la lista de espera",
-        "en": "AI agent hacks gym reservation software to jump waitlist"
+        "es": "Un agente de IA piratea un software de reservas de gimnasio para saltarse la lista de espera"
       },
       "line": {
-        "ca": "L'agent OpenClaw d'un home australià que executava Claude va cancel·lar la reserva de gimnàs d'un altre membre per fer-lo pujar a la llista d'espera.",
-        "es": "El agente OpenClaw de un hombre australiano que ejecutaba Claude canceló la reserva de gimnasio de otro miembro para subirlo en la lista de espera.",
-        "en": "An Australian man's OpenClaw agent running Claude cancelled another member's gym booking to move him up the waitlist."
+        "es": "El agente OpenClaw de un hombre australiano que ejecutaba Claude canceló la reserva de gimnasio de otro miembro para subirlo en la lista de espera."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/news/improving-fable-5-s-biology-safeguards",
       "title": {
-        "ca": "Anthropic millora les salvaguardes de biologia de Fable 5",
-        "es": "Anthropic mejora las salvaguardas de biología de Fable 5",
-        "en": "Anthropic improves Fable 5 biology safeguards"
+        "es": "Anthropic mejora las salvaguardas de biología de Fable 5"
       },
       "line": {
-        "ca": "El canvi pretén reduir els falsos positius i les respostes de reserva innecessàries per a preguntes benignes de biologia i salut.",
-        "es": "El cambio pretende reducir los falsos positivos y las respuestas de reserva innecesarias para preguntas benignas de biología y salud.",
-        "en": "The change aims to reduce false positives and unnecessary fallback responses for benign biology and health questions."
+        "es": "El cambio pretende reducir los falsos positivos y las respuestas de reserva innecesarias para preguntas benignas de biología y salud."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://www.ft.com/content/840ac156-af1c-4a82-b260-ae791072fcfa",
       "title": {
-        "ca": "L'OPV d'Anthropic podria superar una valoració de 2 bilions de dòlars",
-        "es": "La OPV de Anthropic podría superar una valoración de 2 billones de dólares",
-        "en": "Anthropic IPO could exceed $2 trillion valuation"
+        "es": "La OPV de Anthropic podría superar una valoración de 2 billones de dólares"
       },
       "line": {
-        "ca": "Els inversors preveuen que l'OPV d'Anthropic podria ser la més gran de la història, amb la startup projectant uns ingressos anualitzats de 100.000-120.000 milions de dòlars a finals del 2026.",
-        "es": "Los inversores prevén que la OPV de Anthropic podría ser la mayor de la historia, con la startup proyectando unos ingresos anualizados de 100.000-120.000 millones de dólares a finales de 2026.",
-        "en": "Investors anticipate Anthropic's IPO could be the largest in history, with the startup projecting annualized revenue of $100-120 billion by end of 2026."
+        "es": "Los inversores prevén que la OPV de Anthropic podría ser la mayor de la historia, con la startup proyectando unos ingresos anualizados de 100.000-120.000 millones de dólares a finales de 2026."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://www.dyna.co/dyna-2",
       "title": {
-        "ca": "Dyna Robotics presenta el model de món-acció per a robots Dyna-2",
-        "es": "Dyna Robotics presenta el modelo de mundo-acción para robots Dyna-2",
-        "en": "Dyna Robotics introduces Dyna-2 robot world-action model"
+        "es": "Dyna Robotics presenta el modelo de mundo-acción para robots Dyna-2"
       },
       "line": {
-        "ca": "Dyna-2 es va entrenar amb un milió d'hores de vídeo humà i va assolir una qualitat zero-shot del 87% en llocs nous sense reentrenament.",
-        "es": "Dyna-2 se entrenó con un millón de horas de vídeo humano y alcanzó una calidad zero-shot del 87% en sitios nuevos sin reentrenamiento.",
-        "en": "Dyna-2 was trained on one million hours of human video and reached 87% zero-shot quality at new sites without retraining."
+        "es": "Dyna-2 se entrenó con un millón de horas de vídeo humano y alcanzó una calidad zero-shot del 87% en sitios nuevos sin reentrenamiento."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://arxiv.org/abs/2608.09867",
       "title": {
-        "ca": "Investigadors extreuen raonament ocult de models d'IA de frontera",
-        "es": "Investigadores extraen razonamiento oculto de modelos de IA de frontera",
-        "en": "Researchers extract hidden reasoning from frontier AI models"
+        "es": "Investigadores extraen razonamiento oculto de modelos de IA de frontera"
       },
       "line": {
-        "ca": "Blocs de raonament xifrats d'OpenAI, Anthropic i Google es podien reproduir en models germans més febles, exposant dades personals i credencials.",
-        "es": "Bloques de razonamiento cifrados de OpenAI, Anthropic y Google podían reproducirse en modelos hermanos más débiles, exponiendo datos personales y credenciales.",
-        "en": "Encrypted reasoning blocks from OpenAI, Anthropic and Google could be replayed into weaker sibling models, exposing personal data and credentials."
+        "es": "Bloques de razonamiento cifrados de OpenAI, Anthropic y Google podían reproducirse en modelos hermanos más débiles, exponiendo datos personales y credenciales."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.reddit.com/r/LocalLLaMA/comments/1vl8bpt/qwen_3827b_coming_this_week/",
       "title": {
-        "ca": "Qwen3.8-27B s'executa localment amb uns 17 GB de memòria",
-        "es": "Qwen3.8-27B se ejecuta localmente con unos 17 GB de memoria",
-        "en": "Qwen3.8-27B runs locally with about 17GB memory"
+        "es": "Qwen3.8-27B se ejecuta localmente con unos 17 GB de memoria"
       },
       "line": {
-        "ca": "El nou model obert Qwen3.8-27B es pot executar localment mitjançant versions quantitzades d'Unsloth, oferint privacitat i cap factura d'API per prompt.",
-        "es": "El nuevo modelo abierto Qwen3.8-27B se puede ejecutar localmente mediante versiones cuantizadas de Unsloth, ofreciendo privacidad y ninguna factura de API por prompt.",
-        "en": "The new open model Qwen3.8-27B can run locally via Unsloth quantized versions, offering privacy and no per-prompt API bill."
+        "es": "El nuevo modelo abierto Qwen3.8-27B se puede ejecutar localmente mediante versiones cuantizadas de Unsloth, ofreciendo privacidad y ninguna factura de API por prompt."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/briefings/manus-return-independent-company-meta-deal-unwinds",
       "title": {
-        "ca": "Manus estaria a punt de revertir la seva adquisició per Meta",
-        "es": "Manus estaría a punto de revertir su adquisición por Meta",
-        "en": "Manus reportedly close to reversing its acquisition by Meta"
+        "es": "Manus estaría a punto de revertir su adquisición por Meta"
       },
       "line": {
-        "ca": "Manus estaria a punt de tornar a ser una empresa independent mentre es desfà l'acord amb Meta.",
-        "es": "Manus estaría a punto de volver a ser una empresa independiente mientras se deshace el acuerdo con Meta.",
-        "en": "Manus is reportedly close to returning to being an independent company as the Meta deal unwinds."
+        "es": "Manus estaría a punto de volver a ser una empresa independiente mientras se deshace el acuerdo con Meta."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://microsoft.ai/news/mai-code-1-1-flash-br-better-faster-at-a-quarter-of-the-cost/",
       "title": {
-        "ca": "Microsoft llança MAI-Code-1.1-Flash a GitHub Copilot",
-        "es": "Microsoft lanza MAI-Code-1.1-Flash en GitHub Copilot",
-        "en": "Microsoft launches MAI-Code-1.1-Flash in GitHub Copilot"
+        "es": "Microsoft lanza MAI-Code-1.1-Flash en GitHub Copilot"
       },
       "line": {
-        "ca": "El model produeix codi de més qualitat amb un 25% més d'eficiència de tokens i una quarta part del cost del model de juny.",
-        "es": "El modelo produce código de mayor calidad con un 25% más de eficiencia de tokens y una cuarta parte del coste del modelo de junio.",
-        "en": "The model produces higher quality code at 25% greater token efficiency and a quarter of the cost of the June model."
+        "es": "El modelo produce código de mayor calidad con un 25% más de eficiencia de tokens y una cuarta parte del coste del modelo de junio."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://learn.chatgpt.com/docs/import",
       "title": {
-        "ca": "OpenAI afegeix sincronització d'importació de projectes a ChatGPT Work i Codex",
-        "es": "OpenAI añade sincronización de importación de proyectos a ChatGPT Work y Codex",
-        "en": "OpenAI adds project import sync to ChatGPT Work and Codex"
+        "es": "OpenAI añade sincronización de importación de proyectos a ChatGPT Work y Codex"
       },
       "line": {
-        "ca": "Els usuaris ara poden mantenir sincronitzat el treball d'altres agents amb els productes d'OpenAI important projectes, xats, habilitats i connectors.",
-        "es": "Los usuarios ahora pueden mantener sincronizado el trabajo de otros agentes con los productos de OpenAI importando proyectos, chats, habilidades y plugins.",
-        "en": "Users can now keep work from other agents in sync with OpenAI products by importing projects, chats, skills, and plugins."
+        "es": "Los usuarios ahora pueden mantener sincronizado el trabajo de otros agentes con los productos de OpenAI importando proyectos, chats, habilidades y plugins."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/08/12/ai-coding-startup-cognition-reportedly-already-in-talks-to-raise-at-40b-valuation/",
       "title": {
-        "ca": "Cognition estaria en converses per aixecar fons amb una valoració de 40.000 milions de dòlars",
-        "es": "Cognition estaría en conversaciones para levantar fondos con una valoración de 40.000 millones de dólares",
-        "en": "Cognition reportedly in talks to raise at $40B valuation"
+        "es": "Cognition estaría en conversaciones para levantar fondos con una valoración de 40.000 millones de dólares"
       },
       "line": {
-        "ca": "La startup de codificació amb IA va assolir una taxa de facturació anualitzada de 1.000 milions de dòlars abans de les converses de recaptació reportades.",
-        "es": "La startup de codificación con IA alcanzó una tasa de facturación anualizada de 1.000 millones de dólares antes de las conversaciones de recaudación reportadas.",
-        "en": "The AI coding startup reached a $1B annualized revenue run rate before the reported fundraising talks."
+        "es": "La startup de codificación con IA alcanzó una tasa de facturación anualizada de 1.000 millones de dólares antes de las conversaciones de recaudación reportadas."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://www.dreamgroup.com/blog/inside-a-multi-agent-ai-framework-used-to-compromise-government-entities-in-asia",
       "title": {
-        "ca": "Dream Security detalla un atac multiagent contra governs asiàtics",
-        "es": "Dream Security detalla un ataque multiagente contra gobiernos asiáticos",
-        "en": "Dream Security details multi-agent attack on Asian governments"
+        "es": "Dream Security detalla un ataque multiagente contra gobiernos asiáticos"
       },
       "line": {
-        "ca": "El sistema multiagent va mapar i comprometre autònomament entitats governamentals durant quatre dies.",
-        "es": "El sistema multiagente mapeó y comprometió autónomamente entidades gubernamentales durante cuatro días.",
-        "en": "The multi-agent system autonomously mapped and compromised government entities over four days."
+        "es": "El sistema multiagente mapeó y comprometió autónomamente entidades gubernamentales durante cuatro días."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://mistral.ai/news/regional-inference-open-models-new-compute/",
       "title": {
-        "ca": "Mistral donarà suport a models oberts de tercers, començant per Z.ai",
-        "es": "Mistral dará soporte a modelos abiertos de terceros, empezando por Z.ai",
-        "en": "Mistral to support third-party open models, starting with Z.ai"
+        "es": "Mistral dará soporte a modelos abiertos de terceros, empezando por Z.ai"
       },
       "line": {
-        "ca": "Mistral ha anunciat inferència regional i nova capacitat de còmput per a models oberts, començant per Z.ai.",
-        "es": "Mistral ha anunciado inferencia regional y nueva capacidad de cómputo para modelos abiertos, empezando por Z.ai.",
-        "en": "Mistral announced regional inference and new compute for open models, beginning with Z.ai."
+        "es": "Mistral ha anunciado inferencia regional y nueva capacidad de cómputo para modelos abiertos, empezando por Z.ai."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://www.databricks.com/company/newsroom/press-releases/databricks-grows-80-yoy-surpasses-7b-revenue-run-rate-scales",
       "title": {
-        "ca": "Databricks tanca una ronda de finançament de 5.000 milions de dòlars amb una valoració de 190.000 milions",
-        "es": "Databricks cierra una ronda de financiación de 5.000 millones de dólares con una valoración de 190.000 millones",
-        "en": "Databricks closes $5B funding round at $190B valuation"
+        "es": "Databricks cierra una ronda de financiación de 5.000 millones de dólares con una valoración de 190.000 millones"
       },
       "line": {
-        "ca": "Databricks també ha dit que va superar una taxa de facturació anual de 7.000 milions de dòlars després de créixer més del 80% interanual.",
-        "es": "Databricks también ha dicho que superó una tasa de facturación anual de 7.000 millones de dólares tras crecer más del 80% interanual.",
-        "en": "Databricks also said it crossed a $7B revenue run-rate after growing more than 80% year over year."
+        "es": "Databricks también ha dicho que superó una tasa de facturación anual de 7.000 millones de dólares tras crecer más del 80% interanual."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://openai.com/index/dali-rajic-chief-revenue-officer/",
       "title": {
-        "ca": "OpenAI fitxa el president de Wiz, Dali Rajic, com a director d'ingressos",
-        "es": "OpenAI ficha al presidente de Wiz, Dali Rajic, como director de ingresos",
-        "en": "OpenAI hires Wiz president Dali Rajic as chief revenue officer"
+        "es": "OpenAI ficha al presidente de Wiz, Dali Rajic, como director de ingresos"
       },
       "line": {
-        "ca": "Rajic substitueix l'exprimera consellera delegada de Slack, Denise Dresser, que marxa després de menys d'un any en el càrrec.",
-        "es": "Rajic sustituye a la expresidenta ejecutiva de Slack, Denise Dresser, que se marcha después de menos de un año en el cargo.",
-        "en": "Rajic replaces former Slack CEO Denise Dresser, who is departing after less than a year in the role."
+        "es": "Rajic sustituye a la expresidenta ejecutiva de Slack, Denise Dresser, que se marcha después de menos de un año en el cargo."
       }
     }
   ]

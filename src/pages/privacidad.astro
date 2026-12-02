@@ -1,0 +1,19 @@
+---
+import Base from '../layouts/Base.astro';
+import Capcalera from '../components/Capcalera.astro';
+import Peu from '../components/Peu.astro';
+import { T, NOMBRE, urlPrivacitat, urlInici, BASE } from '../lib/textos.js';
+---
+<Base title={`${NOMBRE} · ${T.privacitatTitol}`} description={T.privacitatText[0]} ogImage={`${BASE}/og/default.png`}
+  ogAlt={NOMBRE} url={urlPrivacitat()}>
+  <main class="pagina pagina-texto">
+    <Capcalera logoNoEsTitol />
+    <p class="tornar-fila"><a class="tornar" href={urlInici()}>{T.tornar}</a></p>
+    <div class="caixa texto">
+      <p class="texto-icono" aria-hidden="true">🔒</p>
+      <h1 class="h">{T.privacitatTitol}</h1>
+      {T.privacitatText.map((p) => <p>{p}</p>)}
+    </div>
+    <Peu />
+  </main>
+</Base>

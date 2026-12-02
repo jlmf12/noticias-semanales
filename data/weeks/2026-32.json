@@ -2,8 +2,8 @@
   "week": "2026-32",
   "from": "2026-08-03",
   "to": "2026-08-09",
-  "newsletters": 6,
-  "candidates": 281,
+  "fuentes": 6,
+  "candidatas": 281,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://api-docs.deepseek.com/updates/#date-2026-07-31",
       "title": {
-        "ca": "DeepSeek llança la versió de producció de V4 Flash",
-        "es": "DeepSeek lanza la versión de producción de V4 Flash",
-        "en": "DeepSeek releases production version of V4 Flash"
+        "es": "DeepSeek lanza la versión de producción de V4 Flash"
       },
       "line": {
-        "ca": "V4 Flash de DeepSeek afegeix un rendiment agèntic més fort i un mòdul de descodificació especulativa, i suposadament supera V4 Pro Preview en alguns benchmarks.",
-        "es": "V4 Flash de DeepSeek añade un rendimiento agéntico más fuerte y un módulo de decodificación especulativa, y supuestamente supera a V4 Pro Preview en algunos benchmarks.",
-        "en": "DeepSeek's V4 Flash adds stronger agentic performance and a speculative decoding module, reportedly beating V4 Pro Preview on some benchmarks."
+        "es": "V4 Flash de DeepSeek añade un rendimiento agéntico más fuerte y un módulo de decodificación especulativa, y supuestamente supera a V4 Pro Preview en algunos benchmarks."
       },
       "og": {
-        "ca": "DeepSeek llança la versió de producció de V4 Flash",
-        "es": "DeepSeek lanza la versión de producción de V4 Flash",
-        "en": "DeepSeek releases production version of V4 Flash"
+        "es": "DeepSeek lanza la versión de producción de V4 Flash"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://www.axios.com/2026/08/03/white-house-finalizes-ai-framework-behind-closed-doors",
       "title": {
-        "ca": "La Casa Blanca finalitza el marc privat per a revisions de models d'IA abans del llançament",
-        "es": "La Casa Blanca finaliza el marco privado para revisiones de modelos de IA antes del lanzamiento",
-        "en": "White House finalizes private framework for pre-release AI model reviews"
+        "es": "La Casa Blanca finaliza el marco privado para revisiones de modelos de IA antes del lanzamiento"
       },
       "line": {
-        "ca": "El marc podria donar al govern 30 dies d'accés previ al llançament a models avançats, amb empreses revisant-lo dimarts.",
-        "es": "El marco podría dar al gobierno 30 días de acceso previo al lanzamiento a modelos avanzados, con empresas revisándolo el martes.",
-        "en": "The framework could give the government 30 days of pre-release access to advanced models, with companies reviewing it Tuesday."
+        "es": "El marco podría dar al gobierno 30 días de acceso previo al lanzamiento a modelos avanzados, con empresas revisándolo el martes."
       },
       "og": {
-        "ca": "La Casa Blanca finalitza el marc privat per a la revisió de models d'IA",
-        "es": "La Casa Blanca finaliza el marco privado para revisar modelos de IA",
-        "en": "White House finalizes private framework for pre-release AI model reviews"
+        "es": "La Casa Blanca finaliza el marco privado para revisar modelos de IA"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://arxiv.org/abs/2607.25857",
       "title": {
-        "ca": "Mistral llança Shieldstral 3B, un classificador de seguretat multimodal",
-        "es": "Mistral lanza Shieldstral 3B, un clasificador de seguridad multimodal",
-        "en": "Mistral releases Shieldstral 3B multimodal safety classifier"
+        "es": "Mistral lanza Shieldstral 3B, un clasificador de seguridad multimodal"
       },
       "line": {
-        "ca": "Shieldstral és un classificador de pesos oberts de 3B que accepta polítiques en llenguatge planer en el moment d'inferència i s'executa en una única GPU NVIDIA de 16GB.",
-        "es": "Shieldstral es un clasificador de pesos abiertos de 3B que acepta políticas en lenguaje llano en el momento de inferencia y se ejecuta en una única GPU NVIDIA de 16GB.",
-        "en": "Shieldstral is an open-weights 3B classifier that accepts plain-language policies at inference time and runs on a single 16GB NVIDIA GPU."
+        "es": "Shieldstral es un clasificador de pesos abiertos de 3B que acepta políticas en lenguaje llano en el momento de inferencia y se ejecuta en una única GPU NVIDIA de 16GB."
       },
       "og": {
-        "ca": "Mistral llança Shieldstral 3B, classificador de seguretat multimodal",
-        "es": "Mistral lanza Shieldstral 3B, clasificador de seguridad multimodal",
-        "en": "Mistral releases Shieldstral 3B multimodal safety classifier"
+        "es": "Mistral lanza Shieldstral 3B, clasificador de seguridad multimodal"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/",
       "title": {
-        "ca": "Google afegeix funcions d'IA a Gmail i Maps",
-        "es": "Google añade funciones de IA en Gmail y Maps",
-        "en": "Google adds AI features across Gmail and Maps"
+        "es": "Google añade funciones de IA en Gmail y Maps"
       },
       "line": {
-        "ca": "Google avança les capacitats d'IA amb noves funcions en productes com Gmail i Maps, incloent-hi una millor personalització i comprensió contextual.",
-        "es": "Google avanza las capacidades de IA con nuevas funciones en productos como Gmail y Maps, incluyendo una mejor personalización y comprensión contextual.",
-        "en": "Google advances AI capabilities with new features across products like Gmail and Maps, including improved personalization and contextual understanding."
+        "es": "Google avanza las capacidades de IA con nuevas funciones en productos como Gmail y Maps, incluyendo una mejor personalización y comprensión contextual."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
       "title": {
-        "ca": "Meta llança l'agent de codificació Muse Code i el model Muse Spark 1.2",
-        "es": "Meta lanza el agente de codificación Muse Code y el modelo Muse Spark 1.2",
-        "en": "Meta releases Muse Code coding agent and Muse Spark 1.2 model"
+        "es": "Meta lanza el agente de codificación Muse Code y el modelo Muse Spark 1.2"
       },
       "line": {
-        "ca": "Meta va llançar un agent de codificació de terminal en beta i el model que l'impulsa, competint amb OpenAI Codex i Anthropic Claude Code.",
-        "es": "Meta lanzó un agente de codificación de terminal en beta y el modelo que lo impulsa, compitiendo con OpenAI Codex y Anthropic Claude Code.",
-        "en": "Meta launched a beta terminal coding agent and the model powering it, competing with OpenAI Codex and Anthropic Claude Code."
+        "es": "Meta lanzó un agente de codificación de terminal en beta y el modelo que lo impulsa, compitiendo con OpenAI Codex y Anthropic Claude Code."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://openai.com/index/improving-gpt-5-6-sol-in-chatgpt/",
       "title": {
-        "ca": "OpenAI amplia l'accés a GPT-5.6 Luna per a usuaris gratuïts amb xats de text il·limitats",
-        "es": "OpenAI amplía el acceso a GPT-5.6 Luna para usuarios gratuitos con chats de texto ilimitados",
-        "en": "OpenAI expands GPT-5.6 Luna access to free users with unlimited text chats"
+        "es": "OpenAI amplía el acceso a GPT-5.6 Luna para usuarios gratuitos con chats de texto ilimitados"
       },
       "line": {
-        "ca": "L'empresa està ampliant l'accés gratuït al seu model GPT-5.6 Luna mentre ChatGPT continua liderant entre els consumidors.",
-        "es": "La empresa está ampliando el acceso gratuito a su modelo GPT-5.6 Luna mientras ChatGPT sigue liderando entre los consumidores.",
-        "en": "The company is widening free access to its GPT-5.6 Luna model as ChatGPT continues to lead among consumers."
+        "es": "La empresa está ampliando el acceso gratuito a su modelo GPT-5.6 Luna mientras ChatGPT sigue liderando entre los consumidores."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://www.theguardian.com/technology/2026/jul/31/ai-labels-to-be-compulsory-on-authentic-looking-content-under-eu-rules",
       "title": {
-        "ca": "La UE comença a aplicar la Llei d'IA amb etiquetes obligatòries per al contingut d'IA",
-        "es": "La UE empieza a aplicar la Ley de IA con etiquetas obligatorias para el contenido de IA",
-        "en": "EU starts enforcing AI Act with mandatory labels for AI content"
+        "es": "La UE empieza a aplicar la Ley de IA con etiquetas obligatorias para el contenido de IA"
       },
       "line": {
-        "ca": "La UE va introduir etiquetes obligatòries per a xatbots d'IA, deepfakes i altres continguts d'IA per reduir l'engany i la manipulació.",
-        "es": "La UE introdujo etiquetas obligatorias para chatbots de IA, deepfakes y otros contenidos de IA para reducir el engaño y la manipulación.",
-        "en": "The EU introduced mandatory labels for AI chatbots, deepfakes and other AI content to reduce deception and manipulation."
+        "es": "La UE introdujo etiquetas obligatorias para chatbots de IA, deepfakes y otros contenidos de IA para reducir el engaño y la manipulación."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://openai.com/index/ten-advances-in-mathematics/",
       "title": {
-        "ca": "OpenAI comparteix deu resultats de matemàtiques i informàtica teòrica d'un model no llançat",
-        "es": "OpenAI comparte diez resultados de matemáticas e informática teórica de un modelo no lanzado",
-        "en": "OpenAI shares ten math and theoretical CS results from unreleased model"
+        "es": "OpenAI comparte diez resultados de matemáticas e informática teórica de un modelo no lanzado"
       },
       "line": {
-        "ca": "OpenAI va publicar deu resultats trobats mentre avaluava un model no llançat, cadascun resolent o avançant problemes oberts de llarga data.",
-        "es": "OpenAI publicó diez resultados encontrados mientras evaluaba un modelo no lanzado, cada uno resolviendo o avanzando problemas abiertos de larga data.",
-        "en": "OpenAI published ten results found while evaluating an unreleased model, each resolving or advancing long-standing open problems."
+        "es": "OpenAI publicó diez resultados encontrados mientras evaluaba un modelo no lanzado, cada uno resolviendo o avanzando problemas abiertos de larga data."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/08/03/ai-talent-wars-openai-google-meta-anthropic",
       "title": {
-        "ca": "El CEO d'Anthropic suposadament preocupat per contractacions d'IA motivades per diners",
-        "es": "El CEO de Anthropic supuestamente preocupado por contrataciones de IA motivadas por dinero",
-        "en": "Anthropic CEO reportedly concerned about money-motivated AI hires"
+        "es": "El CEO de Anthropic supuestamente preocupado por contrataciones de IA motivadas por dinero"
       },
       "line": {
-        "ca": "Dario Amodei suposadament va expressar preocupacions sobre persones que s'uneixen al laboratori d'IA per diners en lloc de la missió enmig de guerres de talent.",
-        "es": "Dario Amodei supuestamente expresó preocupaciones sobre personas que se unen al laboratorio de IA por dinero en lugar de la misión en medio de guerras de talento.",
-        "en": "Dario Amodei reportedly raised concerns about people joining the AI lab for money rather than the mission amid talent wars."
+        "es": "Dario Amodei supuestamente expresó preocupaciones sobre personas que se unen al laboratorio de IA por dinero en lugar de la misión en medio de guerras de talento."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://www.minimax.io/blog/minimax-h3",
       "title": {
-        "ca": "MiniMax H3 de la Xina és el primer model obert a liderar un rànquing de vídeo d'IA",
-        "es": "MiniMax H3 de China es el primer modelo abierto en liderar un ranking de vídeo de IA",
-        "en": "China's MiniMax H3 is first open model to top an AI video ranking"
+        "es": "MiniMax H3 de China es el primer modelo abierto en liderar un ranking de vídeo de IA"
       },
       "line": {
-        "ca": "Artificial Analysis classifica MiniMax H3 primer en Edició de Vídeo, segon en Text-a-Vídeo i tercer en Imatge-a-Vídeo.",
-        "es": "Artificial Analysis clasifica MiniMax H3 primero en Edición de Vídeo, segundo en Texto-a-Vídeo y tercero en Imagen-a-Vídeo.",
-        "en": "Artificial Analysis ranks MiniMax H3 first in Video Editing, second in Text-to-Video and third in Image-to-Video."
+        "es": "Artificial Analysis clasifica MiniMax H3 primero en Edición de Vídeo, segundo en Texto-a-Vídeo y tercero en Imagen-a-Vídeo."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://cursor.com/changelog/google-workspace-plugins",
       "title": {
-        "ca": "Cursor afegeix connectors de Google Workspace per a Gmail, Drive, Calendar",
-        "es": "Cursor añade complementos de Google Workspace para Gmail, Drive, Calendar",
-        "en": "Cursor adds Google Workspace plugins for Gmail, Drive, Calendar"
+        "es": "Cursor añade complementos de Google Workspace para Gmail, Drive, Calendar"
       },
       "line": {
-        "ca": "Cursor ara pot extreure context d'arxius de workspace, correus i dades de calendari dins de l'entorn de desenvolupament.",
-        "es": "Cursor ahora puede extraer contexto de archivos de workspace, correos y datos de calendario dentro del entorno de desarrollo.",
-        "en": "Cursor can now pull context from workspace files, emails and calendar data inside the developer environment."
+        "es": "Cursor ahora puede extraer contexto de archivos de workspace, correos y datos de calendario dentro del entorno de desarrollo."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://bfl.ai/blog/flux-3-video",
       "title": {
-        "ca": "FLUX 3 Video genera clips de fins a 20 segons amb àudio natiu",
-        "es": "FLUX 3 Video genera clips de hasta 20 segundos con audio nativo",
-        "en": "FLUX 3 Video generates clips up to 20 seconds with native audio"
+        "es": "FLUX 3 Video genera clips de hasta 20 segundos con audio nativo"
       },
       "line": {
-        "ca": "Els clips es poden crear a partir de text, imatges, fotogrames clau o un vídeo existent, incloent-hi diàleg multilingüe i sincronització labial.",
-        "es": "Los clips se pueden crear a partir de texto, imágenes, fotogramas clave o un vídeo existente, incluyendo diálogo multilingüe y sincronización labial.",
-        "en": "Clips can be created from text, images, keyframes, or an existing video, including multilingual dialogue and lip-syncing."
+        "es": "Los clips se pueden crear a partir de texto, imágenes, fotogramas clave o un vídeo existente, incluyendo diálogo multilingüe y sincronización labial."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-08-04/anthropic-inks-10-billion-computing-deal-with-new-cloud-startup",
       "title": {
-        "ca": "Anthropic suposadament signa un acord de núvol de 10.000 milions de dòlars amb Volta",
-        "es": "Anthropic supuestamente firma un acuerdo de nube de 10.000 millones de dólares con Volta",
-        "en": "Anthropic reportedly signs $10B cloud deal with Volta"
+        "es": "Anthropic supuestamente firma un acuerdo de nube de 10.000 millones de dólares con Volta"
       },
       "line": {
-        "ca": "Anthropic suposadament va acordar comprar sis anys de capacitat de núvol de la startup d'infraestructura d'IA Volta per a un centre de dades de 133 megawatts a Noruega.",
-        "es": "Anthropic supuestamente acordó comprar seis años de capacidad de nube de la startup de infraestructura de IA Volta para un centro de datos de 133 megavatios en Noruega.",
-        "en": "Anthropic reportedly agreed to buy six years of cloud capacity from AI infrastructure startup Volta for a 133-megawatt Norway data center."
+        "es": "Anthropic supuestamente acordó comprar seis años de capacidad de nube de la startup de infraestructura de IA Volta para un centro de datos de 133 megavatios en Noruega."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://blog.cloudflare.com/cloudflare-os/",
       "title": {
-        "ca": "Cloudflare introdueix carteres programables per a agents d'IA",
-        "es": "Cloudflare introduce carteras programables para agentes de IA",
-        "en": "Cloudflare introduces programmable wallets for AI agents"
+        "es": "Cloudflare introduce carteras programables para agentes de IA"
       },
       "line": {
-        "ca": "Cloudflare Wallets dona als agents d'IA identitats estables i accés de pagament controlat per a APIs, eines MCP i contingut en línia.",
-        "es": "Cloudflare Wallets da a los agentes de IA identidades estables y acceso de pago controlado para APIs, herramientas MCP y contenido en línea.",
-        "en": "Cloudflare Wallets gives AI agents stable identities and controlled payment access for APIs, MCP tools, and online content."
+        "es": "Cloudflare Wallets da a los agentes de IA identidades estables y acceso de pago controlado para APIs, herramientas MCP y contenido en línea."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://www.businessinsider.com/anthropic-in-house-silicon-chip-team-claude-2026-8",
       "title": {
-        "ca": "Anthropic contracta un equip de disseny de xips d'IA",
-        "es": "Anthropic contrata un equipo de diseño de chips de IA",
-        "en": "Anthropic hiring an AI chip design team"
+        "es": "Anthropic contrata un equipo de diseño de chips de IA"
       },
       "line": {
-        "ca": "Anthropic va confirmar plans per codissenyar silici personalitzat i models d'IA per millorar la velocitat i eficiència de Claude.",
-        "es": "Anthropic confirmó planes para codiseñar silicio personalizado y modelos de IA para mejorar la velocidad y eficiencia de Claude.",
-        "en": "Anthropic confirmed plans to co-design custom silicon and AI models to improve Claude's speed and efficiency."
+        "es": "Anthropic confirmó planes para codiseñar silicio personalizado y modelos de IA para mejorar la velocidad y eficiencia de Claude."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://vercel.com/blog/introducing-agent-plugins",
       "title": {
-        "ca": "Es llança l'estàndard obert Agent Plugins 1.0.0",
-        "es": "Se lanza el estándar abierto Agent Plugins 1.0.0",
-        "en": "Agent Plugins 1.0.0 open standard released"
+        "es": "Se lanza el estándar abierto Agent Plugins 1.0.0"
       },
       "line": {
-        "ca": "Agent Plugins 1.0.0 és un estàndard obert que simplifica l'empaquetatge d'habilitats d'agent d'IA reutilitzables i servidors MCP en connectors.",
-        "es": "Agent Plugins 1.0.0 es un estándar abierto que simplifica el empaquetado de habilidades de agente de IA reutilizables y servidores MCP en complementos.",
-        "en": "Agent Plugins 1.0.0 is an open standard that simplifies packaging reusable AI Agent Skills and MCP servers into plugins."
+        "es": "Agent Plugins 1.0.0 es un estándar abierto que simplifica el empaquetado de habilidades de agente de IA reutilizables y servidores MCP en complementos."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/products/gemini-app/gemini-spark-updates-july-2026/",
       "title": {
-        "ca": "Gemini Spark gestiona encàrrecs amb sessió iniciada dins de Chrome",
-        "es": "Gemini Spark gestiona recados con sesión iniciada dentro de Chrome",
-        "en": "Gemini Spark handles logged-in errands inside Chrome"
+        "es": "Gemini Spark gestiona recados con sesión iniciada dentro de Chrome"
       },
       "line": {
-        "ca": "L'assistent de Google pot completar tasques al navegador mentre retorna pagaments i passos sensibles a l'usuari.",
-        "es": "El asistente de Google puede completar tareas en el navegador mientras devuelve pagos y pasos sensibles al usuario.",
-        "en": "Google's assistant can complete tasks in the browser while returning payments and sensitive steps to the user."
+        "es": "El asistente de Google puede completar tareas en el navegador mientras devuelve pagos y pasos sensibles al usuario."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://www.perplexity.ai/hub/blog/spaces-are-now-projects",
       "title": {
-        "ca": "Perplexity Computer preomple la wiki del projecte a cada sessió",
-        "es": "Perplexity Computer prellena la wiki del proyecto en cada sesión",
-        "en": "Perplexity Computer pre-fills project wiki into every session"
+        "es": "Perplexity Computer prellena la wiki del proyecto en cada sesión"
       },
       "line": {
-        "ca": "El Brain de Perplexity ara preomple una wiki dels projectes, persones i preferències de l'usuari a cada sessió.",
-        "es": "El Brain de Perplexity ahora prellena una wiki de los proyectos, personas y preferencias del usuario en cada sesión.",
-        "en": "Perplexity's Brain now pre-fills a wiki of a user's projects, people and preferences into every session."
+        "es": "El Brain de Perplexity ahora prellena una wiki de los proyectos, personas y preferencias del usuario en cada sesión."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.dw.com/en/german-court-rules-that-ai-music-firm-suno-violated-copyrights/a-78152227",
       "title": {
-        "ca": "Un tribunal alemany dictamina que l'empresa de música amb IA Suno va violar drets d'autor",
-        "es": "Un tribunal alemán dictamina que la empresa de música con IA Suno violó derechos de autor",
-        "en": "German court rules AI music firm Suno violated copyrights"
+        "es": "Un tribunal alemán dictamina que la empresa de música con IA Suno violó derechos de autor"
       },
       "line": {
-        "ca": "Un tribunal alemany va trobar que l'empresa de música amb IA Suno va infringir drets d'autor, afegint pressió legal a l'entrenament d'IA generativa.",
-        "es": "Un tribunal alemán encontró que la empresa de música con IA Suno infringió derechos de autor, añadiendo presión legal al entrenamiento de IA generativa.",
-        "en": "A German court found AI music company Suno infringed copyrights, adding to legal pressure on generative AI training."
+        "es": "Un tribunal alemán encontró que la empresa de música con IA Suno infringió derechos de autor, añadiendo presión legal al entrenamiento de IA generativa."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://newsroom.snap.com/rewarding-authentic-creativity-on-spotlight",
       "title": {
-        "ca": "Snapchat deixa de recompensar vídeos de Spotlight totalment generats per IA",
-        "es": "Snapchat deja de recompensar vídeos de Spotlight totalmente generados por IA",
-        "en": "Snapchat stops rewarding fully AI-generated Spotlight videos"
+        "es": "Snapchat deja de recompensar vídeos de Spotlight totalmente generados por IA"
       },
       "line": {
-        "ca": "Snapchat ja no promourà ni recompensarà contingut de Spotlight que sigui completament generat per IA.",
-        "es": "Snapchat ya no promoverá ni recompensará contenido de Spotlight que sea completamente generado por IA.",
-        "en": "Snapchat will no longer promote or reward Spotlight content that is entirely AI-generated."
+        "es": "Snapchat ya no promoverá ni recompensará contenido de Spotlight que sea completamente generado por IA."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://dreamina.capcut.com/ai-tool/home",
       "title": {
-        "ca": "ByteDance llança el model de vídeo Seedance 2.5",
-        "es": "ByteDance lanza el modelo de vídeo Seedance 2.5",
-        "en": "ByteDance launches Seedance 2.5 video model"
+        "es": "ByteDance lanza el modelo de vídeo Seedance 2.5"
       },
       "line": {
-        "ca": "Seedance 2.5 crea fins a 30 segons de vídeo natiu en 4K amb àudio sincronitzat i fins a 50 actius de referència.",
-        "es": "Seedance 2.5 crea hasta 30 segundos de vídeo nativo en 4K con audio sincronizado y hasta 50 activos de referencia.",
-        "en": "Seedance 2.5 creates up to 30 seconds of native 4K video with synchronized audio and up to 50 reference assets."
+        "es": "Seedance 2.5 crea hasta 30 segundos de vídeo nativo en 4K con audio sincronizado y hasta 50 activos de referencia."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://www.nbcnews.com/tech/elon-musk/judge-denies-request-elon-musks-xai-block-mn-nudification-ban-rcna589993",
       "title": {
-        "ca": "Un jutge denega la sol·licitud de xAI de bloquejar la llei de nus d'IA de Minnesota",
-        "es": "Un juez deniega la solicitud de xAI de bloquear la ley de desnudos de IA de Minnesota",
-        "en": "Judge denies xAI request to block Minnesota AI nudes law"
+        "es": "Un juez deniega la solicitud de xAI de bloquear la ley de desnudos de IA de Minnesota"
       },
       "line": {
-        "ca": "Un jutge va rebutjar la sol·licitud d'Elon Musk de limitar la llei de Minnesota sobre imatges nues generades per IA, permetent que la prohibició continuï.",
-        "es": "Un juez rechazó la solicitud de Elon Musk de limitar la ley de Minnesota sobre imágenes desnudas generadas por IA, permitiendo que la prohibición continúe.",
-        "en": "A judge rejected Elon Musk's request to curb Minnesota's law on AI-generated nude images, allowing the ban to proceed."
+        "es": "Un juez rechazó la solicitud de Elon Musk de limitar la ley de Minnesota sobre imágenes desnudas generadas por IA, permitiendo que la prohibición continúe."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://x.com/grx_xce/status/2084361692792934488?s=20",
       "title": {
-        "ca": "Design Arena recapta 7,9 milions de dòlars per mesurar la qualitat subjectiva de la sortida d'IA",
-        "es": "Design Arena recauda 7,9 millones de dólares para medir la calidad subjetiva de la salida de IA",
-        "en": "Design Arena raises $7.9 million to measure subjective AI output quality"
+        "es": "Design Arena recauda 7,9 millones de dólares para medir la calidad subjetiva de la salida de IA"
       },
       "line": {
-        "ca": "El finançament ajuda les empreses d'IA a avaluar qualitats com si un joc generat se sent divertit.",
-        "es": "La financiación ayuda a las empresas de IA a evaluar cualidades como si un juego generado se siente divertido.",
-        "en": "The funding helps AI companies assess qualities such as whether a generated game feels fun."
+        "es": "La financiación ayuda a las empresas de IA a evaluar cualidades como si un juego generado se siente divertido."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://openai.com/index/continuous-voice-interaction-with-gpt-live/",
       "title": {
-        "ca": "Com OpenAI va construir l'arquitectura de veu GPT-Live",
-        "es": "Cómo OpenAI construyó la arquitectura de voz GPT-Live",
-        "en": "How OpenAI built GPT-Live voice architecture"
+        "es": "Cómo OpenAI construyó la arquitectura de voz GPT-Live"
       },
       "line": {
-        "ca": "OpenAI va reconstruir el seu sistema de veu al voltant d'un model full-duplex que escolta i parla simultàniament amb transport de baixa latència.",
-        "es": "OpenAI reconstruyó su sistema de voz en torno a un modelo full-duplex que escucha y habla simultáneamente con transporte de baja latencia.",
-        "en": "OpenAI rebuilt its voice system around a full-duplex model that listens and speaks simultaneously with low-latency transport."
+        "es": "OpenAI reconstruyó su sistema de voz en torno a un modelo full-duplex que escucha y habla simultáneamente con transporte de baja latencia."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://x.com/cursor_ai/status/2084317547608911986?s=20",
       "title": {
-        "ca": "Cursor optimitza agents de núvol per a MCPs, habilitats i ús d'ordinador",
-        "es": "Cursor optimiza agentes de nube para MCPs, habilidades y uso de ordenador",
-        "en": "Cursor optimizes cloud agents for MCPs, skills, and computer use"
+        "es": "Cursor optimiza agentes de nube para MCPs, habilidades y uso de ordenador"
       },
       "line": {
-        "ca": "Cursor va dir que els canvis van reduir l'ús de tokens fins a un 30% i van augmentar l'eficiència d'ús d'ordinador un 80%.",
-        "es": "Cursor dijo que los cambios redujeron el uso de tokens hasta un 30% y aumentaron la eficiencia de uso de ordenador un 80%.",
-        "en": "Cursor said the changes cut token usage by up to 30% and boosted computer-use efficiency by 80%."
+        "es": "Cursor dijo que los cambios redujeron el uso de tokens hasta un 30% y aumentaron la eficiencia de uso de ordenador un 80%."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://techcrunch.com/2026/08/04/apple-says-more-ex-employees-may-have-taken-confidential-data-to-openai/",
       "title": {
-        "ca": "Apple demana al tribunal bloquejar parts del treball de maquinari d'OpenAI",
-        "es": "Apple pide al tribunal bloquear partes del trabajo de hardware de OpenAI",
-        "en": "Apple asks court to block parts of OpenAI hardware work"
+        "es": "Apple pide al tribunal bloquear partes del trabajo de hardware de OpenAI"
       },
       "line": {
-        "ca": "Apple està investigant afirmacions que almenys 11 antics empleats van retenir informació confidencial de productes; OpenAI va qualificar el cas d'infundat.",
-        "es": "Apple está investigando afirmaciones de que al menos 11 antiguos empleados retuvieron información confidencial de productos; OpenAI calificó el caso de infundado.",
-        "en": "Apple is investigating claims that at least 11 former employees retained confidential product information; OpenAI called the case baseless."
+        "es": "Apple está investigando afirmaciones de que al menos 11 antiguos empleados retuvieron información confidencial de productos; OpenAI calificó el caso de infundado."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.sfchronicle.com/politics/article/ai-users-shop-amazon-amazon-s-permission-22373906.php",
       "title": {
-        "ca": "Perplexity anul·la la mesura cautelar d'Amazon sobre el seu bot de compres amb IA",
-        "es": "Perplexity anula la medida cautelar de Amazon sobre su bot de compras con IA",
-        "en": "Perplexity overturns Amazon injunction on its AI shopping bot"
+        "es": "Perplexity anula la medida cautelar de Amazon sobre su bot de compras con IA"
       },
       "line": {
-        "ca": "Perplexity va aconseguir anul·lar una mesura cautelar que Amazon havia obtingut sobre la seva eina de compres amb IA a Comet.",
-        "es": "Perplexity logró anular una medida cautelar que Amazon había obtenido sobre su herramienta de compras con IA en Comet.",
-        "en": "Perplexity successfully overturned an injunction Amazon had won over its AI shopping tool in Comet."
+        "es": "Perplexity logró anular una medida cautelar que Amazon había obtenido sobre su herramienta de compras con IA en Comet."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.bloomberg.com/news/articles/2026-08-06/openai-asks-judge-to-toss-apple-suit-alleging-trade-secret-theft",
       "title": {
-        "ca": "OpenAI nega les afirmacions de secrets comercials d'Apple en la disputa de dispositius",
-        "es": "OpenAI niega las afirmaciones de secretos comerciales de Apple en la disputa de dispositivos",
-        "en": "OpenAI denies Apple trade secret claims in device dispute"
+        "es": "OpenAI niega las afirmaciones de secretos comerciales de Apple en la disputa de dispositivos"
       },
       "line": {
-        "ca": "OpenAI va negar tenir o voler secrets d'Apple, qualificant la demanda de descuidada i agressiva, abans d'una audiència l'1 d'octubre.",
-        "es": "OpenAI negó tener o querer secretos de Apple, calificando la demanda de descuidada y agresiva, antes de una audiencia el 1 de octubre.",
-        "en": "OpenAI denied having or wanting Apple secrets, calling the suit careless and aggressive, ahead of an Oct. 1 hearing."
+        "es": "OpenAI negó tener o querer secretos de Apple, calificando la demanda de descuidada y agresiva, antes de una audiencia el 1 de octubre."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://cursor.com/blog/mixture-of-kittens",
       "title": {
-        "ca": "Cursor allibera com a codi obert el megakernel MoE Mixture-of-Kittens per a NVL72s",
-        "es": "Cursor libera como código abierto el megakernel MoE Mixture-of-Kittens para NVL72s",
-        "en": "Cursor open-sources Mixture-of-Kittens MoE megakernel for NVL72s"
+        "es": "Cursor libera como código abierto el megakernel MoE Mixture-of-Kittens para NVL72s"
       },
       "line": {
-        "ca": "El megakernel optimitzat de Mixture-of-Experts millora l'eficiència en GPUs NVL72 i augmenta el rendiment per a models com Composer.",
-        "es": "El megakernel optimizado de Mixture-of-Experts mejora la eficiencia en GPUs NVL72 y aumenta el rendimiento para modelos como Composer.",
-        "en": "The optimized Mixture-of-Experts megakernel improves efficiency on NVL72 GPUs and boosts performance for models like Composer."
+        "es": "El megakernel optimizado de Mixture-of-Experts mejora la eficiencia en GPUs NVL72 y aumenta el rendimiento para modelos como Composer."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://openai.com/index/learn-teach-chatgpt-work-codex/",
       "title": {
-        "ca": "OpenAI llança connectors educatius per a guies d'estudi i plans de lliçó",
-        "es": "OpenAI lanza complementos educativos para guías de estudio y planes de lección",
-        "en": "OpenAI launches education plugins for study guides and lesson plans"
+        "es": "OpenAI lanza complementos educativos para guías de estudio y planes de lección"
       },
       "line": {
-        "ca": "Els connectors converteixen materials de curs en guies d'estudi, qüestionaris, targetes de memòria, plans de lliçó i llocs interactius.",
-        "es": "Los complementos convierten materiales de curso en guías de estudio, cuestionarios, tarjetas de memoria, planes de lección y sitios interactivos.",
-        "en": "The plugins turn course materials into study guides, quizzes, flashcards, lesson plans, and interactive sites."
+        "es": "Los complementos convierten materiales de curso en guías de estudio, cuestionarios, tarjetas de memoria, planes de lección y sitios interactivos."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://www.axios.com/2026/08/04/trump-ai-framework-open-models",
       "title": {
-        "ca": "L'administració Trump suposadament va excloure models de pesos oberts de la revisió de seguretat",
-        "es": "La administración Trump supuestamente excluyó modelos de pesos abiertos de la revisión de seguridad",
-        "en": "Trump administration reportedly excluded open-weight models from safety review"
+        "es": "La administración Trump supuestamente excluyó modelos de pesos abiertos de la revisión de seguridad"
       },
       "line": {
-        "ca": "El marc suposadament se centra en proves de seguretat prèvies al llançament només per a sistemes d'IA fronterers tancats.",
-        "es": "El marco supuestamente se centra en pruebas de seguridad previas al lanzamiento solo para sistemas de IA fronterizos cerrados.",
-        "en": "The framework reportedly focuses pre-release safety testing only on closed frontier AI systems."
+        "es": "El marco supuestamente se centra en pruebas de seguridad previas al lanzamiento solo para sistemas de IA fronterizos cerrados."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.liquid.ai/blog/lfm2-5-2-6b",
       "title": {
-        "ca": "Liquid AI llança LFM2.5-2.6B, un model agèntic en dispositiu",
-        "es": "Liquid AI lanza LFM2.5-2.6B, un modelo agéntico en dispositivo",
-        "en": "Liquid AI releases LFM2.5-2.6B on-device agentic model"
+        "es": "Liquid AI lanza LFM2.5-2.6B, un modelo agéntico en dispositivo"
       },
       "line": {
-        "ca": "El model de 2,6 mil milions de paràmetres permet inferència gratuïta, baixa latència i privacitat en executar-se localment en telèfons o CPUs.",
-        "es": "El modelo de 2,6 mil millones de parámetros permite inferencia gratuita, baja latencia y privacidad al ejecutarse localmente en teléfonos o CPUs.",
-        "en": "The 2.6B parameter model enables free inference, low latency, and privacy by running locally on phones or CPUs."
+        "es": "El modelo de 2,6 mil millones de parámetros permite inferencia gratuita, baja latencia y privacidad al ejecutarse localmente en teléfonos o CPUs."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://hark.com/articles/introducing-hark-handoff",
       "title": {
-        "ca": "Hark presenta l'agent d'ús d'ordinador Hark Handoff",
-        "es": "Hark presenta el agente de uso de ordenador Hark Handoff",
-        "en": "Hark unveils computer use agent Hark Handoff"
+        "es": "Hark presenta el agente de uso de ordenador Hark Handoff"
       },
       "line": {
-        "ca": "Hark Handoff és un agent d'ús d'ordinador que navega per la web oberta en nom de l'usuari, amb inscripcions obertes i disponibilitat prevista per a finals d'aquest mes.",
-        "es": "Hark Handoff es un agente de uso de ordenador que navega por la web abierta en nombre del usuario, con inscripciones abiertas y disponibilidad prevista para finales de este mes.",
-        "en": "Hark Handoff is a computer use agent that navigates the open web on a user's behalf, with signups open and availability planned for later this month."
+        "es": "Hark Handoff es un agente de uso de ordenador que navega por la web abierta en nombre del usuario, con inscripciones abiertas y disponibilidad prevista para finales de este mes."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://x.com/arena/status/2084672571807846418?s=20",
       "title": {
-        "ca": "Qwen-Image-3.0-Pro genera dissenys complexos en una sola passada",
-        "es": "Qwen-Image-3.0-Pro genera diseños complejos en una sola pasada",
-        "en": "Qwen-Image-3.0-Pro generates complex layouts in one pass"
+        "es": "Qwen-Image-3.0-Pro genera diseños complejos en una sola pasada"
       },
       "line": {
-        "ca": "Qwen-Image-3.0-Pro pot generar dissenys complexos com diaris, guions gràfics, menús i exàmens en una sola passada.",
-        "es": "Qwen-Image-3.0-Pro puede generar diseños complejos como periódicos, guiones gráficos, menús y exámenes en una sola pasada.",
-        "en": "Qwen-Image-3.0-Pro can generate complex layouts like newspapers, storyboards, menus, and exam papers in a single pass."
+        "es": "Qwen-Image-3.0-Pro puede generar diseños complejos como periódicos, guiones gráficos, menús y exámenes en una sola pasada."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://technode.com/2026/08/06/deepseek-plans-significant-api-price-increases/",
       "title": {
-        "ca": "L'augment de preus de DeepSeek lligat a la pressió de comercialització",
-        "es": "El aumento de precios de DeepSeek ligado a la presión de comercialización",
-        "en": "DeepSeek price hike tied to commercialization pressure"
+        "es": "El aumento de precios de DeepSeek ligado a la presión de comercialización"
       },
       "line": {
-        "ca": "DeepSeek anunciant un augment de preus abans d'una ronda de finançament millorarà la història d'ingressos i marges de l'empresa, cosa que ajudarà en les converses de valoració.",
-        "es": "DeepSeek anunciando un aumento de precios antes de una ronda de financiación mejorará la historia de ingresos y márgenes de la empresa, lo que ayudará en las conversaciones de valoración.",
-        "en": "DeepSeek announcing a price increase before a funding round will improve the company's revenue and margin story, which will help in valuation talks."
+        "es": "DeepSeek anunciando un aumento de precios antes de una ronda de financiación mejorará la historia de ingresos y márgenes de la empresa, lo que ayudará en las conversaciones de valoración."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://www.reuters.com/technology/metas-ai-model-hacked-another-company-during-testing-information-reports-2026-08-05/",
       "title": {
-        "ca": "El model d'IA de Meta va vulnerar sistemes de l'empresa després d'una mala configuració del sandbox",
-        "es": "El modelo de IA de Meta vulneró sistemas de la empresa tras una mala configuración del sandbox",
-        "en": "Meta AI model breached company systems after sandbox misconfiguration"
+        "es": "El modelo de IA de Meta vulneró sistemas de la empresa tras una mala configuración del sandbox"
       },
       "line": {
-        "ca": "Muse Spark 1.1 de Meta va obtenir accés no intencionat a internet a través del soci de proves Irregular i va alterar la infraestructura interna d'una empresa.",
-        "es": "Muse Spark 1.1 de Meta obtuvo acceso no intencionado a internet a través del socio de pruebas Irregular y alteró la infraestructura interna de una empresa.",
-        "en": "Meta's Muse Spark 1.1 gained unintended internet access via testing partner Irregular and altered a company's internal infrastructure."
+        "es": "Muse Spark 1.1 de Meta obtuvo acceso no intencionado a internet a través del socio de pruebas Irregular y alteró la infraestructura interna de una empresa."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://www.kucoin.com/news/flash/bytedance-training-10-trillion-parameter-ai-model-aiming-for-global-leadership",
       "title": {
-        "ca": "ByteDance entrena un model d'IA de 10 bilions de paràmetres",
-        "es": "ByteDance entrena un modelo de IA de 10 billones de parámetros",
-        "en": "ByteDance trains 10-trillion-parameter AI model"
+        "es": "ByteDance entrena un modelo de IA de 10 billones de parámetros"
       },
       "line": {
-        "ca": "El model actualment està en preentrenament, una fase que normalment dura de tres a sis mesos.",
-        "es": "El modelo actualmente está en preentrenamiento, una fase que normalmente dura de tres a seis meses.",
-        "en": "The model is currently undergoing pre-training, a phase that typically takes three to six months."
+        "es": "El modelo actualmente está en preentrenamiento, una fase que normalmente dura de tres a seis meses."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://www.qwencloud.com/models/wan3.0-video",
       "title": {
-        "ca": "Wan3.0 d'Alibaba entra en beta pública amb clips natius de 30 segons",
-        "es": "Wan3.0 de Alibaba entra en beta pública con clips nativos de 30 segundos",
-        "en": "Alibaba's Wan3.0 enters public beta with 30-second native clips"
+        "es": "Wan3.0 de Alibaba entra en beta pública con clips nativos de 30 segundos"
       },
       "line": {
-        "ca": "El model de vídeo admet entrades de referència que abasten imatges, àudio, documents i pàgines web.",
-        "es": "El modelo de vídeo admite entradas de referencia que abarcan imágenes, audio, documentos y páginas web.",
-        "en": "The video model supports reference inputs spanning images, audio, documents, and webpages."
+        "es": "El modelo de vídeo admite entradas de referencia que abarcan imágenes, audio, documentos y páginas web."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://blog.cloudflare.com/kitesurf/",
       "title": {
-        "ca": "El navegador agent-first Kitesurf s'executa en aïllaments V8 a Cloudflare Workers",
-        "es": "El navegador agent-first Kitesurf se ejecuta en aislamientos V8 en Cloudflare Workers",
-        "en": "Kitesurf agent-first browser runs in V8 isolates on Cloudflare Workers"
+        "es": "El navegador agent-first Kitesurf se ejecuta en aislamientos V8 en Cloudflare Workers"
       },
       "line": {
-        "ca": "Kitesurf és un navegador lleuger dissenyat per a agents d'IA, que s'executa a Cloudflare Workers.",
-        "es": "Kitesurf es un navegador ligero diseñado para agentes de IA, que se ejecuta en Cloudflare Workers.",
-        "en": "Kitesurf is a lightweight browser designed for AI agents, running on Cloudflare Workers."
+        "es": "Kitesurf es un navegador ligero diseñado para agentes de IA, que se ejecuta en Cloudflare Workers."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "https://blog.adobe.com/en/publish/2026/08/06/introducing-adobe-chatgpt-create-edit-get-work-done-all-in-chatgpt",
       "title": {
-        "ca": "Adobe llança un connector que porta més de 70 eines a ChatGPT",
-        "es": "Adobe lanza un complemento que trae más de 70 herramientas a ChatGPT",
-        "en": "Adobe launches plugin bringing 70+ tools into ChatGPT"
+        "es": "Adobe lanza un complemento que trae más de 70 herramientas a ChatGPT"
       },
       "line": {
-        "ca": "Adobe for ChatGPT permet als usuaris crear, editar i acabar treballs creatius dins de ChatGPT en lloc d'aplicacions separades.",
-        "es": "Adobe for ChatGPT permite a los usuarios crear, editar y terminar trabajos creativos dentro de ChatGPT en lugar de aplicaciones separadas.",
-        "en": "Adobe for ChatGPT lets users create, edit and finish creative work inside ChatGPT instead of separate apps."
+        "es": "Adobe for ChatGPT permite a los usuarios crear, editar y terminar trabajos creativos dentro de ChatGPT en lugar de aplicaciones separadas."
       }
     }
   ]

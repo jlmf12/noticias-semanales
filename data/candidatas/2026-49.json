@@ -1,0 +1,278 @@
+{
+  "week": "2026-49",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "updatedAt": "2026-12-02T09:29:14.345Z",
+  "fuentes": 9,
+  "noticias": [
+    {
+      "titulo": "Compartir una conversación de ChatGPT, Claude o Gemini: qué ve quien abre el enlace y cómo borrar los que ya creaste",
+      "linea": "Un enlace para compartir una conversación con un chatbot es, en la práctica, una página web pública: cualquiera que lo tenga puede leerla, aunque no se lo hayas mandado tú. ChatGPT , Claude y Gemini coinciden en lo…",
+      "url": "https://wwwhatsnew.com/2026/12/02/enlaces-compartidos-chatgpt-claude-gemini-ver-borrar/",
+      "fecha": "2026-12-02",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "ChatGPT",
+        "Claude",
+        "Gemini",
+        "Inteligencia Artificial",
+        "Anthropic",
+        "chatbots",
+        "claude",
+        "Enlaces Compartidos",
+        "GEMINI",
+        "google",
+        "OpenAI",
+        "Privacidad"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Rankings de modelos de IA: qué miden Arena (antes LMArena), Artificial Analysis, SWE-bench o Humanity’s Last Exam, y cómo leerlos sin que te engañen",
+      "linea": "Los rankings de modelos de IA sirven para filtrar, no para decidir: cada ranking mide una cosa distinta, todos se pueden inflar de alguna forma y ninguno responde a la pregunta que te importa, que es qué chatbot te…",
+      "url": "https://wwwhatsnew.com/2026/12/02/rankings-modelos-ia-arena-artificial-analysis-benchmarks-como-leerlos/",
+      "fecha": "2026-12-02",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "arena",
+        "benchmarks",
+        "chatbots",
+        "LLaMA",
+        "meta",
+        "OpenAI"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
+      "linea": "Cuando hablamos de la carrera por la inteligencia artificial, buena parte de nuestra atención se centra en las empresas que desarrollan los modelos y en los servicios que llegan a nuestros dispositivos. Sin embargo…",
+      "url": "https://www.xataka.com/empresas-y-economia/ia-ha-dado-vuelco-a-exportaciones-corea-sur-noviembre-chips-superaron-a-todos-demas-productos",
+      "fecha": "2026-12-01",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Por primera vez, los millonarios de la IA copan la lista de los más ricos de China en 2026",
+      "linea": "Durante años, en China se han amasado enormes fortunas a la sombra de grandes promociones inmobiliarias, vendiendo por internet o fabricando los productos que llenaban las tiendas de todo el mundo. Sin embargo, una…",
+      "url": "https://www.xataka.com/empresas-y-economia/primera-vez-millonarios-ia-copan-lista-ricos-china-2026",
+      "fecha": "2026-12-01",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI ha descubierto que quien paga, manda. Y en la cadena de suministro asiática paga Apple",
+      "linea": "OpenAI presentó el viernes doce contrademandas contra Apple en un juzgado de Estados Unidos . Hay acusaciones de secretos robados y de contratos laborales abusivos, pero yo me quedo con un detalle ínfimo que en…",
+      "url": "https://www.xataka.com/opinion/openai-ha-descubierto-que-quien-paga-manda-cadena-suministro-asiatica-paga-apple",
+      "fecha": "2026-12-01",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Character AI está en quiebra y se le ha ocurrido la genial idea de subastar las conversaciones privadas de más de 21 millones de usuarios",
+      "linea": "Character.ai, una plataforma que ofrece conversaciones con chatbots personalizados con IA, inició en octubre el proceso para entrar en bancarrota. Sin embargo, la compañía también está sacando su plataforma a subasta…",
+      "url": "https://www.xataka.com/empresas-y-economia/character-ai-esta-quiebra-se-le-ha-ocurrido-genial-idea-subastar-conversaciones-privadas-21-millones-usuarios",
+      "fecha": "2026-12-01",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Nvidia ya tiene listo su servidor de IA para el espacio: viajará en un satélite de SpaceX el año que viene",
+      "linea": "Nvidia ha diseñado una versión de su servidor de IA de próxima generación concebida para operar en órbita, y afirma que la primera unidad se lanzará el año que viene a bordo de un satélite de SpaceX. El sistema…",
+      "url": "https://www.xataka.com/empresas-y-economia/nvidia-tiene-listo-su-servidor-ia-para-espacio-viajara-satelite-spacex-ano-que-viene",
+      "fecha": "2026-12-01",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Rachel Anne, estadounidense viviendo en España: \"Tenéis mucha suerte de tener algo así en cada pueblo\"",
+      "linea": "Rachel Anne se encontraba junto al famoso puente de Cangas de Onís cuando decidió grabar un vídeo para sus seguidores. A esta estadounidense que vive en España le llama especialmente la atención que los habitantes de…",
+      "url": "https://www.genbeta.com/actualidad/rachel-anne-estadounidense-viviendo-espana-teneis-mucha-suerte-tener-algo-asi-cada-pueblo",
+      "fecha": "2026-12-01",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Nona, experta en IA, sobre el spam: \"Cada vez que rechazas una llamada, confirmas que tu número está activo, entonces se multiplican\"",
+      "linea": "Rechazar la llamada de un número desconocido es algo que hacemos por intuición, puesto que hemos aprendido que así evitamos molestias e intentos de estafa. Pero Nona , profesora de IA y divulgadora , ha defendido que…",
+      "url": "https://www.genbeta.com/seguridad/nona-experta-ia-spam-cada-vez-que-rechazas-llamada-confirmas-que-tu-numero-esta-activo-entonces-se-multiplican",
+      "fecha": "2026-12-01",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Wikipedia revela cuáles fueron los artículos más leídos de 2026: así quedó el Top 10",
+      "linea": "Que Wikipedia es una de las fuentes de información más consultadas del mundo, lejos está de ser novedad. Incluso en la era de los chatbots y resúmenes de IA , la Enciclopedia Libre se mantiene entre las opciones más…",
+      "url": "https://hipertextual.com/internet/wikipedia-articulos-mas-leidos-2026/",
+      "fecha": "2026-12-01",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Internet"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Posicionamiento GEO: qué es, qué dice Google y cómo saber si tu marca aparece en la IA",
+      "linea": "El posicionamiento GEO (Generative Engine Optimization) es el conjunto de acciones para que motores de IA como ChatGPT, Gemini o Google AI Overviews mencionen y citen una marca en sus respuestas. El término viene de un…",
+      "url": "https://wwwhatsnew.com/2026/12/01/posicionamiento-geo-que-es-y-como-saber-si-te-citan/",
+      "fecha": "2026-12-01",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "ChatGPT",
+        "GEMINI",
+        "GEO",
+        "google",
+        "SEO"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "RSA está a salvo pero la IA de Anthropic ha descubierto un punto débil en los sistemas de cifrado postcuántico",
+      "linea": "La compañía ha conseguido crear un algoritmo cuántico que rebaja la seguridad de ML-KEM y ML-DSA, los estándares llamados a proteger internet de los ordenadores cuánticos en las próximas décadas Leer",
+      "url": "https://www.elmundo.es/tecnologia/creadores/2026/12/01/6b0e6c6fe4d4d85e268b4574.html",
+      "fecha": "2026-12-01",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Anthropic",
+        "Inteligencia artificial",
+        "Artículos Ángel Jiménez de Luis"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Nvidia muestra su primer superordenador diseñado para la órbita terrestre",
+      "linea": "Kyber Galaxy adapta el sistema Vera Rubin NVL72, con 72 procesadores gráficos, y funcionará en satélites alimentados por energía solar Leer",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/01/6b0f490afc6c831e798b45a2.html",
+      "fecha": "2026-12-01",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Nvidia"
+      ],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "La IA de Anthropic amenaza la seguridad del internet del futuro: «Debemos seguir observando»",
+      "linea": "Anthropic lo ha vuelto a hacer. Apenas una semana después de que su inteligencia artificial ayudase a demostrar la hipótesis de Riemann , uno de los problemas del Milenio, la empresa ha anunciado que sus modelos han…",
+      "url": "https://www.abc.es/tecnologia/ia-anthropic-amenaza-seguridad-internet-futuro-debemos-20261201140128-nt.html",
+      "fecha": "2026-12-01",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
+      "linea": "Hay un rumor grave y complicado por internet desde hace unos días que dice que una gran empresa de IA ha logrado romper uno de los sistemas de cifrado más utilizados de internet, el RSA, llamado así por las iniciales…",
+      "url": "https://elpais.com/tecnologia/2026-11-30/los-expertos-en-ciberseguridad-se-preparan-para-que-la-ia-rompa-el-cifrado-que-sostiene-buena-parte-de-internet.html",
+      "fecha": "2026-11-30",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Anthropic",
+        "Criptografía",
+        "Privacidad internet",
+        "Seguridad internet",
+        "Correo electrónico",
+        "OpenAI",
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Una inteligencia artificial para anticipar la demencia antes de que aparezcan los síntomas",
+      "linea": "Vebjørn Andersson ha podido comprobar de primera mano cuánto tiempo puede llevar obtener un diagnóstico de demencia . Como estudiante de doctorado e investigador especializado en demencia en el Hospital Universitario…",
+      "url": "https://elpais.com/salud-y-bienestar/2026-11-30/una-inteligencia-artificial-para-anticipar-la-demencia-antes-de-que-aparezcan-los-sintomas.html",
+      "fecha": "2026-11-30",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Salud",
+        "Inteligencia artificial",
+        "Enfermedades",
+        "Enfermedades degenerativas",
+        "Diagnóstico médico",
+        "Tecnología",
+        "Bienestar",
+        "Medicina"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Un modelo de IA podría haber descubierto cómo descifrar RSA, el cifrado que protege internet",
+      "linea": "Los rumores se han intensificado en los últimos días, y hasta el propio Elon Musk los considera probables. Steve Weis, investigador de Anthropic, ha presentado un grupo independiente de 21 expertos para gestionar este…",
+      "url": "https://www.elmundo.es/tecnologia/2026/11/30/6b0cd46b21efa024488b4587.html",
+      "fecha": "2026-11-30",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "El senador Bernie Sanders, sobre los peligros de la IA: «Es la mayor amenaza para nuestro sistema financiero, debemos frenarla antes de que sea demasiado tarde»",
+      "linea": "El senador estadounidense Bernie Sanders realizó una advertencia pública sobre el vertiginoso desarrollo de la inteligencia artificial y las grandes implicaciones que tiene en la sociedad. El político señaló que el…",
+      "url": "https://www.abc.es/tecnologia/senador-bernie-sanders-sobre-peligros-ia-mayor-20261130214104-nt.html",
+      "fecha": "2026-11-30",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Jensen Huang reorganiza Nvidia y crea nuevos puestos de seguridad para vigilar el destino de sus potentes chips de IA",
+      "linea": "Jensen Huang, quien retomó su puesto como CEO de Nvidia hace una semana, anunció una gran reorganización interna para reforzar los programas de cumplimiento normativo, las operaciones y la formación de la plantilla. Su…",
+      "url": "https://www.abc.es/tecnologia/jensen-huang-reorganiza-nvidia-crea-nuevos-puestos-20261130192235-nt.html",
+      "fecha": "2026-11-30",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Sanitas sufre un ciberataque que deja al descubierto los DNI y datos médicos de sus clientes: así te afecta la filtración",
+      "linea": "Internet es un polvorín. Especialmente ahora, en estos nuevos tiempos de la inteligencia artificial generativa en los que casi cualquiera con algo de maña puede lanzar ciberataques de gran impacto. Sanitas ha anunciado…",
+      "url": "https://www.abc.es/tecnologia/sanitas-sufre-ciberataque-deja-descubierto-dni-datos-20261130111703-nt.html",
+      "fecha": "2026-11-30",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La IA acelera los ciberataques y amenaza con multiplicar los colapsos informáticos: «Debemos prepararnos»",
+      "linea": "Son las 23.00 del sábado 11 de octubre, y el supermercado Intermarché de Gradignan, ubicado en la Gironda francesa, lleva ya varias horas cerrado. Nadie se da cuenta de que el sistema de refrigeración de sus…",
+      "url": "https://www.abc.es/tecnologia/ia-acelera-ciberataques-amenaza-multiplicar-colapsos-informaticos-20261130031841-nt.html",
+      "fecha": "2026-11-30",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Agentes descontrolados y virus que cambian datos: así serán los ciberataques de 2027",
+      "linea": "Los expertos no solo coinciden en que la IA generativa provocará un aumento en los ciberataques. También tienen claras cuáles serán las técnicas que los cibercriminales utilizarán para explotar esta tecnología. Eusebio…",
+      "url": "https://www.abc.es/tecnologia/agentes-descontrolados-virus-cambian-datos-ciberataques-2027-20261130031835-nt.html",
+      "fecha": "2026-11-30",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    }
+  ]
+}

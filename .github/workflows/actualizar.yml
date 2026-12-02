@@ -1,0 +1,190 @@
+name: Actualizar noticias
+
+# Horarios en UTC: recogemos cada día para no perder titulares anticuados y
+# publicamos el lunes la última semana completa.
+on:
+  schedule:
+    - cron: '15 6 * * *'
+    - cron: '45 7 * * 1'
+  workflow_dispatch:
+    inputs:
+      tarea:
+        description: 'Tarea a realizar'
+        required: true
+        default: 'publicar'
+        type: choice
+        options:
+          - recoger
+          - publicar
+      semana:
+        description: 'Semana ISO opcional (por ejemplo, 2026-49)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: noticias-semanales
+  cancel-in-progress: false
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-latest
+    outputs:
+      hay: ${{ steps.cambios.outputs.hay }}
+      modo: ${{ steps.tarea.outputs.modo }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Elegir tarea
+        id: tarea
+        shell: bash
+        env:
+          EVENTO: ${{ github.event_name }}
+          CRON: ${{ github.event.schedule }}
+          TAREA: ${{ inputs.tarea }}
+          SEMANA: ${{ inputs.semana }}
+        run: |
+          set -euo pipefail
+          if [[ "$EVENTO" == "schedule" && "$CRON" == "45 7 * * 1" ]]; then
+            echo "modo=publicar" >> "$GITHUB_OUTPUT"
+          elif [[ "$EVENTO" == "schedule" ]]; then
+            echo "modo=recoger" >> "$GITHUB_OUTPUT"
+          elif [[ "$TAREA" == "recoger" ]]; then
+            echo "modo=recoger" >> "$GITHUB_OUTPUT"
+          else
+            echo "modo=publicar" >> "$GITHUB_OUTPUT"
+            if [[ -n "$SEMANA" ]]; then
+              if [[ ! "$SEMANA" =~ ^[0-9]{4}-[0-9]{2}$ ]]; then
+                echo "La semana debe tener formato AAAA-NN" >&2
+                exit 1
+              fi
+              echo "semana=$SEMANA" >> "$GITHUB_OUTPUT"
+            fi
+          fi
+
+      - name: Recoger o publicar
+        shell: bash
+        env:
+          MODO: ${{ steps.tarea.outputs.modo }}
+          SEMANA: ${{ steps.tarea.outputs.semana }}
+        run: |
+          set -euo pipefail
+          if [[ "$MODO" == "recoger" ]]; then
+            npm run recoger
+          elif [[ -n "$SEMANA" ]]; then
+            npm run publicar -- --semana "$SEMANA"
+          else
+            npm run publicar
+          fi
+          npm run index
+
+      - name: Preparar cambios
+        id: cambios
+        shell: bash
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md data/weeks
+          if [[ -d data/candidatas ]]; then
+            git add data/candidatas
+          fi
+          if git diff --cached --quiet; then
+            echo "hay=0" >> "$GITHUB_OUTPUT"
+          else
+            echo "hay=1" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Subir cambios
+        shell: bash
+        env:
+          HAY: ${{ steps.cambios.outputs.hay }}
+        run: |
+          set -euo pipefail
+          if [[ "$HAY" == "1" ]]; then
+            git commit -m "Actualización automática de noticias"
+            git push
+          else
+            echo "No hay cambios que publicar."
+          fi
+
+      - name: Empaquetar para servidor
+        if: steps.tarea.outputs.modo == 'publicar' && steps.cambios.outputs.hay == '1'
+        env:
+          ASTRO_BASE: ${{ vars.ASTRO_BASE || '/' }}
+          ASTRO_SITE: ${{ vars.ASTRO_SITE || format('https://{0}.github.io', github.repository_owner) }}
+        run: npm run paquete
+
+      - name: Guardar paquete
+        if: steps.tarea.outputs.modo == 'publicar' && steps.cambios.outputs.hay == '1'
+        uses: actions/upload-artifact@v4
+        with:
+          name: noticias-semanales
+          path: |
+            publicar/noticias-semanales.zip
+            publicar/manifiesto.json
+            publicar/LEEME.txt
+
+  # El push con GITHUB_TOKEN no dispara deploy.yml; desplegamos aquí cuando
+  # la ejecución ha publicado una semana nueva.
+  desplegar:
+    needs: actualizar
+    if: needs.actualizar.outputs.hay == '1' && needs.actualizar.outputs.modo == 'publicar'
+    runs-on: ubuntu-latest
+    concurrency:
+      group: pages
+      cancel-in-progress: false
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      # El push lo hizo el job anterior: hay que leer main para incluir la
+      # semana recién publicada, no el commit con el que arrancó el flujo.
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - name: Configurar rutas de Pages
+        shell: bash
+        env:
+          REPO: ${{ github.event.repository.name }}
+          OWNER: ${{ github.repository_owner }}
+          BASE_OVERRIDE: ${{ vars.ASTRO_BASE }}
+          SITE_OVERRIDE: ${{ vars.ASTRO_SITE }}
+        run: |
+          set -euo pipefail
+          if [[ -n "${BASE_OVERRIDE:-}" ]]; then
+            base="$BASE_OVERRIDE"
+          elif [[ "$REPO" == *.github.io ]]; then
+            base="/"
+          else
+            base="/$REPO"
+          fi
+          if [[ -n "${SITE_OVERRIDE:-}" ]]; then
+            site="$SITE_OVERRIDE"
+          else
+            site="https://${OWNER}.github.io"
+          fi
+          echo "ASTRO_BASE=$base" >> "$GITHUB_ENV"
+          echo "ASTRO_SITE=$site" >> "$GITHUB_ENV"
+      - run: npm test
+      - run: npm run build
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+      - id: despliegue
+        uses: actions/deploy-pages@v4

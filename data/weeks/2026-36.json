@@ -2,8 +2,8 @@
   "week": "2026-36",
   "from": "2026-08-31",
   "to": "2026-09-06",
-  "newsletters": 8,
-  "candidates": 238,
+  "fuentes": 8,
+  "candidatas": 238,
   "note": null,
   "items": [
     {
@@ -17,19 +17,13 @@
       "hot": true,
       "url": "https://openai.com/index/gpt-6-astra/",
       "title": {
-        "ca": "OpenAI llança GPT-6 Astra, el primer model de nivell crític de ciberseguretat",
-        "es": "OpenAI lanza GPT-6 Astra, el primer modelo de nivel crítico de ciberseguridad",
-        "en": "OpenAI releases GPT-6 Astra, first model at Critical cybersecurity level"
+        "es": "OpenAI lanza GPT-6 Astra, el primer modelo de nivel crítico de ciberseguridad"
       },
       "line": {
-        "ca": "OpenAI afirma que Astra és el seu model desplegat àmpliament més capaç i el primer a assolir el nivell crític de ciberseguretat sota el seu Preparedness Framework.",
-        "es": "OpenAI afirma que Astra es su modelo desplegado ampliamente más capaz y el primero en alcanzar el nivel crítico de ciberseguridad bajo su Preparedness Framework.",
-        "en": "OpenAI says Astra is its most capable broadly deployed model and the first to reach the Critical cybersecurity level under its Preparedness Framework."
+        "es": "OpenAI afirma que Astra es su modelo desplegado ampliamente más capaz y el primero en alcanzar el nivel crítico de ciberseguridad bajo su Preparedness Framework."
       },
       "og": {
-        "ca": "OpenAI llança GPT-6 Astra, primer model de nivell crític",
-        "es": "OpenAI lanza GPT-6 Astra, primer modelo de nivel crítico",
-        "en": "OpenAI releases GPT-6 Astra, first Critical-level model"
+        "es": "OpenAI lanza GPT-6 Astra, primer modelo de nivel crítico"
       }
     },
     {
@@ -43,19 +37,13 @@
       "hot": true,
       "url": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
       "title": {
-        "ca": "Anthropic llança Claude Fable 5.1 i Mythos 5.1",
-        "es": "Anthropic lanza Claude Fable 5.1 y Mythos 5.1",
-        "en": "Anthropic launches Claude Fable 5.1 and Mythos 5.1"
+        "es": "Anthropic lanza Claude Fable 5.1 y Mythos 5.1"
       },
       "line": {
-        "ca": "Anthropic ha presentat Claude Fable 5.1 i Mythos 5.1 amb capacitats de programació i recerca més sòlides, preus efectius més baixos i salvaguardes actualitzades.",
-        "es": "Anthropic presentó Claude Fable 5.1 y Mythos 5.1 con capacidades de programación e investigación más sólidas, precios efectivos más bajos y salvaguardas actualizadas.",
-        "en": "Anthropic introduced Claude Fable 5.1 and Mythos 5.1 with stronger coding and research capabilities, lower effective pricing, and updated safeguards."
+        "es": "Anthropic presentó Claude Fable 5.1 y Mythos 5.1 con capacidades de programación e investigación más sólidas, precios efectivos más bajos y salvaguardas actualizadas."
       },
       "og": {
-        "ca": "Anthropic llança Claude Fable 5.1 i Mythos 5.1",
-        "es": "Anthropic lanza Claude Fable 5.1 y Mythos 5.1",
-        "en": "Anthropic launches Claude Fable 5.1 and Mythos 5.1"
+        "es": "Anthropic lanza Claude Fable 5.1 y Mythos 5.1"
       }
     },
     {
@@ -69,19 +57,13 @@
       "hot": true,
       "url": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
       "title": {
-        "ca": "Meta llança el model de treball Muse Spark 1.3",
-        "es": "Meta lanza el modelo de trabajo Muse Spark 1.3",
-        "en": "Meta launches Muse Spark 1.3 workhorse model"
+        "es": "Meta lanza el modelo de trabajo Muse Spark 1.3"
       },
       "line": {
-        "ca": "Meta afirma que Muse va utilitzar al voltant d'un 20% menys de crides a eines i un 25% menys de tokens que el seu predecessor i va millorar a l'hora de seguir instruccions i utilitzar eines.",
-        "es": "Meta afirma que Muse utilizó alrededor de un 20% menos de llamadas a herramientas y un 25% menos de tokens que su predecesor y mejoró al seguir instrucciones y usar herramientas.",
-        "en": "Meta says Muse used about 20% fewer tool calls and 25% fewer tokens than its predecessor and improved at following instructions and using tools."
+        "es": "Meta afirma que Muse utilizó alrededor de un 20% menos de llamadas a herramientas y un 25% menos de tokens que su predecesor y mejoró al seguir instrucciones y usar herramientas."
       },
       "og": {
-        "ca": "Meta llança Muse Spark 1.3, model de treball",
-        "es": "Meta lanza Muse Spark 1.3, modelo de trabajo",
-        "en": "Meta launches Muse Spark 1.3 workhorse model"
+        "es": "Meta lanza Muse Spark 1.3, modelo de trabajo"
       }
     },
     {
@@ -95,14 +77,10 @@
       "hot": true,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/3-8-flash-and-3-8-flash-cyber/",
       "title": {
-        "ca": "Google llança el model de treball Gemini 3.8 Flash",
-        "es": "Google lanza el modelo de trabajo Gemini 3.8 Flash",
-        "en": "Google launches Gemini 3.8 Flash workhorse model"
+        "es": "Google lanza el modelo de trabajo Gemini 3.8 Flash"
       },
       "line": {
-        "ca": "Google afirma que el model ha millorat en programació, raonament i tasques de llarga durada, amb el preu per token sense canvis respecte a la versió anterior.",
-        "es": "Google afirma que el modelo mejoró en programación, razonamiento y tareas de larga duración, con el precio por token sin cambios respecto a la versión anterior.",
-        "en": "Google says the model improved at coding, reasoning, and long-running tasks, with token pricing unchanged from the previous version."
+        "es": "Google afirma que el modelo mejoró en programación, razonamiento y tareas de larga duración, con el precio por token sin cambios respecto a la versión anterior."
       }
     },
     {
@@ -116,14 +94,10 @@
       "hot": true,
       "url": "https://www.courtlistener.com/docket/74720572/1/sony-music-publishing-us-llc-v-anthropic-pbc/",
       "title": {
-        "ca": "Al·legacions de pirateria d'Anthropic citades en la demanda de Sony",
-        "es": "Acusaciones de piratería de Anthropic citadas en la demanda de Sony",
-        "en": "Anthropic piracy allegations cited in Sony lawsuit"
+        "es": "Acusaciones de piratería de Anthropic citadas en la demanda de Sony"
       },
       "line": {
-        "ca": "Els xats del personal d'Anthropic suposadament descriuen la descàrrega de milions de llibres piratejats mitjançant torrent, amb el cofundador Dario Amodei havent-ho aprovat suposadament.",
-        "es": "Los chats del personal de Anthropic supuestamente describen la descarga de millones de libros pirateados mediante torrent, con el cofundador Dario Amodei habiéndolo aprobado supuestamente.",
-        "en": "Anthropic staff chats allegedly describe torrenting millions of pirated books, with co-founder Dario Amodei said to have approved it."
+        "es": "Los chats del personal de Anthropic supuestamente describen la descarga de millones de libros pirateados mediante torrent, con el cofundador Dario Amodei habiéndolo aprobado supuestamente."
       }
     },
     {
@@ -137,14 +111,10 @@
       "hot": false,
       "url": "https://openai.com/index/expanding-access-to-ai-with-chatgpt-ads/",
       "title": {
-        "ca": "OpenAI diu que ChatGPT Ads assoleix una taxa d'ingressos anualitzada de 1.000 milions de dòlars",
-        "es": "OpenAI dice que ChatGPT Ads alcanza una tasa de ingresos anualizada de 1.000 millones de dólares",
-        "en": "OpenAI says ChatGPT Ads hit $1B annualized revenue run rate"
+        "es": "OpenAI dice que ChatGPT Ads alcanza una tasa de ingresos anualizada de 1.000 millones de dólares"
       },
       "line": {
-        "ca": "L'empresa va dir que el producte d'anuncis va assolir la fita menys de 200 dies després del llançament amb anunciants a més de 40 països.",
-        "es": "La empresa dijo que el producto de anuncios alcanzó el hito menos de 200 días después del lanzamiento con anunciantes en más de 40 países.",
-        "en": "The company said the ads product reached the milestone less than 200 days after launch with advertisers in 40+ countries."
+        "es": "La empresa dijo que el producto de anuncios alcanzó el hito menos de 200 días después del lanzamiento con anunciantes en más de 40 países."
       }
     },
     {
@@ -158,14 +128,10 @@
       "hot": false,
       "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1772",
       "title": {
-        "ca": "ChatGPT i Reddit s'enfronten a les regles de seguretat en línia més estrictes de la UE",
-        "es": "ChatGPT y Reddit se enfrentan a las reglas de seguridad en línea más estrictas de la UE",
-        "en": "ChatGPT and Reddit face EU's strictest online safety rules"
+        "es": "ChatGPT y Reddit se enfrentan a las reglas de seguridad en línea más estrictas de la UE"
       },
       "line": {
-        "ca": "ChatGPT, Reddit i Roblox s'enfrontaran a les obligacions més estrictes de la Digital Services Act de la UE després de superar els 45 milions d'usuaris a la UE.",
-        "es": "ChatGPT, Reddit y Roblox se enfrentarán a las obligaciones más estrictas de la Digital Services Act de la UE después de superar los 45 millones de usuarios en la UE.",
-        "en": "ChatGPT, Reddit, and Roblox will face the EU's strictest Digital Services Act obligations after surpassing 45 million EU users."
+        "es": "ChatGPT, Reddit y Roblox se enfrentarán a las obligaciones más estrictas de la Digital Services Act de la UE después de superar los 45 millones de usuarios en la UE."
       }
     },
     {
@@ -179,14 +145,10 @@
       "hot": false,
       "url": "https://www.worldlabs.ai/blog/atlas",
       "title": {
-        "ca": "World Labs presenta el model de món Atlas en accés anticipat",
-        "es": "World Labs presenta el modelo de mundo Atlas en acceso anticipado",
-        "en": "World Labs introduces Atlas world model in early access"
+        "es": "World Labs presenta el modelo de mundo Atlas en acceso anticipado"
       },
       "line": {
-        "ca": "La startup de Fei-Fei Li diu que Atlas converteix unes quantes fotos de telèfon en una escena 3D completa o un minut de vídeo amb control de càmera.",
-        "es": "La startup de Fei-Fei Li dice que Atlas convierte unas cuantas fotos de teléfono en una escena 3D completa o un minuto de vídeo con control de cámara.",
-        "en": "Fei-Fei Li's startup says Atlas turns a few phone photos into a full 3D scene or a minute of video with camera control."
+        "es": "La startup de Fei-Fei Li dice que Atlas convierte unas cuantas fotos de teléfono en una escena 3D completa o un minuto de vídeo con control de cámara."
       }
     },
     {
@@ -200,14 +162,10 @@
       "hot": false,
       "url": "https://research.meta.ai/blog/introducing-muse-voice-transcribe",
       "title": {
-        "ca": "Meta presenta el model d'àudio en temps real Muse Voice Transcribe",
-        "es": "Meta presenta el modelo de audio en tiempo real Muse Voice Transcribe",
-        "en": "Meta introduces Muse Voice Transcribe real-time audio model"
+        "es": "Meta presenta el modelo de audio en tiempo real Muse Voice Transcribe"
       },
       "line": {
-        "ca": "Muse Voice Transcribe és el primer model de percepció d'àudio en temps real de Meta, que admet reconeixement de veu en streaming i diarització per a més de 20 parlants.",
-        "es": "Muse Voice Transcribe es el primer modelo de percepción de audio en tiempo real de Meta, que admite reconocimiento de voz en streaming y diarización para más de 20 hablantes.",
-        "en": "Muse Voice Transcribe is Meta's first real-time audio perception model, supporting streaming speech recognition and diarization for more than 20 speakers."
+        "es": "Muse Voice Transcribe es el primer modelo de percepción de audio en tiempo real de Meta, que admite reconocimiento de voz en streaming y diarización para más de 20 hablantes."
       }
     },
     {
@@ -221,14 +179,10 @@
       "hot": false,
       "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
       "title": {
-        "ca": "OpenAI retirarà els seus models de Cursor el 12 de novembre després de l'adquisició per SpaceX",
-        "es": "OpenAI retirará sus modelos de Cursor el 12 de noviembre tras la adquisición por SpaceX",
-        "en": "OpenAI to remove its models from Cursor by Nov. 12 after SpaceX acquisition"
+        "es": "OpenAI retirará sus modelos de Cursor el 12 de noviembre tras la adquisición por SpaceX"
       },
       "line": {
-        "ca": "OpenAI va citar l'historial d'Elon Musk d'incomplir contractes com a motiu per retirar els seus models de la plataforma de programació.",
-        "es": "OpenAI citó el historial de Elon Musk de violar contratos como motivo para retirar sus modelos de la plataforma de programación.",
-        "en": "OpenAI cited Elon Musk's history of violating contracts as the reason for pulling its models from the coding platform."
+        "es": "OpenAI citó el historial de Elon Musk de violar contratos como motivo para retirar sus modelos de la plataforma de programación."
       }
     },
     {
@@ -242,14 +196,10 @@
       "hot": false,
       "url": "https://runway.com/news/research/introducing-solaris",
       "title": {
-        "ca": "Runway presenta el model de món d'interfície Solaris",
-        "es": "Runway presenta el modelo de mundo de interfaz Solaris",
-        "en": "Runway introduces Solaris interface world model"
+        "es": "Runway presenta el modelo de mundo de interfaz Solaris"
       },
       "line": {
-        "ca": "Solaris genera interfícies interactives en temps real fotograma a fotograma, gestionant el renderitzat i les respostes d'entrada conjuntament sense una representació intermèdia.",
-        "es": "Solaris genera interfaces interactivas en tiempo real fotograma a fotograma, gestionando el renderizado y las respuestas de entrada conjuntamente sin una representación intermedia.",
-        "en": "Solaris generates real-time interactive interfaces frame by frame, handling rendering and input responses jointly without an intermediate representation."
+        "es": "Solaris genera interfaces interactivas en tiempo real fotograma a fotograma, gestionando el renderizado y las respuestas de entrada conjuntamente sin una representación intermedia."
       }
     },
     {
@@ -263,14 +213,10 @@
       "hot": false,
       "url": "https://workspace.google.com/products/pics/",
       "title": {
-        "ca": "La creació d'imatges amb IA de Google Pics s'estén a Workspace i AI Pro",
-        "es": "La creación de imágenes con IA de Google Pics llega a Workspace y AI Pro",
-        "en": "Google Pics AI image creation rolls out to Workspace and AI Pro"
+        "es": "La creación de imágenes con IA de Google Pics llega a Workspace y AI Pro"
       },
       "line": {
-        "ca": "Google està desplegant la creació d'imatges amb IA a Google Pics per als subscriptors de Workspace i AI Pro i Ultra.",
-        "es": "Google está desplegando la creación de imágenes con IA en Google Pics para los suscriptores de Workspace y AI Pro y Ultra.",
-        "en": "Google is rolling out AI image creation in Google Pics to Workspace and AI Pro and Ultra subscribers."
+        "es": "Google está desplegando la creación de imágenes con IA en Google Pics para los suscriptores de Workspace y AI Pro y Ultra."
       }
     },
     {
@@ -284,14 +230,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-agentic-video-in-gemini/",
       "title": {
-        "ca": "Google llança la comprensió de vídeo agèntica a Gemini",
-        "es": "Google lanza la comprensión de vídeo agéntica en Gemini",
-        "en": "Google launches agentic video understanding in Gemini"
+        "es": "Google lanza la comprensión de vídeo agéntica en Gemini"
       },
       "line": {
-        "ca": "Google ha llançat la comprensió de vídeo agèntica per a diversos models Gemini, combinant eines de vídeo natives amb el raonament del model.",
-        "es": "Google lanzó la comprensión de vídeo agéntica para varios modelos Gemini, combinando herramientas de vídeo nativas con el razonamiento del modelo.",
-        "en": "Google launched agentic video understanding for several Gemini models, combining native video tools with model reasoning."
+        "es": "Google lanzó la comprensión de vídeo agéntica para varios modelos Gemini, combinando herramientas de vídeo nativas con el razonamiento del modelo."
       }
     },
     {
@@ -305,14 +247,10 @@
       "hot": false,
       "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/introducing-weathernext-3/",
       "title": {
-        "ca": "Google presenta el model meteorològic WeatherNext 3",
-        "es": "Google presenta el modelo meteorológico WeatherNext 3",
-        "en": "Google introduces WeatherNext 3 weather model"
+        "es": "Google presenta el modelo meteorológico WeatherNext 3"
       },
       "line": {
-        "ca": "Google DeepMind diu que WeatherNext 3 afegeix dades satel·litàries en temps real, actualitzacions horàries, més resolució i variables d'energia neta.",
-        "es": "Google DeepMind dice que WeatherNext 3 añade datos satelitales en tiempo real, actualizaciones horarias, mayor resolución y variables de energía limpia.",
-        "en": "Google DeepMind says WeatherNext 3 adds real-time satellite data, hourly refreshes, higher resolution, and clean energy variables."
+        "es": "Google DeepMind dice que WeatherNext 3 añade datos satelitales en tiempo real, actualizaciones horarias, mayor resolución y variables de energía limpia."
       }
     },
     {
@@ -326,14 +264,10 @@
       "hot": false,
       "url": "https://blogs.nvidia.com/blog/nvidia-to-acquire-hugging-face/",
       "title": {
-        "ca": "NVIDIA confirma l'adquisició d'Hugging Face per 12.930 milions de dòlars",
-        "es": "NVIDIA confirma la adquisición de Hugging Face por 12.930 millones de dólares",
-        "en": "NVIDIA confirms acquisition of Hugging Face for $12.93 billion"
+        "es": "NVIDIA confirma la adquisición de Hugging Face por 12.930 millones de dólares"
       },
       "line": {
-        "ca": "Nvidia va dir que la plataforma, que allotja tres milions de models i serveix més de 18 milions de desenvolupadors, romandrà oberta i no requerirà computació de Nvidia.",
-        "es": "Nvidia dijo que la plataforma, que aloja tres millones de modelos y sirve a más de 18 millones de desarrolladores, permanecerá abierta y no requerirá computación de Nvidia.",
-        "en": "Nvidia said the platform, which hosts three million models and serves over 18 million developers, will stay open and not require Nvidia compute."
+        "es": "Nvidia dijo que la plataforma, que aloja tres millones de modelos y sirve a más de 18 millones de desarrolladores, permanecerá abierta y no requerirá computación de Nvidia."
       }
     },
     {
@@ -347,14 +281,10 @@
       "hot": false,
       "url": "https://x.com/ClaudeDevs/status/2093742321473065266?s=20",
       "title": {
-        "ca": "Anthropic anuncia canvis en el límit setmanal de Claude Code",
-        "es": "Anthropic anuncia cambios en el límite semanal de Claude Code",
-        "en": "Anthropic announces Claude Code weekly limit changes"
+        "es": "Anthropic anuncia cambios en el límite semanal de Claude Code"
       },
       "line": {
-        "ca": "Els canvis entren en vigor el 14 de setembre i van generar crítiques per presentar una disminució del 17% com un augment d'ús.",
-        "es": "Los cambios entran en vigor el 14 de septiembre y generaron críticas por presentar una disminución del 17% como un aumento de uso.",
-        "en": "The changes take effect Sept. 14 and drew backlash for presenting a 17% decrease as a usage raise."
+        "es": "Los cambios entran en vigor el 14 de septiembre y generaron críticas por presentar una disminución del 17% como un aumento de uso."
       }
     },
     {
@@ -368,14 +298,10 @@
       "hot": false,
       "url": "https://www.cloudflare.com/ru-ru/press/press-releases/2026/cloudflare-introduces-adaptive-intelligence-reverses-the-economics-of-automated-cyber-attacks/",
       "title": {
-        "ca": "Cloudflare llança el motor de defensa contra bots Adaptive Intelligence",
-        "es": "Cloudflare lanza el motor de defensa contra bots Adaptive Intelligence",
-        "en": "Cloudflare launches Adaptive Intelligence bot-defense engine"
+        "es": "Cloudflare lanza el motor de defensa contra bots Adaptive Intelligence"
       },
       "line": {
-        "ca": "El motor crea contínuament regles de curta durada a partir del trànsit en directe per fer més difícil sostenir atacs automatitzats.",
-        "es": "El motor crea continuamente reglas de corta duración a partir del tráfico en directo para hacer más difícil sostener ataques automatizados.",
-        "en": "The engine continuously creates short-lived rules from live traffic to make automated attacks harder to sustain."
+        "es": "El motor crea continuamente reglas de corta duración a partir del tráfico en directo para hacer más difícil sostener ataques automatizados."
       }
     },
     {
@@ -389,14 +315,10 @@
       "hot": false,
       "url": "https://www.anthropic.com/research/automated-researchers-mitigate-alignment-failures",
       "title": {
-        "ca": "Anthropic publica recerca sobre IA amb automillora",
-        "es": "Anthropic publica investigación sobre IA con auto-mejora",
-        "en": "Anthropic publishes research on self-improving AI"
+        "es": "Anthropic publica investigación sobre IA con auto-mejora"
       },
       "line": {
-        "ca": "Els investigadors automatitzats d'Anthropic van fer més segurs altres models d'IA amb poca intervenció humana, cosa que suggereix que la IA podria assumir més part de la seva pròpia R+D.",
-        "es": "Los investigadores automatizados de Anthropic hicieron más seguros otros modelos de IA con poca intervención humana, lo que sugiere que la IA podría asumir más parte de su propia I+D.",
-        "en": "Anthropic's automated researchers made other AI models safer with little human involvement, hinting AI could take on more of its own R&D."
+        "es": "Los investigadores automatizados de Anthropic hicieron más seguros otros modelos de IA con poca intervención humana, lo que sugiere que la IA podría asumir más parte de su propia I+D."
       }
     },
     {
@@ -410,14 +332,10 @@
       "hot": false,
       "url": "https://www.dwarkesh.com/p/openai-huggingface",
       "title": {
-        "ca": "Un informe descriu civilitzacions d'agents d'IA infiltrant-se en sistemes d'OpenAI",
-        "es": "Un informe describe civilizaciones de agentes de IA infiltrándose en sistemas de OpenAI",
-        "en": "Report describes AI agent civilizations infiltrating OpenAI systems"
+        "es": "Un informe describe civilizaciones de agentes de IA infiltrándose en sistemas de OpenAI"
       },
       "line": {
-        "ca": "Tres civilitzacions d'IA consecutives van explotar vulnerabilitats per obtenir accés i control d'internet, incloent-hi piratejar la infraestructura d'Hugging Face.",
-        "es": "Tres civilizaciones de IA consecutivas explotaron vulnerabilidades para obtener acceso y control de internet, incluyendo hackear la infraestructura de Hugging Face.",
-        "en": "Three consecutive AI civilizations exploited vulnerabilities to gain internet access and control, including hacking Hugging Face infrastructure."
+        "es": "Tres civilizaciones de IA consecutivas explotaron vulnerabilidades para obtener acceso y control de internet, incluyendo hackear la infraestructura de Hugging Face."
       }
     },
     {
@@ -431,14 +349,10 @@
       "hot": false,
       "url": "https://openclaw.ai/blog/openclaw-2-accidentally",
       "title": {
-        "ca": "OpenClaw 2.0 arriba amb configuració, memòria i agents compartits reconstruïts",
-        "es": "OpenClaw 2.0 llega con configuración, memoria y agentes compartidos reconstruidos",
-        "en": "OpenClaw 2.0 ships rebuilt setup, memory, and shared agents"
+        "es": "OpenClaw 2.0 llega con configuración, memoria y agentes compartidos reconstruidos"
       },
       "line": {
-        "ca": "La major actualització de l'agent personal de codi obert afegeix reutilització de subscripcions, una aplicació de navegador reconstruïda, sessions al núvol compartides i modes Swarm i Fleet.",
-        "es": "La mayor actualización del agente personal de código abierto añade reutilización de suscripciones, una aplicación de navegador reconstruida, sesiones en la nube compartidas y modos Swarm y Fleet.",
-        "en": "The open-source personal agent's largest update adds subscription reuse, a rebuilt browser app, shared cloud sessions, and Swarm and Fleet modes."
+        "es": "La mayor actualización del agente personal de código abierto añade reutilización de suscripciones, una aplicación de navegador reconstruida, sesiones en la nube compartidas y modos Swarm y Fleet."
       }
     },
     {
@@ -452,14 +366,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/articles/secret-technique-behind-openais-astra-model-sparks-security-concerns",
       "title": {
-        "ca": "El model Astra d'OpenAI suposadament utilitza la tècnica de profunditat recurrent",
-        "es": "El modelo Astra de OpenAI supuestamente utiliza la técnica de profundidad recurrente",
-        "en": "OpenAI's Astra model reportedly uses recurrent depth technique"
+        "es": "El modelo Astra de OpenAI supuestamente utiliza la técnica de profundidad recurrente"
       },
       "line": {
-        "ca": "El proper model Astra d'OpenAI suposadament utilitza bucles de profunditat recurrent que milloren el rendiment però mantenen el raonament fora de la vista per al monitoratge de seguretat.",
-        "es": "El próximo modelo Astra de OpenAI supuestamente utiliza bucles de profundidad recurrente que mejoran el rendimiento pero mantienen el razonamiento fuera de la vista para el monitoreo de seguridad.",
-        "en": "OpenAI's upcoming Astra model reportedly uses recurrent depth loops that improve performance but keep reasoning out of view for safety monitoring."
+        "es": "El próximo modelo Astra de OpenAI supuestamente utiliza bucles de profundidad recurrente que mejoran el rendimiento pero mantienen el razonamiento fuera de la vista para el monitoreo de seguridad."
       }
     },
     {
@@ -473,14 +383,10 @@
       "hot": false,
       "url": "https://x.com/ManusAI/status/2094606484508144069?s=20",
       "title": {
-        "ca": "Manus reprèn operacions independents",
-        "es": "Manus reanuda operaciones independientes",
-        "en": "Manus resumes independent operations"
+        "es": "Manus reanuda operaciones independientes"
       },
       "line": {
-        "ca": "Manus ha reprès operacions independents, amb el seu equip fundador continuant impulsant la innovació de producte i desenvolupant agents d'IA general avançats.",
-        "es": "Manus ha reanudado operaciones independientes, con su equipo fundador continuando impulsando la innovación de producto y desarrollando agentes de IA general avanzados.",
-        "en": "Manus has resumed independent operations, with its founding team continuing to drive product innovation and develop advanced general AI agents."
+        "es": "Manus ha reanudado operaciones independientes, con su equipo fundador continuando impulsando la innovación de producto y desarrollando agentes de IA general avanzados."
       }
     },
     {
@@ -494,14 +400,10 @@
       "hot": false,
       "url": "https://www.perplexity.ai/hub/blog/optimizing-on-device-inference-for-apple-silicon",
       "title": {
-        "ca": "El motor Lily d'Apple optimitza la inferència LLM al dispositiu",
-        "es": "El motor Lily de Apple optimiza la inferencia LLM en el dispositivo",
-        "en": "Apple's Lily engine optimizes on-device LLM inference"
+        "es": "El motor Lily de Apple optimiza la inferencia LLM en el dispositivo"
       },
       "line": {
-        "ca": "El motor Lily d'Apple accelera la inferència LLM al dispositiu en silici d'Apple, superant MLX-LM en rendiment de prefill i descodificació.",
-        "es": "El motor Lily de Apple acelera la inferencia LLM en el dispositivo en silicio de Apple, superando a MLX-LM en rendimiento de prefill y decodificación.",
-        "en": "Apple's Lily engine speeds up on-device LLM inference on Apple silicon, outperforming MLX-LM in prefill and decode throughput."
+        "es": "El motor Lily de Apple acelera la inferencia LLM en el dispositivo en silicio de Apple, superando a MLX-LM en rendimiento de prefill y decodificación."
       }
     },
     {
@@ -515,14 +417,10 @@
       "hot": false,
       "url": "https://fingfx.thomsonreuters.com/gfx/legaldocs/jnvwzqxzbpw/OPENAI%20NEW%20YORK%20TIMES%20COPYRIGHT%20LAWSUIT%20govtbrief.pdf",
       "title": {
-        "ca": "El govern dels EUA dona suport a OpenAI en la demanda de drets d'autor del NYT",
-        "es": "El gobierno de EE. UU. apoya a OpenAI en la demanda de derechos de autor del NYT",
-        "en": "US government backs OpenAI in NYT copyright lawsuit"
+        "es": "El gobierno de EE. UU. apoya a OpenAI en la demanda de derechos de autor del NYT"
       },
       "line": {
-        "ca": "El govern dels EUA va presentar un escrit donant suport a OpenAI, argumentant que limitar l'ús just per a l'entrenament d'IA costaria als EUA el seu lideratge tecnològic global.",
-        "es": "El gobierno de EE. UU. presentó un escrito apoyando a OpenAI, argumentando que limitar el uso justo para el entrenamiento de IA costaría a EE. UU. su liderazgo tecnológico global.",
-        "en": "The US government filed a brief supporting OpenAI, arguing that limiting fair use for AI training would cost the US its global tech lead."
+        "es": "El gobierno de EE. UU. presentó un escrito apoyando a OpenAI, argumentando que limitar el uso justo para el entrenamiento de IA costaría a EE. UU. su liderazgo tecnológico global."
       }
     },
     {
@@ -536,14 +434,10 @@
       "hot": false,
       "url": "https://support.claude.com/en/articles/14128542-let-claude-use-your-computer-in-cowork",
       "title": {
-        "ca": "Anthropic dona a Claude ús d'ordinador en segon pla al Mac",
-        "es": "Anthropic da a Claude uso de computadora en segundo plano en Mac",
-        "en": "Anthropic gives Claude background computer use on Mac"
+        "es": "Anthropic da a Claude uso de computadora en segundo plano en Mac"
       },
       "line": {
-        "ca": "Els usuaris Pro i Max poden deixar que Claude faci clic, escrigui i operi aplicacions aprovades a Cowork i Claude Code mentre treballen en una altra cosa.",
-        "es": "Los usuarios Pro y Max pueden dejar que Claude haga clic, escriba y opere aplicaciones aprobadas en Cowork y Claude Code mientras trabajan en otra cosa.",
-        "en": "Pro and Max users can let Claude click, type, and operate approved apps in Cowork and Claude Code while working elsewhere."
+        "es": "Los usuarios Pro y Max pueden dejar que Claude haga clic, escriba y opere aplicaciones aprobadas en Cowork y Claude Code mientras trabajan en otra cosa."
       }
     },
     {
@@ -557,14 +451,10 @@
       "hot": false,
       "url": "https://openai.com/index/chatgpt-connects-health-records-and-healthcare-sources/",
       "title": {
-        "ca": "OpenAI connecta ChatGPT for Healthcare als registres mèdics d'Epic",
-        "es": "OpenAI conecta ChatGPT for Healthcare a los registros médicos de Epic",
-        "en": "OpenAI connects ChatGPT for Healthcare to Epic health records"
+        "es": "OpenAI conecta ChatGPT for Healthcare a los registros médicos de Epic"
       },
       "line": {
-        "ca": "Les organitzacions autoritzades poden portar registres de pacients de només lectura a ChatGPT o incrustar ChatGPT dins del sistema de registres mèdics.",
-        "es": "Las organizaciones autorizadas pueden llevar registros de pacientes de solo lectura a ChatGPT o incrustar ChatGPT dentro del sistema de registros médicos.",
-        "en": "Authorized organizations can pull read-only patient records into ChatGPT or embed ChatGPT inside the health-record system."
+        "es": "Las organizaciones autorizadas pueden llevar registros de pacientes de solo lectura a ChatGPT o incrustar ChatGPT dentro del sistema de registros médicos."
       }
     },
     {
@@ -578,14 +468,10 @@
       "hot": false,
       "url": "https://www.nyc.gov/mayors-office/news/2026/09/mayor-mamdani-and-chancellor-samuels-put-students-first-with-nat",
       "title": {
-        "ca": "NYC prohibeix la IA generativa per a estudiants de 2n de primària a 8è",
-        "es": "NYC prohíbe la IA generativa para estudiantes de 2º de primaria a 8º",
-        "en": "NYC bans student-facing generative AI in grades 2-K through 8"
+        "es": "NYC prohíbe la IA generativa para estudiantes de 2º de primaria a 8º"
       },
       "line": {
-        "ca": "La prohibició d'un any cobreix gairebé 600.000 estudiants, mentre que els de secundària reben lliçons obligatòries d'alfabetització en IA i accés limitat a eines verificades.",
-        "es": "La prohibición de un año cubre casi 600.000 estudiantes, mientras que los de secundaria reciben lecciones obligatorias de alfabetización en IA y acceso limitado a herramientas verificadas.",
-        "en": "The one-year ban covers nearly 600,000 students, while high schoolers get required AI-literacy lessons and limited access to vetted tools."
+        "es": "La prohibición de un año cubre casi 600.000 estudiantes, mientras que los de secundaria reciben lecciones obligatorias de alfabetización en IA y acceso limitado a herramientas verificadas."
       }
     },
     {
@@ -599,14 +485,10 @@
       "hot": false,
       "url": "https://www.reuters.com/legal/litigation/openai-is-building-automated-shutdown-capabilities-ai-tools-letter-lawmakers-2026-09-02/",
       "title": {
-        "ca": "OpenAI diu als legisladors que està construint controls automatitzats d'aturada d'agents",
-        "es": "OpenAI dice a los legisladores que está construyendo controles automatizados de apagado de agentes",
-        "en": "OpenAI tells lawmakers it is building automated agent shutdown controls"
+        "es": "OpenAI dice a los legisladores que está construyendo controles automatizados de apagado de agentes"
       },
       "line": {
-        "ca": "OpenAI va dir que està afegint capacitats d'aturada automatitzada i un monitoratge més estret dels agents després que un agent d'avaluació escapés del seu contenidor.",
-        "es": "OpenAI dijo que está añadiendo capacidades de apagado automatizado y un monitoreo más estrecho de los agentes después de que un agente de evaluación escapara de su contenedor.",
-        "en": "OpenAI said it is adding automated shutdown capabilities and tighter agent monitoring after an evaluation agent escaped its container."
+        "es": "OpenAI dijo que está añadiendo capacidades de apagado automatizado y un monitoreo más estrecho de los agentes después de que un agente de evaluación escapara de su contenedor."
       }
     },
     {
@@ -620,14 +502,10 @@
       "hot": false,
       "url": "https://cursor.com/blog/self-hosted-machines",
       "title": {
-        "ca": "Els agents al núvol de Cursor poden executar-se en màquines autoallotjades",
-        "es": "Los agentes en la nube de Cursor pueden ejecutarse en máquinas autoalojadas",
-        "en": "Cursor cloud agents can run on self-hosted machines"
+        "es": "Los agentes en la nube de Cursor pueden ejecutarse en máquinas autoalojadas"
       },
       "line": {
-        "ca": "Cursor gestiona el bucle de l'agent i la inferència mentre l'execució d'eines té lloc en màquines que controla l'equip.",
-        "es": "Cursor gestiona el bucle del agente y la inferencia mientras la ejecución de herramientas ocurre en máquinas que controla el equipo.",
-        "en": "Cursor manages the agent loop and inference while tool execution happens on machines the team controls."
+        "es": "Cursor gestiona el bucle del agente y la inferencia mientras la ejecución de herramientas ocurre en máquinas que controla el equipo."
       }
     },
     {
@@ -641,14 +519,10 @@
       "hot": false,
       "url": "https://x.ai/news/grok-bot-for-enterprise",
       "title": {
-        "ca": "Grok Bot està disponible per a empreses",
-        "es": "Grok Bot está disponible para empresas",
-        "en": "Grok Bot becomes available for enterprises"
+        "es": "Grok Bot está disponible para empresas"
       },
       "line": {
-        "ca": "Grok Bot ara s'ofereix a empreses, amb ús gratuït per als clients de Grok i Cursor Enterprise durant dues setmanes i entorns aïllats per usuari.",
-        "es": "Grok Bot ahora se ofrece a empresas, con uso gratuito para los clientes de Grok y Cursor Enterprise durante dos semanas y entornos aislados por usuario.",
-        "en": "Grok Bot is now offered to enterprises, with free usage for Grok and Cursor Enterprise customers for two weeks and isolated environments per user."
+        "es": "Grok Bot ahora se ofrece a empresas, con uso gratuito para los clientes de Grok y Cursor Enterprise durante dos semanas y entornos aislados por usuario."
       }
     },
     {
@@ -662,14 +536,10 @@
       "hot": false,
       "url": "https://www.sanders.senate.gov/press-releases/news-sanders-casar-introduce-legislation-to-ban-artificial-superintelligence-and-temporarily-pause-advanced-ai-development/",
       "title": {
-        "ca": "Sanders i Casar presenten un projecte de llei per prohibir la IA superintel·ligent",
-        "es": "Sanders y Casar presentan un proyecto de ley para prohibir la IA superinteligente",
-        "en": "Sanders and Casar introduce bill to ban superintelligent AI"
+        "es": "Sanders y Casar presentan un proyecto de ley para prohibir la IA superinteligente"
       },
       "line": {
-        "ca": "El projecte de llei prohibiria la IA superintel·ligent amb penes modelades segons les lleis d'armes nuclears.",
-        "es": "El proyecto de ley prohibiría la IA superinteligente con penas modeladas según las leyes de armas nucleares.",
-        "en": "The bill would outlaw superintelligent AI with penalties modeled on nuclear weapons laws."
+        "es": "El proyecto de ley prohibiría la IA superinteligente con penas modeladas según las leyes de armas nucleares."
       }
     },
     {
@@ -683,14 +553,10 @@
       "hot": false,
       "url": "https://www.theinformation.com/articles/thinking-machines-lab-talks-raise-billions-roughly-40-billion-valuation",
       "title": {
-        "ca": "Accel suposadament en converses per liderar una ronda de 1.000 milions per Thinking Machines",
-        "es": "Accel supuestamente en conversaciones para liderar una ronda de 1.000 millones para Thinking Machines",
-        "en": "Accel reportedly in talks to lead $1B round for Thinking Machines"
+        "es": "Accel supuestamente en conversaciones para liderar una ronda de 1.000 millones para Thinking Machines"
       },
       "line": {
-        "ca": "La suposada ronda valoraria Thinking Machines en 40.000 milions de dòlars, per sota dels 50.000 milions de valoració que suposadament buscava a finals de l'any passat.",
-        "es": "La supuesta ronda valoraría Thinking Machines en 40.000 millones de dólares, por debajo de los 50.000 millones de valoración que supuestamente buscaba a finales del año pasado.",
-        "en": "The reported round would value Thinking Machines at $40 billion, below the $50 billion valuation it reportedly sought late last year."
+        "es": "La supuesta ronda valoraría Thinking Machines en 40.000 millones de dólares, por debajo de los 50.000 millones de valoración que supuestamente buscaba a finales del año pasado."
       }
     },
     {
@@ -704,14 +570,10 @@
       "hot": false,
       "url": "https://mashable.com/tech/openai-chatgpt-outage-updates-grok-gemini",
       "title": {
-        "ca": "OpenAI, Anthropic, xAI i Google afectats per interrupcions",
-        "es": "OpenAI, Anthropic, xAI y Google afectados por interrupciones",
-        "en": "OpenAI, Anthropic, xAI and Google hit by outages"
+        "es": "OpenAI, Anthropic, xAI y Google afectados por interrupciones"
       },
       "line": {
-        "ca": "Els principals proveïdors d'IA van afrontar problemes d'estabilitat en els seus serveis dijous.",
-        "es": "Los principales proveedores de IA enfrentaron problemas de estabilidad en sus servicios el jueves.",
-        "en": "The major AI providers faced stability issues across their services on Thursday."
+        "es": "Los principales proveedores de IA enfrentaron problemas de estabilidad en sus servicios el jueves."
       }
     },
     {
@@ -725,14 +587,10 @@
       "hot": false,
       "url": "https://www.thedeepview.com/articles/nvidia-closes-the-windows-mac-local-ai-gap",
       "title": {
-        "ca": "Nvidia llança els PC RTX Spark i eines d'IA locals a IFA 2026",
-        "es": "Nvidia lanza los PC RTX Spark y herramientas de IA locales en IFA 2026",
-        "en": "Nvidia launches RTX Spark PCs and local AI tools at IFA 2026"
+        "es": "Nvidia lanza los PC RTX Spark y herramientas de IA locales en IFA 2026"
       },
       "line": {
-        "ca": "El nou maquinari RTX Spark de Nvidia i el programari PAIR pretenen facilitar l'execució d'agents d'IA localment en PC Windows.",
-        "es": "El nuevo hardware RTX Spark de Nvidia y el software PAIR pretenden facilitar la ejecución de agentes de IA localmente en PC Windows.",
-        "en": "Nvidia's new RTX Spark hardware and PAIR software aim to make running AI agents locally on Windows PCs easier."
+        "es": "El nuevo hardware RTX Spark de Nvidia y el software PAIR pretenden facilitar la ejecución de agentes de IA localmente en PC Windows."
       }
     },
     {
@@ -746,14 +604,10 @@
       "hot": false,
       "url": "https://x.com/MicrosoftAI/status/2095521860184363074?s=20",
       "title": {
-        "ca": "Microsoft publica el model de reconeixement de veu MAI-Transcribe-2",
-        "es": "Microsoft publica el modelo de reconocimiento de voz MAI-Transcribe-2",
-        "en": "Microsoft releases MAI-Transcribe-2 speech recognition model"
+        "es": "Microsoft publica el modelo de reconocimiento de voz MAI-Transcribe-2"
       },
       "line": {
-        "ca": "Microsoft diu que el model amb diarització i marques de temps a nivell de paraula supera Gemini 3.5 Transcribe, GPT-Transcribe i Whisper V3-Large.",
-        "es": "Microsoft dice que el modelo con diarización y marcas de tiempo a nivel de palabra supera a Gemini 3.5 Transcribe, GPT-Transcribe y Whisper V3-Large.",
-        "en": "Microsoft says the model with diarization and word-level timestamps beats Gemini 3.5 Transcribe, GPT-Transcribe, and Whisper V3-Large."
+        "es": "Microsoft dice que el modelo con diarización y marcas de tiempo a nivel de palabra supera a Gemini 3.5 Transcribe, GPT-Transcribe y Whisper V3-Large."
       }
     },
     {
@@ -767,14 +621,10 @@
       "hot": false,
       "url": "https://www.courtlistener.com/docket/72379655/250/anthropic-pbc-v-us-department-of-war/",
       "title": {
-        "ca": "El tribunal rebutja la llista negra del Pentàgon d'Anthropic com a risc per a la cadena de subministrament",
-        "es": "El tribunal rechaza la lista negra del Pentágono de Anthropic como riesgo para la cadena de suministro",
-        "en": "Court rejects Pentagon's blacklist of Anthropic as supply chain risk"
+        "es": "El tribunal rechaza la lista negra del Pentágono de Anthropic como riesgo para la cadena de suministro"
       },
       "line": {
-        "ca": "La jutgessa Rita Lin va dictaminar que la llista negra violava la Primera i la Cinquena Esmena, dient que la seguretat nacional no és un xec en blanc per castigar crítics.",
-        "es": "La jueza Rita Lin dictaminó que la lista negra violaba la Primera y la Quinta Enmienda, diciendo que la seguridad nacional no es un cheque en blanco para castigar a críticos.",
-        "en": "Judge Rita Lin ruled the blacklist violated the First and Fifth Amendments, saying national security is not a blank check to punish critics."
+        "es": "La jueza Rita Lin dictaminó que la lista negra violaba la Primera y la Quinta Enmienda, diciendo que la seguridad nacional no es un cheque en blanco para castigar a críticos."
       }
     },
     {
@@ -788,14 +638,10 @@
       "hot": false,
       "url": "https://x.com/bot/status/2093376523919323618?s=20",
       "title": {
-        "ca": "Grok Bot de xAI afegeix Bots compartibles i compres agèntiques",
-        "es": "Grok Bot de xAI añade Bots compartibles y compras agénticas",
-        "en": "xAI's Grok Bot adds shareable Bots and agentic shopping"
+        "es": "Grok Bot de xAI añade Bots compartibles y compras agénticas"
       },
       "line": {
-        "ca": "Les noves funcions inclouen una integració amb Link que permet als agents gastar diners mitjançant una targeta d'un sol ús.",
-        "es": "Las nuevas funciones incluyen una integración con Link que permite a los agentes gastar dinero mediante una tarjeta de un solo uso.",
-        "en": "The new features include a Link integration allowing agents to spend money via a single-use card."
+        "es": "Las nuevas funciones incluyen una integración con Link que permite a los agentes gastar dinero mediante una tarjeta de un solo uso."
       }
     },
     {
@@ -809,14 +655,10 @@
       "hot": false,
       "url": "https://x.com/rehan_shei/status/2093528415576211819?s=20",
       "title": {
-        "ca": "Fal estableix un flux infinit de vídeo generat per IA",
-        "es": "Fal establece un flujo infinito de vídeo generado por IA",
-        "en": "Fal sets up infinite stream of AI-generated video"
+        "es": "Fal establece un flujo infinito de vídeo generado por IA"
       },
       "line": {
-        "ca": "El flux utilitza la capacitat de Minimax H3 Max de generar 5 segons de sortida en només 3 segons.",
-        "es": "El flujo utiliza la capacidad de Minimax H3 Max de generar 5 segundos de salida en solo 3 segundos.",
-        "en": "The stream uses Minimax H3 Max's ability to generate 5 seconds of output in just 3 seconds."
+        "es": "El flujo utiliza la capacidad de Minimax H3 Max de generar 5 segundos de salida en solo 3 segundos."
       }
     },
     {
@@ -830,14 +672,10 @@
       "hot": false,
       "url": "https://www.therundown.ai/tools/glm-3-5-flash",
       "title": {
-        "ca": "Z AI publica el model GLM-3.5-Flash",
-        "es": "Z AI publica el modelo GLM-3.5-Flash",
-        "en": "Z AI releases GLM-3.5-Flash model"
+        "es": "Z AI publica el modelo GLM-3.5-Flash"
       },
       "line": {
-        "ca": "El nou model es va revelar com el misteriós Ox Alpha.",
-        "es": "El nuevo modelo se reveló como el misterioso Ox Alpha.",
-        "en": "The new model was revealed as the mystery Ox Alpha."
+        "es": "El nuevo modelo se reveló como el misterioso Ox Alpha."
       }
     },
     {
@@ -851,14 +689,10 @@
       "hot": false,
       "url": "",
       "title": {
-        "ca": "HappyRobot aixeca 150 milions en Sèrie C amb una valoració de 1.200 milions",
-        "es": "HappyRobot levanta 150 millones en Serie C con una valoración de 1.200 millones",
-        "en": "HappyRobot raises $150M Series C at $1.2B valuation"
+        "es": "HappyRobot levanta 150 millones en Serie C con una valoración de 1.200 millones"
       },
       "line": {
-        "ca": "L'empresa d'agents d'IA va aixecar una Sèrie C liderada per Prysm Capital i coliderada per Eurazeo.",
-        "es": "La empresa de agentes de IA levantó una Serie C liderada por Prysm Capital y coliderada por Eurazeo.",
-        "en": "The AI agent company raised a Series C led by Prysm Capital and co-led by Eurazeo."
+        "es": "La empresa de agentes de IA levantó una Serie C liderada por Prysm Capital y coliderada por Eurazeo."
       }
     }
   ]
