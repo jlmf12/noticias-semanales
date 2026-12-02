@@ -9,6 +9,10 @@ import { spawnSync } from 'node:child_process';
 const arrel = path.resolve(import.meta.dirname, '..');
 const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'noticias-semanales-build-'));
 
+// En CI, ASTRO_BASE y ASTRO_SITE apuntan a GitHub Pages; en local, a la raíz.
+const BASE = (process.env.ASTRO_BASE ?? '/').replace(/\/$/, '');
+const SITE = (process.env.ASTRO_SITE ?? 'http://localhost:4321').replace(/\/$/, '');
+
 function construeix(dades, nom) {
   const out = path.join(tmp, nom);
   const r = spawnSync(process.execPath, [path.join(arrel, 'node_modules/astro/astro.js'), 'build', '--outDir', out],
@@ -43,7 +47,7 @@ test('la permanente de una semana solo lleva el cuerpo de esa semana; el resto, 
   const resum = html.match(/<a[^>]*class="setmana setmana-resum"[^>]*>/g) ?? [];
   assert.equal(resum.length, 1);
   assert.match(resum[0], /data-week="2026-41"/);
-  assert.match(resum[0], /href="\/semana\/2026-41\/"/);
+  assert.match(resum[0], new RegExp(`href="${BASE}/semana/2026-41/"`));
   assert.match(resum[0], /data-cos="Anthropic\|DeepSeek\|Other"/);
 });
 
@@ -54,7 +58,7 @@ test('la permanente de una semana que no es la más nueva pide scroll; la más n
 
 test('las casillas del mapa de otra semana enlazan a su permanente; las de la propia, a la semana', () => {
   const html = llegeix('semana/2026-40/index.html');
-  hi(html, /<a class="casella[^"]*" href="\/semana\/2026-41\/"[^>]*data-week="2026-41"/);
+  hi(html, new RegExp(`<a class="casella[^"]*" href="${BASE}/semana/2026-41/"[^>]*data-week="2026-41"`));
   hi(html, /<a class="casella[^"]*" href="#s-2026-40"[^>]*data-week="2026-40"/);
 });
 
@@ -107,12 +111,11 @@ test('agrupación por mes: portada con el mes más nuevo abierto; permanente con
 
 test('metadatos: lang es, canonical, og:url, og:description y sin hreflang', () => {
   const html = llegeix('index.html');
-  const W = 'http://localhost:4321';
   hi(html, /<html lang="es">/);
   hi(html, /<meta name="description" content="[^"]+"/);
   hi(html, /<meta property="og:description" content="[^"]+"/);
-  hi(html, new RegExp(`<link rel="canonical" href="${W}/"`));
-  hi(html, new RegExp(`<meta property="og:url" content="${W}/"`));
+  hi(html, new RegExp(`<link rel="canonical" href="${SITE}${BASE}/"`));
+  hi(html, new RegExp(`<meta property="og:url" content="${SITE}${BASE}/"`));
   hi(html, /<meta property="og:locale" content="es_ES"/);
   no(html, /hreflang|x-default|location\.replace/);
 });
@@ -168,7 +171,7 @@ test('no se muestra «×N»: solo el 🔥 con su texto accesible en español', (
 
 test('el título destaca IA y enlaza a la portada en todas las páginas', () => {
   for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
-    hi(llegeix(rel), /class="logo">\s*<a href="\/" aria-label="Noticias Semanales, volver al inicio">NOTIC<span class="ia">IA<\/span>S<br>SEMANALES<\/a>/);
+    hi(llegeix(rel), new RegExp(`class="logo">\\s*<a href="${BASE}/" aria-label="Noticias Semanales, volver al inicio">NOTIC<span class="ia">IA<\\/span>S<br>SEMANALES<\\/a>`));
   }
 });
 
@@ -186,7 +189,7 @@ test('el pie solo conserva privacidad y el copyright exacto', () => {
   for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
     const html = llegeix(rel);
     const peu = html.match(/<footer class="peu">[\s\S]*?<\/footer>/)[0];
-    hi(peu, /<a href="\/privacidad\/">Privacidad<\/a>/);
+    hi(peu, new RegExp(`<a href="${BASE}/privacidad/">Privacidad<\\/a>`));
     hi(peu, /<p class="copyright">©JAM STUDIO 2026<\/p>/);
     no(peu, /github|linkedin|sugerencias|suscríbete/i);
   }
@@ -229,14 +232,14 @@ test('favicon: el robot SVG se sirve y se enlaza desde la raíz', () => {
   hi(svg, /<svg[^>]*width="64"[^>]*height="64"/);
   hi(svg, /fill="#0b1730"/);
   hi(svg, /<text[^>]*>🤖<\/text>/);
-  const LINK = /<link rel="icon" type="image\/svg\+xml" href="\/favicon\.svg"\s*\/?>/;
+  const LINK = new RegExp(`<link rel="icon" type="image/svg\\+xml" href="${BASE}/favicon\\.svg"\\s*/?>`);
   for (const pag of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) hi(llegeix(pag), LINK);
 });
 
 test('marca: logo de JAM Studio centrado arriba y copyright al final de cada página', () => {
   for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
     const html = llegeix(rel);
-    hi(html, /<div class="marca-superior">\s*<img src="\/jam-studio\.png" alt="JAM Studio"/);
+    hi(html, new RegExp(`<div class="marca-superior">\\s*<img src="${BASE}/jam-studio\\.png" alt="JAM Studio"`));
     hi(html, /<p class="copyright">©JAM STUDIO 2026<\/p>/);
   }
   assert.ok(fs.existsSync(path.join(arrel, 'public/jam-studio.png')));

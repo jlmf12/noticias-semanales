@@ -17,8 +17,9 @@ test('todos los textos visibles están en español', () => {
 });
 
 test('rutas en español, sin segmento de idioma', () => {
-  assert.equal(urlInici(), '/');
-  assert.equal(urlSetmana('2026-41'), '/semana/2026-41/');
+  const base = (process.env.ASTRO_BASE ?? '/').replace(/\/$/, '');
+  assert.equal(urlInici(), `${base}/`);
+  assert.equal(urlSetmana('2026-41'), `${base}/semana/2026-41/`);
   assert.ok(!urlSetmana('2026-41').includes('/es/'));
 });
 
