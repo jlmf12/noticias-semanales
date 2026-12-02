@@ -141,6 +141,7 @@ a:hover { color: #ffffff; }
   margin-top: 12px;
   box-shadow: var(--sombra);
   overflow: hidden;
+  scroll-margin-top: 16px;
 }
 details.setmana[open] { border-left-color: var(--acento); }
 details.setmana > summary, .setmana-resum {

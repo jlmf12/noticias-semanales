@@ -20,6 +20,7 @@ const mesObert = objectiu ? mesDeSetmana(objectiu) : undefined;
     <Mapa setmanes={setmanes} empreses={empreses()} propia={permanent ? oberta : undefined} />
     <div id="setmanes" data-obre={obre}>
       {setmanes.length === 0 && <p class="buit">{T.buit}</p>}
+      <p class="buit sense-resultats" hidden>{T.sinResultados}</p>
       {grups.map((g) => (
         <details class="mes" data-mes={g.mes} open={g.mes === mesObert}>
           <summary><span class="mes-nom">{nomMes(g.mes)}</span><span class="mes-recompte">{T.setmanes(g.setmanes.length)}</span></summary>

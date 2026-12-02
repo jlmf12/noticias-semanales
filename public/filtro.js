@@ -71,6 +71,30 @@
     document.querySelectorAll('details.mes').forEach((m) => {
       m.hidden = ![...m.querySelectorAll('.setmana[data-week]')].some((d) => !d.hidden);
     });
+    // Si el filtro no deja ninguna tarjeta, se avisa en lugar de dejar la página vacía.
+    const sense = document.querySelector('.sense-resultats');
+    if (sense) {
+      const hay = [...document.querySelectorAll('.setmana[data-week]')].some((d) => !d.hidden);
+      sense.hidden = hay || (!co && !cat);
+    }
+  }
+
+  // Primera tarjeta que queda visible después de filtrar, para llevar al usuario hasta ella.
+  function primeraSetmanaVisible() {
+    return [...document.querySelectorAll('#setmanes .setmana[data-week]')]
+      .find((d) => !d.hidden && !d.closest('details.mes')?.hidden);
+  }
+
+  function baixaAlResultat() {
+    const primera = primeraSetmanaVisible();
+    if (primera) {
+      despliega(primera);
+      if (primera.matches('details.setmana')) primera.open = true;
+      ve(primera);
+      return;
+    }
+    const sense = document.querySelector('.sense-resultats');
+    if (sense) ve(sense);
   }
 
   mp.querySelectorAll('.empresa').forEach((b) => b.addEventListener('click', () => {
@@ -81,6 +105,8 @@
   mp.querySelectorAll('.cat-btn').forEach((b) => b.addEventListener('click', () => {
     estado.cat = estado.cat === b.dataset.cat ? null : b.dataset.cat;
     aplica();
+    // Al activar una categoría, la vista baja hasta la primera tarjeta con resultados.
+    if (estado.cat) baixaAlResultat();
   }));
 
   // El globo de una celda: la semana y los títulos de los lanzamientos (siempre textContent).

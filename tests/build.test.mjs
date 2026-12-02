@@ -129,7 +129,7 @@ test('la portada sin semanas muestra el estado vacío y la OG por defecto', asyn
   const html = buida('index.html');
   assert.ok(html.includes(`<p class="buit">${T.buit}</p>`));
   hi(html, /<meta property="og:image" content="https?:\/\/[^"]*\/og\/default\.png"/);
-  no(llegeix('index.html'), /class="buit"/);
+  no(llegeix('index.html'), /<p class="buit">/);
 });
 
 test('las portadas y la raíz llevan la OG de la última semana', () => {
@@ -225,6 +225,17 @@ test('filtro por categoría: cinco botones con aria-pressed y resúmenes con par
   const filtro = fs.readFileSync(path.join(arrel, 'public/filtro.js'), 'utf8');
   assert.match(filtro, /cat-btn/);
   assert.match(filtro, /estado\.cat|cat:/);
+});
+
+test('al pulsar una categoría la página baja a la primera tarjeta con resultados', () => {
+  const filtro = fs.readFileSync(path.join(arrel, 'public/filtro.js'), 'utf8');
+  assert.match(filtro, /cat-btn'\)\.forEach[\s\S]*?aplica\(\);[\s\S]*?baixaAlResultat\(\)/);
+  assert.match(filtro, /primeraSetmanaVisible/);
+  assert.match(filtro, /scrollIntoView/);
+  const html = llegeix('index.html');
+  hi(html, /<p class="buit sense-resultats" hidden>No hay noticias con ese filtro\./);
+  const css = fs.readFileSync(path.join(arrel, 'src/styles/amable.css'), 'utf8');
+  hi(css, /\.setmana \{[\s\S]*?scroll-margin-top: 16px/);
 });
 
 test('favicon: el robot SVG se sirve y se enlaza desde la raíz', () => {
