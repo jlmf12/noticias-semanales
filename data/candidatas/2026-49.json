@@ -2,9 +2,217 @@
   "week": "2026-49",
   "from": "2026-11-30",
   "to": "2026-12-06",
-  "updatedAt": "2026-12-02T09:34:32.851Z",
+  "updatedAt": "2026-12-04T06:43:23.014Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Telegram prepara Dictator, un agente de IA que resume grupos y ordena tus chats",
+      "linea": "Telegram prepara Dictator, un agente de inteligencia artificial para Mac capaz de resumir la conversación pendiente de un grupo, ordenar los mensajes guardados, acceder a tus chats con permisos y escribir lo que le…",
+      "url": "https://wwwhatsnew.com/2026/12/04/telegram-dictator-agente-ia-resume-grupos-chats/",
+      "fecha": "2026-12-04",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Redes Sociales",
+        "agentes de IA",
+        "inteligencia artificial",
+        "mac",
+        "Telegram"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Ocho gigantes tecnológicos respaldan a la NSA y piden migrar ya a criptografía poscuántica",
+      "linea": "La NSA, junto a la CISA y la oficina de ciberseguridad de la Casa Blanca, ha pedido acelerar «de inmediato» la migración a la criptografía poscuántica, y ocho de las mayores tecnológicas —Amazon, Anthropic, Apple…",
+      "url": "https://wwwhatsnew.com/2026/12/04/nsa-tecnologicas-migrar-criptografia-poscuantica-ia/",
+      "fecha": "2026-12-04",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Seguridad",
+        "Tecnologia cuántica",
+        "ciberseguridad",
+        "computación cuántica",
+        "inteligencia artificial"
+      ],
+      "empresa": "Amazon"
+    },
+    {
+      "titulo": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos",
+      "linea": "La agencia de inteligencia digital (NSA), la de Seguridad (CISA) y la Casa Blanca junto a la plana mayor de Silicon Valley salieron la madrugada de este jueves a decir que una parte de nuestro mundo digital estaba en…",
+      "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+      "fecha": "2026-12-04",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Criptografía",
+        "WhatsApp",
+        "Anthropic",
+        "Seguridad internet",
+        "Meta",
+        "Google",
+        "NSA",
+        "Apple",
+        "Microsoft",
+        "Internet",
+        "Banca por internet"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Japón quiere recuperar su posición en la fabricación de chips avanzados. La propia IA está complicando sus planes",
+      "linea": "Japón es un país en el que conviven dos realidades que, vistas desde fuera, pueden parecer contradictorias. Es la cuna de compañías como Sony, Panasonic y Honda, nombres que durante décadas hemos asociado con la…",
+      "url": "https://www.xataka.com/empresas-y-economia/japon-quiere-recuperar-su-posicion-fabricacion-chips-avanzados-propia-ia-esta-complicando-sus-planes",
+      "fecha": "2026-12-03",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Jensen Huang se justifica ante un senado que no da tregua: \"Creo que se están pasando de contrabando equipos con nuestros chips\"",
+      "linea": "Hace apenas tres semanas, Jensen Huang dejaba la dirección de Nvidia por un escándalo que mezcla relaciones personales, sospechas de espionaje y el negocio más codiciado de la industria de la IA. Huang ya ha recuperado…",
+      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-se-justifica-senado-que-no-da-tregua-creo-que-se-estan-pasando-contrabando-equipos-nuestros-chips",
+      "fecha": "2026-12-03",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Europa no quiere dejarle la órbita a SpaceX: Thales Alenia y Cisco preparan sus propios centros de datos en el espacio",
+      "linea": "El pasado 25 de noviembre, SpaceX recibió una autorización para el lanzamiento de ni más ni menos que un millón de satélites Starmind. Así se llama la constelación concebida por la compañía de Elon Musk para operar…",
+      "url": "https://www.xataka.com/espacio/europa-no-quiere-dejarle-orbita-a-spacex-thales-alenia-cisco-preparan-sus-propios-centros-datos-espacio",
+      "fecha": "2026-12-03",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "He probado Dictator, el nuevo agente IA de Telegram: resume tus grupos, ordena tus chats y escribe lo que le dictas",
+      "linea": "Ayer Pavel Durov salió a un escenario en Dubái a lo Chuck Norris y dispuesto a presentar una novedad para Telegram con la que cambiar por completo el uso de la mensajería instantánea: Dictator. Es una aplicación de IA…",
+      "url": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
+      "fecha": "2026-12-03",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "IA dentro de Excel y Hojas de cálculo de Google: Copilot, Gemini, la función AI() y ChatGPT, qué hace cada uno y en qué plan",
+      "linea": "Si trabajas con hojas de cálculo, hoy tienes tres asistentes que viven dentro del propio archivo: Copilot en Excel , Gemini en Hojas de cálculo de Google y el complemento ChatGPT para Excel y Google Sheets , que OpenAI…",
+      "url": "https://wwwhatsnew.com/2026/12/03/ia-hojas-calculo-copilot-excel-gemini-sheets/",
+      "fecha": "2026-12-03",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "ChatGPT",
+        "Copilot",
+        "Gemini",
+        "Inteligencia Artificial",
+        "excel",
+        "GEMINI",
+        "google",
+        "Google AI Pro",
+        "google sheets",
+        "hojas de cálculo",
+        "microsoft",
+        "Microsoft 365",
+        "OpenAI"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio",
+      "linea": "Ninguno de los gigantes de la inteligencia artificial (IA) se adhirieron en la última cumbre del clima, celebrada en noviembre en Antalya (Turquía) , a un compromiso público impulsado desde la ONU para el control de…",
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
+      "fecha": "2026-12-03",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Medio ambiente",
+        "Sociedad",
+        "Cambio climático",
+        "Emergencia climática",
+        "Inteligencia artificial",
+        "Tecnología",
+        "Calentamiento global",
+        "Efecto invernadero",
+        "Combustibles fósiles",
+        "Centros datos",
+        "COP31 Cambio Climático",
+        "ONU"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad",
+      "linea": "La Agencia de Seguridad Nacional (NSA, la agencia de inteligencia del Gobierno de Estados Unidos, dependiente del Departamento de Defensa) ha reclamado en un inusual comunicado secundado por las grandes tecnológicas de…",
+      "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
+      "fecha": "2026-12-03",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Anthropic",
+        "Apple",
+        "OpenAI",
+        "NSA",
+        "Seguridad internet",
+        "Internet",
+        "Criptografía",
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Usar mucho la IA no es el problema: Anthropic revela qué influye realmente en el bienestar de las personas",
+      "linea": "La preocupación por los efectos psicológicos que puede tener la inteligencia artificial suele estar relacionada con el tiempo de uso. Sin embargo, una investigación realizada por Anthropic demuestra que la cantidad de…",
+      "url": "https://www.abc.es/tecnologia/usar-ia-problema-anthropic-revela-influye-realmente-20261203195909-nt.html",
+      "fecha": "2026-12-03",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Taylor Swift planta cara a la IA y anuncia medidas para impedir que utilicen su voz y canciones sin permiso: «Haré lo que sea necesario para evitar que mi música sea reutilizada»",
+      "linea": "Taylor Swift tiene claro los problemas que le puede generar la inteligencia artificial como artista y personaje público. «Haré lo que sea necesario para evitar que mi música sea reutilizada por la IA o por otras…",
+      "url": "https://www.abc.es/tecnologia/taylor-swift-planta-cara-ia-anuncia-medidas-20261203190032-nt.html",
+      "fecha": "2026-12-03",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "«Ya no es un simulacro»: EE.UU., OpenAI y Anthropic alertan de que la protección de internet está en peligro",
+      "linea": "El sistema que protege internet se encuentra en peligro. La Agencia de Seguridad Nacional de Estados Unidos (NSA, por sus siglas en inglés) y una coalición de grandes empresas tecnológicas han lanzado una alerta en la…",
+      "url": "https://www.abc.es/tecnologia/simulacro-openai-anthropic-microsoft-exigen-cambio-urgente-20261203100535-nt.html",
+      "fecha": "2026-12-03",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Los robots humanoides están más cerca de lo que imaginas",
+      "linea": "“Llama al timbre y entrega el paquete a Reflex”, reza el cartel en la puerta de una nave industrial en Brooklyn. No sería de extrañar que algunos repartidores se asustaran y salieran corriendo al ver a Reflex, nombre…",
+      "url": "https://www.lavanguardia.com/tecnologia/20261203/11696926/robots-humanoides-ia-inteligencia-artificial.html",
+      "fecha": "2026-12-03",
+      "fuente": "La Vanguardia Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña",
+      "linea": "Una jueza ha rechazado la denuncia que interpuso Begoña Gómez, esposa del presidente del Gobierno en funciones, Pedro Sánchez, contra el PP por suplantación de imagen por publicar un vídeo creado con Inteligencia…",
+      "url": "https://www.europapress.es/nacional/noticia-jueza-rechaza-denuncia-begona-gomez-pp-video-ia-enmarca-libertad-expresion-campana-20261203175510.html",
+      "fecha": "2026-12-03",
+      "fuente": "Europa Press Tecnología",
+      "categorias": [
+        "Nacional"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Compartir una conversación de ChatGPT, Claude o Gemini: qué ve quien abre el enlace y cómo borrar los que ya creaste",
       "linea": "Un enlace para compartir una conversación con un chatbot es, en la práctica, una página web pública: cualquiera que lo tenga puede leerla, aunque no se lo hayas mandado tú. ChatGPT , Claude y Gemini coinciden en lo…",
@@ -43,6 +251,100 @@
         "OpenAI"
       ],
       "empresa": "Other"
+    },
+    {
+      "titulo": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch",
+      "linea": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar…",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch/",
+      "fecha": "2026-12-02",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Líderes de la UE y grandes tecnológicas sellan en París una alianza para impulsar la soberanía digital europea en IA",
+      "linea": "Una de las obsesiones del presidente francés, Emmanuel Macron , en este último tramo de su mandato ha sido la defensa de la soberanía europea, en materia de defensa, la espacial y también la tecnológica, en medio de…",
+      "url": "https://elpais.com/tecnologia/2026-12-02/lideres-de-la-ue-y-grandes-tecnologicas-sellan-en-paris-una-alianza-para-impulsar-la-soberania-digital-europea-en-ia.html",
+      "fecha": "2026-12-02",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Francia",
+        "Inteligencia artificial",
+        "Emmanuel Macron",
+        "Ursula von der Leyen",
+        "Comisión Europea",
+        "Tecnología digital",
+        "Empresas"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Instagram restringirá circulación de audios, fotos y videos creados con IA sin etiquetar",
+      "linea": "El objetivo de esta nueva política reside en aumentar la transparencia sobre la naturaleza de las imágenes y videos Leer",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/02/6b10991dfdddff83638b457f.html",
+      "fecha": "2026-12-02",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Inteligencia artificial",
+        "Instagram",
+        "Redes Sociales",
+        "Tecnología",
+        "Meta"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Los Dots, los agentes autónomos de ChatGPT, llegan por fin a Europa",
+      "linea": "OpenAI inicia el despliegue en España para los usuarios de Plus y Pro de 18 años o más. El asistente trabaja entre conversaciones y consulta las aplicaciones conectadas para anticiparse a lo que necesita el usuario Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/02/6b10356ce85ece6d228b457f.html",
+      "fecha": "2026-12-02",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Tecnología",
+        "ChatGPT",
+        "OpenAI",
+        "Artículos Ángel Jiménez de Luis"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Cómo usar Claude en tu Apple Watch: ya puedes hablar con la IA de Anthropic desde tu muñeca",
+      "linea": "Claude, el chatbot de inteligencia artificial de Anthropic, llega a Apple Watch a través de una aplicación que permite a los usuarios interactuar por voz directamente desde su muñeca. El reloj inteligente se convierte…",
+      "url": "https://www.abc.es/tecnologia/electronica/usar-claude-apple-watch-puedes-hablar-ia-20261202193629-nt.html",
+      "fecha": "2026-12-02",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Electrónica"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "OpenAI quiere que ChatGPT trabaje por ti: así es Dots, el asistente que se adelanta a tus necesidades",
+      "linea": "Manu no tuvo que pasarse la tarde buscando horarios de trenes, comparando restaurantes y organizando las vacaciones de Navidad de su familia. Le encargó el trabajo a su asistente de inteligencia artificial, al que…",
+      "url": "https://www.abc.es/tecnologia/informatica/dots-llega-espana-agente-ia-openai-podra-20261202184104-nt.html",
+      "fecha": "2026-12-02",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Gemini llega a los directos de YouTube: la IA puede resumir lo que te has perdido y contestar preguntas sin tener que rebobinar",
+      "linea": "La función Pregúntale a YouTube, que ya estaba presente en la plataforma, llega a las retransmisiones en directo. Esta herramienta conversacional, basada en la inteligencia artificial de Gemini, permite a los usuarios…",
+      "url": "https://www.abc.es/tecnologia/redes/gemini-llega-directos-youtube-ia-puede-resumir-20261202175158-nt.html",
+      "fecha": "2026-12-02",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Redes"
+      ],
+      "empresa": "Google"
     },
     {
       "titulo": "La IA ha dado un vuelco a las exportaciones de Corea del Sur. En noviembre, los chips superaron a todos los demás productos",
@@ -170,6 +472,28 @@
         "Tecnología"
       ],
       "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Reino Unido y Canadá denuncian ciberataques con IA a sus sistemas públicos: “El mundo se acerca a un peligroso punto de inflexión”",
+      "linea": "La carrera por defenderse de los peligros concretos de la inteligencia artificial (IA), presentes y futuros, vuelve a acelerarse después de que los gobiernos de Canadá y Reino Unido hayan denunciado haber sufrido…",
+      "url": "https://elpais.com/tecnologia/2026-12-01/reino-unido-y-canada-denuncian-ciberataques-con-ia-a-sus-sistemas-publicos-el-mundo-se-acerca-a-un-peligroso-punto-de-inflexion.html",
+      "fecha": "2026-12-01",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Usuarios internet",
+        "Anthropic",
+        "OpenAI",
+        "Dario Amodei",
+        "Sam Altman",
+        "Andy Burnham",
+        "Reino Unido",
+        "Canadá",
+        "Seguridad internet",
+        "Ataques informáticos",
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
     },
     {
       "titulo": "Los expertos en ciberseguridad se preparan para que la IA rompa el cifrado que sostiene buena parte de internet",
