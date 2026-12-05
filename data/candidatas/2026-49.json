@@ -2,9 +2,90 @@
   "week": "2026-49",
   "from": "2026-11-30",
   "to": "2026-12-06",
-  "updatedAt": "2026-12-04T06:43:23.014Z",
+  "updatedAt": "2026-12-05T15:41:25.653Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
+      "linea": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los…",
+      "url": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+      "fecha": "2026-12-05",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero",
+      "linea": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias…",
+      "url": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+      "fecha": "2026-12-05",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme",
+      "linea": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT…",
+      "url": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+      "fecha": "2026-12-05",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto",
+      "linea": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía…",
+      "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+      "fecha": "2026-12-05",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "DoorDash confirma que unos atacantes usaron herramientas de IA para llegar a los datos de sus usuarios",
+      "linea": "DoorDash , la plataforma estadounidense de reparto a domicilio, ha confirmado una brecha de seguridad en la que unos atacantes usaron herramientas de IA automatizadas para acceder a información de sus usuarios. Lo…",
+      "url": "https://wwwhatsnew.com/2026/12/05/doordash-brecha-datos-ataque-herramientas-ia/",
+      "fecha": "2026-12-05",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Seguridad",
+        "ciberseguridad",
+        "estados unidos",
+        "filtración de datos",
+        "inteligencia artificial",
+        "phishing"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del juego y que el creador siga mandando",
+      "linea": "Pillowfort es el nuevo experimento de Google Labs para crear videojuegos 2D y 3D con ayuda de la IA, y su apuesta se aleja del modelo de «escribe y espera»: menos instrucciones de texto y más edición directa sobre el…",
+      "url": "https://wwwhatsnew.com/2026/12/05/pillowfort-google-labs-crear-juegos-ia-gemini-4/",
+      "fecha": "2026-12-05",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Gemini",
+        "Inteligencia Artificial",
+        "Juegos",
+        "GEMINI",
+        "google",
+        "google labs",
+        "inteligencia artificial",
+        "videojuegos"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "El cibercrimen te quita ahora los datos para desencriptarlos con IA en el futuro",
+      "linea": "El sistema encargado de proteger las comunicaciones que realizamos por internet ya no es seguro. La Agencia de Seguridad Nacional de Estados Unidos (NSA), la de Ciberseguridad y Seguridad de las Infraestructuras (CISA)…",
+      "url": "https://www.abc.es/tecnologia/robos-bancarios-mensajes-descubierto-efectos-ia-capaz-20261205012254-nt.html",
+      "fecha": "2026-12-05",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Telegram prepara Dictator, un agente de IA que resume grupos y ordena tus chats",
       "linea": "Telegram prepara Dictator, un agente de inteligencia artificial para Mac capaz de resumir la conversación pendiente de un grupo, ordenar los mensajes guardados, acceder a tus chats con permisos y escribir lo que le…",
@@ -55,6 +136,86 @@
         "Microsoft",
         "Internet",
         "Banca por internet"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil",
+      "linea": "Grabar una reunión, una entrevista o una clase universitaria es fácil, el problema llega después cuando hay que escuchar de nuevo el audio, extraer las ideas clave y pasarlas a limpio. Para automatizar esa parte sin…",
+      "url": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
+      "fecha": "2026-12-04",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando coches contra un muro. Y tiene sentido",
+      "linea": "Hablemos de un muro, de un coche a 56,3 kilómetros por hora y, como mucho, de 200 milisegundos. El choque, con ligerísimas variaciones, es siempre el mismo y ha ocurrido 55.049 veces, con diez coches distintos . Todas…",
+      "url": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
+      "fecha": "2026-12-04",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Mistral"
+    },
+    {
+      "titulo": "Por qué la IA no sabe lo que pasó ayer: la fecha de corte de conocimiento, explicada",
+      "linea": "Un chatbot no sabe qué ha pasado esta semana por una razón sencilla: aprendió leyendo textos hasta una fecha concreta y después dejó de leer. A esa frontera se la llama fecha de corte de conocimiento , y en los modelos…",
+      "url": "https://wwwhatsnew.com/2026/12/04/fecha-corte-conocimiento-ia-por-que-no-sabe-que-paso-ayer/",
+      "fecha": "2026-12-04",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "alucinaciones",
+        "búsqueda web",
+        "ChatGPT",
+        "claude",
+        "GEMINI",
+        "Gemma",
+        "modelos de lenguaje"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía",
+      "linea": "La Agencia de Seguridad Nacional (NSA, la agencia de inteligencia del Gobierno de Estados Unidos, dependiente del Departamento de Defensa) habría pedido a Anthropic y OpenAI que detengan su investigación en…",
+      "url": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
+      "fecha": "2026-12-04",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "NSA",
+        "Criptografía",
+        "Anthropic",
+        "OpenAI",
+        "Seguridad internet",
+        "Ciberespionaje",
+        "Reino Unido",
+        "Google",
+        "Microsoft"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Google presenta una nueva herramienta de IA para que cualquiera pueda crear su propio videojuego sin saber programar",
+      "linea": "Google Labs, el laboratorio de desarrollo experimental de la tecnológica, presenta Pillowfort, una nueva herramienta de inteligencia artificial diseñada para crear videojuegos. La aplicación, desarrollada en…",
+      "url": "https://www.abc.es/tecnologia/videojuegos/google-presenta-nueva-herramienta-ia-pueda-crear-20261204190615-nt.html",
+      "fecha": "2026-12-04",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Videojuegos"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Casi la mitad de lo que lees en LinkedIn podría estar escrito por IA: «Al navegar por tu 'feed', ahora debes pagar un impuesto por basura»",
+      "linea": "Desde hace un tiempo, LinkedIn es el principal escaparate de contenido generado por inteligencia artificial. De hecho, el 42 % de las publicaciones compartidas en la red social profesional entre junio y octubre de este…",
+      "url": "https://www.abc.es/tecnologia/redes/mitad-lees-linkedin-estar-escrito-ia-navegar-20261204181041-nt.html",
+      "fecha": "2026-12-04",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Redes"
       ],
       "empresa": "Other"
     },
