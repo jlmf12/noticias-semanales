@@ -2,9 +2,120 @@
   "week": "2026-49",
   "from": "2026-11-30",
   "to": "2026-12-06",
-  "updatedAt": "2026-12-05T15:41:25.653Z",
+  "updatedAt": "2026-12-06T15:44:13.660Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\"",
+      "linea": "Hace poco que un paper resonó con fuerza en el sector de la IA. Y no es fácil que esto ocurra porque se publican miles de ellos todos los meses. Se trataba de un ensayo en el que una IA (GPT-6 Astra) era capaz de…",
+      "url": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
+      "fecha": "2026-12-06",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles",
+      "linea": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando…",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+      "fecha": "2026-12-06",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado",
+      "linea": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico…",
+      "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+      "fecha": "2026-12-06",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "OpenAI tiene mala pinta",
+      "linea": "Un reportaje del Financial Times arroja algo de luz sobre la situación económica de OpenAI. Las conclusiones deberían ser inquietantes para cualquier persona relacionada financieramente con la empresa. El punto de…",
+      "url": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
+      "fecha": "2026-12-06",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo",
+      "linea": "Hace casi tres años escribí aquí sobre el auge del segundo cerebro , el método de Tiago Forte para sacar de la cabeza todo lo que merece guardarse: \"capturar, organizar, destilar y expresar\". Pero el propio Forte, para…",
+      "url": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
+      "fecha": "2026-12-06",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\"",
+      "linea": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen…",
+      "url": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+      "fecha": "2026-12-06",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Solo el 16% de las empresas cree que la Generación Z está preparada para trabajar: la IA complica aún más su entrada al mercado laboral",
+      "linea": "Para los recién salidos de la universidad, los puestos de nivel júnior son la manera de empezar a adquirir esa experiencia que se espera de ellos en otras ofertas. En Estados Unidos, algunos de los responsables de la…",
+      "url": "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral",
+      "fecha": "2026-12-06",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios modelos de IA",
+      "linea": "Tu inteligencia personal. Así se presenta Jan, una aplicación de escritorio gratuita y de código abierto que te permite chatear con varios modelos de inteligencia artificial. Y a diferencia de ChatGPT, Claude o Gemini…",
+      "url": "https://hipertextual.com/guias/jan-alternativa-chatgpt-gratis-codigo-abierto-modelos-ia/",
+      "fecha": "2026-12-06",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Guías"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "El teléfono de atención al cliente que buscas en Google puede ser de un estafador: cómo llega ahí y cómo encontrar el auténtico",
+      "linea": "En este timo no te llama nadie: llamas tú. Buscas el teléfono de una aerolínea, un hotel o tu banco, marcas el primer número que aparece y al otro lado te atiende alguien que se hace pasar por la empresa. La defensa es…",
+      "url": "https://wwwhatsnew.com/2026/12/06/falso-telefono-atencion-cliente-buscador-ia-estafa/",
+      "fecha": "2026-12-06",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Seguridad",
+        "AI Overviews",
+        "atención al cliente",
+        "estafas",
+        "google",
+        "INCIBE",
+        "vishing"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?",
+      "linea": "Sara Degli-Esposti se crio con su abuela en un pueblo de los Abruzos, en el centro de Italia. De ella heredó una cultura del esfuerzo casi estoica. Y de ella le vino, años después, una idea que ahora aplica a la…",
+      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "fecha": "2026-12-06",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Ciencia",
+        "Tecnología",
+        "Neurociencia",
+        "Inteligencia artificial",
+        "Neurología",
+        "Aprendizaje",
+        "Universidad",
+        "ChatGPT",
+        "Anthropic",
+        "Claude (Anthropic)"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\"",
       "linea": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los…",
