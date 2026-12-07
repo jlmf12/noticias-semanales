@@ -1,0 +1,730 @@
+{
+  "week": "2026-49",
+  "from": "2026-11-30",
+  "to": "2026-12-06",
+  "fuentes": 9,
+  "candidatas": 68,
+  "note": null,
+  "items": [
+    {
+      "id": "2026-49-01",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-openai-aseguran-haber-levantado-pie-acelerador-ia-china-no-quiere-seguirles",
+      "title": {
+        "es": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles"
+      },
+      "line": {
+        "es": "¿Qué tienen en común OpenAI y Anthropic? Pues ambas son dos de las empresas de IA más grandes y avanzadas del mundo, las dos son estadounidenses y sus respectivos CEOs han dicho (y repetido) que están frenando…"
+      },
+      "og": {
+        "es": "Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no…"
+      }
+    },
+    {
+      "id": "2026-49-02",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "OpenAI",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/asi-he-utilizado-dot-chatgpt-para-organizar-amigo-invisible-mis-amigos-este-prompt-que-mejor-me-ha-funcionado",
+      "title": {
+        "es": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos. Este es el prompt que mejor me ha funcionado"
+      },
+      "line": {
+        "es": "Ser el más responsable de los grupos de amigos y familiares suele acarrear la organización de los eventos a futuro. Que si preparar la escapada del finde, encontrar el mejor precio para los vuelos o, algo típico…"
+      },
+      "og": {
+        "es": "Así he utilizado Dot de ChatGPT para organizar el amigo invisible con mis amigos…"
+      }
+    },
+    {
+      "id": "2026-49-03",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "OpenAI",
+      "category": "models",
+      "is_release": false,
+      "url": "https://hipertextual.com/guias/jan-alternativa-chatgpt-gratis-codigo-abierto-modelos-ia",
+      "title": {
+        "es": "Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios modelos de IA"
+      },
+      "line": {
+        "es": "Tu inteligencia personal. Así se presenta Jan, una aplicación de escritorio gratuita y de código abierto que te permite chatear con varios modelos de inteligencia artificial. Y a diferencia de ChatGPT, Claude o Gemini…"
+      },
+      "og": {
+        "es": "Crea tu propio ChatGPT casero y gratuito para tu ordenador y elige entre varios…"
+      }
+    },
+    {
+      "id": "2026-49-04",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/empresas-y-economia/segundo-cerebro-era-archivo-para-nuestro-yo-futuro-ia-su-sentido-ha-cambiado-completo",
+      "title": {
+        "es": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido ha cambiado por completo"
+      },
+      "line": {
+        "es": "Hace casi tres años escribí aquí sobre el auge del segundo cerebro , el método de Tiago Forte para sacar de la cabeza todo lo que merece guardarse: \"capturar, organizar, destilar y expresar\". Pero el propio Forte, para…"
+      },
+      "og": {
+        "es": "El \"segundo cerebro\" era un archivo para nuestro yo del futuro. Con la IA su sentido…"
+      }
+    },
+    {
+      "id": "2026-49-05",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "url": "https://elpais.com/ciencia/2026-12-06/el-precio-oculto-de-delegar-en-la-maquina-esta-la-ia-arruinando-lo-que-sabemos-hacer.html",
+      "title": {
+        "es": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos hacer?"
+      },
+      "line": {
+        "es": "Sara Degli-Esposti se crio con su abuela en un pueblo de los Abruzos, en el centro de Italia. De ella heredó una cultura del esfuerzo casi estoica. Y de ella le vino, años después, una idea que ahora aplica a la…"
+      },
+      "og": {
+        "es": "El precio oculto de delegar en la máquina: ¿está la IA arruinando lo que sabemos…"
+      }
+    },
+    {
+      "id": "2026-49-06",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "Google",
+      "category": "models",
+      "is_release": true,
+      "url": "https://wwwhatsnew.com/2026/12/06/falso-telefono-atencion-cliente-buscador-ia-estafa",
+      "title": {
+        "es": "El teléfono de atención al cliente que buscas en Google puede ser de un estafador: cómo llega ahí y cómo encontrar el auténtico"
+      },
+      "line": {
+        "es": "En este timo no te llama nadie: llamas tú. Buscas el teléfono de una aerolínea, un hotel o tu banco, marcas el primer número que aparece y al otro lado te atiende alguien que se hace pasar por la empresa. La defensa es…"
+      },
+      "og": {
+        "es": "El teléfono de atención al cliente que buscas en Google puede ser de un estafador…"
+      }
+    },
+    {
+      "id": "2026-49-07",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "OpenAI",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/opinion/openai-tiene-mala-pinta",
+      "title": {
+        "es": "OpenAI tiene mala pinta"
+      },
+      "line": {
+        "es": "Un reportaje del Financial Times arroja algo de luz sobre la situación económica de OpenAI. Las conclusiones deberían ser inquietantes para cualquier persona relacionada financieramente con la empresa. El punto de…"
+      },
+      "og": {
+        "es": "OpenAI tiene mala pinta"
+      }
+    },
+    {
+      "id": "2026-49-08",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "OpenAI",
+      "category": "society",
+      "is_release": false,
+      "url": "https://www.xataka.com/seguridad/openai-anthropic-se-ponen-cripticas-debilidades-cifrado-internet-no-amenaza-inmediata",
+      "title": {
+        "es": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet: \"no son una amenaza inmediata\""
+      },
+      "line": {
+        "es": "Esta semana la NSA se pronunciaba instando a una migración inmediata a una criptografía poscuántica, lo que hizo que saltaran todas las alarmas: la privacidad en internet (y todos los servicios que albergan) dependen…"
+      },
+      "og": {
+        "es": "OpenAI y Anthropic se ponen crípticas con las debilidades del cifrado de internet…"
+      }
+    },
+    {
+      "id": "2026-49-09",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/richard-socher-ceo-recursive-experto-automejora-recursiva-no-hay-camino-ia-termine-humanidad",
+      "title": {
+        "es": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino para que la IA termine con la humanidad\""
+      },
+      "line": {
+        "es": "Hace poco que un paper resonó con fuerza en el sector de la IA. Y no es fácil que esto ocurra porque se publican miles de ellos todos los meses. Se trataba de un ensayo en el que una IA (GPT-6 Astra) era capaz de…"
+      },
+      "og": {
+        "es": "Richard Socher, CEO de Recursive y experto automejora recursiva: \"No hay un camino…"
+      }
+    },
+    {
+      "id": "2026-49-10",
+      "n": 1,
+      "date": "2026-12-06",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.genbeta.com/inteligencia-artificial/solo-16-empresas-cree-que-generacion-z-esta-preparada-para-trabajar-ia-complica-su-entrada-al-mercado-laboral",
+      "title": {
+        "es": "Solo el 16% de las empresas cree que la Generación Z está preparada para trabajar: la IA complica aún más su entrada al mercado laboral"
+      },
+      "line": {
+        "es": "Para los recién salidos de la universidad, los puestos de nivel júnior son la manera de empezar a adquirir esa experiencia que se espera de ellos en otras ofertas. En Estados Unidos, algunos de los responsables de la…"
+      },
+      "og": {
+        "es": "Solo el 16% de las empresas cree que la Generación Z está preparada para trabajar…"
+      }
+    },
+    {
+      "id": "2026-49-11",
+      "n": 1,
+      "date": "2026-12-05",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/seguridad/bill-gates-advierte-ia-puede-ser-infierno-viviente-para-bancos-hospitales-arreglarlo-requiere-cinco-anos-trabajo",
+      "title": {
+        "es": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales. Arreglarlo requiere \"cinco años de trabajo\""
+      },
+      "line": {
+        "es": "Hay una cosa clara sobre la IA: parece que es capaz tanto de lo mejor como de lo peor que le puede pasar a la humanidad. Y una de las personalidades del sector tecnológico que más y mejor se ha pronunciado sobre los…"
+      },
+      "og": {
+        "es": "Bill Gates advierte: la IA puede ser un infierno viviente para bancos y hospitales…"
+      }
+    },
+    {
+      "id": "2026-49-12",
+      "n": 1,
+      "date": "2026-12-05",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/05/doordash-brecha-datos-ataque-herramientas-ia",
+      "title": {
+        "es": "DoorDash confirma que unos atacantes usaron herramientas de IA para llegar a los datos de sus usuarios"
+      },
+      "line": {
+        "es": "DoorDash , la plataforma estadounidense de reparto a domicilio, ha confirmado una brecha de seguridad en la que unos atacantes usaron herramientas de IA automatizadas para acceder a información de sus usuarios. Lo…"
+      },
+      "og": {
+        "es": "DoorDash confirma que unos atacantes usaron herramientas de IA para llegar a los…"
+      }
+    },
+    {
+      "id": "2026-49-13",
+      "n": 1,
+      "date": "2026-12-05",
+      "company": "Other",
+      "category": "society",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/robos-bancarios-mensajes-descubierto-efectos-ia-capaz-20261205012254-nt.html",
+      "title": {
+        "es": "El cibercrimen te quita ahora los datos para desencriptarlos con IA en el futuro"
+      },
+      "line": {
+        "es": "El sistema encargado de proteger las comunicaciones que realizamos por internet ya no es seguro. La Agencia de Seguridad Nacional de Estados Unidos (NSA), la de Ciberseguridad y Seguridad de las Infraestructuras (CISA)…"
+      },
+      "og": {
+        "es": "El cibercrimen te quita ahora los datos para desencriptarlos con IA en el futuro"
+      }
+    },
+    {
+      "id": "2026-49-14",
+      "n": 1,
+      "date": "2026-12-05",
+      "company": "OpenAI",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/grafico-miedo-a-ia-cuanto-inteligencia-artificial-usa-pais-le-teme",
+      "title": {
+        "es": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le teme"
+      },
+      "line": {
+        "es": "Aunque nos estamos encontrando la inteligencia artificial hasta en la sopa, la realidad es que su adopción va por barrios y paradójicamente, la IA no es profeta en su tierra: puede que EEUU sea el hogar de ChatGPT…"
+      },
+      "og": {
+        "es": "El gráfico del miedo a la IA: cuanto más inteligencia artificial usa un país, más le…"
+      }
+    },
+    {
+      "id": "2026-49-15",
+      "n": 1,
+      "date": "2026-12-05",
+      "company": "OpenAI",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/empresas-y-economia/openai-va-camino-gastar-45-000-millones-dolares-este-ano-80-previsto",
+      "title": {
+        "es": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo previsto"
+      },
+      "line": {
+        "es": "Las cuentas de OpenAI siguen sin salir, y la empresa continúa quemando efectivo como si no hubiese un mañana. Va camino de los 45.000 millones de dólares solo en 2026, aproximadamente un 80 % por encima de lo que tenía…"
+      },
+      "og": {
+        "es": "OpenAI va camino de gastar 45.000 millones de dólares este año, un 80 % más de lo…"
+      }
+    },
+    {
+      "id": "2026-49-16",
+      "n": 1,
+      "date": "2026-12-05",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/05/pillowfort-google-labs-crear-juegos-ia-gemini-4",
+      "title": {
+        "es": "Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del juego y que el creador siga mandando"
+      },
+      "line": {
+        "es": "Pillowfort es el nuevo experimento de Google Labs para crear videojuegos 2D y 3D con ayuda de la IA, y su apuesta se aleja del modelo de «escribe y espera»: menos instrucciones de texto y más edición directa sobre el…"
+      },
+      "og": {
+        "es": "Pillowfort: Google Labs quiere que la IA haga el trabajo pesado del juego y que el…"
+      }
+    },
+    {
+      "id": "2026-49-17",
+      "n": 1,
+      "date": "2026-12-05",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/spotify-etiqueta-musica-hecha-ia-youtube-va-a-hacer-algo-que-duele-no-pagarla-suscripciones",
+      "title": {
+        "es": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele: el dinero"
+      },
+      "line": {
+        "es": "El contenido hecho con IA es una abrumadora realidad nos guste o no: libros, vídeos, juegos y apps y por supuesto, canciones. Y si hablamos de música, las principales plataformas de streaming han tomado sus propias…"
+      },
+      "og": {
+        "es": "Spotify etiqueta la música hecha con IA, pero YouTube va a golpear donde más duele…"
+      }
+    },
+    {
+      "id": "2026-49-18",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/redes/mitad-lees-linkedin-estar-escrito-ia-navegar-20261204181041-nt.html",
+      "title": {
+        "es": "Casi la mitad de lo que lees en LinkedIn podría estar escrito por IA: «Al navegar por tu 'feed', ahora debes pagar un impuesto por basura»"
+      },
+      "line": {
+        "es": "Desde hace un tiempo, LinkedIn es el principal escaparate de contenido generado por inteligencia artificial. De hecho, el 42 % de las publicaciones compartidas en la red social profesional entre junio y octubre de este…"
+      },
+      "og": {
+        "es": "Casi la mitad de lo que lees en LinkedIn podría estar escrito por IA: «Al navegar…"
+      }
+    },
+    {
+      "id": "2026-49-19",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://elpais.com/tecnologia/2026-12-04/como-afecta-a-tu-vida-la-amenaza-de-la-ia-a-la-criptografia-tal-y-como-la-conocemos.html",
+      "title": {
+        "es": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos"
+      },
+      "line": {
+        "es": "La agencia de inteligencia digital (NSA), la de Seguridad (CISA) y la Casa Blanca junto a la plana mayor de Silicon Valley salieron la madrugada de este jueves a decir que una parte de nuestro mundo digital estaba en…"
+      },
+      "og": {
+        "es": "Cómo afecta a tu vida la amenaza de la IA a la criptografía tal y como la conocemos"
+      }
+    },
+    {
+      "id": "2026-49-20",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Anthropic",
+      "category": "society",
+      "is_release": false,
+      "url": "https://elpais.com/tecnologia/2026-12-04/el-gobierno-de-ee-uu-pide-a-las-grandes-empresas-de-ia-que-pausen-su-investigacion-en-criptografia.html",
+      "title": {
+        "es": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación en criptografía"
+      },
+      "line": {
+        "es": "La Agencia de Seguridad Nacional (NSA, la agencia de inteligencia del Gobierno de Estados Unidos, dependiente del Departamento de Defensa) habría pedido a Anthropic y OpenAI que detengan su investigación en…"
+      },
+      "og": {
+        "es": "El Gobierno de EE UU pide a las grandes empresas de IA que pausen su investigación…"
+      }
+    },
+    {
+      "id": "2026-49-21",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Mistral",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/investigacion/mitad-carrera-ia-mistral-ha-pasado-12-millones-horas-estrellando-coches-muro-tiene-sentido",
+      "title": {
+        "es": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando coches contra un muro. Y tiene sentido"
+      },
+      "line": {
+        "es": "Hablemos de un muro, de un coche a 56,3 kilómetros por hora y, como mucho, de 200 milisegundos. El choque, con ligerísimas variaciones, es siempre el mismo y ha ocurrido 55.049 veces, con diez coches distintos . Todas…"
+      },
+      "og": {
+        "es": "En mitad de la carrera por la IA, Mistral ha pasado 12 millones de horas estrellando…"
+      }
+    },
+    {
+      "id": "2026-49-22",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Google",
+      "category": "products",
+      "is_release": true,
+      "url": "https://www.abc.es/tecnologia/videojuegos/google-presenta-nueva-herramienta-ia-pueda-crear-20261204190615-nt.html",
+      "title": {
+        "es": "Google presenta una nueva herramienta de IA para que cualquiera pueda crear su propio videojuego sin saber programar"
+      },
+      "line": {
+        "es": "Google Labs, el laboratorio de desarrollo experimental de la tecnológica, presenta Pillowfort, una nueva herramienta de inteligencia artificial diseñada para crear videojuegos. La aplicación, desarrollada en…"
+      },
+      "og": {
+        "es": "Google presenta una nueva herramienta de IA para que cualquiera pueda crear su…"
+      }
+    },
+    {
+      "id": "2026-49-23",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Amazon",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/04/nsa-tecnologicas-migrar-criptografia-poscuantica-ia",
+      "title": {
+        "es": "Ocho gigantes tecnológicos respaldan a la NSA y piden migrar ya a criptografía poscuántica"
+      },
+      "line": {
+        "es": "La NSA, junto a la CISA y la oficina de ciberseguridad de la Casa Blanca, ha pedido acelerar «de inmediato» la migración a la criptografía poscuántica, y ocho de las mayores tecnológicas —Amazon, Anthropic, Apple…"
+      },
+      "og": {
+        "es": "Ocho gigantes tecnológicos respaldan a la NSA y piden migrar ya a criptografía…"
+      }
+    },
+    {
+      "id": "2026-49-24",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Meta",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/04/fecha-corte-conocimiento-ia-por-que-no-sabe-que-paso-ayer",
+      "title": {
+        "es": "Por qué la IA no sabe lo que pasó ayer: la fecha de corte de conocimiento, explicada"
+      },
+      "line": {
+        "es": "Un chatbot no sabe qué ha pasado esta semana por una razón sencilla: aprendió leyendo textos hasta una fecha concreta y después dejó de leer. A esa frontera se la llama fecha de corte de conocimiento , y en los modelos…"
+      },
+      "og": {
+        "es": "Por qué la IA no sabe lo que pasó ayer: la fecha de corte de conocimiento, explicada"
+      }
+    },
+    {
+      "id": "2026-49-25",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/04/telegram-dictator-agente-ia-resume-grupos-chats",
+      "title": {
+        "es": "Telegram prepara Dictator, un agente de IA que resume grupos y ordena tus chats"
+      },
+      "line": {
+        "es": "Telegram prepara Dictator, un agente de inteligencia artificial para Mac capaz de resumir la conversación pendiente de un grupo, ordenar los mensajes guardados, acceder a tus chats con permisos y escribir lo que le…"
+      },
+      "og": {
+        "es": "Telegram prepara Dictator, un agente de IA que resume grupos y ordena tus chats"
+      }
+    },
+    {
+      "id": "2026-49-26",
+      "n": 1,
+      "date": "2026-12-04",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.xataka.com/seleccion/transcribe-resume-crea-presentaciones-ia-asi-esta-grabadora-bolsillo-16-gb",
+      "title": {
+        "es": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo con 16 GB y que se pega al móvil"
+      },
+      "line": {
+        "es": "Grabar una reunión, una entrevista o una clase universitaria es fácil, el problema llega después cuando hay que escuchar de nuevo el audio, extraer las ideas clave y pasarlas a limpio. Para automatizar esa parte sin…"
+      },
+      "og": {
+        "es": "Transcribe, resume y crea presentaciones con IA: así es esta grabadora de bolsillo…"
+      }
+    },
+    {
+      "id": "2026-49-27",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "OpenAI",
+      "category": "society",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/simulacro-openai-anthropic-microsoft-exigen-cambio-urgente-20261203100535-nt.html",
+      "title": {
+        "es": "«Ya no es un simulacro»: EE.UU., OpenAI y Anthropic alertan de que la protección de internet está en peligro"
+      },
+      "line": {
+        "es": "El sistema que protege internet se encuentra en peligro. La Agencia de Seguridad Nacional de Estados Unidos (NSA, por sus siglas en inglés) y una coalición de grandes empresas tecnológicas han lanzado una alerta en la…"
+      },
+      "og": {
+        "es": "«Ya no es un simulacro»: EE.UU., OpenAI y Anthropic alertan de que la protección de…"
+      }
+    },
+    {
+      "id": "2026-49-28",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://elpais.com/tecnologia/2026-12-03/la-nsa-y-ocho-grandes-companias-de-silicon-valley-urgen-pasar-a-la-criptografia-postcuantica-tras-avances-misteriosos-de-la-ia.html",
+      "title": {
+        "es": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet por un avance de la IA que amenaza a la seguridad"
+      },
+      "line": {
+        "es": "La Agencia de Seguridad Nacional (NSA, la agencia de inteligencia del Gobierno de Estados Unidos, dependiente del Departamento de Defensa) ha reclamado en un inusual comunicado secundado por las grandes tecnológicas de…"
+      },
+      "og": {
+        "es": "Estados Unidos y las grandes tecnológicas urgen a cambiar el encriptado de Internet…"
+      }
+    },
+    {
+      "id": "2026-49-29",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Meta",
+      "category": "society",
+      "is_release": false,
+      "url": "https://www.xataka.com/espacio/europa-no-quiere-dejarle-orbita-a-spacex-thales-alenia-cisco-preparan-sus-propios-centros-datos-espacio",
+      "title": {
+        "es": "Europa no quiere dejarle la órbita a SpaceX: Thales Alenia y Cisco preparan sus propios centros de datos en el espacio"
+      },
+      "line": {
+        "es": "El pasado 25 de noviembre, SpaceX recibió una autorización para el lanzamiento de ni más ni menos que un millón de satélites Starmind. Así se llama la constelación concebida por la compañía de Elon Musk para operar…"
+      },
+      "og": {
+        "es": "Europa no quiere dejarle la órbita a SpaceX: Thales Alenia y Cisco preparan sus…"
+      }
+    },
+    {
+      "id": "2026-49-30",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/he-probado-dictator-nuevo-agente-ia-telegram-resume-tus-grupos-ordena-tus-chats-escribe-que-le-dictas",
+      "title": {
+        "es": "He probado Dictator, el nuevo agente IA de Telegram: resume tus grupos, ordena tus chats y escribe lo que le dictas"
+      },
+      "line": {
+        "es": "Ayer Pavel Durov salió a un escenario en Dubái a lo Chuck Norris y dispuesto a presentar una novedad para Telegram con la que cambiar por completo el uso de la mensajería instantánea: Dictator. Es una aplicación de IA…"
+      },
+      "og": {
+        "es": "He probado Dictator, el nuevo agente IA de Telegram: resume tus grupos, ordena tus…"
+      }
+    },
+    {
+      "id": "2026-49-31",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/03/ia-hojas-calculo-copilot-excel-gemini-sheets",
+      "title": {
+        "es": "IA dentro de Excel y Hojas de cálculo de Google: Copilot, Gemini, la función AI() y ChatGPT, qué hace cada uno y en qué plan"
+      },
+      "line": {
+        "es": "Si trabajas con hojas de cálculo, hoy tienes tres asistentes que viven dentro del propio archivo: Copilot en Excel , Gemini en Hojas de cálculo de Google y el complemento ChatGPT para Excel y Google Sheets , que OpenAI…"
+      },
+      "og": {
+        "es": "IA dentro de Excel y Hojas de cálculo de Google: Copilot, Gemini, la función AI() y…"
+      }
+    },
+    {
+      "id": "2026-49-32",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/empresas-y-economia/japon-quiere-recuperar-su-posicion-fabricacion-chips-avanzados-propia-ia-esta-complicando-sus-planes",
+      "title": {
+        "es": "Japón quiere recuperar su posición en la fabricación de chips avanzados. La propia IA está complicando sus planes"
+      },
+      "line": {
+        "es": "Japón es un país en el que conviven dos realidades que, vistas desde fuera, pueden parecer contradictorias. Es la cuna de compañías como Sony, Panasonic y Honda, nombres que durante décadas hemos asociado con la…"
+      },
+      "og": {
+        "es": "Japón quiere recuperar su posición en la fabricación de chips avanzados. La propia…"
+      }
+    },
+    {
+      "id": "2026-49-33",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "NVIDIA",
+      "category": "society",
+      "is_release": false,
+      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-se-justifica-senado-que-no-da-tregua-creo-que-se-estan-pasando-contrabando-equipos-nuestros-chips",
+      "title": {
+        "es": "Jensen Huang se justifica ante un senado que no da tregua: \"Creo que se están pasando de contrabando equipos con nuestros chips\""
+      },
+      "line": {
+        "es": "Hace apenas tres semanas, Jensen Huang dejaba la dirección de Nvidia por un escándalo que mezcla relaciones personales, sospechas de espionaje y el negocio más codiciado de la industria de la IA. Huang ya ha recuperado…"
+      },
+      "og": {
+        "es": "Jensen Huang se justifica ante un senado que no da tregua: \"Creo que se están…"
+      }
+    },
+    {
+      "id": "2026-49-34",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://elpais.com/clima-y-medio-ambiente/2026-12-03/los-gigantes-de-la-ia-evitan-comprometerse-a-controlar-el-enorme-impacto-climatico-de-su-negocio.html",
+      "title": {
+        "es": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático de su negocio"
+      },
+      "line": {
+        "es": "Ninguno de los gigantes de la inteligencia artificial (IA) se adhirieron en la última cumbre del clima, celebrada en noviembre en Antalya (Turquía) , a un compromiso público impulsado desde la ONU para el control de…"
+      },
+      "og": {
+        "es": "Los gigantes de la IA evitan comprometerse a controlar el enorme impacto climático…"
+      }
+    },
+    {
+      "id": "2026-49-35",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Meta",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.lavanguardia.com/tecnologia/20261203/11696926/robots-humanoides-ia-inteligencia-artificial.html",
+      "title": {
+        "es": "Los robots humanoides están más cerca de lo que imaginas"
+      },
+      "line": {
+        "es": "“Llama al timbre y entrega el paquete a Reflex”, reza el cartel en la puerta de una nave industrial en Brooklyn. No sería de extrañar que algunos repartidores se asustaran y salieran corriendo al ver a Reflex, nombre…"
+      },
+      "og": {
+        "es": "Los robots humanoides están más cerca de lo que imaginas"
+      }
+    },
+    {
+      "id": "2026-49-36",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "models",
+      "is_release": true,
+      "url": "https://www.abc.es/tecnologia/taylor-swift-planta-cara-ia-anuncia-medidas-20261203190032-nt.html",
+      "title": {
+        "es": "Taylor Swift planta cara a la IA y anuncia medidas para impedir que utilicen su voz y canciones sin permiso: «Haré lo que sea necesario para evitar que mi música sea reutilizada»"
+      },
+      "line": {
+        "es": "Taylor Swift tiene claro los problemas que le puede generar la inteligencia artificial como artista y personaje público. «Haré lo que sea necesario para evitar que mi música sea reutilizada por la IA o por otras…"
+      },
+      "og": {
+        "es": "Taylor Swift planta cara a la IA y anuncia medidas para impedir que utilicen su voz…"
+      }
+    },
+    {
+      "id": "2026-49-37",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Other",
+      "category": "society",
+      "is_release": false,
+      "url": "https://www.europapress.es/nacional/noticia-jueza-rechaza-denuncia-begona-gomez-pp-video-ia-enmarca-libertad-expresion-campana-20261203175510.html",
+      "title": {
+        "es": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca en libertad de expresión en campaña"
+      },
+      "line": {
+        "es": "Una jueza ha rechazado la denuncia que interpuso Begoña Gómez, esposa del presidente del Gobierno en funciones, Pedro Sánchez, contra el PP por suplantación de imagen por publicar un vídeo creado con Inteligencia…"
+      },
+      "og": {
+        "es": "Una jueza rechaza la denuncia de Begoña Gómez al PP por su vídeo con IA y lo enmarca…"
+      }
+    },
+    {
+      "id": "2026-49-38",
+      "n": 1,
+      "date": "2026-12-03",
+      "company": "Anthropic",
+      "category": "research",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/usar-ia-problema-anthropic-revela-influye-realmente-20261203195909-nt.html",
+      "title": {
+        "es": "Usar mucho la IA no es el problema: Anthropic revela qué influye realmente en el bienestar de las personas"
+      },
+      "line": {
+        "es": "La preocupación por los efectos psicológicos que puede tener la inteligencia artificial suele estar relacionada con el tiempo de uso. Sin embargo, una investigación realizada por Anthropic demuestra que la cantidad de…"
+      },
+      "og": {
+        "es": "Usar mucho la IA no es el problema: Anthropic revela qué influye realmente en el…"
+      }
+    },
+    {
+      "id": "2026-49-39",
+      "n": 1,
+      "date": "2026-12-02",
+      "company": "Anthropic",
+      "category": "products",
+      "is_release": false,
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-app-para-apple-watch",
+      "title": {
+        "es": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch"
+      },
+      "line": {
+        "es": "Usar Claude desde el Apple Watch ahora es posible gracias a la nueva aplicación que ha lanzado Anthropic en las últimas horas. De esta manera, el chatbot es accesible directamente desde la muñeca, pudiendo interactuar…"
+      },
+      "og": {
+        "es": "Claude se adelanta a ChatGPT y ya tiene app para el Apple Watch"
+      }
+    },
+    {
+      "id": "2026-49-40",
+      "n": 1,
+      "date": "2026-12-02",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/electronica/usar-claude-apple-watch-puedes-hablar-ia-20261202193629-nt.html",
+      "title": {
+        "es": "Cómo usar Claude en tu Apple Watch: ya puedes hablar con la IA de Anthropic desde tu muñeca"
+      },
+      "line": {
+        "es": "Claude, el chatbot de inteligencia artificial de Anthropic, llega a Apple Watch a través de una aplicación que permite a los usuarios interactuar por voz directamente desde su muñeca. El reloj inteligente se convierte…"
+      },
+      "og": {
+        "es": "Cómo usar Claude en tu Apple Watch: ya puedes hablar con la IA de Anthropic desde tu…"
+      }
+    }
+  ]
+}

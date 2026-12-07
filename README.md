@@ -112,6 +112,7 @@ páginas. El pie termina con el aviso `©JAM STUDIO 2026`.
 ## Semanas
 
 <!-- index -->
+- [2026-49 · 2026-11-30 – 2026-12-06](semana/2026-49/) — Anthropic y OpenAI dicen haber levantado el pie del acelerador con la IA. China no quiere seguirles
 - [2026-48 · 2026-11-23 – 2026-11-29](semana/2026-48/) — Publicada una prueba Lean de la hipótesis de Riemann
 - [2026-47 · 2026-11-16 – 2026-11-22](semana/2026-47/) — OpenAI presenta ChatGPT Wallet para compras de agentes
 - [2026-46 · 2026-11-09 – 2026-11-15](semana/2026-46/) — Anthropic lanza Claude Meetings, Whiteboards, Sheets y herramientas de datos
