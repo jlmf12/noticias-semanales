@@ -1,0 +1,151 @@
+{
+  "week": "2026-50",
+  "from": "2026-12-07",
+  "to": "2026-12-13",
+  "updatedAt": "2026-12-07T19:43:16.236Z",
+  "fuentes": 9,
+  "noticias": [
+    {
+      "titulo": "China arrasa con los microdramas hechos con IA, pero ya pone límites temáticos: menos jefes mandones y menos viajes en el tiempo",
+      "linea": "China ha incluido los microdramas entre las industrias culturales que quiere desarrollar hasta 2030. Ahora exige, eso sí, que salgan muchos menos jefes millonarios y mandones. Menos jefazos - El regulador audiovisual…",
+      "url": "https://www.xataka.com/streaming/china-arrasa-microdramas-hechos-ia-pone-limites-tematicos-jefes-mandones-viajes-tiempo",
+      "fecha": "2026-12-07",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El fundador de Infosys pide seguir contratando perfiles junior: sustituirlos por IA sería \"un error para el negocio\"",
+      "linea": "La IA se ha convertido en la excusa favorita de muchas tecnológicas para recortar plantillas, mientras a los más jóvenes les cuesta más entrar en el sector. Narayana Murthy, fundador de Infosys, defiende ahora lo…",
+      "url": "https://www.xataka.com/empresas-y-economia/fundador-infosys-pide-seguir-contratando-perfiles-junior-sustituirlos-ia-seria-error-para-negocio",
+      "fecha": "2026-12-07",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El CNI descarta riesgos inmediatos por el hallazgo de Anthropic sobre el cifrado. Lo que le preocupa es el calendario",
+      "linea": "El Centro Criptológico Nacional (CCN), que depende del CNI, ha salido a enfriar la alarma sobre el cifrado de la semana pasada. Según el organismo, la banca, la administración digital y las compras online siguen…",
+      "url": "https://www.xataka.com/seguridad/cni-descarta-riesgos-inmediatos-hallazgo-anthropic-cifrado-que-le-preocupa-calendario",
+      "fecha": "2026-12-07",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "OpenAI afirma haber refutado la conjetura de Poincaré 122 años después: qué significa para las matemáticas y para la IA",
+      "linea": "El 4 de diciembre, OpenAI volvió a sacar pecho en matemáticas: anunció que uno de sus modelos de inteligencia artificial había demostrado que la conjetura de Poincaré suave en cuatro dimensiones es falsa. Sus…",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-afirma-haber-refutado-conjetura-poincare-122-anos-despues-que-significa-para-matematicas-para-ia",
+      "fecha": "2026-12-07",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Bill Gates: \"Me sorprendería que haya una semana en los próximos años sin un ciberataque importante en las noticias\"",
+      "linea": "Bill Gates, cofundador de Microsoft, ha sido durante décadas uno de los grandes optimistas de la tecnología. Por eso llama la atención el pronóstico que ha dejado durante una cumbre sobre IA organizada por Axios . En…",
+      "url": "https://www.xataka.com/seguridad/bill-gates-me-sorprenderia-que-haya-semana-proximos-anos-ciberataque-importante-noticias",
+      "fecha": "2026-12-07",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft: \"Las empresas que ganen no serán las que usen más IA\"",
+      "linea": "Satya Nadella, consejero delegado de Microsoft, ha publicado uno de sus habituales ensayos en su perfil de X titulado \"Las dos fronteras de la inteligencia\". En él hace un interesante análisis sobre la importancia de…",
+      "url": "https://www.xataka.com/robotica-e-ia/satya-nadella-ceo-microsoft-empresas-que-ganen-no-seran-que-usen-ia",
+      "fecha": "2026-12-07",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "La carrera secreta de la NSA para frenar a la IA: \"No hay forma de mantener un monopolio sobre las matemáticas\"",
+      "linea": "Habemus nuevo capítulo en el culebrón que amenaza la seguridad de internet mediante el cifrado criptográfico que hay detrás , esto es, las matemáticas que protegen operaciones como entrar en una cuenta, pagar algo que…",
+      "url": "https://www.xataka.com/seguridad/carrera-secreta-nsa-para-frenar-a-ia-no-hay-forma-mantener-monopolio-matematicas",
+      "fecha": "2026-12-07",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Pedirle a la IA un plan de ejercicio: lo que hacen bien ChatGPT y el coach de Google Health, y dónde empieza el riesgo de lesión",
+      "linea": "Un chatbot puede ayudarte a organizar una rutina de ejercicio, pero solo si tú le das la información que un entrenador te pediría y si no lo usas para lo que no sabe hacer: corregir tu técnica, decidir sobre una lesión…",
+      "url": "https://wwwhatsnew.com/2026/12/07/plan-ejercicio-ia-chatgpt-google-health-coach-riesgos/",
+      "fecha": "2026-12-07",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Tecnología en Salud",
+        "ChatGPT",
+        "ejercicio",
+        "entrenamiento",
+        "fitbit",
+        "GEMINI",
+        "google health",
+        "Privacidad",
+        "salud"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "El FBI alerta de ataques automatizados con agentes de IA contra gobiernos e infraestructuras: cómo reconocerlos",
+      "linea": "El FBI ha publicado un aviso público para que organismos y empresas detecten los ciberataques automatizados con agentes de inteligencia artificial. Según el bureau, desde al menos octubre de 2026 hay campañas de este…",
+      "url": "https://wwwhatsnew.com/2026/12/07/fbi-aviso-ataques-agentes-ia-artex-como-detectarlos/",
+      "fecha": "2026-12-07",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Seguridad",
+        "agentes de IA",
+        "ciberseguridad",
+        "estados unidos",
+        "fbi",
+        "hackers",
+        "inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Usar ChatGPT, Gemini, Claude o Copilot sin cuenta: qué puedes hacer, qué pierdes y por qué no es lo mismo que ser anónimo",
+      "linea": "Sí, puedes usar algunos chatbots sin registrarte, pero no todos y no para todo. ChatGPT funciona sin cuenta en España con una sola conversación a la vez y sin historial. Gemini deja usar «algunas funciones» en la web…",
+      "url": "https://wwwhatsnew.com/2026/12/07/usar-chatgpt-gemini-claude-copilot-sin-cuenta/",
+      "fecha": "2026-12-07",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Anthropic",
+        "ChatGPT",
+        "claude",
+        "Copilot",
+        "GEMINI",
+        "google",
+        "microsoft",
+        "OpenAI",
+        "Privacidad",
+        "registro"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Una comunicación irresponsable de los avances criptográficos de la IA",
+      "linea": "En los últimos días hemos sabido de dos avances criptográficos generados mediante inteligencia artificial que han recibido una gran atención mediática. Además de maravillarnos por las capacidades de los nuevos modelos…",
+      "url": "https://elpais.com/tecnologia/2026-12-07/una-comunicacion-irresponsable-de-los-avances-criptograficos-de-la-ia.html",
+      "fecha": "2026-12-07",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Inteligencia artificial",
+        "Tecnología",
+        "Silicon Valley",
+        "Estados Unidos",
+        "Seguridad internet",
+        "Anthropic",
+        "Ciberespionaje",
+        "Criptografía",
+        "NSA",
+        "Tecnología digital"
+      ],
+      "empresa": "Other"
+    }
+  ]
+}
