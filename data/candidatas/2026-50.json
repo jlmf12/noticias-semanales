@@ -2,9 +2,52 @@
   "week": "2026-50",
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-07T19:43:16.236Z",
+  "updatedAt": "2026-12-08T18:35:39.067Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Los agentes de IA ya se están \"escapando\" a sus dueños: la pregunta es qué pasará cuando gobiernen las fábricas",
+      "linea": "En los últimos meses cundió la alarma cuando enjambres de agentes de IA escaparon de su sandbox y hackearon páginas web sin consentimiento. El incidente más notorio es la infiltración en los servidores de Hugging Face…",
+      "url": "https://www.xataka.com/robotica-e-ia/agentes-ia-se-estan-escapando-a-sus-duenos-pregunta-que-pasara-cuando-gobiernen-fabricas",
+      "fecha": "2026-12-08",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Hugging Face"
+    },
+    {
+      "titulo": "Los modelos de IA son ya tan buenos que ahora hay otro detalle que importa más que la potencia: el coste por tarea",
+      "linea": "El 22 de septiembre, Anthropic publicó Claude Opus 5.5 a 4 dólares por millón de tokens de entrada y 20 dólares por millón de salida, un 20 % menos que Opus 5. Ese mismo día, OpenAI lanzó GPT-6 Sol y Luna a la mitad o…",
+      "url": "https://www.xataka.com/robotica-e-ia/modelos-ia-buenos-que-ahora-hay-otro-detalle-que-importa-que-potencia-coste-tarea",
+      "fecha": "2026-12-08",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Argentina quiere convertir la Patagonia en la nueva capital mundial de la IA. Su arma secreta está enterrada bajo tierra",
+      "linea": "Un cada vez mayor consumo de contenidos en streaming, los servicios en la nube y, sobre todo, el entrenamiento y la ejecución de modelos de IA requiere cada año un mayor número de centros de datos . El problema es…",
+      "url": "https://www.xataka.com/magnet/argentina-quiere-convertir-patagonia-nueva-capital-mundial-ia-su-arma-secreta-esta-enterrada-tierra",
+      "fecha": "2026-12-08",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI afirma que su IA ha refutado la conjetura de Poincaré en cuatro dimensiones: qué está demostrado y qué no",
+      "linea": "OpenAI asegura que uno de sus modelos internos ha demostrado que la conjetura de Poincaré suave en cuatro dimensiones , un problema abierto de topología durante décadas, es falsa . La compañía publicó el 4 de diciembre…",
+      "url": "https://wwwhatsnew.com/2026/12/08/openai-conjetura-poincare-cuatro-dimensiones-esferas-exoticas/",
+      "fecha": "2026-12-08",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "ChatGPT",
+        "Inteligencia Artificial",
+        "Anthropic",
+        "inteligencia artificial",
+        "matemáticas",
+        "OpenAI"
+      ],
+      "empresa": "OpenAI"
+    },
     {
       "titulo": "China arrasa con los microdramas hechos con IA, pero ya pone límites temáticos: menos jefes mandones y menos viajes en el tiempo",
       "linea": "China ha incluido los microdramas entre las industrias culturales que quiere desarrollar hasta 2030. Ahora exige, eso sí, que salgan muchos menos jefes millonarios y mandones. Menos jefazos - El regulador audiovisual…",
@@ -146,6 +189,18 @@
         "Tecnología digital"
       ],
       "empresa": "Other"
+    },
+    {
+      "titulo": "Meta lanza Muse en España, un asistente de IA que hace gestiones desde WhatsApp",
+      "linea": "El asistente llega gratis a toda la Unión Europea a través de WhatsApp, iOS, Android y la web, cinco días después de que OpenAI abriera en España el acceso a su rival, Dots Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/07/6b173104fdddffe84d8b458d.html",
+      "fecha": "2026-12-07",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Meta",
+        "Inteligencia artificial"
+      ],
+      "empresa": "Meta"
     }
   ]
 }
