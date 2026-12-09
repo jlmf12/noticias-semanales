@@ -2,9 +2,113 @@
   "week": "2026-50",
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-08T18:35:39.067Z",
+  "updatedAt": "2026-12-09T21:09:36.314Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
+      "linea": "Si la mayoría consultamos gran parte de las dudas con un chatbot basado en inteligencia artificial, los agentes de IA están haciéndose su hueco en lo que respecta a la asistencia directa. Pueden ser muy útiles por dos…",
+      "url": "https://www.xataka.com/robotica-e-ia/como-tener-tu-dot-chatgpt-que-necesitas-todo-que-puedes-hacer-este-agente-ia",
+      "fecha": "2026-12-09",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "La CIA crea una unidad secreta para ayudar a Anthropic, OpenAI, Google y Meta contra China",
+      "linea": "Durante décadas, los servicios de espionaje de EEUU han cumplido una regla no escrita: los secretos que la agencia de inteligencia consigue en el extranjero sirven a los objetivos del Gobierno, no de las empresas del…",
+      "url": "https://www.xataka.com/robotica-e-ia/cia-crea-unidad-secreta-para-ayudar-a-anthropic-openai-google-meta-china",
+      "fecha": "2026-12-09",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Microsoft ha pedido que regulen la IA. Lo que de verdad propone es que el control pase por su nube",
+      "linea": "Anoche contamos en Xataka los límites que Microsoft quiere poner a la IA , empezando por prohibir por ley las aplicaciones diseñadas para romper el cifrado y terminando por la automejora recursiva sin control humano…",
+      "url": "https://www.xataka.com/seguridad/microsoft-ha-pedido-que-regulen-ia-que-verdad-propone-que-control-pase-su-nube",
+      "fecha": "2026-12-09",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "Kodak resucita una tecnología de hace un siglo para salvar los archivos del futuro",
+      "linea": "Kodak ha anunciado que resucitará una de sus tecnologías más antiguas para preservar nuestros datos en la era de la IA. La compañía fabricará de nuevo el microfilm , un soporte fotográfico diseñado para almacenar…",
+      "url": "https://hipertextual.com/tecnologia/kodak-revive-microfilm-preservacion-documentos-ciberataques/",
+      "fecha": "2026-12-09",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Pensaba que una lavadora con IA era una tontería, pero el ecosistema de Samsung me ha cambiado la vida",
+      "linea": "De toda la vida se ha dicho que el ecosistema de Apple era el mejor, y quien lo decía no iba del todo mal encaminado. Hace 10 años, claro. Actualmente, hay muchas opciones para que tu tecnología y tu hogar estén…",
+      "url": "https://hipertextual.com/tecnologia/pensaba-que-una-lavadora-con-ia-era-una-tonteria-pero-el-ecosistema-de-samsung-me-ha-cambiado-la-vida/",
+      "fecha": "2026-12-09",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial",
+        "Tecnología"
+      ],
+      "empresa": "Apple"
+    },
+    {
+      "titulo": "El inesperado uso más popular del asistente de IA de Meta: eliminar las cuentas de quienes no te siguen",
+      "linea": "Comprar ingredientes para una receta vista en las redes sociales, reorganizar una agenda repleta de citas o encontrar ofertas de productos. Esas son algunas de las tareas para las que Meta (la matriz de Facebook…",
+      "url": "https://elpais.com/tecnologia/2026-12-09/el-inesperado-uso-mas-popular-del-asistente-de-ia-de-meta-eliminar-las-cuentas-de-quienes-no-te-siguen.html",
+      "fecha": "2026-12-09",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Meta",
+        "Tecnología",
+        "Inteligencia artificial",
+        "Facebook",
+        "Redes sociales",
+        "Instagram",
+        "WhatsApp",
+        "Plataformas digitales",
+        "Pantallas",
+        "Estados Unidos"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Mustafa Suleyman, CEO de Microsoft AI, sobre el rápido desarrollo de la IA: «Vamos a superar el rendimiento a nivel humano en la mayoría de las tareas de conocimiento digital»",
+      "linea": "Mustafa Suleyman, CEO de Microsoft AI y cofundador de Google DeepMind, afirmó que la inteligencia artificial ha dejado atrás la fase inicial para adentrarse en un crecimiento exponencial, donde el cómputo de los…",
+      "url": "https://www.abc.es/tecnologia/mustafa-suleyman-ceo-microsoft-sobre-rapido-desarrollo-20261209195959-nt.html",
+      "fecha": "2026-12-09",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "Canva presenta Cora, un agente de IA capaz de crear webs, vídeos y presentaciones desde una sola conversación",
+      "linea": "Canva presenta Cora, su nuevo agente de inteligencia artificial diseñado para unificar la creación y edición de contenidos en toda su plataforma. Este nuevo asistente es capaz de interpretar una petición compleja y…",
+      "url": "https://www.abc.es/tecnologia/informatica/canva-presenta-cora-agente-ia-capaz-crear-20261209185910-nt.html",
+      "fecha": "2026-12-09",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Anthropic prohíbe a Claude buscar vulnerabilidades en sistemas de cifrado tras el aviso de las tecnológicas",
+      "linea": "La empresa estadounidense de inteligencia artificial (IA) Anthropic ha bloqueado este martes el uso de sus modelos Claude para buscar nuevas vulnerabilidades en el cifrado, un mecanismo matemático que protege pagos…",
+      "url": "https://www.abc.es/tecnologia/anthropic-prohibe-claude-buscar-vulnerabilidades-sistemas-cifrado-20261209090340-nt.html",
+      "fecha": "2026-12-09",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
     {
       "titulo": "Los agentes de IA ya se están \"escapando\" a sus dueños: la pregunta es qué pasará cuando gobiernen las fábricas",
       "linea": "En los últimos meses cundió la alarma cuando enjambres de agentes de IA escaparon de su sandbox y hackearon páginas web sin consentimiento. El incidente más notorio es la infiltración en los servidores de Hugging Face…",
@@ -47,6 +151,18 @@
         "OpenAI"
       ],
       "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Microsoft alerta de que la IA está \"escapándose del control humano\" y pide más regulación",
+      "linea": "Brad Smith, presidente de la compañía, advierte de que algunos agentes empiezan a comunicarse mediante señales que las personas no pueden leer directamente Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/08/6b18821721efa08c278b4576.html",
+      "fecha": "2026-12-08",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Microsoft",
+        "Inteligencia artificial"
+      ],
+      "empresa": "Microsoft"
     },
     {
       "titulo": "China arrasa con los microdramas hechos con IA, pero ya pone límites temáticos: menos jefes mandones y menos viajes en el tiempo",
