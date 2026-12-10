@@ -2,9 +2,213 @@
   "week": "2026-50",
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-09T21:09:36.314Z",
+  "updatedAt": "2026-12-10T22:53:22.722Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Los algoritmos ya han llegado a los departamentos de personal. Europa quiere evitar que también firmen los despidos",
+      "linea": "Las empresas han delegado ya la gestión de muchas áreas de sus departamentos de personal a los algoritmos o agentes de IA, y la experiencia no está siendo buena. Un ejemplo claro lo tenemos en los procesos de selección…",
+      "url": "https://www.xataka.com/robotica-e-ia/algoritmos-han-llegado-a-departamentos-personal-europa-quiere-evitar-que-tambien-firmen-despidos",
+      "fecha": "2026-12-10",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Primero pagamos la IA, ahora nos toca pagar sus consecuencias",
+      "linea": "Pongamos que tienes una barra de pan. Ahora imagina que alguien te la arrebata y dice “está mejor en mis manos”. Y se la come. La devora masticando lascivamente delante de tus narices. Engulle y ves pasar el bolo…",
+      "url": "https://www.xataka.com/opinion/primero-pagamos-ia-ahora-nos-toca-pagar-sus-consecuencias",
+      "fecha": "2026-12-10",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Jensen Huang vuelve a ser el jefe de Nvidia, pero su nómina será la de un becario: un dólar al año hasta 2028",
+      "linea": "Tras protagonizar todo un sainete digno de Hollywood , con espías, romances e intrigas empresariales, Jensen Huang tardó menos de dos semanas en recuperar su puesto al frente de Nvidia. Visto desde fuera, parecía que…",
+      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-no-sale-indemne-su-escandalo-nvidia-pierde-189-millones-dolares-su-salario-sera-dolar",
+      "fecha": "2026-12-10",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Nvidia Reflex 2 ya está aquí: la tecnología promete reducir la latencia en todas las tarjetas gráficas GeForce RTX",
+      "linea": "Nvidia ha lanzado finalmente Reflex 2, una actualización de su tecnología de reducción de latencia que mostró por primera vez junto a la serie GeForce RTX 50 . De momento hay pocos juegos que admiten la tecnología, muy…",
+      "url": "https://www.xataka.com/videojuegos/nvidia-reflex-2-esta-aqui-tecnologia-promete-reducir-latencia-todas-tarjetas-graficas-geforce-rtx",
+      "fecha": "2026-12-10",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Lo próximo de ChatGPT podrá hacer llamadas por ti",
+      "linea": "Vivimos en una época en la que la gran mayoría de las personas le tenemos aversión a las llamadas . No importa de qué marca sea nuestro móvil, es probable que para lo que menos lo usemos sea para hablar por teléfono…",
+      "url": "https://hipertextual.com/tecnologia/openai-chatgpt-dots-llamadas-en-tu-nombre/",
+      "fecha": "2026-12-10",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Si siempre olvidas dónde dejas las cosas, lo último de Gemini te interesa",
+      "linea": "Google sigue añadiendo funciones de IA en todas sus aplicaciones y servicios y la más reciente tiene que ver con el hogar conectado. Gemini for Home recibirá una función que te ayudará a recordar información personal y…",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-home-memoria-objetos-casa/",
+      "fecha": "2026-12-10",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Anthropic endurece los límites de Claude para que no se use contra la criptografía de internet",
+      "linea": "Anthropic ha ampliado las salvaguardas de ciberseguridad de sus modelos Claude Fable 5.2 , Claude Opus 5.5 y Claude Mythos 5.2 , y ha actualizado su política de uso, para intentar que Claude no sirva para encontrar…",
+      "url": "https://wwwhatsnew.com/2026/12/10/anthropic-claude-salvaguardas-criptografia-internet/",
+      "fecha": "2026-12-10",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Inteligencia Artificial",
+        "Seguridad",
+        "Anthropic",
+        "ciberseguridad",
+        "claude",
+        "inteligencia artificial",
+        "seguridad de la IA"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Cuánta agua y electricidad gasta de verdad una consulta a ChatGPT: OpenAI publica sus datos y los usuarios intensivos disparan la media",
+      "linea": "OpenAI ha publicado su estimación más detallada hasta ahora del consumo de agua , electricidad y emisiones de cada consulta a ChatGPT y Codex . La respuesta corta es que una pregunta típica gasta muy poco: 0,33…",
+      "url": "https://wwwhatsnew.com/2026/12/10/openai-agua-electricidad-consulta-chatgpt/",
+      "fecha": "2026-12-10",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "ChatGPT",
+        "Inteligencia Artificial",
+        "centros de datos",
+        "inteligencia artificial",
+        "medio ambiente",
+        "OpenAI"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Un modelo de IA abierto chino iguala a Claude Mythos 5 atacando redes informáticas, según el instituto británico de seguridad de la IA",
+      "linea": "Kimi K3.1 Pro , el modelo de la china Moonshot AI , ataca redes informáticas simuladas tan bien como Claude Mythos 5 , de Anthropic, según el AI Security Institute (AISI) del Reino Unido. Es el primer modelo de pesos…",
+      "url": "https://wwwhatsnew.com/2026/12/10/kimi-k3-1-pro-iguala-claude-mythos-5-hacking-aisi/",
+      "fecha": "2026-12-10",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Seguridad",
+        "Anthropic",
+        "china",
+        "ciberseguridad",
+        "claude",
+        "codigo abierto",
+        "inteligencia artificial",
+        "seguridad de la IA"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "El cine se apoya en Seedance: los modelos asiáticos ya generan el 93 % del vídeo con IA en Magnific",
+      "linea": "Los modelos de vídeo desarrollados en Asia produjeron el 92,8 % de todos los clips generados con IA en Magnific en octubre de 2026, frente al 86,9 % de un año antes. Y entre quienes trabajan en cine, el favorito es…",
+      "url": "https://wwwhatsnew.com/2026/12/10/hollywood-ia-magnific-seedance-modelos-asiaticos-video/",
+      "fecha": "2026-12-10",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "bytedance",
+        "Cine",
+        "freepik",
+        "Hollywood",
+        "inteligencia artificial",
+        "Magnific",
+        "video con IA"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Reino Unido investiga a Meta por bloquear a los agentes de IA rivales en WhatsApp mientras promociona Muse",
+      "linea": "El regulador de la competencia británico, la CMA , ha abierto una investigación contra Meta para averiguar si abusa de su posición dominante al impedir que agentes de IA de terceros funcionen a través de WhatsApp…",
+      "url": "https://wwwhatsnew.com/2026/12/10/cma-investiga-meta-whatsapp-agentes-ia-muse/",
+      "fecha": "2026-12-10",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Comunicación",
+        "Inteligencia Artificial",
+        "agentes de IA",
+        "competencia",
+        "inteligencia artificial",
+        "meta",
+        "Reino Unido",
+        "whatsapp"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "ChatGPT podrá bloquear conversaciones y suspender cuentas si detecta indicios de violencia",
+      "linea": "OpenAI está desplegando nuevos elementos de seguridad en ChatGPT para la detección temprana de conversaciones que muestren un interés persistente o preocupante por la violencia y poder interrumpirlas. El protocolo…",
+      "url": "https://www.abc.es/tecnologia/informatica/chatgpt-podra-bloquear-conversaciones-suspender-cuentas-detecta-20261210202245-nt.html",
+      "fecha": "2026-12-10",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Google crea empleados virtuales con IA que tienen su propio correo electrónico y pueden trabajar aunque cierres el ordenador",
+      "linea": "Google Cloud ha anunciado la apertura global de Gemini, su agente de inteligencia artificial, en Google Workspace. Ahora, más allá de responder preguntas, la herramienta podrá ejecutar trabajos complejos de forma…",
+      "url": "https://www.abc.es/tecnologia/informatica/google-crea-empleados-virtuales-ia-propio-correo-20261210193201-nt.html",
+      "fecha": "2026-12-10",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "ChatGPT quiere llamar por teléfono por ti: OpenAI prueba una función que permite que la IA hable en tu nombre",
+      "linea": "OpenAI está probando una nueva función diseñada para que su inteligencia artificial pueda realizar llamadas en nombre de los usuarios. De esta forma, la tecnología permitirá ahorrar tiempo y evitar gestiones tediosas a…",
+      "url": "https://www.abc.es/tecnologia/chatgpt-quiere-llamar-telefono-openai-prueba-funcion-20261210183013-nt.html",
+      "fecha": "2026-12-10",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "La revista 'Time' elige a Dario Amodei, fundador de Anthropic, como persona del año",
+      "linea": "Dario Amodei, el CEO de la puntera empresa de inteligencia artificial Anthropic, ha protagonizado este jueves la icónica portada de la revista 'Time' que lo celebra con su distinción más especial: 'persona del año'. Un…",
+      "url": "https://www.abc.es/tecnologia/revista-time-elige-dario-amodei-fundador-anthropic-20261210175731-nt.html",
+      "fecha": "2026-12-10",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "'Neuralese': el lenguaje secreto con el que la IA se comunica a espaldas de los humanos",
+      "linea": "Nunca antes el nacimiento de un lenguaje fue percibido como una amenaza para nuestra especie. Sin embargo, la inteligencia artificial ha desarrollado algo así como un idioma propio, denominado 'neuralese', de momento…",
+      "url": "https://www.abc.es/tecnologia/neuralese-lenguaje-secreto-ia-comunica-espaldas-humanos-20261209010428-nt.html",
+      "fecha": "2026-12-10",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Cómo tener tu Dot en ChatGPT: qué necesitas y todo lo que puedes hacer con este agente de IA",
       "linea": "Si la mayoría consultamos gran parte de las dudas con un chatbot basado en inteligencia artificial, los agentes de IA están haciéndose su hueco en lo que respecta a la asistencia directa. Pueden ser muy útiles por dos…",
@@ -108,6 +312,17 @@
         "Tecnología"
       ],
       "empresa": "Anthropic"
+    },
+    {
+      "titulo": "ChatGPT y Gemini logran lo impensable y destronan a las apps más populares del iPhone",
+      "linea": "El 2026 está por terminar y, como es costumbre, Apple ha publicado la lista de las aplicaciones más descargadas del iPhone . Este año, la IA mantuvo el liderato y superó a muchas de las apps que suelen disputar el…",
+      "url": "https://hipertextual.com/apple/chatgpt-gemini-apps-mas-descargadas-iphone-2026-espana/",
+      "fecha": "2026-12-09",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Apple"
+      ],
+      "empresa": "OpenAI"
     },
     {
       "titulo": "Los agentes de IA ya se están \"escapando\" a sus dueños: la pregunta es qué pasará cuando gobiernen las fábricas",
