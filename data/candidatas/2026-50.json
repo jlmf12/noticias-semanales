@@ -2,9 +2,140 @@
   "week": "2026-50",
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-10T22:53:22.722Z",
+  "updatedAt": "2026-12-11T23:37:47.402Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Mejores tarjetas gráficas gaming 2026: Cuál comprar y 6 modelos recomendados",
+      "linea": "Montar un PC gaming se ha convertido en una auténtica odisea este último año. La crisis de memoria provocada por la inteligencia artificial ha encarecido el precio de casi todos los componentes clave de este tipo de…",
+      "url": "https://www.xataka.com/seleccion/mejores-tarjetas-graficas-gaming",
+      "fecha": "2026-12-11",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Nvidia tiene un problema con el contrabando de chips en China. Huang tiene una solución radical: no venderlos",
+      "linea": "Nvidia se ha convertido en la principal proveedora de chips para entrenar y ejecutar la IA en los centros de datos. El problema es que, una vez vendidos, la empresa pierde todo el control sobre su destino final y, tal…",
+      "url": "https://www.xataka.com/empresas-y-economia/nvidia-no-quiere-vender-chips-para-ia-quiere-pasar-vender-palas-a-ser-casero-ia",
+      "fecha": "2026-12-11",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Dario Amodei, CEO de Anthropic, lanza un dardo indirecto a Jensen Huang y a Mark Zuckerberg: \"No creo que entiendan la naturaleza de estos sistemas\"",
+      "linea": "En una entrevista para el programa 60 Minutes de la CBS, Dario Amodei, CEO de Anthropic, quiso poner algunos puntos sobre las íes al referirse a ciertos pesos pesados de la industria. Durante la charla sostuvo que los…",
+      "url": "https://www.xataka.com/empresas-y-economia/dario-amodei-ceo-anthropic-lanza-dardo-indirecto-a-jensen-huang-a-mark-zuckerberg-no-creo-que-entiendan-naturaleza-estos-sistemas",
+      "fecha": "2026-12-11",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Tu móvil podría estar cambiando tus recuerdos sin que te des cuenta",
+      "linea": "Un estudio encontró que editar fotos con IA podría modificar nuestros recuerdos de los eventos que representan. Si editas una foto para eliminar personas, nubes u otros elementos, esa versión puede acabar influyendo en…",
+      "url": "https://hipertextual.com/inteligencia-artificial/ia-cambiando-recuerdos-experiencias-fotos/",
+      "fecha": "2026-12-11",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Black Forest Labs, el laboratorio de los modelos FLUX, compra Mimic y entra en la robótica industrial",
+      "linea": "Black Forest Labs , el laboratorio alemán conocido por sus modelos de imagen FLUX , ha comprado Mimic , una startup de robótica de Zúrich. No ha revelado el precio, pero lo sitúa en nueve cifras, es decir, por encima…",
+      "url": "https://wwwhatsnew.com/2026/12/11/black-forest-labs-compra-mimic-robotica-industrial/",
+      "fecha": "2026-12-11",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Black Forest Labs",
+        "inteligencia artificial",
+        "robótica",
+        "robots",
+        "startups"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Las gafas inteligentes de Google con Gemini ya están a la venta: qué hacen, cuánto cuestan y dónde se pueden comprar",
+      "linea": "Desde este jueves se pueden comprar las primeras gafas inteligentes de Google , hechas con Samsung y con monturas de Warby Parker y Gentle Monster . Llevan Gemini como asistente permanente: le hablas, le enseñas lo que…",
+      "url": "https://wwwhatsnew.com/2026/12/11/gafas-inteligentes-google-gemini-venta-precio-funciones/",
+      "fecha": "2026-12-11",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Gadgets",
+        "Gemini",
+        "Android XR",
+        "gafas inteligentes",
+        "GEMINI",
+        "google",
+        "samsung",
+        "Warby Parker"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Google lanza Gemini Transcribe 1 y Transcribe Live 1: transcripción de hasta ocho horas y subtítulos en todo YouTube",
+      "linea": "Google ha presentado dos modelos dedicados a convertir voz en texto: Gemini Transcribe Live 1 , para transcripción en tiempo real, y Gemini Transcribe 1 , para archivos de audio de hasta ocho horas . Los dos permiten…",
+      "url": "https://wwwhatsnew.com/2026/12/11/gemini-transcribe-1-live-transcripcion-voz-youtube/",
+      "fecha": "2026-12-11",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Gemini",
+        "Inteligencia Artificial",
+        "GEMINI",
+        "google",
+        "inteligencia artificial",
+        "Transcripción",
+        "youtube"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Dario Amodei, de Anthropic, persona del año de la revista ‘Time’",
+      "linea": "El estadounidense Dario Amodei , fundador y director general de Anthropic, la desarrolladora de modelos de inteligencia artificial (IA) tan exitosos como Claude, ha sido elegido la persona del año por la revista Time…",
+      "url": "https://elpais.com/tecnologia/2026-12-11/dario-amodei-de-anthropic-persona-del-ano-de-la-revista-time.html",
+      "fecha": "2026-12-11",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Grandes tecnológicas",
+        "Transformación digital",
+        "Anthropic",
+        "Inteligencia artificial",
+        "OpenAI",
+        "Dario Amodei",
+        "Time"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Una universidad australiana crea una tipografía especial para impedir que la IA copie textos",
+      "linea": "Sans AI, una nueva tipografía desarrollada por la Universidad RMIT de Melbourne y presentada a principios de este mes, busca dificultar que las máquinas lean los textos Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/11/6b1bb206fdddffe94d8b45a9.html",
+      "fecha": "2026-12-11",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Inteligencia artificial",
+        "Tecnología",
+        "Australia"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Robots humanoides compiten contra personas y tocan música en Hong Kong",
+      "linea": "Varios robots se midieron con corredores humanos el jueves en el Parque Científico de Hong Kong, sede de la Conferencia Mundial de Innovación en Inteligencia Artificial (WAIC). La carrera fue corta y se disputó a un…",
+      "url": "https://www.lavanguardia.com/tecnologia/20261211/11705192/robots-humanoides-compiten-personas-tocan-musica-hong-kong.html",
+      "fecha": "2026-12-11",
+      "fuente": "La Vanguardia Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Los algoritmos ya han llegado a los departamentos de personal. Europa quiere evitar que también firmen los despidos",
       "linea": "Las empresas han delegado ya la gestión de muchas áreas de sus departamentos de personal a los algoritmos o agentes de IA, y la experiencia no está siendo buena. Un ejemplo claro lo tenemos en los procesos de selección…",
