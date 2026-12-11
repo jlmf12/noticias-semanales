@@ -131,11 +131,15 @@ jobs:
             publicar/manifiesto.json
             publicar/LEEME.txt
 
-  # El push con GITHUB_TOKEN no dispara deploy.yml; desplegamos aquí cuando
-  # la ejecución ha publicado una semana nueva.
+  # El push con GITHUB_TOKEN no dispara deploy.yml, así que desplegamos aquí.
+  # Se despliega en todas las ejecuciones (también en las diarias de recogida):
+  # si un despliegue falla por un error transitorio de Pages, la ejecución del
+  # día siguiente vuelve a publicar el sitio sin esperar al lunes.
   desplegar:
     needs: actualizar
-    if: needs.actualizar.outputs.hay == '1' && needs.actualizar.outputs.modo == 'publicar'
+    # También despliega si la recogida falla: así un fallo de red al leer las
+    # fuentes no deja el sitio sin actualizar.
+    if: ${{ !cancelled() }}
     runs-on: ubuntu-latest
     concurrency:
       group: pages
@@ -146,7 +150,7 @@ jobs:
       id-token: write
     environment:
       name: github-pages
-      url: ${{ steps.despliegue.outputs.page_url }}
+      url: ${{ steps.despliegue.outputs.page_url || steps.reintento.outputs.page_url }}
     steps:
       # El push lo hizo el job anterior: hay que leer main para incluir la
       # semana recién publicada, no el commit con el que arrancó el flujo.
@@ -187,4 +191,11 @@ jobs:
         with:
           path: dist
       - id: despliegue
+        uses: actions/deploy-pages@v4
+      # GitHub Pages a veces devuelve un error temporal justo después de subir
+      # el artefacto ("Fetching artifact metadata failed"). Reintentamos una vez
+      # en la misma ejecución antes de dar el despliegue por fallido.
+      - name: Reintentar el despliegue
+        if: steps.despliegue.outcome == 'failure'
+        id: reintento
         uses: actions/deploy-pages@v4

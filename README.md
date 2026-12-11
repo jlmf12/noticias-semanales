@@ -26,8 +26,11 @@ Los flujos de GitHub Actions se ejecutan solos:
 - `actualizar.yml` recoge noticias cada día a las 06:15 UTC y publica la última
   semana completa los lunes a las 07:45 UTC.
 - cuando publica una semana nueva, guarda los datos, actualiza el índice del
-  README, ejecuta pruebas, construye la web, la despliega y deja el paquete
-  `noticias-semanales.zip` como artefacto.
+  README y deja el paquete `noticias-semanales.zip` como artefacto.
+- cada ejecución despliega la web en GitHub Pages, también las diarias de
+  recogida. Así, si un despliegue falla por un error temporal de Pages, se
+  reintenta en la misma ejecución y, si aun así no sale, se corrige solo al día
+  siguiente.
 - `deploy.yml` despliega automáticamente los cambios manuales que lleguen a
   `main`.
 
