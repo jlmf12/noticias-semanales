@@ -2,9 +2,44 @@
   "week": "2026-50",
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-11T23:37:47.402Z",
+  "updatedAt": "2026-12-12T22:17:40.434Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Un estudiante ha descubierto un potencial planeta enano del Sistema Solar con Claude",
+      "linea": "Si existe algo que a la IA se le da infinitamente mejor que a los humanos es manejar cantidades ingentes de datos y si hay un lugar en el que se acumula una cantidad inabarcable de datos ese es sin duda el Universo…",
+      "url": "https://www.xataka.com/espacio/doctorando-ha-descubierto-potencial-planeta-enano-sistema-solar-claude",
+      "fecha": "2026-12-12",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "La escasez de chips amenaza con subir el precio de los coches en 2027",
+      "linea": "Los coches serían la próxima víctima de la crisis de componentes que ha puesto de cabeza a la industria tecnológica. La escasez de memoria provocada por el auge de la inteligencia artificial provocará una subida de…",
+      "url": "https://hipertextual.com/movilidad/crisis-memoria-encarece-coches-2027/",
+      "fecha": "2026-12-12",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Movilidad"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google DeepMind presenta dos modelos de IA que podrían desatascar la red eléctrica en milisegundos",
+      "linea": "Google DeepMind ha presentado CANOS-PST y CANOS-Switch , dos modelos de aprendizaje automático que buscan formas de desviar la electricidad alrededor de las líneas saturadas en milisegundos , usando equipos que las…",
+      "url": "https://wwwhatsnew.com/2026/12/12/deepmind-canos-ia-congestion-red-electrica/",
+      "fecha": "2026-12-12",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "centros de datos",
+        "deepmind",
+        "google",
+        "inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
     {
       "titulo": "Mejores tarjetas gráficas gaming 2026: Cuál comprar y 6 modelos recomendados",
       "linea": "Montar un PC gaming se ha convertido en una auténtica odisea este último año. La crisis de memoria provocada por la inteligencia artificial ha encarecido el precio de casi todos los componentes clave de este tipo de…",
