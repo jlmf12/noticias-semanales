@@ -2,9 +2,60 @@
   "week": "2026-50",
   "from": "2026-12-07",
   "to": "2026-12-13",
-  "updatedAt": "2026-12-12T22:17:40.434Z",
+  "updatedAt": "2026-12-13T21:44:34.553Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Taiwán crece como China en los 80 gracias a la IA. La pregunta es cuánto durará",
+      "linea": "El boom de la IA va por barrios, aún no tenemos muy claro quién gana con los centros de datos, pero si hay un lugar que se está viendo beneficiado por esta industria, ese es Taiwán: según su oficina de estadística…",
+      "url": "https://www.xataka.com/empresas-y-economia/taiwan-crece-como-china-80-gracias-a-ia-pregunta-cuanto-durara",
+      "fecha": "2026-12-13",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Adobe lleva Photoshop y Acrobat al agente Muse de Meta y amplía sus conectores para Copilot y Claude",
+      "linea": "Adobe ha lanzado Adobe for Muse , un conector que permite al agente de IA Muse de Meta usar herramientas de Express, Photoshop, Lightroom y Acrobat para retocar imágenes, preparar diseños y trabajar con PDF desde la…",
+      "url": "https://wwwhatsnew.com/2026/12/13/adobe-muse-meta-conector-copilot-claude/",
+      "fecha": "2026-12-13",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Copilot",
+        "Inteligencia Artificial",
+        "adobe",
+        "Anthropic",
+        "claude",
+        "inteligencia artificial",
+        "meta",
+        "microsoft",
+        "photoshop"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "«Paro de autónomos»: requisitos del cese de actividad, cuánto se cobra, cuánto dura y cómo pedirlo a tu mutua",
+      "linea": "El llamado paro de autónomos se llama oficialmente prestación por cese de actividad , y en la mayoría de los casos se pide a la mutua colaboradora con la Seguridad Social a la que estás adherido, no al SEPE. Solo si…",
+      "url": "https://wwwhatsnew.com/2026/12/13/cese-actividad-autonomos-paro-requisitos-cuantia-mutua/",
+      "fecha": "2026-12-13",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Internet",
+        "autonomos",
+        "Seguridad Social"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "El director ejecutivo de Anthropic advierte de que la IA es impredecible y pide priorizar la seguridad",
+      "linea": "Amodei señala en una entrevista que ejecutivos como Jensen Huang (Nvidia) y Mark Zuckerberg (Meta) deben desarrollar una ética enfocada en hacer las cosas de manera correcta frente a los riesgos potenciales de esta…",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/13/6b1eccc921efa0a6788b456e.html",
+      "fecha": "2026-12-13",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
     {
       "titulo": "Un estudiante ha descubierto un potencial planeta enano del Sistema Solar con Claude",
       "linea": "Si existe algo que a la IA se le da infinitamente mejor que a los humanos es manejar cantidades ingentes de datos y si hay un lugar en el que se acumula una cantidad inabarcable de datos ese es sin duda el Universo…",
