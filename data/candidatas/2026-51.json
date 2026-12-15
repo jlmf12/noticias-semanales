@@ -1,0 +1,235 @@
+{
+  "week": "2026-51",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "updatedAt": "2026-12-15T01:55:08.870Z",
+  "fuentes": 9,
+  "noticias": [
+    {
+      "titulo": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
+      "linea": "OpenAI ha lanzado una actualización para ChatGPT que le permitirá controlar tu ordenador a una velocidad nunca antes vista. Conocida como Skydive , esta interfaz puede controlar aplicaciones y realizar tareas mediante…",
+      "url": "https://hipertextual.com/inteligencia-artificial/openai-skydive-que-es-como-funciona/",
+      "fecha": "2026-12-15",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)",
+      "linea": "Una de las cosas que más curiosidad me despertó de Windows Vista fue su sistema de reconocimiento de voz . Recuerdo haberlo probado con bastante entusiasmo y haber descubierto que hablarle al ordenador podía resultar…",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-acaba-dar-uno-mayores-saltos-chatgpt-skydive-momento-lejos-europa",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Hay gente obsesionándose en redes con un cubo de plástico de 19 litros: \"Olvídate de la singularidad, tenemos cubo nuevo\"",
+      "linea": "2026 es el año de los modelos de IA , del Iphone 18 Pro Max , la criptografía post-cuántica y en el que al fin hemos visto a SpaceX recuperar una nave Starship en lo que la compañía ha calificado como “el Santo Grial…",
+      "url": "https://www.xataka.com/magnet/hay-gente-obsesionandose-redes-cubo-plastico-19-litros-olvidate-singularidad-tenemos-cubo-nuevo",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "\"Es una tecnología muy poderosa, pero puede que nos mate y les quite el trabajo\", los expertos en IA discrepan con Altman y Amodei",
+      "linea": "Aunque por sus declaraciones pueda parecer que los CEO de los grandes laboratorios de la IA inventaron la tecnología que les ha hecho millonarios, en realidad son prácticamente unos recién llegados, si se les compara…",
+      "url": "https://www.xataka.com/robotica-e-ia/tecnologia-muy-poderosa-puede-que-nos-mate-les-quite-trabajo-expertos-ia-discrepan-altman-amodei",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "China se está quedando con el vídeo con IA. Y ni el enfado de Hollywood lo ha podido frenar",
+      "linea": "En Magnific, la antigua Freepik, 93 de cada 100 vídeos hechos con IA salen ya de un modelo asiático. Hace un año eran 87. Lo cuenta en su informe sobre Hollywood e IA , que compara los datos de octubre de 2026 con el…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-se-esta-quedando-video-ia-enfado-hollywood-ha-podido-frenar",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La IA ha conseguido que cualquiera pueda crear videojuegos. Ahora nadie puede encontrarlos",
+      "linea": "Durante siglos, una disyuntiva orbitó en torno a la creación artística: ¿quién tiene derecho y quién no? El pedigrí heredado, el marchamo, la impronta de la academia. Un ejemplo: cuando la imprenta desató el pánico…",
+      "url": "https://www.xataka.com/opinion/ia-ha-conseguido-que-pueda-crear-videojuegos-ahora-nadie-puede-encontrarlos",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La IA ha encontrado un nuevo problema en EEUU: necesitan tantos centros de datos que no quedarán obreros para construir casas",
+      "linea": "La construcción de los centros de datos fue uno de los principales campos de batalla en las pasadas \"midterms\" en EEUU. Los vecinos de estos centros de datos ya conocen de primera mano las consecuencias directas que…",
+      "url": "https://www.xataka.com/empresas-y-economia/ia-ha-encontrado-nuevo-problema-eeuu-necesitan-centros-datos-que-no-quedaran-obreros-para-construir-casas",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Encontramos la primera gran oferta para un portátil con Nvidia RTX Spark: está en el Día sin IVA de MediaMarkt",
+      "linea": "Os hemos hablado en varias ocasiones de equipos con la RTX Spark de Nvidia, tanto portátiles como mini PC . Estos equipos son especialmente recomendables para trabajar con modelos de IA en local, pero a día de hoy la…",
+      "url": "https://www.xataka.com/seleccion/encontramos-primera-gran-oferta-para-portatil-nvidia-rtx-spark-esta-dia-iva-mediamarkt",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "La IA necesita cada vez más electricidad y Europa se enfrenta a un problema: no tiene claro de dónde va a sacarla",
+      "linea": "La rápida expansión de la inteligencia artificial está obligando a Europa a tomar varias decisiones, sobre todo en cuanto a su infraestructura energética. Entrenar modelos, ejecutar consultas, procesar imágenes y…",
+      "url": "https://www.xataka.com/energia/ia-necesita-cada-vez-electricidad-europa-se-enfrenta-a-problema-no-tiene-claro-donde-va-a-sacarla",
+      "fecha": "2026-12-14",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Confirmado: la Justicia determina que utilizar la IA en el trabajo sin permiso de la empresa puede ser motivo de despido disciplinario y se apoya en el Estatuto de los Trabajadores",
+      "linea": "En junio de 2023, una empresa dedicada al desarrollo de software comunicó a sus trabajadores que no podían utilizar herramientas de inteligencia artificial. La compañía mantuvo esta prohibición durante dos años, hasta…",
+      "url": "https://www.genbeta.com/laboral/confirmado-justicia-determina-que-utilizar-ia-trabajo-permiso-empresa-puede-ser-motivo-despido-disciplinario-se-apoya-estatuto-trabajadores-1",
+      "fecha": "2026-12-14",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google presenta un Gemini mucho más ambicioso: así funciona su nuevo agente de IA",
+      "linea": "Google está transformando a Gemini en un nuevo asistente autónomo y proactivo. Siguiendo los pasos de Meta, el gigante tecnológico anunció Gemini Agent, una IA que puede gestionar tareas a lo largo del día a través de…",
+      "url": "https://hipertextual.com/inteligencia-artificial/gemini-agent-nuevo-asistente-google/",
+      "fecha": "2026-12-14",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "El jefe de Anthropic (Claude) admite que no entiende cómo funciona la IA",
+      "linea": "Dario Amodei , uno de los personajes más influyentes en el desarrollo de la inteligencia artificial, admitió que no entiende del todo esa tecnología. El director ejecutivo de Anthropic afirmó que ni su empresa ni el…",
+      "url": "https://hipertextual.com/inteligencia-artificial/jefe-anthropic-no-sabe-como-funciona-ia/",
+      "fecha": "2026-12-14",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "El detector de IA de Google ya lee las credenciales C2PA: qué te dice sobre el origen de una imagen",
+      "linea": "Google ha ampliado SynthID Detector , su herramienta para identificar contenido generado con IA. Ahora, además de buscar las marcas de agua invisibles SynthID , comprueba si las imágenes, vídeos y audios que subes…",
+      "url": "https://wwwhatsnew.com/2026/12/14/google-synthid-detector-credenciales-c2pa-verify-ai/",
+      "fecha": "2026-12-14",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "deepfakes",
+        "google",
+        "imágenes",
+        "inteligencia artificial",
+        "SynthID"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Lanzar un ciberataque sin saber programar: así permite la IA a cualquiera convertirse en ciberdelincuente",
+      "linea": "¿Es posible que alguien que ni siquiera sepa programar pueda lanzar un ciberataque coordinado a varias instituciones y obtener datos personales de miles de ciudadanos? No solo es posible, sino que ya está pasando. La…",
+      "url": "https://elpais.com/tecnologia/2026-12-14/lanzar-un-ciberataque-sin-saber-programar-asi-permite-la-ia-a-cualquiera-convertirse-en-ciberdelincuente.html",
+      "fecha": "2026-12-14",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Transformación digital",
+        "Ataques informáticos",
+        "Inteligencia artificial",
+        "Ucrania",
+        "Seguridad internet",
+        "Bielorrusia",
+        "Kazajistán"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El mapa de la expansión de los centros de datos en Europa: pueden consumir tanta energía como Alemania y emitir tantos gases como Bélgica",
+      "linea": "Los planes de la UE para impulsar la inteligencia artificial (IA) podrían suponer 120 millones de toneladas anuales de gases de efecto invernadero en emisiones de los nuevos centros de datos, el equivalente a las de un…",
+      "url": "https://elpais.com/tecnologia/2026-12-14/el-mapa-de-la-expansion-de-los-centros-de-datos-en-europa-pueden-consumir-tanta-energia-como-alemania-y-emitir-tantos-gases-como-belgica.html",
+      "fecha": "2026-12-14",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Grandes tecnológicas",
+        "Transformación digital",
+        "Centros datos",
+        "Medio ambiente",
+        "Agua",
+        "Sequía",
+        "Unión Europea",
+        "Efecto invernadero",
+        "Calentamiento global",
+        "Combustibles fósiles"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La inteligencia artificial da impulso en la industria",
+      "linea": "Cerca del 78% de las organizaciones de todo el mundo ya utiliza inteligencia artificial (IA) en al menos un proceso crítico de su negocio. Sin embargo, el verdadero desafío no consiste solo en incorporar nuevas…",
+      "url": "https://elpais.com/tecnologia/branded/la-red-que-lo-hace-posible/2026-12-14/la-inteligencia-artificial-da-impulso-en-la-industria.html",
+      "fecha": "2026-12-14",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Telefonía 5G",
+        "Inteligencia artificial",
+        "Empresas"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google se suma a la carrera de los agentes de IA pero la UE se queda fuera",
+      "linea": "Gemini Agent puede llamar a un restaurante para cambiar una reserva o comprar un billete de avión si baja de precio. Google aún no ha puesto fecha a su llegada a España Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/14/6b2041acfc6c836e768b4571.html",
+      "fecha": "2026-12-14",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Bill Gates, cofundador de Microsoft, sobre el desarrollo de la IA: «El próximo año, el nivel de ciberataques será muy elevado, sucederá algo cada semana»",
+      "linea": "Ante la amenaza de ciberseguridad que supone el acelerado avance de la inteligencia artificial, Bill Gates, cofundador de Microsoft, tiene claro que las empresas e instituciones tendrán que enfrentarse a una mayor…",
+      "url": "https://www.abc.es/tecnologia/bill-gates-cofundador-microsoft-sobre-desarrollo-ia-20261214190335-nt.html",
+      "fecha": "2026-12-14",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "OpenAI lanza GPT-6.3 Astra, una IA capaz de trabajar durante más de 24 horas y con comprensión nativa de vídeo y audio",
+      "linea": "OpenAI presenta GPT-6.3 Astra, su modelo de inteligencia artificial más avanzado hasta la fecha que llega apenas tres semanas después del lanzamiento de GPT-6.2. Esta actualización está diseñada para resolver tareas…",
+      "url": "https://www.abc.es/tecnologia/informatica/openai-lanza-gpt63-astra-ia-capaz-trabajar-20261214180734-nt.html",
+      "fecha": "2026-12-14",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "El 'smartphone' que te compres en 2027 será hasta un 30% más caro por culpa de la IA",
+      "linea": "Para que herramientas como Claude o ChatGPT funcionen bien y sean capaces de responder a todas las solicitudes que reciben de los usuarios, las empresas necesitan contar con grandes cantidades de memoria RAM. Tantas…",
+      "url": "https://www.abc.es/tecnologia/smartphone-compres-2027-caro-culpa-ia-20261214014729-nt.html",
+      "fecha": "2026-12-14",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    }
+  ]
+}
