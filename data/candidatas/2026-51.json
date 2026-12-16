@@ -2,9 +2,150 @@
   "week": "2026-51",
   "from": "2026-12-14",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-16T02:23:42.664Z",
+  "updatedAt": "2026-12-16T17:18:34.414Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "La IA no solo ha acelerado los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI",
+      "linea": "El investigador de ciberseguridad Xusheng Li ha conseguido saltarse el sistema de cifrado que protege las películas y series que se visualizan en televisores y monitores conectados mediante un cable HDMI . En realidad…",
+      "url": "https://www.xataka.com/televisores/ia-no-solo-ha-acelerado-ciberataques-tambien-ha-ayudado-a-saltarse-proteccion-anticopia-hdmi",
+      "fecha": "2026-12-16",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Nvidia ya ha perdido el 50% de su valor máximo: es la mayor pérdida absoluta de capitalización de la historia",
+      "linea": "¿Qué se puede hacer con 2,9 billones de dólares? Uno de los países más ricos y desarrollados del mundo, sin ir más lejos: el PIB de España ronda los 2,09 billones de dólares este año, mientras que el de Italia alcanza…",
+      "url": "https://www.xataka.com/empresas-y-economia/nvidia-ha-perdido-50-su-valor-maximo-mayor-perdida-absoluta-capitalizacion-historia",
+      "fecha": "2026-12-16",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Mientras SpaceX sueña con un millón de satélites, Europa prueba otra idea: que los satélites se agrupen para pensar por sí mismos",
+      "linea": "La IA está avanzando cada vez más aquí en la Tierra, por eso no es raro que ya haya compañías que quieren llevarla al espacio. Algunas, como SpaceX, han empezado a trabajar para colocar centros de datos en la órbita…",
+      "url": "https://www.xataka.com/espacio/spacex-suena-millon-satelites-europa-prueba-otra-idea-que-satelites-se-agrupen-para-pensar-mismos",
+      "fecha": "2026-12-16",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El coste oculto de delegar tu vida en Muse es que Meta tenga aún más acceso a todos tus datos personales",
+      "linea": "Han pasado tres meses desde que Meta lanzara Muse en Estados Unidos y el nuevo agente IA de la compañía de Zuckerberg sigue generando más fricciones de las que a Meta le gustaría. La idea de la compañía es que lo…",
+      "url": "https://www.xataka.com/robotica-e-ia/coste-oculto-delegar-tu-vida-muse-que-meta-tenga-acceso-a-todos-tus-datos-personales",
+      "fecha": "2026-12-16",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Qué sabe realmente Muse de ti (y de tus amigos): qué lee, qué no y cómo choca con la ley europea el nuevo agente de IA de Meta",
+      "linea": "Desde que el pasado 7 de diciembre Meta lanzó Muse gratis en España , los usuarios nos hemos encontrado con una propuesta que va más allá del clásico chatbot: un secretario autónomo capaz de reclamar facturas, cancelar…",
+      "url": "https://www.xataka.com/robotica-e-ia/que-sabe-realmente-muse-ti-tus-amigos-que-lee-que-no-como-choca-ley-europea-nuevo-agente-ia-meta",
+      "fecha": "2026-12-16",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Trump le perdona todo a Jensen Huang con tal de que no acabe trabajando para China",
+      "linea": "Jensen Huang tiene un ferviente admirador de su trabajo en la Casa Blanca: ni más ni menos que el presidente . Donald Trump ha redoblado su defensa de Jensen Huang, restituido CEO de Nvidia, el mismo día en que se ha…",
+      "url": "https://www.xataka.com/empresas-y-economia/trump-le-perdona-todo-a-jensen-huang-tal-que-no-acabe-trabajando-para-china",
+      "fecha": "2026-12-16",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "El cofundador de Anthropic asegura que ha comenzado la \"singularidad\", la etapa en la que los seres humanos ya no pueden seguir el ritmo de la IA",
+      "linea": "La singularidad es ese momento en el que la tecnología se vuelve más inteligente que las personas, y estas dejan de poder seguirle el ritmo. Se trata de una situación hipotética, pero Jack Clark, cofundador de…",
+      "url": "https://www.genbeta.com/inteligencia-artificial/cofundador-anthropic-asegura-que-ha-comenzado-singularidad-etapa-que-seres-humanos-no-pueden-seguir-ritmo-ia",
+      "fecha": "2026-12-16",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Un videojuego imposible puede distraer a los agentes de IA que atacan sistemas: el experimento de Tracebit",
+      "linea": "Los agentes de IA que se usan para atacar sistemas informáticos tienen una debilidad sorprendentemente humana: los videojuegos . La empresa de ciberseguridad Tracebit dio a siete modelos de IA dos horas para atacar una…",
+      "url": "https://wwwhatsnew.com/2026/12/16/tracebit-videojuegos-distraen-agentes-ia-atacantes-nethack/",
+      "fecha": "2026-12-16",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Seguridad",
+        "agentes de IA",
+        "ciberseguridad",
+        "hackers",
+        "inteligencia artificial",
+        "videojuegos"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Hablar con la IA sin emitir sonido: auriculares, gafas y hasta un sensor en una muela prometen el «habla silenciosa»",
+      "linea": "Una nueva generación de dispositivos quiere que puedas dar órdenes a tu asistente de IA moviendo la boca sin emitir ningún sonido . Leen el movimiento de labios, lengua y mandíbula y lo convierten en texto. La empresa…",
+      "url": "https://wwwhatsnew.com/2026/12/16/habla-silenciosa-ia-tacit-auriculares-invisispeech-gafas/",
+      "fecha": "2026-12-16",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "agentes de IA",
+        "inteligencia artificial",
+        "Privacidad",
+        "wearables"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Un grupo de Estados de EE UU demanda a las grandes empresas de la IA por “actividad ultrapeligrosa” para la humanidad",
+      "linea": "Un grupo de Estados de EE UU ha demandado este miércoles a las principales empresas de inteligencia artificial (IA) para impedir que desarrollen y lancen modelos avanzados que, afirman, podrían causar daños a los seres…",
+      "url": "https://elpais.com/us/2026-12-16/un-grupo-de-estados-de-ee-uu-demanda-a-las-grandes-empresas-de-la-ia-por-actividad-ultrapeligrosa-para-la-humanidad.html",
+      "fecha": "2026-12-16",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Estados Unidos",
+        "América",
+        "Inteligencia artificial",
+        "Tecnología",
+        "Tecnología digital",
+        "Internet",
+        "OpenAI",
+        "Anthropic",
+        "Meta",
+        "Elon Musk",
+        "Justicia",
+        "Derechos civiles",
+        "Demandas",
+        "Nuevo México"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Del neuralés al gaberil: ¿está inventando la IA lenguajes misteriosos para escapar de nuestro control?",
+      "linea": "Según un documento de Anthropic, parece que los algoritmos están experimentando con idiomas inventados como \"Dobari hu puko vah vu kobala\". Esto es lo que no encaja Leer",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/16/6b2248c521efa05f2f8b4575.html",
+      "fecha": "2026-12-16",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Jack Clark, cofundador de Anthropic: «Dormid algo esta Navidad, la IA en 2027 será diez veces más intensa que este año»",
+      "linea": "La irrupción de la inteligencia artificial ha transformado profundamente la sociedad y ha cambiado la forma en la que trabajamos, aprendemos y nos comunicamos. Sus múltiples aplicaciones y su capacidad para agilizar…",
+      "url": "https://www.abc.es/tecnologia/jack-clark-cofundador-anthropic-dormid-navidad-ia-20261216130000-nt.html",
+      "fecha": "2026-12-16",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
     {
       "titulo": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
       "linea": "OpenAI ha lanzado una actualización para ChatGPT que le permitirá controlar tu ordenador a una velocidad nunca antes vista. Conocida como Skydive , esta interfaz puede controlar aplicaciones y realizar tareas mediante…",
