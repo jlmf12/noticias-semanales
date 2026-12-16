@@ -2,7 +2,7 @@
   "week": "2026-51",
   "from": "2026-12-14",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-15T01:55:08.870Z",
+  "updatedAt": "2026-12-16T02:23:42.664Z",
   "fuentes": 9,
   "noticias": [
     {
@@ -15,6 +15,223 @@
         "Inteligencia artificial"
       ],
       "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Los robots con IA parecen cada vez más capaces. Una prueba con 20 modelos revela que incluso el mejor falla más de la mitad de las veces",
+      "linea": "Si hemos seguido de cerca los avances de la robótica en los últimos años , probablemente hayamos visto alguna demostración que nos haya hecho pensar que estas máquinas están cada vez más cerca de incorporarse a nuestra…",
+      "url": "https://www.xataka.com/robotica-e-ia/robots-ia-parecen-cada-vez-capaces-prueba-20-modelos-revela-que-incluso-mejor-falla-mitad-veces",
+      "fecha": "2026-12-15",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI todavía no ha mostrado su primer dispositivo. Su objetivo, según Kuo: alcanzar los diez millones de unidades",
+      "linea": "Que una tecnología tenga éxito no significa necesariamente que cualquier dispositivo construido alrededor de ella vaya a tenerlo. Lo hemos visto con el Humane AI Pin , aquel dispositivo que proyectaba información sobre…",
+      "url": "https://www.xataka.com/robotica-e-ia/openai-todavia-no-ha-mostrado-su-primer-dispositivo-su-objetivo-kuo-alcanzar-diez-millones-unidades",
+      "fecha": "2026-12-15",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Nvidia cierra el grifo de chips de IA a China, incluso para aquellos que cumplen con las normas de exportación de EEUU",
+      "linea": "Tras develarse que algunos de sus procesadores avanzados para la IA terminaron en centros de datos de China , Nvidia ha entrado en modo estricto y, según recogía una exclusiva de Reuters , ha comunicado a sus clientes…",
+      "url": "https://www.xataka.com/robotica-e-ia/nvidia-cierra-grifo-chips-ia-a-china-incluso-cumplen-normas-exportacion-eeuu",
+      "fecha": "2026-12-15",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Android Auto despliega su mayor rediseño en años: modo claro, mapas a pantalla completa y un Gemini menos invasivo",
+      "linea": "Google ha empezado a desplegar la nueva interfaz de Android Auto que presentó en mayo. El rediseño es de los más profundos que la plataforma ha recibido en mucho tiempo, y de momento solo llega a quienes forman parte…",
+      "url": "https://www.xataka.com/automovil/android-auto-despliega-su-mayor-rediseno-anos-modo-claro-mapas-a-pantalla-completa-gemini-invasivo",
+      "fecha": "2026-12-15",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Parece magia, pero es ChatGPT: Skydive deja controlar el ordenador con la voz. Así lo he probado en España",
+      "linea": "Para manejar un ordenador es necesario utilizar dos elementos: el teclado y el ratón. Puede sustituirse el primero por la voz y el segundo por un touchpad (o una pantalla táctil), pero estos dos métodos de entrada han…",
+      "url": "https://www.xataka.com/robotica-e-ia/como-activar-chatgpt-skydive-espana-requisitos-pasos-para-controlar-mac-solo-voz",
+      "fecha": "2026-12-15",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Dario Amodei, Persona del Año de TIME, maneja el estrés alimentando a sus gallinas y hablando con su caballo",
+      "linea": "Cuando Dario Amodei pasa unos días en su casa de vacaciones en Italia y tiene que tomar alguna decisión importante, le gusta pasar un rato con Calypso, su caballo. El director ejecutivo de Anthropic tiene por costumbre…",
+      "url": "https://www.genbeta.com/actualidad/dario-amodei-persona-ano-time-maneja-estres-alimentando-a-sus-gallinas-hablando-su-caballo",
+      "fecha": "2026-12-15",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "La nueva IA de Google no solo crea canciones: también las corrige y remezcla",
+      "linea": "Google ha lanzado Lyria 4 , su nuevo modelo de generación musical que puede crear canciones desde cero con ayuda de la IA . La versión más reciente está diseñada para actuar como un colaborador creativo capaz de…",
+      "url": "https://hipertextual.com/inteligencia-artificial/lyria-4-nueva-ia-musical-google/",
+      "fecha": "2026-12-15",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Muse, el agente de IA de Meta, ya tiene app para Windows",
+      "linea": "La apuesta de Meta por Muse , su agente de IA dotado de funciones muy versátiles y dueño de un avatar adorable, está pagando con creces. Si bien su despliegue se dio originalmente en móviles y en Mac, ahora da el salto…",
+      "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-app-windows/",
+      "fecha": "2026-12-15",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "La fiebre de la IA ha creado un nuevo negocio para el crimen organizado",
+      "linea": "Los chips de IA se han convertido en el botín perfecto para las organizaciones criminales. Los grupos delictivos están atacando cada vez más cargamentos de hardware de alto valor, los cuales están destinados para…",
+      "url": "https://hipertextual.com/inteligencia-artificial/grupos-criminales-robo-equipos-ia/",
+      "fecha": "2026-12-15",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La nueva función de Claude convierte la IA en widgets para tu móvil",
+      "linea": "Claude ahora puede crear widgets personalizados para la pantalla de inicio de tu iPhone o Android a partir de instrucciones en lenguaje natural. Anthropic lanzó una nueva función con la que los usuarios podrán crear…",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-crea-widgets-iphone-android-ia/",
+      "fecha": "2026-12-15",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Tras años de espera, NVIDIA estaría preparando un nuevo Shield TV",
+      "linea": "Un nuevo NVIDIA Shield TV estaría en camino. Un repositorio de YouTube en GitHub ha revelado la existencia de un dispositivo impulsado por Android 16 que sería el sucesor del reproductor multimedia del gigante verde…",
+      "url": "https://hipertextual.com/tecnologia/nuevo-nvidia-shield-tv-en-camino-tras-anos-espera/",
+      "fecha": "2026-12-15",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Kodiak empieza a llevar carga de Ikea sin nadie al volante entre Dallas y Houston",
+      "linea": "Kodiak AI ha empezado a transportar mercancía para Ikea con camiones autónomos sin nadie en la cabina por una autopista pública de Texas. El primer viaje sin conductor fue el 5 de diciembre , por la Interestatal 45…",
+      "url": "https://wwwhatsnew.com/2026/12/15/kodiak-camiones-sin-conductor-ikea-dallas-houston/",
+      "fecha": "2026-12-15",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Motor",
+        "coches autónomos",
+        "estados unidos",
+        "ikea"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "iOS 27.3 ya está aquí: Siri AI hace más cosas en las apps de Apple y llega la nueva app Salud, pero Apple aplaza sus funciones de escucha continua",
+      "linea": "Apple ha publicado iOS 27.3 y el resto de sus actualizaciones 27.3 para iPhone, iPad, Mac, Apple Watch, Vision Pro, Apple TV y HomePod. Las dos grandes novedades son que Siri AI ahora puede hacer tareas complejas…",
+      "url": "https://wwwhatsnew.com/2026/12/15/ios-27-3-siri-ai-app-salud-retraso-siri-recap-live-rewind/",
+      "fecha": "2026-12-15",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "apple",
+        "apple watch",
+        "inteligencia artificial",
+        "IOS",
+        "Privacidad",
+        "siri"
+      ],
+      "empresa": "Apple"
+    },
+    {
+      "titulo": "Hackers con IA aprovechan el fallo NemesIIS de Microsoft para atacar a unos 80 organismos públicos de EE. UU., entre ellos la NASA",
+      "linea": "Unos 80 organismos públicos de Estados Unidos, federales, estatales y locales, han sido atacados aprovechando NemesIIS , el fallo crítico del servidor web de Microsoft que la empresa corrigió el 8 de diciembre. Entre…",
+      "url": "https://wwwhatsnew.com/2026/12/15/nemesiis-microsoft-iis-hackers-ia-artex-nasa-organismos-eeuu/",
+      "fecha": "2026-12-15",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Seguridad",
+        "ciberseguridad",
+        "estados unidos",
+        "hackers",
+        "microsoft",
+        "vulnerabilidades"
+      ],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "Google convierte Gemini en un agente que se adelanta a lo que necesitas, pero de momento no llega a España",
+      "linea": "Google ha presentado el nuevo agente de Gemini : una única conversación continua, en una pestaña llamada Agent , donde conviven las preguntas rápidas, los planes en curso y los recados que Gemini hace por su cuenta en…",
+      "url": "https://wwwhatsnew.com/2026/12/15/google-nuevo-agente-gemini-proactivo-gemini-live/",
+      "fecha": "2026-12-15",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Gemini",
+        "Inteligencia Artificial",
+        "agentes de IA",
+        "GEMINI",
+        "google",
+        "inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "OpenAI lanza Skydive: ChatGPT ya puede usar tu Mac mientras le hablas, aunque los usuarios Pro de Europa tendrán que esperar",
+      "linea": "OpenAI ha lanzado Skydive , una función de la aplicación de ChatGPT para macOS que permite controlar el ordenador hablándole o escribiéndole: el modelo ve la pantalla, hace clic, escribe y navega entre aplicaciones en…",
+      "url": "https://wwwhatsnew.com/2026/12/15/openai-skydive-chatgpt-controlar-mac-voz/",
+      "fecha": "2026-12-15",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "ChatGPT",
+        "Inteligencia Artificial",
+        "agentes de IA",
+        "inteligencia artificial",
+        "mac",
+        "OpenAI"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Le he dado las llaves de mi ordenador a una inteligencia artificial: esto es lo que puede hacer por mí",
+      "linea": "Cada mañana, al encender el ordenador para empezar a trabajar, siempre realizo las mismas tareas: abrir el correo, localizar documentos, consultar algunas páginas web… Son pequeñas tareas que, sumadas, hacen que muchos…",
+      "url": "https://elpais.com/tecnologia/tu-tecnologia/2026-12-15/le-he-dado-las-llaves-de-mi-ordenador-a-una-inteligencia-artificial-esto-es-lo-que-puede-hacer-por-mi.html",
+      "fecha": "2026-12-15",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Inteligencia artificial",
+        "Pantallas",
+        "Apps",
+        "Ordenadores",
+        "Portátiles",
+        "Comparativas de productos",
+        "Gadgets",
+        "ChatGPT",
+        "Anthropic"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Los agentes de IA tropiezan con los jardines vallados",
+      "linea": "WhatsApp bloquea a Instinct en la mayoría de los países y Amazon impide que Muse, el asistente de Meta, compre en su tienda Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/15/6b21b6cee9cf4a46308b45a9.html",
+      "fecha": "2026-12-15",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [],
+      "empresa": "Amazon"
     },
     {
       "titulo": "OpenAI acaba de dar uno de los mayores saltos desde ChatGPT: Skydive (de momento, lejos de Europa)",
