@@ -2,9 +2,74 @@
   "week": "2026-51",
   "from": "2026-12-14",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-16T17:18:34.414Z",
+  "updatedAt": "2026-12-17T13:13:09.537Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
+      "linea": "Puede que ayer vieses por redes sociales un experimento de lo más inquietante: la idea de que un modelo de IA, GPT 6.3 Astra, puede sacarnos el código de desbloqueo de nuestro smartphone solo mirando el movimiento de…",
+      "url": "https://www.xataka.com/seguridad/video-viral-aseguraba-que-gpt-6-3-astra-adivina-tu-pin-solo-verte-teclear-esta-trampa-prueba",
+      "fecha": "2026-12-17",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "No existía ningún widget del tiempo nativo que me gustara, así que lo he creado con Claude en cinco minutos: para mi Android y mi iPhone",
+      "linea": "Cada persona elige cómo deja la pantalla principal de su teléfono. Esta personalización, que no es igual de amplia en Android y iOS, tiene a los widgets como una de las herramientas más capaces: estos elementos…",
+      "url": "https://www.xataka.com/robotica-e-ia/he-pedido-a-claude-que-me-disene-widgets-movil-android-funciona-mejor-que-iphone",
+      "fecha": "2026-12-17",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar",
+      "linea": "El año está a punto de acabar y, en lo referente a ciberataques a grandes empresas, lo cierto es que ha estado bastante movidita la cosa . En mitad de este caos, el New York Times ha entrevistado a representantes de 21…",
+      "url": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
+      "fecha": "2026-12-17",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La industria tecnológica tiene un mensaje: la IA puede robar libros sin límite, nosotros no podemos utilizar Anna’s Archive",
+      "linea": "En julio de 2022 nació Pirate Library Mirror. Ese mismo mes, Anthropic se descargó de él al menos dos millones de libros . Cuatro años después, la biblioteca que salió de aquel espejo anuncia su final forzoso, mientras…",
+      "url": "https://www.xataka.com/literatura-comics-y-juegos/industria-tech-tiene-mensaje-ia-puede-robar-propiedad-intelectual-limite-nosotros-no-podemos-utilizar-anna-s-archive",
+      "fecha": "2026-12-17",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Nvidia perdió a Huang once días y su acción se desplomó: repasamos las otras tecnológicas que dependen demasiado de su CEO",
+      "linea": "Nvidia ha hecho un experimento involuntario de los que se estudiarán en las escuelas de negocio: su fundador y CEO dimitió en mitad de una tormenta, dando paso a una caída de la acción del 17% desde que admitió su…",
+      "url": "https://www.xataka.com/empresas-y-economia/nvidia-perdio-a-huang-durante-once-dias-su-accion-se-desplomo-repasamos-que-otras-tecnologicas-dependen-demasiado-su-ceo",
+      "fecha": "2026-12-17",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "La inteligencia artificial resolvió un problema matemático de 170 años",
+      "linea": "Desde 1859 se conoce el problema (hipótesis) de Riemann . Sabemos cómo se distribuyen en promedio los números primos. Pero, ¿cuál es el error respecto a este promedio? El 20 de noviembre de 2026, el matemático de…",
+      "url": "https://www.genbeta.com/ciencia-1/inteligencia-artificial-resolvio-problema-matematico-170-anos",
+      "fecha": "2026-12-17",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google pagará 1.000 millones para resolver una investigación por ofrecer a los niños chatear directamente con Gemini",
+      "linea": "Google hará frente al pago de 1.000 millones de dólares (unos 940 millones de euros) para zanjar una investigación liderada por la Comisión Federal de Comercio de Estados Unidos (FTC, por sus siglas en inglés) por…",
+      "url": "https://www.abc.es/tecnologia/google-pagara-1000-millones-resolver-investigacion-ofrecer-20261217094543-nt.html",
+      "fecha": "2026-12-17",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Google"
+    },
     {
       "titulo": "La IA no solo ha acelerado los ciberataques, también ha ayudado a saltarse la protección anticopia del HDMI",
       "linea": "El investigador de ciberseguridad Xusheng Li ha conseguido saltarse el sistema de cifrado que protege las películas y series que se visualizan en televisores y monitores conectados mediante un cable HDMI . En realidad…",
@@ -145,6 +210,74 @@
         "Tecnología"
       ],
       "empresa": "Anthropic"
+    },
+    {
+      "titulo": "SpaceX prepara un nuevo chip de IA y Elon Musk tiene un ambicioso plan para utilizarlo",
+      "linea": "SpaceX estaría desarrollando su primer chip de IA en colaboración con Broadcom. La compañía liderada por Elon Musk quiere reducir su dependencia de NVIDIA y fabricar sus propios procesadores adaptados a sus…",
+      "url": "https://hipertextual.com/inteligencia-artificial/spacex-chip-inteligencia-artificial-broadcom/",
+      "fecha": "2026-12-16",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Lo nuevo de Gemini Notebook convierte tus documentos en algo más interesante que un podcast",
+      "linea": "Google ha lanzado una actualización para Gemini Notebook que permitirá convertir tus documentos en experiencias de audio narradas por profesionales. Conocida como resúmenes de audio inmersivos , esta característica…",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-notebook-resumenes-audio-inmersivos/",
+      "fecha": "2026-12-16",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Adobe por fin te dejará desactivar la IA en Photoshop y Lightroom",
+      "linea": "Adobe añadirá una nueva opción para desactivar la inteligencia artificial de sus aplicaciones Creative Cloud. En un paso que podría parecer extraño si consideramos la inversión en esta tecnología, la empresa confirmó…",
+      "url": "https://hipertextual.com/inteligencia-artificial/adobe-desactivar-ia-photoshop-lightroom/",
+      "fecha": "2026-12-16",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El Gemini más sorprendente de Google no sirve para chatear: encuentra fallos de seguridad ocultos",
+      "linea": "Google ha presentado Gemini Titanium , una IA especializada en ciberseguridad defensiva que puede proteger sistemas frente a un ataque. El nuevo modelo está diseñado para detectar fallos, analizar amenazas y ayudar a…",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-gemini-titanium-ia-ciberseguridad/",
+      "fecha": "2026-12-16",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Instagram, Facebook y WhatsApp sufren una caída mundial de varias horas, también en España",
+      "linea": "Instagram , Facebook , WhatsApp y Muse , el agente de IA de Meta, sufrieron en la madrugada del lunes 14 de diciembre una caída que afectó a decenas de miles de usuarios en todo el mundo. Según Reuters, entre los…",
+      "url": "https://wwwhatsnew.com/2026/12/16/caida-meta-instagram-facebook-whatsapp-14-diciembre/",
+      "fecha": "2026-12-16",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Redes Sociales",
+        "facebook",
+        "instagram",
+        "meta",
+        "whatsapp"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "OpenAI afirma que ha demostrado la conjetura de Beal, un problema matemático de un millón de dólares",
+      "linea": "El anuncio llega tres meses después de que OpenAI anunciara la resolución gracias a la inteligencia artificial del problema de Navier-Stokes, uno de los granes retos matemáticos del siglo XXI Leer",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/16/6b22d85821efa0ea5e8b45a1.html",
+      "fecha": "2026-12-16",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [],
+      "empresa": "OpenAI"
     },
     {
       "titulo": "OpenAI presenta una IA que maneja tu Mac como si fuera una persona",
