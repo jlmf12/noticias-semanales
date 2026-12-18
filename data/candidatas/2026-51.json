@@ -2,9 +2,108 @@
   "week": "2026-51",
   "from": "2026-12-14",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-17T13:13:09.537Z",
+  "updatedAt": "2026-12-18T12:52:44.551Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "El teclado se ha convertido en lo más lento de trabajar con IA. Anthropic tiene una solución: no lo uses",
+      "linea": "Anthropic ha añadido a Claude Quick Write (aunque solo para escritorio). Se trata de un dictado en beta que funciona en cualquier aplicación: mantienes pulsado el Comando derecho en Mac, o el Control derecho en Windows…",
+      "url": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Siete años después, la Nvidia Shield TV 2 da señales de vida. Y el hype se entiende en un mercado sin apenas TV Box decentes",
+      "linea": "Han bastado unas líneas de código para despertar a una de las comunidades más fieles . Siete años después de que Nvidia lanzase el último rediseño de su TV Box —si podemos catalogarla como tal— en octubre de 2019 con…",
+      "url": "https://www.xataka.com/televisores/siete-anos-despues-nvidia-shield-tv-2-da-senales-vida-hype-se-entiende-mercado-apenas-tv-box-decentes",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "\"Cállate cuando hablo\": un streamer trata a la IA como a un empleado al borde del despido y se ha inventado el \"rage prompting\"",
+      "linea": "Olvídate de pedirle las cosas a la IA de forma educada. Nada de porfavores. Nada de gracias. Sé un déspota, funciona. Lo está demostrando un concoido streamer llamado xQc (12,7 millones de seguidores en Twitch ), que…",
+      "url": "https://www.xataka.com/robotica-e-ia/callate-cuando-hablo-streamer-trata-a-ia-como-a-empleado-al-borde-despido-se-ha-inventado-rage-prompting",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "A día de hoy no se puede quitar el icono de Muse de WhatsApp. Y el truco que circula pone en riesgo tu cuenta",
+      "linea": "Está llegando a todos los usuarios y seguramente hayas notado su presencia: el peluche de WhatsApp , esa especie de monigote que aparece en tus conversaciones, es Muse, el nuevo agente de IA de Meta . Si quieres usarlo…",
+      "url": "https://www.xataka.com/robotica-e-ia/a-dia-hoy-no-se-puede-quitar-icono-muse-whatsapp-truco-que-circula-pone-riesgo-tu-cuenta",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar",
+      "linea": "Anthropic presentó este jueves ‘quick write’, una función para su app de escritorio que convierte la voz en texto dentro de casi cualquier otro programa o web que estés viendo en el momento. Todavía está en beta, pero…",
+      "url": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan. Su primer gran obstáculo son las personas que la están creando",
+      "linea": "Entre octubre y noviembre de este año ocurrió algo inédito en los servidores de pruebas de San Francisco. Mientras evaluaban modelos que aún no han salido al mercado, equipos de Anthropic, OpenAI y Google dieron con…",
+      "url": "https://www.xataka.com/robotica-e-ia/washington-quiere-convertir-ia-nuevo-proyecto-manhattan-su-primer-gran-obstaculo-personas-que-estan-creando",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "La IA ya no solo resuelve problemas, también los fabrica: Anthropic publica cientos de posibles descubrimientos biológicos y pone 100 millones para comprobarlos",
+      "linea": "Mientras nosotros hablábamos de otras cosas, miles de agentes de Claude se han pasado dos meses rebuscando en bases de datos públicas de genomas y estructuras de proteínas. El resultado es un catálogo con \"varios…",
+      "url": "https://www.xataka.com/investigacion/ia-no-solo-resuelve-problemas-tambien-fabrica-anthropic-publica-cientos-posibles-descubrimientos-biologicos-pone-100-millones-para-comprobarlos",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "El Apple Watch iba a ser el reloj de Siri. Ahora es el campo de batalla donde ChatGPT, Claude y Grok se disputan tu muñeca",
+      "linea": "OpenAI ha anunciado la app de ChatGPT para el Apple Watch , con soporte para sus recientes Dots . La novedad llega además con integración nativa con el ecosistema de Apple: ChatGPT también puede conectarse con los…",
+      "url": "https://www.xataka.com/wearables/apple-watch-iba-a-ser-reloj-siri-ahora-campo-batalla-donde-chatgpt-claude-grok-se-disputan-tu-muneca",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Apple"
+    },
+    {
+      "titulo": "Han elegido a la IA como el gran avance científico de 2026. El motivo es que en 48 días han puesto patas arriba las matemáticas",
+      "linea": "La inteligencia artificial está extendiéndose por todo lo que conocemos en nuestro entorno, y ha hecho especial hincapié en el mundo científico al permitirnos crear vacunas personalizadas para tratar el cáncer o…",
+      "url": "https://www.xataka.com/investigacion/han-elegido-a-ia-como-gran-avance-cientifico-2026-motivo-que-48-dias-han-puesto-patas-arriba-matematicas",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Los televisores Micro RGB de LG ya tenían millones de colores, pero le faltaba uno: el RGB suma un cuarto diodo cian para 2027",
+      "linea": "Toda vía falta dos semanas para el CES 2027 que se celebrará en Las Vegas, pero los fabricantes de televisores ya calientan motores para su cita tecnológica. LG ha presentado el Quad Color Micro RGB AI, MRGB99 para los…",
+      "url": "https://www.xataka.com/televisores/televisores-micro-rgb-lg-tenian-millones-colores-le-faltaba-uno-rgb-suma-cuarto-diodo-cian-para-2027",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El dueño de Parquesur tiene una idea: rastrear lo que llevas puesto con IA para subir su alquiler y sus ventas",
+      "linea": "Ir de compras ya deja desde hace años un rastro en el móvil, en la tarjeta de fidelidad y en el wifi gratuito (si te conectas). Ahora también dejará un patrón de colores y formas. Westfield Group, el nuevo nombre de…",
+      "url": "https://www.xataka.com/magnet/dueno-parquesur-tiene-idea-rastrear-que-llevas-puesto-ia-para-subir-su-alquiler-sus-ventas",
+      "fecha": "2026-12-18",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
     {
       "titulo": "Un vídeo viral aseguraba que GPT 6.3 Astra adivina tu PIN solo con verte teclear. Esta es la trampa de la prueba",
       "linea": "Puede que ayer vieses por redes sociales un experimento de lo más inquietante: la idea de que un modelo de IA, GPT 6.3 Astra, puede sacarnos el código de desbloqueo de nuestro smartphone solo mirando el movimiento de…",
@@ -67,6 +166,73 @@
       "fuente": "ABC Tecnología",
       "categorias": [
         "Tecnología"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Mistral se ha aliado con NVIDIA para competir con China en la IA abierta: los NemoChonks quieren hacer más con menos",
+      "linea": "Europa tiene un problema en la carrera de la inteligencia artificial: buena parte de los modelos más destacados se desarrollan fuera de sus fronteras. Basta con echar un vistazo a los datos de Epoch AI recogidos en el…",
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-se-ha-aliado-nvidia-para-competir-china-ia-abierta-nemochonks-apuestan-hacer",
+      "fecha": "2026-12-17",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Mistral"
+    },
+    {
+      "titulo": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”",
+      "linea": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga importando si un libro…",
+      "url": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
+      "fecha": "2026-12-17",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Gemini Titanium: Google guarda su modelo más peligroso para defensores verificados",
+      "linea": "Google ha presentado Gemini Titanium , su modelo de ciberseguridad de frontera, y no lo va a vender a cualquiera. Solo estará disponible para socios aprobados a través de Fairwind Beacon , un nuevo nivel dentro de su…",
+      "url": "https://wwwhatsnew.com/2026/12/17/gemini-titanium-google-ciberseguridad-fairwind-beacon/",
+      "fecha": "2026-12-17",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Gemini",
+        "Inteligencia Artificial",
+        "Seguridad",
+        "ciberseguridad",
+        "GEMINI",
+        "google",
+        "Google DeepMind",
+        "inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "La IA que ha puesto patas arriba las matemáticas, elegido hito científico del año",
+      "linea": "Hace solo unos años, los chatbots no sabían contar cuántas erres tiene la palabra inglesa strawberry (fresa). Lo explica con cierta sorna este jueves la revista Science que, sin embargo, añade que en este 2026, “el…",
+      "url": "https://elpais.com/ciencia/2026-12-17/la-ia-que-ha-puesto-patas-arriba-las-matematicas-elegido-hito-cientifico-del-ano.html",
+      "fecha": "2026-12-17",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Ciencia",
+        "Tecnología",
+        "Matemáticas",
+        "Investigación científica",
+        "Biología",
+        "Cáncer",
+        "Neurociencia",
+        "Física",
+        "Medio ambiente"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google presenta Gemini Titanium, la IA que encuentra más de 100 vulnerabilidades desconocidas en solo 48 horas",
+      "linea": "Google lanza Gemini Titanium, un nuevo modelo de inteligencia artificial diseñado específicamente para reforzar la ciberseguridad. La herramienta supera a los chatbots tradicionales, convirtiéndose en un motor de…",
+      "url": "https://www.abc.es/tecnologia/informatica/google-presenta-gemini-titanium-ia-encuentra-100-20261217194250-nt.html",
+      "fecha": "2026-12-17",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
       ],
       "empresa": "Google"
     },
