@@ -5,7 +5,7 @@ import { T, NOMBRE, COPYRIGHT, urlSetmana, urlInici, dataCurta, rangSetmana, nom
 
 test('todos los textos visibles están en español', () => {
   assert.equal(NOMBRE, 'Noticias Semanales');
-  assert.equal(COPYRIGHT, '©JAM STUDIO 2026');
+  assert.equal(COPYRIGHT, '©J&J CODE STUDIO 2026');
   assert.equal(T.tagline, 'Resumen semanal de novedades de Inteligencia Artificial.');
   assert.equal(T.setmana(41), 'SEMANA 41');
   assert.equal(T.cats.models, 'MODELOS');

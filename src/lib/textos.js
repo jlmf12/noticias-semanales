@@ -4,7 +4,7 @@
 const baseEntorno = import.meta.env?.BASE_URL ?? process.env.ASTRO_BASE ?? '/';
 export const BASE = baseEntorno === '/' ? '' : baseEntorno.replace(/\/$/, '');
 export const NOMBRE = 'Noticias Semanales';
-export const COPYRIGHT = '©JAM STUDIO 2026';
+export const COPYRIGHT = '©J&J CODE STUDIO 2026';
 
 export const RUTAS = {
   inicio: '/',

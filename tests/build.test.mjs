@@ -190,7 +190,7 @@ test('el pie solo conserva privacidad y el copyright exacto', () => {
     const html = llegeix(rel);
     const peu = html.match(/<footer class="peu">[\s\S]*?<\/footer>/)[0];
     hi(peu, new RegExp(`<a href="${BASE}/privacidad/">Privacidad<\\/a>`));
-    hi(peu, /<p class="copyright">©JAM STUDIO 2026<\/p>/);
+    hi(peu, /<p class="copyright">©J&amp;J CODE STUDIO 2026<\/p>/);
     no(peu, /github|linkedin|sugerencias|suscríbete/i);
   }
 });
@@ -247,13 +247,13 @@ test('favicon: el robot SVG se sirve y se enlaza desde la raíz', () => {
   for (const pag of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) hi(llegeix(pag), LINK);
 });
 
-test('marca: logo de JAM Studio centrado arriba y copyright al final de cada página', () => {
+test('marca: logo de J&J Code Studio centrado arriba y copyright al final de cada página', () => {
   for (const rel of ['index.html', 'semana/2026-40/index.html', 'privacidad/index.html']) {
     const html = llegeix(rel);
-    hi(html, new RegExp(`<div class="marca-superior">\\s*<img src="${BASE}/jam-studio\\.png" alt="JAM Studio"`));
-    hi(html, /<p class="copyright">©JAM STUDIO 2026<\/p>/);
+    hi(html, new RegExp(`<div class="marca-superior">\\s*<img src="${BASE}/jj-code-studio\\.png" alt="J&J Code Studio"`));
+    hi(html, /<p class="copyright">©J&amp;J CODE STUDIO 2026<\/p>/);
   }
-  assert.ok(fs.existsSync(path.join(arrel, 'public/jam-studio.png')));
+  assert.ok(fs.existsSync(path.join(arrel, 'public/jj-code-studio.png')));
 });
 
 test('la web ya no muestra ninguna pieza de suscripción', () => {

@@ -105,12 +105,12 @@ raíz del dominio salvo que se indique `--base` y `--site`.
 - `src/lib/textos.js`: todos los textos visibles, en español.
 - `src/styles/amable.css`: diseño en azules oscuros degradados y tipografía legible.
 - `tests/`: pruebas de datos, rutas, HTML generado, imágenes OG y generador.
-- `public/jam-studio.png`: logo transparente de JAM Studio, centrado en la parte superior de la web.
+- `public/jj-code-studio.png`: logo transparente de J&J Code Studio, centrado en la parte superior de la web.
 
 ## Marca
 
-El logo de JAM Studio aparece centrado en la parte superior de todas las
-páginas. El pie termina con el aviso `©JAM STUDIO 2026`.
+El logo de J&J Code Studio aparece centrado en la parte superior de todas las
+páginas. El pie termina con el aviso `©J&J CODE STUDIO 2026`.
 
 ## Semanas
 
@@ -146,4 +146,4 @@ páginas. El pie termina con el aviso `©JAM STUDIO 2026`.
 ## Licencia
 
 Código bajo licencia MIT (ver `LICENSE`). Textos bajo CC BY 4.0.
-©JAM STUDIO 2026.
+©J&J CODE STUDIO 2026.
