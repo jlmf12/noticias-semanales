@@ -2,9 +2,58 @@
   "week": "2026-51",
   "from": "2026-12-14",
   "to": "2026-12-20",
-  "updatedAt": "2026-12-19T12:17:47.606Z",
+  "updatedAt": "2026-12-20T12:25:54.716Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una",
+      "linea": "Europa quiere ponerse al día en inteligencia artificial y la nube y ya tiene en su hoja de ruta construir megacentros de datos en su territorio y el paso siguiente es desarrollar una plataforma de software soberana…",
+      "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+      "fecha": "2026-12-20",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo",
+      "linea": "En 1987, John Knoll le hizo una foto a su novia, Jennifer , en una playa de Bora Bora. Con ella hacía demostraciones de lo que estaba creando con su hermano Thomas, un programa llamado 'Photoshop'. Está considerada la…",
+      "url": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+      "fecha": "2026-12-20",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado",
+      "linea": "Red.es, la empresa pública dependiente de la secretaría de Estado de Digitalización e IA y responsable, entre otras cosas, de los dominios de la web \".es\" ha confirmado en las últimas horas un acceso no autorizado…",
+      "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+      "fecha": "2026-12-20",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario",
+      "linea": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por…",
+      "url": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo/",
+      "fecha": "2026-12-20",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Así puedes utilizar Gemini para crear documentos desde cero",
+      "linea": "Gemini está en todas partes. Si por todas partes entendemos los productos y servicios de Google . Alguno se salva, de momento, pero la IA de Google está ya presente en su buscador, con el modo IA, en Drive, Chat…",
+      "url": "https://hipertextual.com/guias/crear-documentos-con-gemini-gratis-editar-guardar-compartir/",
+      "fecha": "2026-12-20",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Guías"
+      ],
+      "empresa": "Google"
+    },
     {
       "titulo": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia",
       "linea": "Jack Dorsey, cofundador de Twitter y hoy al frente de Block, anunció en febrero que reducía su plantilla de más de 10.000 personas a menos de 6.000 empleados. Según su ensayo , como la IA puede repartir de forma más…",
@@ -81,6 +130,58 @@
         "Inteligencia artificial",
         "Anthropic",
         "Google"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro",
+      "linea": "Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la barrera de entrada…",
+      "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+      "fecha": "2026-12-19",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Anthropic ofrece hasta 100 millones para que científicos comprueben los «descubrimientos» de Claude en biología",
+      "linea": "Anthropic ha publicado Claude Conjectures , un catálogo abierto con varios cientos de posibles descubrimientos en biología generados por equipos de agentes de Claude , y ofrece hasta 100 millones de dólares (unos 93…",
+      "url": "https://wwwhatsnew.com/2026/12/19/anthropic-claude-conjectures-biologia-100-millones-becas/",
+      "fecha": "2026-12-19",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Inteligencia Artificial",
+        "Anthropic",
+        "ciencia",
+        "claude",
+        "inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio",
+      "linea": "La familia de un hombre de 27 años de Maryland ha demandado a SpaceXSI , la empresa que desarrolla el chatbot Grok , por la muerte de este. Según la demanda, Grok le animó durante meses a apostar en deportes hasta…",
+      "url": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia/",
+      "fecha": "2026-12-19",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "apuestas",
+        "estados unidos",
+        "Grok",
+        "inteligencia artificial",
+        "salud mental"
+      ],
+      "empresa": "xAI"
+    },
+    {
+      "titulo": "Un investigador de Google advierte del riesgo de “un Chernóbil de la IA” si no se pone un control",
+      "linea": "Uno de los principales investigadores de DeepMind, unidad de inteligencia artificial en Google, ha abandonado la compañía tecnológica entre advertencias de que se pueda producir “un Chernóbil de la IA” si no se pone un…",
+      "url": "https://www.lavanguardia.com/vida/20261219/11712879/investigador-google-advierte-riesgo-chernobil-ia-pone-control.html",
+      "fecha": "2026-12-19",
+      "fuente": "La Vanguardia Tecnología",
+      "categorias": [
+        "Sociedad"
       ],
       "empresa": "Google"
     },
