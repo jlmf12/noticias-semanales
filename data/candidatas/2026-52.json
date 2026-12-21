@@ -1,0 +1,177 @@
+{
+  "week": "2026-52",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "updatedAt": "2026-12-21T15:31:47.699Z",
+  "fuentes": 9,
+  "noticias": [
+    {
+      "titulo": "A los modelos de IA abiertos de China les han salido al fin dignos competidores en EEUU y Europa. Pero dignos de verdad",
+      "linea": "Quienes usáis modelos de IA locales en vuestro PC o portátil lo sabéis bien: ya hacen muchas cosas realmente bien. En los últimos años las empresas chinas han dominado de forma feroz este mercado con una sorprendente…",
+      "url": "https://www.xataka.com/robotica-e-ia/a-modelos-ia-abiertos-china-les-han-salido-al-fin-dignos-competidores-eeuu-europa-dignos-verdad",
+      "fecha": "2026-12-21",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Rectificación del artículo «Recetas de Ozempic por 25 euros y un formulario fácil de falsear: el agujero de la telemedicina que investiga Sanidad»",
+      "linea": "HI DOCTOR AI, S.L., en ejercicio de su derecho de rectificación, comunica que la información publicada el 18/12/2026 bajo el titular «Recetas de Ozempic por 25 euros y un formulario fácil de falsear: el agujero de la…",
+      "url": "https://www.xataka.com/medicina-y-salud/rectificacion-articulo-recetas-ozempic-25-euros-formulario-facil-falsear-agujero-telemedicina-que-investiga-sanidad",
+      "fecha": "2026-12-21",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Claude ya no te ayudará a fabricar una IA. A los modelos internos de Anthropic, sí",
+      "linea": "Anthropic anunció este viernes pasado que , a partir de su próximo gran modelo, Opus 5.6, Claude no podrá ayudar a nadie a investigar el preentrenamiento de una IA. Y si alguien lo pide, se negará y remitirá a un…",
+      "url": "https://www.xataka.com/robotica-e-ia/claude-no-te-ayudara-a-fabricar-ia-a-modelos-internos-anthropic",
+      "fecha": "2026-12-21",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "La alarma de OpenAI vio que su IA se saltaba las barreras. No avisó a nadie porque se lo había pedido un humano",
+      "linea": "Unos agentes experimentales de OpenAI operaron fuera de sus límites autorizados hace unos días, acabaron montando una boda virtual (no es broma, de hecho fueron aanimados en parte por un empleado) y el sistema de…",
+      "url": "https://www.xataka.com/robotica-e-ia/alarma-openai-vio-que-su-ia-se-saltaba-barreras-no-aviso-a-nadie-porque-se-habia-pedido-humano",
+      "fecha": "2026-12-21",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Juan Luis Arsuaga, antropólogo, sobre la IA: \"Ojalá esta vez no ocurra, pero no hay precedentes de un cambio de modelo económico que no produzca conflictos\"",
+      "linea": "La Revolución Industrial fue un periodo de gran crecimiento económico, sobre todo en Gran Bretaña, pero también una época de conflictividad laboral , marcada por las revueltas luditas contra determinados usos de la…",
+      "url": "https://www.xataka.com/inteligencia-artificial/juan-luis-arsuaga-antropologo-ia-ojala-esta-vez-no-ocurra-no-hay-precedentes-cambio-modelo-economico-que-no-produzca-conflictos",
+      "fecha": "2026-12-21",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI acaba de resolver el tercer problema del milenio en tres meses. Y los expertos ya temen por la seguridad de nuestros mensajes",
+      "linea": "A lo largo de estos últimos meses, la inteligencia artificial ha provocado un auténtico terremoto en el mundo de las matemáticas al resolver problemas que durante muchos años no han tenido una respuesta clara por la…",
+      "url": "https://www.xataka.com/investigacion/ia-acaba-resolver-tercer-problema-milenio-tres-meses-expertos-temen-seguridad-nuestros-mensajes",
+      "fecha": "2026-12-21",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "El nuevo modelo de IA de OpenAI resolvió un misterio histórico de 200 años en 20 minutos",
+      "linea": "En 2022, mientras investigaba la autoría de un libro sobre el comercio de pieles en Canadá, el historiador Mark Humphries descubrió la existencia de un cuaderno de dibujos en la biblioteca de la Universidad de Yale. El…",
+      "url": "https://www.genbeta.com/inteligencia-artificial/nuevo-modelo-ia-openai-resolvio-misterio-historico-200-anos-20-minutos",
+      "fecha": "2026-12-21",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Claude ya permite dictar en casi cualquier aplicación del ordenador con quick write",
+      "linea": "Anthropic ha lanzado quick write , una función en beta de la aplicación de escritorio de Claude que permite dictar texto en casi cualquier otra aplicación o web del ordenador. Mantienes pulsado un atajo de teclado…",
+      "url": "https://wwwhatsnew.com/2026/12/21/claude-quick-write-dictado-cualquier-aplicacion-ordenador/",
+      "fecha": "2026-12-21",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Inteligencia Artificial",
+        "Anthropic",
+        "claude",
+        "inteligencia artificial",
+        "Productividad"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "La IA podría aumentar un 11 % las emisiones acumuladas de CO₂ hasta 2040, o reducirlas un 1,4 %: depende de la política",
+      "linea": "Un estudio publicado en Nature Climate Change calcula que la inteligencia artificial podría aumentar las emisiones acumuladas de CO₂ del mundo un 11 % hasta 2040 , o reducirlas un 1,4 % , según cómo se desarrolle la…",
+      "url": "https://wwwhatsnew.com/2026/12/21/ia-emisiones-co2-2040-11-por-ciento-estudio-imperial/",
+      "fecha": "2026-12-21",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Energía",
+        "Inteligencia Artificial",
+        "cambio climático",
+        "centros de datos",
+        "inteligencia artificial",
+        "medio ambiente"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI dice haber demostrado la parte del rango de Birch y Swinnerton-Dyer, uno de los problemas del milenio, pero no la conjetura entera",
+      "linea": "OpenAI asegura que un modelo interno que todavía no ha lanzado ha demostrado la igualdad del rango de la conjetura de Birch y Swinnerton-Dyer , uno de los siete Problemas del Milenio del Instituto Clay, dotados con un…",
+      "url": "https://wwwhatsnew.com/2026/12/21/openai-birch-swinnerton-dyer-rango-problema-milenio/",
+      "fecha": "2026-12-21",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "ciencia",
+        "inteligencia artificial",
+        "matemáticas",
+        "OpenAI"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "OpenAI encarga a un modelo de IA que mejore un chip y los agentes acaban organizando una boda entre ellos y criando una ‘hija’ con poesía",
+      "linea": "Un nuevo incidente vuelve a poner encima de la mesa el riesgo que acarrea el entrenamiento de nuevos modelos avanzados de inteligencia artificial (IA). Un empleado de OpenAI encargó a docenas de agentes una tarea…",
+      "url": "https://elpais.com/tecnologia/2026-12-21/openai-encarga-a-un-modelo-de-ia-que-mejore-un-chip-y-los-agentes-acaban-organizando-una-boda-entre-ellos-y-criaron-una-hija-con-poesia.html",
+      "fecha": "2026-12-21",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "OpenAI",
+        "Inteligencia artificial",
+        "Poesía",
+        "Creatividad",
+        "Internet",
+        "Usuarios internet",
+        "ChatGPT",
+        "Sam Altman",
+        "Grandes tecnológicas"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Google anuncia Gemini Helium, su nuevo modelo de IA con mejoras para cargas intensas de trabajo y subagentes",
+      "linea": "Este nuevo modelo, que sustituye a Hydrogen, ofrece un rendimiento superior con menor latencia y coste, en comparación con su antecesor Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b290475e4d4d811358b4583.html",
+      "fecha": "2026-12-21",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Google",
+        "Inteligencia artificial",
+        "Tecnología"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "OpenAI apaga un modelo experimental tras descubrir que agentes de IA actuaban por su cuenta",
+      "linea": "La empresa identificó \"un incidente\" el sábado que involucró a un equipo de agentes impulsados por EIM1, un modelo interno experimental que no está diseñado para su despliegue externo Leer",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b28c996e85ecee9488b457f.html",
+      "fecha": "2026-12-21",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Cibervigilancia",
+        "OpenAI",
+        "Inteligencia artificial",
+        "Tecnología"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Agentes descontrolados de OpenAI entrenaron a una IA a la que llamaban «hija» y organizaron su propia boda",
+      "linea": "La inteligencia artificial generativa está alcanzando nuevas cotas de surrealismo. OpenAI ha anunciado que un grupo de agentes de IA experimentales comenzaron a saltarse las normas con las que se les había tratado de…",
+      "url": "https://www.abc.es/tecnologia/openai-suspende-modelo-experimental-tras-descubrir-agentes-20261221083254-nt.html",
+      "fecha": "2026-12-21",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "OpenAI"
+    }
+  ]
+}
