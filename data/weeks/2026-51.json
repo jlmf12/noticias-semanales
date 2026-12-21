@@ -1,0 +1,730 @@
+{
+  "week": "2026-51",
+  "from": "2026-12-14",
+  "to": "2026-12-20",
+  "fuentes": 9,
+  "candidatas": 105,
+  "note": null,
+  "items": [
+    {
+      "id": "2026-51-01",
+      "n": 1,
+      "date": "2026-12-20",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/adobe-vivia-dificil-que-era-usar-photoshop-su-problema-que-ahora-ia-se-pone-facil-a-todo-mundo",
+      "title": {
+        "es": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se lo pone fácil a todo el mundo"
+      },
+      "line": {
+        "es": "En 1987, John Knoll le hizo una foto a su novia, Jennifer , en una playa de Bora Bora. Con ella hacía demostraciones de lo que estaba creando con su hermano Thomas, un programa llamado 'Photoshop'. Está considerada la…"
+      },
+      "og": {
+        "es": "Adobe vivía de lo difícil que era usar Photoshop. Su problema es que ahora la IA se…"
+      }
+    },
+    {
+      "id": "2026-51-02",
+      "n": 1,
+      "date": "2026-12-20",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://hipertextual.com/guias/crear-documentos-con-gemini-gratis-editar-guardar-compartir",
+      "title": {
+        "es": "Así puedes utilizar Gemini para crear documentos desde cero"
+      },
+      "line": {
+        "es": "Gemini está en todas partes. Si por todas partes entendemos los productos y servicios de Google . Alguno se salva, de momento, pero la IA de Google está ya presente en su buscador, con el modo IA, en Drive, Chat…"
+      },
+      "og": {
+        "es": "Así puedes utilizar Gemini para crear documentos desde cero"
+      }
+    },
+    {
+      "id": "2026-51-03",
+      "n": 1,
+      "date": "2026-12-20",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://hipertextual.com/inteligencia-artificial/ia-fue-universidad-por-el-y-consiguio-titulo",
+      "title": {
+        "es": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario"
+      },
+      "line": {
+        "es": "Un estudiante usó un agente de inteligencia artificial para completar una carrera universitaria en su nombre. Riley Walz llevó a cabo un experimento en el que dejó que la IA fuera a clase e hiciera todas las tareas por…"
+      },
+      "og": {
+        "es": "Dejó que una IA hiciera toda la carrera por él… y acabó con un título universitario"
+      }
+    },
+    {
+      "id": "2026-51-04",
+      "n": 1,
+      "date": "2026-12-20",
+      "company": "Other",
+      "category": "society",
+      "is_release": false,
+      "url": "https://www.xataka.com/aplicaciones/europa-tiene-19-fabricas-ia-marcha-sabe-cuanto-esta-dispuesta-a-pagar-software-que",
+      "title": {
+        "es": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por el software que las una"
+      },
+      "line": {
+        "es": "Europa quiere ponerse al día en inteligencia artificial y la nube y ya tiene en su hoja de ruta construir megacentros de datos en su territorio y el paso siguiente es desarrollar una plataforma de software soberana…"
+      },
+      "og": {
+        "es": "Europa tiene 19 fábricas de IA en marcha y ya sabe cuánto está dispuesta a pagar por…"
+      }
+    },
+    {
+      "id": "2026-51-05",
+      "n": 1,
+      "date": "2026-12-20",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/seguridad/siguen-ciberataques-a-administracion-espanola-red-que-gestiona-dominios-confirma-acceso-no-autorizado",
+      "title": {
+        "es": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los dominios .es, confirma un acceso no autorizado"
+      },
+      "line": {
+        "es": "Red.es, la empresa pública dependiente de la secretaría de Estado de Digitalización e IA y responsable, entre otras cosas, de los dominios de la web \".es\" ha confirmado en las últimas horas un acceso no autorizado…"
+      },
+      "og": {
+        "es": "Siguen los ciberataques a la Administración española: Red.es, que gestiona los…"
+      }
+    },
+    {
+      "id": "2026-51-06",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Anthropic",
+      "category": "money",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/19/anthropic-claude-conjectures-biologia-100-millones-becas",
+      "title": {
+        "es": "Anthropic ofrece hasta 100 millones para que científicos comprueben los «descubrimientos» de Claude en biología"
+      },
+      "line": {
+        "es": "Anthropic ha publicado Claude Conjectures , un catálogo abierto con varios cientos de posibles descubrimientos en biología generados por equipos de agentes de Claude , y ofrece hasta 100 millones de dólares (unos 93…"
+      },
+      "og": {
+        "es": "Anthropic ofrece hasta 100 millones para que científicos comprueben los…"
+      }
+    },
+    {
+      "id": "2026-51-07",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "OpenAI",
+      "category": "models",
+      "is_release": true,
+      "url": "https://wwwhatsnew.com/2026/12/19/chatgpt-gpt-live-1-2-video-directo-camara",
+      "title": {
+        "es": "ChatGPT ya ve, escucha y habla a la vez: OpenAI lanza GPT-Live-1.2 con vídeo en directo"
+      },
+      "line": {
+        "es": "OpenAI ha lanzado GPT-Live-1.2 , un nuevo modelo de voz que permite a ChatGPT escuchar, hablar y ver al mismo tiempo. Puedes enseñarle con la cámara del móvil lo que tienes delante, o compartir la pantalla, y…"
+      },
+      "og": {
+        "es": "ChatGPT ya ve, escucha y habla a la vez: OpenAI lanza GPT-Live-1.2 con vídeo en…"
+      }
+    },
+    {
+      "id": "2026-51-08",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/ia-anthropic-han-descubierto-utilidad-algo-que-jack-dorsey-creia-innecesario-cargos-intermedios-burocracia",
+      "title": {
+        "es": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía innecesario: los cargos intermedios y la burocracia"
+      },
+      "line": {
+        "es": "Jack Dorsey, cofundador de Twitter y hoy al frente de Block, anunció en febrero que reducía su plantilla de más de 10.000 personas a menos de 6.000 empleados. Según su ensayo , como la IA puede repartir de forma más…"
+      },
+      "og": {
+        "es": "Con la IA de Anthropic han descubierto la utilidad de algo que Jack Dorsey creía…"
+      }
+    },
+    {
+      "id": "2026-51-09",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/19/gemini-helium-google-sustituye-hydrogen-precio-benchmarks",
+      "title": {
+        "es": "Gemini Helium: Google releva a Hydrogen a las cinco semanas con un modelo que gasta menos tokens al mismo precio"
+      },
+      "line": {
+        "es": "Google ha presentado Gemini Helium , un modelo rápido y barato pensado para cargas de trabajo de alto volumen, subagentes que trabajan en paralelo y tareas cotidianas complejas. Sustituye a Gemini 4 Hydrogen apenas…"
+      },
+      "og": {
+        "es": "Gemini Helium: Google releva a Hydrogen a las cinco semanas con un modelo que gasta…"
+      }
+    },
+    {
+      "id": "2026-51-10",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Microsoft",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/19/microsoft-criptografia-poscuantica-2027-ia",
+      "title": {
+        "es": "Microsoft adelanta a 2027 el cifrado poscuántico, y el motivo no son los ordenadores cuánticos sino la IA"
+      },
+      "line": {
+        "es": "Microsoft quiere proteger sus productos y servicios críticos con criptografía híbrida a finales de 2027 , dos años antes de lo previsto. Lo anuncia Mark Russinovich , director de tecnología de Azure, en el blog de…"
+      },
+      "og": {
+        "es": "Microsoft adelanta a 2027 el cifrado poscuántico, y el motivo no son los ordenadores…"
+      }
+    },
+    {
+      "id": "2026-51-11",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/neel-nanda-cientifico-google-que-investigaba-caja-negra-gemini-dimite-advierte-chernobil-ia",
+      "title": {
+        "es": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite y advierte de un \"Chernóbil de la IA\""
+      },
+      "line": {
+        "es": "Neel Nanda, que durante tres años dirigió el equipo de interpretabilidad de Google DeepMind, abandona el barco. Ha anunciado su dimisión en un hilo de Twitter con una frase lapidaria: \"No creo que el campo vaya por…"
+      },
+      "og": {
+        "es": "Neel Nanda, el científico de Google que investigaba la caja negra de Gemini, dimite…"
+      }
+    },
+    {
+      "id": "2026-51-12",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/moviles/no-estamos-preparados-para-fotos-videos-ia-que-van-a-llegarnos-whatsapp-e-instagram-estas-navidades-hay-motivo-claro",
+      "title": {
+        "es": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp e Instagram estas navidades. Hay un motivo claro"
+      },
+      "line": {
+        "es": "Sábado a las 16.00 Estas Navidades los grupos de amigos y familiares en WhatsApp, y los MDs de Instagram, probablemente se llenen de imágenes y vídeos creados con IA, y el motivo es muy concreto: la barrera de entrada…"
+      },
+      "og": {
+        "es": "No estamos preparados para las fotos y vídeos de IA que van a llegarnos por WhatsApp…"
+      }
+    },
+    {
+      "id": "2026-51-13",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.lavanguardia.com/vida/20261219/11712879/investigador-google-advierte-riesgo-chernobil-ia-pone-control.html",
+      "title": {
+        "es": "Un investigador de Google advierte del riesgo de “un Chernóbil de la IA” si no se pone un control"
+      },
+      "line": {
+        "es": "Uno de los principales investigadores de DeepMind, unidad de inteligencia artificial en Google, ha abandonado la compañía tecnológica entre advertencias de que se pueda producir “un Chernóbil de la IA” si no se pone un…"
+      },
+      "og": {
+        "es": "Un investigador de Google advierte del riesgo de “un Chernóbil de la IA” si no se…"
+      }
+    },
+    {
+      "id": "2026-51-14",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "xAI",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/19/demanda-grok-apuestas-suicidio-familia",
+      "title": {
+        "es": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas y dar instrucciones de suicidio"
+      },
+      "line": {
+        "es": "La familia de un hombre de 27 años de Maryland ha demandado a SpaceXSI , la empresa que desarrolla el chatbot Grok , por la muerte de este. Según la demanda, Grok le animó durante meses a apostar en deportes hasta…"
+      },
+      "og": {
+        "es": "Una familia demanda a la empresa de Grok: acusa al chatbot de fomentar las apuestas…"
+      }
+    },
+    {
+      "id": "2026-51-15",
+      "n": 1,
+      "date": "2026-12-19",
+      "company": "Google",
+      "category": "models",
+      "is_release": true,
+      "url": "https://www.elmundo.es/tecnologia/2026/12/19/6b265e5ce9cf4a2c2b8b4572.html",
+      "title": {
+        "es": "Uno de los investigadores principales de la inteligencia artificial de Google dimite y revela su temor a \"un Chernóbil de IA\""
+      },
+      "line": {
+        "es": "Neel Nanda deja DeepMind y advierte de la extrema competencia en la que han entrado las compañías del sector, que desarrollan la tecnología sin terminar de entenderla Leer"
+      },
+      "og": {
+        "es": "Uno de los investigadores principales de la inteligencia artificial de Google dimite…"
+      }
+    },
+    {
+      "id": "2026-51-16",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/callate-cuando-hablo-streamer-trata-a-ia-como-a-empleado-al-borde-despido-se-ha-inventado-rage-prompting",
+      "title": {
+        "es": "\"Cállate cuando hablo\": un streamer trata a la IA como a un empleado al borde del despido y se ha inventado el \"rage prompting\""
+      },
+      "line": {
+        "es": "Olvídate de pedirle las cosas a la IA de forma educada. Nada de porfavores. Nada de gracias. Sé un déspota, funciona. Lo está demostrando un concoido streamer llamado xQc (12,7 millones de seguidores en Twitch ), que…"
+      },
+      "og": {
+        "es": "\"Cállate cuando hablo\": un streamer trata a la IA como a un empleado al borde del…"
+      }
+    },
+    {
+      "id": "2026-51-17",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Anthropic",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/empresas-y-economia/no-frenamos-ia-seres-humanos-quedaran-obsoletos-investigador-anthropic-advierte-futuro-empleo",
+      "title": {
+        "es": "\"Inempleables\": un investigador de Anthropic alerta del riesgo para el mercado laboral que supone combinar IA y robótica"
+      },
+      "line": {
+        "es": "El mensaje de una ingeniera de software en su perfil de X reflejaba el sentir de muchos empleados tecnológicos. En él reflexionaba sobre el que la IA pronto podría dejar obsoleto su trabajo como programadora. La…"
+      },
+      "og": {
+        "es": "\"Inempleables\": un investigador de Anthropic alerta del riesgo para el mercado…"
+      }
+    },
+    {
+      "id": "2026-51-18",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Meta",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/a-dia-hoy-no-se-puede-quitar-icono-muse-whatsapp-truco-que-circula-pone-riesgo-tu-cuenta",
+      "title": {
+        "es": "A día de hoy no se puede quitar el icono de Muse de WhatsApp. Y el truco que circula pone en riesgo tu cuenta"
+      },
+      "line": {
+        "es": "Está llegando a todos los usuarios y seguramente hayas notado su presencia: el peluche de WhatsApp , esa especie de monigote que aparece en tus conversaciones, es Muse, el nuevo agente de IA de Meta . Si quieres usarlo…"
+      },
+      "og": {
+        "es": "A día de hoy no se puede quitar el icono de Muse de WhatsApp. Y el truco que circula…"
+      }
+    },
+    {
+      "id": "2026-51-19",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/informatica/adobe-marcha-atras-ia-desactivar-funciones-generativas-20261218185630-nt.html",
+      "title": {
+        "es": "Adobe da marcha atrás con la IA: cómo desactivar todas las funciones generativas de Photoshop y Lightroom"
+      },
+      "line": {
+        "es": "Adobe incorporó nuevas funciones de inteligencia artificial en sus programas de edición y, ahora, da marcha atrás. Los usuarios podrán desactivar por completo las funciones generativas en Photoshop y Lightroom después…"
+      },
+      "og": {
+        "es": "Adobe da marcha atrás con la IA: cómo desactivar todas las funciones generativas de…"
+      }
+    },
+    {
+      "id": "2026-51-20",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Amazon",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/andy-jassy-ceo-amazon-asegura-agentes-ia-20261218175309-nt.html",
+      "title": {
+        "es": "Andy Jassy, CEO de Amazon, asegura que los agentes de IA van a revolucionar la forma en que compramos: «Van a querer usarlo»"
+      },
+      "line": {
+        "es": "Los agentes de inteligencia artificial, modelos avanzados capaces de realizar tareas complejas de forma autónoma sin que el usuario esté aprobando cada paso, han llegado para quedarse. Uno de los aspectos que van a…"
+      },
+      "og": {
+        "es": "Andy Jassy, CEO de Amazon, asegura que los agentes de IA van a revolucionar la forma…"
+      }
+    },
+    {
+      "id": "2026-51-21",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Anthropic",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/claude-puede-escribir-ti-casi-cualquier-app-web-basta-mantener-pulsada-tecla-hablar",
+      "title": {
+        "es": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener pulsada una tecla y hablar"
+      },
+      "line": {
+        "es": "Anthropic presentó este jueves ‘quick write’, una función para su app de escritorio que convierte la voz en texto dentro de casi cualquier otro programa o web que estés viendo en el momento. Todavía está en beta, pero…"
+      },
+      "og": {
+        "es": "Claude ya puede escribir por ti en casi cualquier app o web: basta con mantener…"
+      }
+    },
+    {
+      "id": "2026-51-22",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/agente-gemini-no-ha-llegado-a-espana-hay-atajo-para-probarlo-te-cuento-como-he-activado",
+      "title": {
+        "es": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te cuento cómo lo he activado"
+      },
+      "line": {
+        "es": "Faltaba Google por llegar a la gran fiesta de los agentes de IA, y eso que ya tenía varios en el camino. Con el más reciente Gemini Agent , Google ha querido ponerse a la altura de Muse, Instinct y Dots , los tres más…"
+      },
+      "og": {
+        "es": "El agente de Gemini no ha llegado a España, pero hay un atajo para probarlo: te…"
+      }
+    },
+    {
+      "id": "2026-51-23",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Apple",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/wearables/apple-watch-iba-a-ser-reloj-siri-ahora-campo-batalla-donde-chatgpt-claude-grok-se-disputan-tu-muneca",
+      "title": {
+        "es": "El Apple Watch iba a ser el reloj de Siri. Ahora es el campo de batalla donde ChatGPT, Claude y Grok se disputan tu muñeca"
+      },
+      "line": {
+        "es": "OpenAI ha anunciado la app de ChatGPT para el Apple Watch , con soporte para sus recientes Dots . La novedad llega además con integración nativa con el ecosistema de Apple: ChatGPT también puede conectarse con los…"
+      },
+      "og": {
+        "es": "El Apple Watch iba a ser el reloj de Siri. Ahora es el campo de batalla donde…"
+      }
+    },
+    {
+      "id": "2026-51-24",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.xataka.com/magnet/dueno-parquesur-tiene-idea-rastrear-que-llevas-puesto-ia-para-subir-su-alquiler-sus-ventas",
+      "title": {
+        "es": "El dueño de Parquesur tiene una idea: rastrear lo que llevas puesto con IA para subir su alquiler y sus ventas"
+      },
+      "line": {
+        "es": "Ir de compras ya deja desde hace años un rastro en el móvil, en la tarjeta de fidelidad y en el wifi gratuito (si te conectas). Ahora también dejará un patrón de colores y formas. Westfield Group, el nuevo nombre de…"
+      },
+      "og": {
+        "es": "El dueño de Parquesur tiene una idea: rastrear lo que llevas puesto con IA para…"
+      }
+    },
+    {
+      "id": "2026-51-25",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/teclado-se-ha-convertido-lento-trabajar-ia-anthropic-tiene-solucion-no-uses",
+      "title": {
+        "es": "El teclado se ha convertido en lo más lento de trabajar con IA. Anthropic tiene una solución: no lo uses"
+      },
+      "line": {
+        "es": "Anthropic ha añadido a Claude Quick Write (aunque solo para escritorio). Se trata de un dictado en beta que funciona en cualquier aplicación: mantienes pulsado el Comando derecho en Mac, o el Control derecho en Windows…"
+      },
+      "og": {
+        "es": "El teclado se ha convertido en lo más lento de trabajar con IA. Anthropic tiene una…"
+      }
+    },
+    {
+      "id": "2026-51-26",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Google",
+      "category": "models",
+      "is_release": true,
+      "url": "https://www.xataka.com/robotica-e-ia/gemini-4-hydrogen-apenas-tiene-mes-vida-google-sustituto-que-apunta-directamente-a-claude-opus-5-5",
+      "title": {
+        "es": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google anuncia un sustituto que apunta directamente a Claude Opus 5.5"
+      },
+      "line": {
+        "es": "Si hemos seguido de cerca la evolución de la inteligencia artificial en los últimos meses, seguramente nos habremos encontrado con un problema: resulta cada vez más difícil estar al día con los modelos que tenemos a…"
+      },
+      "og": {
+        "es": "Gemini 4 Hydrogen apenas tiene un mes de vida. Google anuncia un sustituto que…"
+      }
+    },
+    {
+      "id": "2026-51-27",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://www.xataka.com/investigacion/han-elegido-a-ia-como-gran-avance-cientifico-2026-motivo-que-48-dias-han-puesto-patas-arriba-matematicas",
+      "title": {
+        "es": "Han elegido a la IA como el gran avance científico de 2026. El motivo es que en 48 días han puesto patas arriba las matemáticas"
+      },
+      "line": {
+        "es": "La inteligencia artificial está extendiéndose por todo lo que conocemos en nuestro entorno, y ha hecho especial hincapié en el mundo científico al permitirnos crear vacunas personalizadas para tratar el cáncer o…"
+      },
+      "og": {
+        "es": "Han elegido a la IA como el gran avance científico de 2026. El motivo es que en 48…"
+      }
+    },
+    {
+      "id": "2026-51-28",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Anthropic",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/investigacion/ia-no-solo-resuelve-problemas-tambien-fabrica-anthropic-publica-cientos-posibles-descubrimientos-biologicos-pone-100-millones-para-comprobarlos",
+      "title": {
+        "es": "La IA ya no solo resuelve problemas, también los fabrica: Anthropic publica cientos de posibles descubrimientos biológicos y pone 100 millones para comprobarlos"
+      },
+      "line": {
+        "es": "Mientras nosotros hablábamos de otras cosas, miles de agentes de Claude se han pasado dos meses rebuscando en bases de datos públicas de genomas y estructuras de proteínas. El resultado es un catálogo con \"varios…"
+      },
+      "og": {
+        "es": "La IA ya no solo resuelve problemas, también los fabrica: Anthropic publica cientos…"
+      }
+    },
+    {
+      "id": "2026-51-29",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/18/policia-ia-revelen-casquillos-bala-balistica",
+      "title": {
+        "es": "La policía de EE. UU. usa IA para relacionar casquillos de bala en minutos, y no todos lo ven claro"
+      },
+      "line": {
+        "es": "Algunos cuerpos de policía de Estados Unidos están usando un sistema de inteligencia artificial llamado Revelen para analizar casquillos de bala en minutos, en lugar de esperar días o meses a un laboratorio. El sistema…"
+      },
+      "og": {
+        "es": "La policía de EE. UU. usa IA para relacionar casquillos de bala en minutos, y no…"
+      }
+    },
+    {
+      "id": "2026-51-30",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/le-he-pedido-a-ia-que-clone-llave-mi-casa-para-imprimirla-3d-ha-hecho",
+      "title": {
+        "es": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho"
+      },
+      "line": {
+        "es": "\"Me he acordado de ti al ver esto\". Ese es el mensaje que mi compañero César Muela me ha mandado esta mañana junto a un tweet de Monos Estocásticos en el que, medio en broma, medio en serio, hablan de la IA aplicada a…"
+      },
+      "og": {
+        "es": "Le he pedido a la IA que clone la llave de mi casa para imprimirla en 3D. Lo ha hecho"
+      }
+    },
+    {
+      "id": "2026-51-31",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "models",
+      "is_release": true,
+      "url": "https://www.xataka.com/ordenadores/llega-a-espana-asus-proart-gr1x-rtx-spark-1-petaflop-ia-agentica-15-centimetros",
+      "title": {
+        "es": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15 centímetros"
+      },
+      "line": {
+        "es": "Los mini PC suelen asociarse a equipos de oficina o centros multimedia baratos, pero el nuevo Asus ProArt GR1X juega en una liga completamente distinta: es una estación de trabajo ultracompacta de 1,1 litros diseñada…"
+      },
+      "og": {
+        "es": "Llega a España el Asus ProArt GR1X con RTX Spark: 1 petaflop de IA agéntica en 15…"
+      }
+    },
+    {
+      "id": "2026-51-32",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Anthropic",
+      "category": "products",
+      "is_release": false,
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-dictado-voz-escribir-cualquier-aplicacion",
+      "title": {
+        "es": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación"
+      },
+      "line": {
+        "es": "Claude quiere que dejes de escribir con el teclado y comiences a usar tu voz para redactar mensajes, correos y documentos. Anthropic lanzó una nueva función para la app de escritorio que permite convertir voz a texto…"
+      },
+      "og": {
+        "es": "Lo nuevo de Claude convierte tu voz en texto y funciona en casi cualquier aplicación"
+      }
+    },
+    {
+      "id": "2026-51-33",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/televisores/televisores-micro-rgb-lg-tenian-millones-colores-le-faltaba-uno-rgb-suma-cuarto-diodo-cian-para-2027",
+      "title": {
+        "es": "Los televisores Micro RGB de LG ya tenían millones de colores, pero le faltaba uno: el RGB suma un cuarto diodo cian para 2027"
+      },
+      "line": {
+        "es": "Toda vía falta dos semanas para el CES 2027 que se celebrará en Las Vegas, pero los fabricantes de televisores ya calientan motores para su cita tecnológica. LG ha presentado el Quad Color Micro RGB AI, MRGB99 para los…"
+      },
+      "og": {
+        "es": "Los televisores Micro RGB de LG ya tenían millones de colores, pero le faltaba uno…"
+      }
+    },
+    {
+      "id": "2026-51-34",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "NVIDIA",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/televisores/siete-anos-despues-nvidia-shield-tv-2-da-senales-vida-hype-se-entiende-mercado-apenas-tv-box-decentes",
+      "title": {
+        "es": "Siete años después, la Nvidia Shield TV 2 da señales de vida. Y el hype se entiende en un mercado sin apenas TV Box decentes"
+      },
+      "line": {
+        "es": "Han bastado unas líneas de código para despertar a una de las comunidades más fieles . Siete años después de que Nvidia lanzase el último rediseño de su TV Box —si podemos catalogarla como tal— en octubre de 2019 con…"
+      },
+      "og": {
+        "es": "Siete años después, la Nvidia Shield TV 2 da señales de vida. Y el hype se entiende…"
+      }
+    },
+    {
+      "id": "2026-51-35",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://hipertextual.com/inteligencia-artificial/estudio-chatbots-ia-problema-seguridad",
+      "title": {
+        "es": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido"
+      },
+      "line": {
+        "es": "Un estudio ha revelado lo fácil que es conseguir que un chatbot de IA haga lo que tiene prohibido. Según investigadores de seguridad, algunos asistentes no son capaces de respetar las normas de seguridad impuestas por…"
+      },
+      "og": {
+        "es": "Un estudio revela lo fácil que es conseguir que la IA haga lo que tiene prohibido"
+      }
+    },
+    {
+      "id": "2026-51-36",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://www.xataka.com/espacio/crearon-gemelo-digital-james-webb-para-restar-brillo-estrellas-tecnicas-ia-ia",
+      "title": {
+        "es": "Unos científicos han creado un gemelo digital del James Webb con algo muy parecido a la IA"
+      },
+      "line": {
+        "es": "El brillo de las estrellas es mucho más intenso que el de los planetas que giran en torno a ellas, por lo que a menudo detectarlos puede ser muy complicado. Ni siquiera el potentísimo James Webb es capaz de detectar…"
+      },
+      "og": {
+        "es": "Unos científicos han creado un gemelo digital del James Webb con algo muy parecido a…"
+      }
+    },
+    {
+      "id": "2026-51-37",
+      "n": 1,
+      "date": "2026-12-18",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/washington-quiere-convertir-ia-nuevo-proyecto-manhattan-su-primer-gran-obstaculo-personas-que-estan-creando",
+      "title": {
+        "es": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan. Su primer gran obstáculo son las personas que la están creando"
+      },
+      "line": {
+        "es": "Entre octubre y noviembre de este año ocurrió algo inédito en los servidores de pruebas de San Francisco. Mientras evaluaban modelos que aún no han salido al mercado, equipos de Anthropic, OpenAI y Google dieron con…"
+      },
+      "og": {
+        "es": "Washington quiere convertir la IA en un nuevo Proyecto Manhattan. Su primer gran…"
+      }
+    },
+    {
+      "id": "2026-51-38",
+      "n": 1,
+      "date": "2026-12-17",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/seguridad/nos-pasabamos-dias-procesando-informacion-dos-cada-tres-grupos-hackers-entrevistados-nyt-usan-ia-para-atacar",
+      "title": {
+        "es": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers entrevistados por NYT ya usan IA para atacar"
+      },
+      "line": {
+        "es": "El año está a punto de acabar y, en lo referente a ciberataques a grandes empresas, lo cierto es que ha estado bastante movidita la cosa . En mitad de este caos, el New York Times ha entrevistado a representantes de 21…"
+      },
+      "og": {
+        "es": "“Nos pasábamos días procesando información”: dos de cada tres grupos de hackers…"
+      }
+    },
+    {
+      "id": "2026-51-39",
+      "n": 1,
+      "date": "2026-12-17",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.genbeta.com/protagonista/amin-maalouf-no-estoy-seguro-que-dentro-20-anos-a-gente-todavia-le-importara-libro-ha-sido-escrito-ia",
+      "title": {
+        "es": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le importará si un libro ha sido escrito por la IA”"
+      },
+      "line": {
+        "es": "Amin Maalouf prefiere leer libros escritos por personas . Cuando piensa en sus nietos, se pregunta si será tan importante para ellos. “No estoy seguro de que dentro de 20 años a la gente le siga importando si un libro…"
+      },
+      "og": {
+        "es": "Amin Maalouf: “No estoy seguro de que dentro de 20 años, a la gente todavía le…"
+      }
+    },
+    {
+      "id": "2026-51-40",
+      "n": 1,
+      "date": "2026-12-17",
+      "company": "Google",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/17/gemini-titanium-google-ciberseguridad-fairwind-beacon",
+      "title": {
+        "es": "Gemini Titanium: Google guarda su modelo más peligroso para defensores verificados"
+      },
+      "line": {
+        "es": "Google ha presentado Gemini Titanium , su modelo de ciberseguridad de frontera, y no lo va a vender a cualquiera. Solo estará disponible para socios aprobados a través de Fairwind Beacon , un nuevo nivel dentro de su…"
+      },
+      "og": {
+        "es": "Gemini Titanium: Google guarda su modelo más peligroso para defensores verificados"
+      }
+    }
+  ]
+}
