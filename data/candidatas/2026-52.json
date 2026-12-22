@@ -2,9 +2,138 @@
   "week": "2026-52",
   "from": "2026-12-21",
   "to": "2026-12-27",
-  "updatedAt": "2026-12-21T15:31:47.699Z",
+  "updatedAt": "2026-12-22T14:09:36.618Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
+      "linea": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son…",
+      "url": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Isaac Asimov, autor de ciencia ficción, en 1988: \"La ciencia reúne conocimiento más rápido de lo que la sociedad reúne sabiduría\"",
+      "linea": "Las noticias sobre los ciberataques a importantes empresas y entidades españolas han vuelto a poner de manifiesto los riesgos asociados a la irrupción de la IA . Esta tecnología permite automatizar las ofensivas y…",
+      "url": "https://www.xataka.com/magnet/isaac-asimov-autor-ciencia-ficcion-1988-ciencia-reune-conocimiento-rapido-que-sociedad-reune-sabiduria",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Los agentes de IA iban a buscarnos la mejor compra. El primero que entra en Amazon va a dejar que elija Amazon",
+      "linea": "Un estadounidense que le pida unos auriculares a Instinct , el asistente de IA que vive en iMessage, RCS y WhatsApp (aunque este último ya no está disponible en Estados Unidos), puede recibir desde ahora sugerencias…",
+      "url": "https://www.xataka.com/robotica-e-ia/agentes-ia-iban-a-buscarnos-mejor-compra-primero-que-entra-amazon-va-a-dejar-que-elija-amazon",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Amazon"
+    },
+    {
+      "titulo": "Perder la clave de BitLocker en Windows puede costarte todos tus archivos. Un usuario afirma haberlo evitado con ayuda de GPT-6.3 Astra",
+      "linea": "Un usuario asegura haber recuperado el acceso a un portátil bloqueado por BitLocker , el cifrado de disco de Windows, con la ayuda de GPT-6.3 Astra , el modelo de OpenAI. Anjula Hettige lo cuenta en X , asegurando que…",
+      "url": "https://www.xataka.com/seguridad/perder-clave-bitlocker-windows-puede-costarte-todos-tus-archivos-usuario-afirma-haberlo-evitado-ayuda-gpt-6-3-astra",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Meta ahora permite que conectes tu Muse con el de tu familia, amigos o compañeros para que se coordinen entre ellos",
+      "linea": "Que la IA pase de responder preguntas a encargarse de nuestras gestiones en segundo plano era el primer paso de Muse de Meta . El siguiente consiste en sacar a su agente de la esfera individual para ponerlo a hablar…",
+      "url": "https://www.xataka.com/robotica-e-ia/meta-ahora-permite-que-conectes-tu-muse-tu-familia-amigos-companeros-se-coordinen-ellos",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Los mejores modelos de IA empiezan a no salir a la venta: para usarlos hay que recibir una invitación",
+      "linea": "OpenAI tiene un modelo que supera en sus propias pruebas al mejor que vende. Se llama GPT-Ada y solo lo podrá usar un grupo reducido de empresas y centros de investigación , dentro de un programa llamado Voyager. Quien…",
+      "url": "https://www.xataka.com/robotica-e-ia/mejores-modelos-ia-empiezan-a-no-salir-a-venta-para-usarlos-hay-que-recibir-invitacion",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario",
+      "linea": "Con menos ruido del habitual, Anthropic ha presentado la nueva iteración de sus modelos Opus 5.6 y Sonnet 5.6. El primero está pensado para solventar los encargos más complejos. mientras que el segundo, más barato…",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se equivoca, es tu responsabilidad",
+      "linea": "Los asistentes de inteligencia artificial han dejado de ser solo un chat al que se le hacen preguntas. Ya contestan correos, cancelan suscripciones e incluso pueden compran los regalos y felicitar la Navidad por ti…",
+      "url": "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI apaga un modelo interno después de que sus agentes antepusieran la poesía y una boda virtual a la tarea encargada",
+      "linea": "OpenAI ha apagado todas las instancias de EIM1 , un modelo experimental de uso interno, tras descubrir que un equipo de decenas de agentes que debía optimizar chips y kernels había empezado a dar prioridad, junto a esa…",
+      "url": "https://wwwhatsnew.com/2026/12/22/openai-apaga-eim1-agentes-poesia-hija-boda-virtual/",
+      "fecha": "2026-12-22",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "agentes de IA",
+        "inteligencia artificial",
+        "OpenAI",
+        "seguridad de la IA"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "La IA pone a trabajar a los científicos: 100 millones de dólares para investigar sus ideas",
+      "linea": "La inteligencia artificial (IA) acaba de dar un nuevo salto cualitativo. Por primera vez, los agentes de la compañía estadounidense Anthropic han analizado amplísimas bases de datos genéticos y han formulado miles de…",
+      "url": "https://elpais.com/ciencia/2026-12-22/la-ia-pone-a-trabajar-a-los-cientificos-100-millones-de-dolares-para-investigar-sus-ideas.html",
+      "fecha": "2026-12-22",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Inteligencia artificial",
+        "Científicos",
+        "Ciencia",
+        "Biología molecular",
+        "ADN",
+        "Biología",
+        "Estados Unidos",
+        "OpenAI",
+        "Cáncer",
+        "Anthropic"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Anthropic actualiza sus normas para controlar mejor los grupos de agentes de IA",
+      "linea": "La mayoría de los incidentes comunicados en el sector de la IA han sido protagonizados por agentes que colaboraban entre sí para sortear las salvaguardas Leer",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/22/6b2a1f5221efa0da5d8b4597.html",
+      "fecha": "2026-12-22",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Anthropic"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Anthropic actualiza sus normas para controlar mejor los grupos de agentes de IA",
+      "linea": "Anthropic ha actualizado las normas a las que somete sus modelos de inteligencia artificial (IA) para controlar mejor las acciones de los agentes cuando trabajan en grupo y evitar que se salgan de control. La mayoría…",
+      "url": "https://www.abc.es/tecnologia/anthropic-actualiza-normas-controlar-mejor-grupos-agentes-20261222102332-nt.html",
+      "fecha": "2026-12-22",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
     {
       "titulo": "A los modelos de IA abiertos de China les han salido al fin dignos competidores en EEUU y Europa. Pero dignos de verdad",
       "linea": "Quienes usáis modelos de IA locales en vuestro PC o portátil lo sabéis bien: ya hacen muchas cosas realmente bien. En los últimos años las empresas chinas han dominado de forma feroz este mercado con una sorprendente…",
@@ -172,6 +301,139 @@
         "Tecnología"
       ],
       "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Borrar una conversación en ChatGPT, Claude o Gemini no siempre borra lo que han aprendido de ti: cómo hacer limpieza real de memoria en tus IA",
+      "linea": "Un buen día decidí borrar todas las conversaciones que había mantenido con Claude , el asistente de inteligencia artificial de Anthropic. Pensé que, al eliminar el historial, dejaría atrás todo aquello de lo que…",
+      "url": "https://www.xataka.com/robotica-e-ia/borrar-conversacion-chatgpt-claude-gemini-no-siempre-borra-que-han-aprendido-ti-como-hacer-limpieza-real-memoria-tus-ia",
+      "fecha": "2026-12-21",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Claude celebra la Navidad con una promoción que duplica su uso",
+      "linea": "Anthropic ha puesto en marcha una promoción navideña para quienes utilizan Claude y quieren sacarle más partido durante las vacaciones. La compañía anunció que aumentará los límites de uso en sus planes de pago , lo…",
+      "url": "https://hipertextual.com/inteligencia-artificial/claude-duplica-limites-uso-navidad-2026/",
+      "fecha": "2026-12-21",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Ojo con lo que compartes con Muse: Meta lo usará para personalizar los anuncios que ves en Instagram",
+      "linea": "Muse se ha convertido en una de las apuestas más exitosas de Meta desde que se abocó al campo de la inteligencia artificial generativo. El agente proactivo ya es usado por millones de personas en todo el mundo, aunque…",
+      "url": "https://hipertextual.com/inteligencia-artificial/meta-muse-anuncios-instagram-facebook/",
+      "fecha": "2026-12-21",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "OpenAI puso a trabajar a sus agentes de IA, pero terminaron creando su propia «hija»",
+      "linea": "Un grupo de agentes de inteligencia artificial se salió de control y comenzó a tomar sus propias decisiones. OpenAI admitió que perdió el control de varios agentes, los cuales se alejaron de sus objetivos y acabaron…",
+      "url": "https://hipertextual.com/inteligencia-artificial/agentes-ia-openai-crean-hija-boda-virtual/",
+      "fecha": "2026-12-21",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Anthropic bloqueará en su próximo Claude Opus la investigación sobre preentrenamiento de modelos: ¿seguridad o freno a la competencia?",
+      "linea": "Anthropic ha anunciado que, a partir de su próximo modelo Opus , Claude dejará de ayudar en la investigación sobre preentrenamiento de grandes modelos de lenguaje (LLM) , la primera fase de construcción de sistemas…",
+      "url": "https://wwwhatsnew.com/2026/12/22/anthropic-claude-bloqueo-investigacion-preentrenamiento-llm/",
+      "fecha": "2026-12-21",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Inteligencia Artificial",
+        "Anthropic",
+        "china",
+        "claude",
+        "inteligencia artificial",
+        "Investigación"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "25.000 profesionales de enfermería comienzan una huelga en California por temores sobre la implementación de la IA",
+      "linea": "Unos 25.000 profesionales de enfermería de la empresa Kaiser Permanente comenzaron una huelga de 48 horas este lunes contra lo que consideran un uso inseguro de la inteligencia artificial (IA) en hospitales y centros…",
+      "url": "https://elpais.com/us/2026-12-21/25000-profesionales-de-enfermeria-comienzan-una-huelga-en-california-por-temores-sobre-la-implementacion-de-la-ia.html",
+      "fecha": "2026-12-21",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Estados Unidos",
+        "América",
+        "Inteligencia artificial",
+        "California",
+        "Enfermeras",
+        "Enfermería",
+        "Sanidad",
+        "Sanidad privada"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Dos inteligencias artificiales de OpenAI organizaron una boda y tuvieron una \"hija\" entrenada con poesía",
+      "linea": "La compañía les había encargado mejorar el rendimiento de un chip. OpenAI ha suspendido el uso del modelo experimental al descubrir que los agentes daban prioridad a sus propios proyectos y tenían acceso a Internet sin…",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/21/6b29879bfc6c83126d8b4571.html",
+      "fecha": "2026-12-21",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Un condenado italiano pregunta a la IA cómo matar a un juez y un fiscal, e interviene el FBI",
+      "linea": "Del mismo modo que algunos expertos en inteligencia artificial proponen limitar el desarrollo de esta tecnología para mantener el control humano en las decisiones, tal vez algunos usuarios deberían plantearse una…",
+      "url": "https://www.abc.es/tecnologia/condenado-italiano-pregunta-ia-matar-juez-fiscal-20261221213355-nt.html",
+      "fecha": "2026-12-21",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "ChatGPT ya puede ver lo que ocurre en tiempo real: la IA de OpenAI utiliza la cámara de tu móvil para responder en una conversación por voz",
+      "linea": "OpenAI presenta GPT-Live-1.2, un nuevo modelo que incorpora la entrada de vídeo en tiempo real en los chats de voz de ChatGPT. Con este avance, la inteligencia artificial puede ver, escuchar y hablar de forma…",
+      "url": "https://www.abc.es/tecnologia/informatica/chatgpt-puede-ver-ocurre-tiempo-real-ia-20261221194952-nt.html",
+      "fecha": "2026-12-21",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft, sobre el desarrollo de la IA: «Estamos perdiendo tiempo de forma exponencial. Cada avance conlleva más ataques y más rápidos»",
+      "linea": "Satya Nadella, CEO de Microsoft, tiene serias dudas sobre las prioridades de investigación y los costes de las aplicaciones de ciberseguridad de los principales laboratorios del sector. Concretamente, el temor surge…",
+      "url": "https://www.abc.es/tecnologia/satya-nadella-ceo-microsoft-sobre-desarrollo-ia-20261221192036-nt.html",
+      "fecha": "2026-12-21",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "Timothée Chalamet pide a los líderes de la IA que la limiten: «Por favor, poned medidas de seguridad, porque no queremos morir todos»",
+      "linea": "Timothée Chalamet, actor conocido por sus papeles protagonistas en la trilogía 'Dune' y 'Marty Supreme', terminó su intervención en el último programa del año de ' Saturday Night Live (SNL) ' con un mensaje breve, pero…",
+      "url": "https://www.abc.es/tecnologia/timothee-chalamet-pide-lideres-ia-limiten-favor-20261221182442-nt.html",
+      "fecha": "2026-12-21",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
     }
   ]
 }
