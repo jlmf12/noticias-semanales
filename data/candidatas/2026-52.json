@@ -2,9 +2,70 @@
   "week": "2026-52",
   "from": "2026-12-21",
   "to": "2026-12-27",
-  "updatedAt": "2026-12-22T14:09:36.618Z",
+  "updatedAt": "2026-12-23T13:54:28.750Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
+      "linea": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los chips más avanzados…",
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+      "fecha": "2026-12-23",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Mistral"
+    },
+    {
+      "titulo": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes",
+      "linea": "Meta presentó el lunes 21 de diciembre Muse Network , una función que conecta tu agente de IA Muse con los de personas de tu confianza para que se coordinen entre ellos: comparan calendarios, se pasan información y…",
+      "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad/",
+      "fecha": "2026-12-23",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "agentes de IA",
+        "inteligencia artificial",
+        "meta",
+        "Muse",
+        "Privacidad",
+        "whatsapp"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "OpenAI presenta GPT-6.2 Cyber, un modelo que encuentra fallos de seguridad y los parchea incluso sin tener el código fuente",
+      "linea": "OpenAI presentó el lunes 21 de diciembre GPT-6.2 Cyber , un modelo de ciberseguridad que busca vulnerabilidades explotables, escribe los parches y después intenta saltarse sus propios arreglos. Su rasgo distintivo es…",
+      "url": "https://wwwhatsnew.com/2026/12/23/openai-gpt-6-2-cyber-parchea-binarios-sin-codigo-fuente-daybreak/",
+      "fecha": "2026-12-23",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "ciberseguridad",
+        "inteligencia artificial",
+        "OpenAI",
+        "vulnerabilidades"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Una auditoría revela que los agentes de IA de Anthropic son capaces de eludir la supervisión humana",
+      "linea": "METR pone en duda que la compañía pueda detectar si uno de sus agentes pone en marcha otro que escape a su control. De los 861 intentos que simularon los investigadores, sólo un 2% llegó a ojos de un supervisor humano…",
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/23/6b2b2f6621efa0a01a8b456d.html",
+      "fecha": "2026-12-23",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "La IA de Anthropic era la más segura, un estudio demuestra que es más mentirosa y tramposa de lo que se creía",
+      "linea": "A pesar de los avances, la inteligencia artificial generativa sigue lejos de ser perfecta. Y los agentes de IA, con capacidad para operar de forma casi autónoma, no son un excepción. Si los desarrolladores cometen un…",
+      "url": "https://www.abc.es/tecnologia/ia-anthropic-era-segura-estudio-demuestra-mentirosa-20261223134946-nt.html",
+      "fecha": "2026-12-23",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
     {
       "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
       "linea": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son…",
@@ -131,6 +192,126 @@
       "fuente": "ABC Tecnología",
       "categorias": [
         "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Me aterra que la IA haya empezado a “enshitificarse”",
+      "linea": "Cuando Anthropic lanzó Claude Opus 5.5 , me flipó muy fuerte. Hacía cosas impresionantes a una velocidad relativamente alta para ser un modelo que piensa tanto, sobre todo comparado con Opus 4.8, cuya verborrea no…",
+      "url": "https://www.xataka.com/opinion/me-aterra-que-ia-haya-empezado-a-enshitificarse",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel",
+      "linea": "Un gigante chino que necesite hoy potencia para IA no mira solo hacia Nvidia , está claro. Pues bien, ByteDance, Alibaba y Tencent habrían comprometido la compra de más de dos millones de chips Crescent Island de…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+      "fecha": "2026-12-22",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Google reconoce que su IA está cambiando internet para mal",
+      "linea": "Google reconoció que los buscadores con IA están perjudicando el tráfico de la web . El gigante tecnológico dijo que cada vez menos usuarios hacen clic en los enlaces originales cuando un buscador con IA les ofrece la…",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web/",
+      "fecha": "2026-12-22",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Motorola prepara un dispositivo que parece un colgante, pero esconde una cámara y mucha IA",
+      "linea": "Motorola está trabajando en su propio AI Pin, un dispositivo que se lleva en la ropa y que utiliza una cámara para interpretar lo que ocurre a nuestro alrededor. El fabricante ha decidido entrar a la carrera de los…",
+      "url": "https://hipertextual.com/inteligencia-artificial/moto-ai-pin-filtracion-camara-4k-inteligencia-artificial/",
+      "fecha": "2026-12-22",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro",
+      "linea": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA . Investigadores de la Universidad de California en Santa Cruz desarrollaron una técnica que permite ejecutar un…",
+      "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro/",
+      "fecha": "2026-12-22",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial",
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "GPT-Ada ayuda a físicos a avanzar en dos problemas abiertos desde hace décadas: qué hay demostrado y qué no",
+      "linea": "OpenAI anunció el 21 de diciembre que GPT-Ada , el primer modelo de su programa Voyager, ha ayudado a varios físicos a avanzar en dos problemas que llevan décadas abiertos: construir, dentro de la teoría M, un modelo…",
+      "url": "https://wwwhatsnew.com/2026/12/23/gpt-ada-fisica-teoria-m-modelo-estandar-red-preprints/",
+      "fecha": "2026-12-22",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "ChatGPT",
+        "ciencia",
+        "fí­sica",
+        "inteligencia artificial",
+        "OpenAI"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "El Congreso de EE. UU. aprueba sin votos en contra nuevos controles a la exportación de chips de IA, con China y Nvidia en el centro",
+      "linea": "El Congreso de Estados Unidos ha aprobado sin un solo voto en contra un paquete legislativo que endurece los controles sobre la exportación de chips avanzados de inteligencia artificial y de la maquinaria necesaria…",
+      "url": "https://wwwhatsnew.com/2026/12/22/congreso-eeuu-controles-exportacion-chips-ia-china-nvidia/",
+      "fecha": "2026-12-22",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Hardware",
+        "china",
+        "chips",
+        "estados unidos",
+        "inteligencia artificial",
+        "nvidia"
+      ],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "OpenAI lanza Voyager y reserva GPT-Ada, su nuevo modelo, para un grupo de empresas y laboratorios elegidos",
+      "linea": "OpenAI presentó el lunes 21 de diciembre Voyager , un programa que da a un grupo reducido de empresas y organizaciones de investigación acceso a modelos que todavía no ha lanzado al público. El primero es GPT-Ada…",
+      "url": "https://wwwhatsnew.com/2026/12/22/openai-voyager-gpt-ada-acceso-empresas-seleccionadas/",
+      "fecha": "2026-12-22",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "ChatGPT",
+        "Codex",
+        "inteligencia artificial",
+        "OpenAI"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Jensen Huang, CEO de Nvidia, sobre el dominio tecnológico: «Queremos que la infraestructura y chips de IA de EE. UU. representen el 90 % del total global»",
+      "linea": "Jensen Huang recuperó su lugar como CEO de Nvidia después de que le destituyeran por escándalos personales y ahora reaparece públicamente tras un periodo de organización corporativa para trazar el nuevo rumbo…",
+      "url": "https://www.abc.es/tecnologia/jensen-huang-ceo-nvidia-sobre-dominio-tecnologico-20261222200322-nt.html",
+      "fecha": "2026-12-22",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Anthropic estrena Claude Opus 5.6 y Sonnet 5.6, dos modelos de IA más capaces para programar, analizar y crear en 3D",
+      "linea": "Anthropic presenta Claude Opus 5.6 y Claude Sonnet 5.6, la nueva generación de sus modelos de inteligencia artificial que mejora la capacidad de razonamiento, la resolución de tareas de programación complejas y la…",
+      "url": "https://www.abc.es/tecnologia/informatica/anthropic-estrena-claude-opus-sonnet-dos-modelos-20261222191044-nt.html",
+      "fecha": "2026-12-22",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
       ],
       "empresa": "Anthropic"
     },
