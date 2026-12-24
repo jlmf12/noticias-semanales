@@ -2,9 +2,60 @@
   "week": "2026-52",
   "from": "2026-12-21",
   "to": "2026-12-27",
-  "updatedAt": "2026-12-23T13:54:28.750Z",
+  "updatedAt": "2026-12-24T13:58:10.090Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
+      "linea": "Jensen Huang lleva más de tres décadas al frente de Nvidia. Durante todo ese tiempo, el directivo ha evitado hablar de quién ocuparía su puesto si algún día debía soltar el timón de la compañía que fundó. Su argumento…",
+      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
+      "fecha": "2026-12-24",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”",
+      "linea": "Carlos Fernández Granda estudió Telecomunicaciones en la Politécnica de Madrid con apuntes mecanografiados y los libros en inglés que le traía su padre. Hoy es profesor e investigador en matemáticas en una de las…",
+      "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
+      "fecha": "2026-12-24",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Inteligencia artificial",
+        "Universidad",
+        "Educación",
+        "Ciencia",
+        "Tecnología",
+        "Google",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad",
+      "linea": "Estos dispositivos tienen una cámara, micrófonos y un asistente de IA, y permiten hacer fotografías, grabar vídeos, escuchar música o hacer llamadas sin necesidad de utilizar un teléfono móvil Leer",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/24/6b2d0ba4e9cf4a85558b457d.html",
+      "fecha": "2026-12-24",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Meta",
+        "Países Bajos"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Tres volteretas en un solo salto: la impresionante acrobacia de un robot chino",
+      "linea": "La compañía tecnológica china EngineAI ha dado un nuevo paso en el desarrollo de la robótica humanoide. Su modelo T800 ha conseguido completar tres rotaciones de 360 grados en un solo salto, realizando volteretas tanto…",
+      "url": "https://www.lavanguardia.com/tecnologia/20261224/11716057/tres-volteretas-salto-impresionante-acrobacia-robot-chino.html",
+      "fecha": "2026-12-24",
+      "fuente": "La Vanguardia Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML",
       "linea": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los chips más avanzados…",
@@ -65,6 +116,88 @@
         "Tecnología"
       ],
       "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer",
+      "linea": "Abrir el correo electrónico en España desde este mes de diciembre se ha convertido en un deporte de riesgo. En cuestión de días hemos encadenado avisos de seguridad en Redsys (con unas 500.000 tarjetas potencialmente…",
+      "url": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
+      "fecha": "2026-12-23",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina",
+      "linea": "Los agentes internos de Anthropic podrían haber saboteado su propia supervisión sin que nadie los pillara . O al menos eso cree factible METR, una organización que evalúa los riesgos de la IA y que fue escogida por…",
+      "url": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
+      "fecha": "2026-12-23",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo",
+      "linea": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA . Un fallo detectado en la aplicación oficial provoca que Windows destine múltiples recursos para revisar…",
+      "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows/",
+      "fecha": "2026-12-23",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Software"
+      ],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos",
+      "linea": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para…",
+      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr/",
+      "fecha": "2026-12-23",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”",
+      "linea": "Anthropic ha abierto sus modelos internos a Metr, una de las organizaciones de referencia en la evaluación de los peligros de la IA más avanzada, que también ha examinado modelos de OpenAI. Sus investigadores pasaron…",
+      "url": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
+      "fecha": "2026-12-23",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Anthropic",
+        "Inteligencia artificial",
+        "Tecnología",
+        "OpenAI",
+        "Internet",
+        "Ataques informáticos",
+        "Grandes tecnológicas",
+        "Dario Amodei",
+        "ChatGPT",
+        "Mythos"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Más de la mitad de los españoles ya usa la IA de forma regular",
+      "linea": "La mayoría de los españoles ya usan herramientas de inteligencia artificial generativa. Según el último barómetro del CIS , correspondiente a este mes de diciembre, el 62% de los encuestados han reconocido que, en su…",
+      "url": "https://www.abc.es/tecnologia/espanoles-usa-herramientas-ia-chatgpt-20261223191051-nt.html",
+      "fecha": "2026-12-23",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Sam Altman, CEO de OpenAI, sobre los límites de la inteligencia artificial: «No le pediría consejo a la IA para decisiones importantes, una abuela es mejor opción»",
+      "linea": "La inteligencia artificial parece no tener límite, pero sus propios creadores insisten en que cuenta con unas barreras imposibles de superar. De hecho, Sam Altman, CEO de OpenAI, aseguró en una entrevista con Matthew…",
+      "url": "https://www.abc.es/tecnologia/sam-altman-ceo-openai-sobre-limites-inteligencia-20261223183525-nt.html",
+      "fecha": "2026-12-23",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "OpenAI"
     },
     {
       "titulo": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa",
