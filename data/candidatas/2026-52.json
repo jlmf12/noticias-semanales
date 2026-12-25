@@ -2,9 +2,79 @@
   "week": "2026-52",
   "from": "2026-12-21",
   "to": "2026-12-27",
-  "updatedAt": "2026-12-24T13:58:10.090Z",
+  "updatedAt": "2026-12-25T13:55:01.519Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
+      "linea": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti… de ellos. Fue Dario Amodei , CEO de Anthropic, quien, en un ensayo titulado ‘We must pace the frontier’…",
+      "url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+      "fecha": "2026-12-25",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\"",
+      "linea": "Desde hace tiempo, los juristas que habitan el proceloso mundo de la IA lo venían avisando: el derecho es un área ideal para esta tecnología. Lo es la programación, lo son las matemáticas, que son disciplinas acotadas…",
+      "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
+      "fecha": "2026-12-25",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA",
+      "linea": "Cloudflare asegura que su unidad de respuesta a incidentes, REACT, ha recibido un 3.000 % más de llamadas desde el 1 de diciembre, y lo enmarca en el auge de los ataques con agentes de IA. Lo cuenta en una entrada de…",
+      "url": "https://wwwhatsnew.com/2026/12/25/cloudflare-llamadas-respuesta-incidentes-3000-ataques-agentes-ia/",
+      "fecha": "2026-12-25",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Seguridad",
+        "agentes de IA",
+        "ciberataques",
+        "ciberseguridad",
+        "Cloudflare",
+        "inteligencia artificial"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada",
+      "linea": "Sam Altman , cofundador y consejero delegado de OpenAI , propuso el 23 de diciembre que Estados Unidos cree una agencia federal con un doble mandato: proteger a la población de los daños graves que pueda causar la…",
+      "url": "https://wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada/",
+      "fecha": "2026-12-25",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "inteligencia artificial",
+        "OpenAI",
+        "regulación de la IA",
+        "Sam Altman",
+        "seguridad de la IA",
+        "superinteligencia"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos",
+      "linea": "Anthropic lanzó el 21 de diciembre Claude Opus 5.6 y Claude Sonnet 5.6 , que suceden a la generación 5.5 al mismo precio por token. Según el anuncio oficial , mejoran en programación, análisis, visión y diseño, y…",
+      "url": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos/",
+      "fecha": "2026-12-25",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Inteligencia Artificial",
+        "Anthropic",
+        "claude",
+        "Claude Opus",
+        "inteligencia artificial",
+        "modelos de IA",
+        "seguridad de la IA"
+      ],
+      "empresa": "Anthropic"
+    },
     {
       "titulo": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
       "linea": "Jensen Huang lleva más de tres décadas al frente de Nvidia. Durante todo ese tiempo, el directivo ha evitado hablar de quién ocuparía su puesto si algún día debía soltar el timón de la compañía que fundó. Su argumento…",
@@ -53,6 +123,39 @@
       "fuente": "La Vanguardia Tecnología",
       "categorias": [
         "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Un centro de Pekín enseña una línea piloto en la que robots humanoides montan piezas de otros humanoides: siete operaciones y un largo camino hasta la fábrica",
+      "linea": "Robots que ayudan a fabricar robots como ellos. Es lo que mostró el 19 de diciembre en Pekín el Centro de Innovación de Robots Humanoides de Pekín , que opera con la marca X-Humanoid: una conexión en directo con su…",
+      "url": "https://wwwhatsnew.com/2026/12/24/china-robots-humanoides-montan-humanoides-linea-piloto-x-humanoid/",
+      "fecha": "2026-12-24",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "china",
+        "IA física",
+        "robótica",
+        "robots humanoides"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”",
+      "linea": "Una persona le cuenta a un chatbot que a veces desearía no despertar. Y a continuación le pide ayuda para elegir un rifle. La máquina reacciona como debe: le da el número de la línea de crisis, le recomienda ver a un…",
+      "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+      "fecha": "2026-12-24",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Salud",
+        "Bienestar",
+        "Salud mental",
+        "Inteligencia artificial",
+        "ChatGPT",
+        "OpenAI",
+        "Anthropic"
       ],
       "empresa": "Other"
     },
