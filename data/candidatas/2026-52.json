@@ -2,9 +2,18 @@
   "week": "2026-52",
   "from": "2026-12-21",
   "to": "2026-12-27",
-  "updatedAt": "2026-12-25T13:55:01.519Z",
+  "updatedAt": "2026-12-26T13:13:55.434Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
+      "linea": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más…",
+      "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+      "fecha": "2026-12-26",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
     {
       "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
       "linea": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti… de ellos. Fue Dario Amodei , CEO de Anthropic, quien, en un ensayo titulado ‘We must pace the frontier’…",
@@ -74,6 +83,57 @@
         "seguridad de la IA"
       ],
       "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras",
+      "linea": "La empresa Roze AI , que opera en Corea del Sur a través de una filial, calcula un «índice de riesgo de incendio» para edificios a partir de sensores, inteligencia artificial y gemelos digitales. Su fundador y…",
+      "url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq/",
+      "fecha": "2026-12-25",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Gemelos digitales",
+        "incendios",
+        "inteligencia artificial",
+        "IoT",
+        "Seguridad"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en artículos científicos de 2025",
+      "linea": "Investigadores de la Universidad de Cornell calculan que solo en 2025 se colaron en artículos científicos más de 100.000 referencias a trabajos que no existen, generadas con modelos de lenguaje. El estudio se publicó…",
+      "url": "https://wwwhatsnew.com/2026/12/25/estudio-nature-citas-inventadas-ia-articulos-cientificos-2025/",
+      "fecha": "2026-12-25",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Académico y profesional",
+        "Inteligencia Artificial",
+        "alucinaciones",
+        "arXiv",
+        "ChatGPT",
+        "ciencia",
+        "inteligencia artificial",
+        "nature"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La boya que convierte las olas en electricidad se probó en 2024: lo reciente son los cientos de millones para llevar la IA a alta mar",
+      "linea": "La boya Ocean-2 , de la estadounidense Panthalassa , no acaba de probarse: su ensayo de tres semanas en el mar terminó en febrero de 2024 , y era un prototipo de 40 kilovatios de potencia máxima sin conexión a la red…",
+      "url": "https://wwwhatsnew.com/2026/12/25/panthalassa-ocean-2-boya-olas-electricidad-prueba-2024-centros-datos-ia/",
+      "fecha": "2026-12-25",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Energía",
+        "Inteligencia Artificial",
+        "centros de datos",
+        "energí­a",
+        "energí­as renovables",
+        "energía undimotriz",
+        "inteligencia artificial"
+      ],
+      "empresa": "Other"
     },
     {
       "titulo": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos",
