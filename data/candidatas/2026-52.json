@@ -2,9 +2,44 @@
   "week": "2026-52",
   "from": "2026-12-21",
   "to": "2026-12-27",
-  "updatedAt": "2026-12-26T13:13:55.434Z",
+  "updatedAt": "2026-12-27T13:26:18.278Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso",
+      "linea": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente . Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM , la…",
+      "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+      "fecha": "2026-12-27",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de botella de la IA, necesitas construir para saber si funciona\"",
+      "linea": "Más allá de los LLMs , de los asistentes de IA, de los agentes, está la realidad física. Y para entenderla se han creado los modelos de mundo. Son IAs orientadas a jugar según las reglas de las leyes físicas. Entienden…",
+      "url": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
+      "fecha": "2026-12-27",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”",
+      "linea": "La mirada de Kate Crawford (Sídney, Australia, 52 años) fue una de las primeras que contempló la industria de la inteligencia artificial (IA) como un sistema. Donde otros analistas del impacto social de esta tecnología…",
+      "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
+      "fecha": "2026-12-27",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Transformación digital",
+        "Grandes tecnológicas",
+        "Inteligencia artificial",
+        "Gobierno",
+        "Centros datos",
+        "Estados Unidos"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\"",
       "linea": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más…",
@@ -13,6 +48,24 @@
       "fuente": "Xataka",
       "categorias": [],
       "empresa": "Other"
+    },
+    {
+      "titulo": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las novedades se queda fuera",
+      "linea": "Apple ha usado Apple Intelligence para ampliar en iOS 27 las funciones de accesibilidad del iPhone: descripciones detalladas de imágenes y del entorno, un lector que resume y traduce, y control por voz con lenguaje…",
+      "url": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol/",
+      "fecha": "2026-12-26",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Móviles",
+        "accesibilidad",
+        "apple",
+        "Apple Intelligence",
+        "inteligencia artificial",
+        "IOS",
+        "iphone"
+      ],
+      "empresa": "Apple"
     },
     {
       "titulo": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\"",
