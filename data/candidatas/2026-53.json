@@ -1,0 +1,103 @@
+{
+  "week": "2026-53",
+  "from": "2026-12-28",
+  "to": "2027-01-03",
+  "updatedAt": "2026-12-28T16:47:08.426Z",
+  "fuentes": 9,
+  "noticias": [
+    {
+      "titulo": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
+      "linea": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error…",
+      "url": "https://www.xataka.com/robotica-e-ia/muse-acaba-activar-cuentas-correo-asi-puedes-tener-tu-propio-email-vuele",
+      "fecha": "2026-12-28",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La nueva ley de chips de EEUU para frenar la fuga a China marca un antes y un después. Y sale adelante sin la firma de Trump",
+      "linea": "Estados Unidos lleva años intentando taponar todas las rendijas por las que su tecnología llega a China. El pulso arrancó con los vetos a las GPU más potentes de Nvidia y escaló con el bloqueo al deseado chip H20…",
+      "url": "https://www.xataka.com/empresas-y-economia/nueva-ley-chips-eeuu-para-frenar-fuga-a-china-marca-antes-despues-sale-adelante-firma-trump",
+      "fecha": "2026-12-28",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "NVIDIA"
+    },
+    {
+      "titulo": "Un programador quiso averiguar por qué Claude le cerró dos cuentas. Terminó descubriendo cómo Anthropic espiaba a sus usuarios",
+      "linea": "Anthropic es uno de los laboratorios de IA más importantes del mundo y también de los más criticados; no en vano, se está ganando opiniones contrarias debido a sus últimos movimientos: desde el boicot de Claude a los…",
+      "url": "https://www.xataka.com/robotica-e-ia/programador-quiso-averiguar-que-claude-le-cerro-dos-cuentas-termino-descubriendo-como-anthropic-espiaba-a-sus-usuarios",
+      "fecha": "2026-12-28",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "José María Lassalle sobre la IA: \"Es una mediocridad excelente\"",
+      "linea": "Los estrenos de 'Vengadores: Doomsday' y la nueva serie de 'Harry Potter' han despertado en redes sociales una fiebre por crear narrativas alternativas a las presentadas por sus autores, con vídeos que resultan tan…",
+      "url": "https://www.xataka.com/inteligencia-artificial/jose-maria-lassalle-ia-mediocridad-excelente",
+      "fecha": "2026-12-28",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Mistral AI sufrió una intrusión en noviembre y avisó a los afectados en Nochebuena. Siete semanas después sigue faltando el dato",
+      "linea": "Apenas unas horas después de conocerse el acceso no autorizado a los datos de clientes de Vodafone en Reino Unido , la oleada de incidentes de ciberseguridad con la que se cierra el año nos deja uno más: la francesa…",
+      "url": "https://www.xataka.com/seguridad/intruso-entro-mistral-ai-noviembre-empresa-aviso-nochebuena-que-se-sabe-que-no-ataque-a-vibe",
+      "fecha": "2026-12-28",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Mistral"
+    },
+    {
+      "titulo": "La FDA autoriza probar en humanos un implante contra el párkinson desarrollado con ayuda de IA, según Alibaba",
+      "linea": "Un implante de células contra el párkinson desarrollado por la Universidad de Westlake , en Hangzhou, y la academia de investigación DAMO , de Alibaba, ha recibido el visto bueno de la agencia estadounidense del…",
+      "url": "https://wwwhatsnew.com/2026/12/28/fda-autoriza-ensayo-humanos-alc01-parkinson-celulas-ia-alibaba-westlake/",
+      "fecha": "2026-12-28",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Tecnología en Salud",
+        "Alibaba",
+        "biotecnología",
+        "células madre",
+        "FDA",
+        "inteligencia artificial",
+        "medicina",
+        "párkinson",
+        "salud"
+      ],
+      "empresa": "Alibaba"
+    },
+    {
+      "titulo": "FaceStealer: el robo de criptomonedas con videollamadas falsas y caras robadas que el FBI atribuye a hackers norcoreanos",
+      "linea": "Una operación que el FBI llama FaceStealer y atribuye a hackers norcoreanos ha robado más de 400 millones de dólares (unos 374 millones de euros) en criptomonedas en 18 meses. Su método consiste en grabar a escondidas…",
+      "url": "https://wwwhatsnew.com/2026/12/28/facestealer-hackers-norcoreanos-videollamadas-falsas-criptomonedas-ia/",
+      "fecha": "2026-12-28",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Seguridad",
+        "ciberseguridad",
+        "corea del norte",
+        "Criptomonedas",
+        "fbi",
+        "Ingeniería social",
+        "inteligencia artificial"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "¿Un búnker para sobrevivir al apocalipsis de la IA? Así es el refugio que construye Sam Altman",
+      "linea": "Muchos de los principales magnates de Silicon Valley tienen bunkers diseñados para sobrevivir en caso de que la civilización colapse. El último en unirse a esta lista es el dueño de OpenAI, Sam Altman , que actualmente…",
+      "url": "https://www.abc.es/tecnologia/bunker-sobrevivir-apocalipsis-ia-refugio-construye-sam-20261228140426-nt.html",
+      "fecha": "2026-12-28",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "OpenAI"
+    }
+  ]
+}
