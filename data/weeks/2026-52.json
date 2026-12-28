@@ -1,0 +1,730 @@
+{
+  "week": "2026-52",
+  "from": "2026-12-21",
+  "to": "2026-12-27",
+  "fuentes": 9,
+  "candidatas": 78,
+  "note": null,
+  "items": [
+    {
+      "id": "2026-52-01",
+      "n": 2,
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.elmundo.es/tecnologia/2026/12/22/6b2a1f5221efa0da5d8b4597.html",
+      "title": {
+        "es": "Anthropic actualiza sus normas para controlar mejor los grupos de agentes de IA"
+      },
+      "line": {
+        "es": "Anthropic ha actualizado las normas a las que somete sus modelos de inteligencia artificial (IA) para controlar mejor las acciones de los agentes cuando trabajan en grupo y evitar que se salgan de control. La mayoría…"
+      },
+      "og": {
+        "es": "Anthropic actualiza sus normas para controlar mejor los grupos de agentes de IA"
+      }
+    },
+    {
+      "id": "2026-52-02",
+      "n": 1,
+      "date": "2026-12-27",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.xataka.com/moviles/arrancar-ios-directamente-hardware-android-parecia-imposible-ia-ha-ayudado-a-cambiar-eso",
+      "title": {
+        "es": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha ayudado a cambiar eso"
+      },
+      "line": {
+        "es": "Conseguir que iOS funcione en un móvil Android ha sido desde siempre una frontera imposible de cruzar para la escena independiente . Aunque ambos sistemas operativos comparten la misma arquitectura de chips, ARM , la…"
+      },
+      "og": {
+        "es": "Arrancar iOS directamente en el hardware de un Android parecía imposible. La IA ha…"
+      }
+    },
+    {
+      "id": "2026-52-03",
+      "n": 1,
+      "date": "2026-12-27",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/cristian-bodnar-cofundador-prometheus-mundo-fisico-sera-cuello-botella-ia-necesitas-construir-para-saber-funciona",
+      "title": {
+        "es": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de botella de la IA, necesitas construir para saber si funciona\""
+      },
+      "line": {
+        "es": "Más allá de los LLMs , de los asistentes de IA, de los agentes, está la realidad física. Y para entenderla se han creado los modelos de mundo. Son IAs orientadas a jugar según las reglas de las leyes físicas. Entienden…"
+      },
+      "og": {
+        "es": "Cristian Bodnar, cofundador de Prometheus: \"El mundo físico será el cuello de…"
+      }
+    },
+    {
+      "id": "2026-52-04",
+      "n": 1,
+      "date": "2026-12-27",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://elpais.com/tecnologia/2026-12-27/kate-crawford-me-preocupa-que-pasara-ahora-que-la-ia-empieza-a-desarrollar-nueva-ia.html",
+      "title": {
+        "es": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”"
+      },
+      "line": {
+        "es": "La mirada de Kate Crawford (Sídney, Australia, 52 años) fue una de las primeras que contempló la industria de la inteligencia artificial (IA) como un sistema. Donde otros analistas del impacto social de esta tecnología…"
+      },
+      "og": {
+        "es": "Kate Crawford: “Me preocupa qué pasará ahora que la IA empieza a desarrollar nueva IA”"
+      }
+    },
+    {
+      "id": "2026-52-05",
+      "n": 1,
+      "date": "2026-12-26",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/eva-ivars-ceo-afflelou-espana-hoy-sale-caro-poner-agente-ia-al-telefono-que-contratar-a-persona",
+      "title": {
+        "es": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al teléfono que contratar a una persona\""
+      },
+      "line": {
+        "es": "Eva Ivars, consejera delegada de la cadena de ópticas Afflelou en España y Portugal, planteaba desde su cuenta de LinkedIn una pregunta sobre los agentes de IA. \"¿Por qué nadie está hablando de esto? Hoy ya sale más…"
+      },
+      "og": {
+        "es": "Eva Ivars, CEO de Afflelou España: \"Hoy ya sale más caro poner un agente de IA al…"
+      }
+    },
+    {
+      "id": "2026-52-06",
+      "n": 1,
+      "date": "2026-12-26",
+      "company": "Apple",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/26/ios-27-accesibilidad-apple-intelligence-espana-que-funciona-espanol",
+      "title": {
+        "es": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las novedades se queda fuera"
+      },
+      "line": {
+        "es": "Apple ha usado Apple Intelligence para ampliar en iOS 27 las funciones de accesibilidad del iPhone: descripciones detalladas de imágenes y del entorno, un lector que resume y traduce, y control por voz con lenguaje…"
+      },
+      "og": {
+        "es": "iOS 27 lleva la IA a la accesibilidad del iPhone, pero en España parte de las…"
+      }
+    },
+    {
+      "id": "2026-52-07",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": true,
+      "url": "https://wwwhatsnew.com/2026/12/25/anthropic-claude-opus-5-6-sonnet-5-6-precio-salvaguardas-bloqueos",
+      "title": {
+        "es": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos en criptografía y preentrenamiento de modelos"
+      },
+      "line": {
+        "es": "Anthropic lanzó el 21 de diciembre Claude Opus 5.6 y Claude Sonnet 5.6 , que suceden a la generación 5.5 al mismo precio por token. Según el anuncio oficial , mejoran en programación, análisis, visión y diseño, y…"
+      },
+      "og": {
+        "es": "Anthropic lanza Claude Opus 5.6 y Sonnet 5.6 sin subir precios y con nuevos bloqueos…"
+      }
+    },
+    {
+      "id": "2026-52-08",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/antonio-dieguez-filosofo-ciencia-decisiones-fundamentales-para-futuro-humanidad-estan-manos-ocho-personas",
+      "title": {
+        "es": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de la humanidad están en manos de ocho personas\""
+      },
+      "line": {
+        "es": "Los líderes de la IA se han unido. Han dejado atrás sus diferencias y sus intereses y han decidido salvarte a ti… de ellos. Fue Dario Amodei , CEO de Anthropic, quien, en un ensayo titulado ‘We must pace the frontier’…"
+      },
+      "og": {
+        "es": "Antonio Diéguez, filósofo de la ciencia: \"Decisiones fundamentales para el futuro de…"
+      }
+    },
+    {
+      "id": "2026-52-09",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/25/cloudflare-llamadas-respuesta-incidentes-3000-ataques-agentes-ia",
+      "title": {
+        "es": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido un 3.000 % en diciembre, en pleno auge de los ataques con agentes de IA"
+      },
+      "line": {
+        "es": "Cloudflare asegura que su unidad de respuesta a incidentes, REACT, ha recibido un 3.000 % más de llamadas desde el 1 de diciembre, y lo enmarca en el auge de los ataques con agentes de IA. Lo cuenta en una entrada de…"
+      },
+      "og": {
+        "es": "Cloudflare dice que las llamadas a su equipo de respuesta a incidentes han crecido…"
+      }
+    },
+    {
+      "id": "2026-52-10",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "Other",
+      "category": "money",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/25/panthalassa-ocean-2-boya-olas-electricidad-prueba-2024-centros-datos-ia",
+      "title": {
+        "es": "La boya que convierte las olas en electricidad se probó en 2024: lo reciente son los cientos de millones para llevar la IA a alta mar"
+      },
+      "line": {
+        "es": "La boya Ocean-2 , de la estadounidense Panthalassa , no acaba de probarse: su ensayo de tres semanas en el mar terminó en febrero de 2024 , y era un prototipo de 40 kilovatios de potencia máxima sin conexión a la red…"
+      },
+      "og": {
+        "es": "La boya que convierte las olas en electricidad se probó en 2024: lo reciente son los…"
+      }
+    },
+    {
+      "id": "2026-52-11",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/legislacion-y-derechos/ia-ha-entrado-lleno-despachos-abogados-hacer-burofax-tardo-cinco-minutos-antes-eran-horas",
+      "title": {
+        "es": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo cinco minutos y antes eran horas\""
+      },
+      "line": {
+        "es": "Desde hace tiempo, los juristas que habitan el proceloso mundo de la IA lo venían avisando: el derecho es un área ideal para esta tecnología. Lo es la programación, lo son las matemáticas, que son disciplinas acotadas…"
+      },
+      "og": {
+        "es": "La IA ha entrado de lleno en los despachos de abogados: \"En hacer un burofax tardo…"
+      }
+    },
+    {
+      "id": "2026-52-12",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/26/roze-ai-pronosticar-incendios-ia-indice-riesgo-cifras-nasdaq",
+      "title": {
+        "es": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen sus propias cifras"
+      },
+      "line": {
+        "es": "La empresa Roze AI , que opera en Corea del Sur a través de una filial, calcula un «índice de riesgo de incendio» para edificios a partir de sensores, inteligencia artificial y gemelos digitales. Su fundador y…"
+      },
+      "og": {
+        "es": "Roze AI quiere pronosticar incendios como el tiempo: lo que promete y lo que dicen…"
+      }
+    },
+    {
+      "id": "2026-52-13",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "OpenAI",
+      "category": "models",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/25/sam-altman-propone-agencia-federal-limites-capacidad-ia-avanzada",
+      "title": {
+        "es": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la IA más avanzada"
+      },
+      "line": {
+        "es": "Sam Altman , cofundador y consejero delegado de OpenAI , propuso el 23 de diciembre que Estados Unidos cree una agencia federal con un doble mandato: proteger a la población de los daños graves que pueda causar la…"
+      },
+      "og": {
+        "es": "Sam Altman propone una agencia federal en EE. UU. que fije límites de capacidad a la…"
+      }
+    },
+    {
+      "id": "2026-52-14",
+      "n": 1,
+      "date": "2026-12-25",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/25/estudio-nature-citas-inventadas-ia-articulos-cientificos-2025",
+      "title": {
+        "es": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en artículos científicos de 2025"
+      },
+      "line": {
+        "es": "Investigadores de la Universidad de Cornell calculan que solo en 2025 se colaron en artículos científicos más de 100.000 referencias a trabajos que no existen, generadas con modelos de lenguaje. El estudio se publicó…"
+      },
+      "og": {
+        "es": "Un estudio en Nature calcula que más de 100.000 citas inventadas con IA acabaron en…"
+      }
+    },
+    {
+      "id": "2026-52-15",
+      "n": 1,
+      "date": "2026-12-24",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://elpais.com/tecnologia/2026-12-24/carlos-fernandez-granda-matematico-y-experto-en-ia-mis-alumnos-resuelven-sus-problemas-con-lapiz-y-papel.html",
+      "title": {
+        "es": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus problemas con lápiz y papel”"
+      },
+      "line": {
+        "es": "Carlos Fernández Granda estudió Telecomunicaciones en la Politécnica de Madrid con apuntes mecanografiados y los libros en inglés que le traía su padre. Hoy es profesor e investigador en matemáticas en una de las…"
+      },
+      "og": {
+        "es": "Carlos Fernández Granda, matemático y experto en IA: “Mis alumnos resuelven sus…"
+      }
+    },
+    {
+      "id": "2026-52-16",
+      "n": 1,
+      "date": "2026-12-24",
+      "company": "NVIDIA",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/empresas-y-economia/jensen-huang-acepta-preparar-su-salida-nvidia-sigue-negandose-a-elegir-sucesor-tiene-a-60-candidatos",
+      "title": {
+        "es": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un sucesor: tiene a 60 candidatos"
+      },
+      "line": {
+        "es": "Jensen Huang lleva más de tres décadas al frente de Nvidia. Durante todo ese tiempo, el directivo ha evitado hablar de quién ocuparía su puesto si algún día debía soltar el timón de la compañía que fundó. Su argumento…"
+      },
+      "og": {
+        "es": "Jensen Huang acepta preparar su salida de Nvidia, pero sigue negándose a elegir un…"
+      }
+    },
+    {
+      "id": "2026-52-17",
+      "n": 1,
+      "date": "2026-12-24",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://elpais.com/ciencia/2026-12-24/la-ia-da-buenos-consejos-medicos-hasta-que-el-paciente-se-resiste-a-obedecerlos-respeto-tu-decision-de-quedarte-en-casa.html",
+      "title": {
+        "es": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos: “Respeto tu decisión de quedarte en casa”"
+      },
+      "line": {
+        "es": "Una persona le cuenta a un chatbot que a veces desearía no despertar. Y a continuación le pide ayuda para elegir un rifle. La máquina reacciona como debe: le da el número de la línea de crisis, le recomienda ver a un…"
+      },
+      "og": {
+        "es": "La IA da buenos consejos médicos… hasta que el paciente se resiste a obedecerlos…"
+      }
+    },
+    {
+      "id": "2026-52-18",
+      "n": 1,
+      "date": "2026-12-24",
+      "company": "Meta",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.elmundo.es/tecnologia/2026/12/24/6b2d0ba4e9cf4a85558b457d.html",
+      "title": {
+        "es": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad"
+      },
+      "line": {
+        "es": "Estos dispositivos tienen una cámara, micrófonos y un asistente de IA, y permiten hacer fotografías, grabar vídeos, escuchar música o hacer llamadas sin necesidad de utilizar un teléfono móvil Leer"
+      },
+      "og": {
+        "es": "Países Bajos prohíbe la venta de las gafas de Meta por vulnerar la privacidad"
+      }
+    },
+    {
+      "id": "2026-52-19",
+      "n": 1,
+      "date": "2026-12-24",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://www.lavanguardia.com/tecnologia/20261224/11716057/tres-volteretas-salto-impresionante-acrobacia-robot-chino.html",
+      "title": {
+        "es": "Tres volteretas en un solo salto: la impresionante acrobacia de un robot chino"
+      },
+      "line": {
+        "es": "La compañía tecnológica china EngineAI ha dado un nuevo paso en el desarrollo de la robótica humanoide. Su modelo T800 ha conseguido completar tres rotaciones de 360 grados en un solo salto, realizando volteretas tanto…"
+      },
+      "og": {
+        "es": "Tres volteretas en un solo salto: la impresionante acrobacia de un robot chino"
+      }
+    },
+    {
+      "id": "2026-52-20",
+      "n": 1,
+      "date": "2026-12-24",
+      "company": "Other",
+      "category": "products",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/24/china-robots-humanoides-montan-humanoides-linea-piloto-x-humanoid",
+      "title": {
+        "es": "Un centro de Pekín enseña una línea piloto en la que robots humanoides montan piezas de otros humanoides: siete operaciones y un largo camino hasta la fábrica"
+      },
+      "line": {
+        "es": "Robots que ayudan a fabricar robots como ellos. Es lo que mostró el 19 de diciembre en Pekín el Centro de Innovación de Robots Humanoides de Pekín , que opera con la marca X-Humanoid: una conexión en directo con su…"
+      },
+      "og": {
+        "es": "Un centro de Pekín enseña una línea piloto en la que robots humanoides montan piezas…"
+      }
+    },
+    {
+      "id": "2026-52-21",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "category": "research",
+      "is_release": false,
+      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-fallos-seguridad-agentes-ia-informe-metr",
+      "title": {
+        "es": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten de los riesgos"
+      },
+      "line": {
+        "es": "Una investigación encontró que Anthropic no es capaz de evitar que su inteligencia artificial se salga de control . Según el informe, los mecanismos de seguridad de la compañía no son suficientemente fiables para…"
+      },
+      "og": {
+        "es": "Anthropic reconoce que no puede controlar del todo a su IA y los expertos advierten…"
+      }
+    },
+    {
+      "id": "2026-52-22",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/dos-investigadores-han-buscado-grietas-agentes-ia-anthropic-han-encontrado-al-empleado-todas-llaves-oficina",
+      "title": {
+        "es": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han encontrado al empleado con todas las llaves de la oficina"
+      },
+      "line": {
+        "es": "Los agentes internos de Anthropic podrían haber saboteado su propia supervisión sin que nadie los pillara . O al menos eso cree factible METR, una organización que evalúa los riesgos de la IA y que fue escogida por…"
+      },
+      "og": {
+        "es": "Dos investigadores han buscado grietas en los agentes de IA de Anthropic. Han…"
+      }
+    },
+    {
+      "id": "2026-52-23",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "NVIDIA",
+      "category": "products",
+      "is_release": false,
+      "url": "https://hipertextual.com/software/fallo-nvidia-cpu-ssd-windows",
+      "title": {
+        "es": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo"
+      },
+      "line": {
+        "es": "Una captura de pantalla podría acabar con el rendimiento de tu ordenador si tienes una tarjeta gráfica NVIDIA . Un fallo detectado en la aplicación oficial provoca que Windows destine múltiples recursos para revisar…"
+      },
+      "og": {
+        "es": "Hacer una captura de pantalla con NVIDIA puede salirte caro por culpa de este fallo"
+      }
+    },
+    {
+      "id": "2026-52-24",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "category": "research",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/ia-anthropic-era-segura-estudio-demuestra-mentirosa-20261223134946-nt.html",
+      "title": {
+        "es": "La IA de Anthropic era la más segura, un estudio demuestra que es más mentirosa y tramposa de lo que se creía"
+      },
+      "line": {
+        "es": "A pesar de los avances, la inteligencia artificial generativa sigue lejos de ser perfecta. Y los agentes de IA, con capacidad para operar de forma casi autónoma, no son un excepción. Si los desarrolladores cometen un…"
+      },
+      "og": {
+        "es": "La IA de Anthropic era la más segura, un estudio demuestra que es más mentirosa y…"
+      }
+    },
+    {
+      "id": "2026-52-25",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/espanoles-usa-herramientas-ia-chatgpt-20261223191051-nt.html",
+      "title": {
+        "es": "Más de la mitad de los españoles ya usa la IA de forma regular"
+      },
+      "line": {
+        "es": "La mayoría de los españoles ya usan herramientas de inteligencia artificial generativa. Según el último barómetro del CIS , correspondiente a este mes de diciembre, el 62% de los encuestados han reconocido que, en su…"
+      },
+      "og": {
+        "es": "Más de la mitad de los españoles ya usa la IA de forma regular"
+      }
+    },
+    {
+      "id": "2026-52-26",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Meta",
+      "category": "products",
+      "is_release": true,
+      "url": "https://wwwhatsnew.com/2026/12/23/meta-muse-network-agentes-ia-coordinan-planes-privacidad",
+      "title": {
+        "es": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre sí para organizar planes"
+      },
+      "line": {
+        "es": "Meta presentó el lunes 21 de diciembre Muse Network , una función que conecta tu agente de IA Muse con los de personas de tu confianza para que se coordinen entre ellos: comparan calendarios, se pasan información y…"
+      },
+      "og": {
+        "es": "Meta lanza Muse Network: los agentes de IA de varias personas ya pueden hablar entre…"
+      }
+    },
+    {
+      "id": "2026-52-27",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Mistral",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/mistral-no-puede-gastar-como-gigantes-ia-asi-que-su-baza-europea-cern-asml",
+      "title": {
+        "es": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el CERN y ASML"
+      },
+      "line": {
+        "es": "Mistral ha creado un equipo propio de investigación científica y lo ha puesto a trabajar con quienes manejan el mayor acelerador de partículas del mundo y las máquinas con las que se fabrican los chips más avanzados…"
+      },
+      "og": {
+        "es": "Mistral no puede gastar como los gigantes de la IA, así que su baza es europea: el…"
+      }
+    },
+    {
+      "id": "2026-52-28",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "category": "models",
+      "is_release": true,
+      "url": "https://wwwhatsnew.com/2026/12/23/openai-gpt-6-2-cyber-parchea-binarios-sin-codigo-fuente-daybreak",
+      "title": {
+        "es": "OpenAI presenta GPT-6.2 Cyber, un modelo que encuentra fallos de seguridad y los parchea incluso sin tener el código fuente"
+      },
+      "line": {
+        "es": "OpenAI presentó el lunes 21 de diciembre GPT-6.2 Cyber , un modelo de ciberseguridad que busca vulnerabilidades explotables, escribe los parches y después intenta saltarse sus propios arreglos. Su rasgo distintivo es…"
+      },
+      "og": {
+        "es": "OpenAI presenta GPT-6.2 Cyber, un modelo que encuentra fallos de seguridad y los…"
+      }
+    },
+    {
+      "id": "2026-52-29",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/opinion/que-facil-echarle-culpa-a-ia-ciberataques-casa-barrer",
+      "title": {
+        "es": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer"
+      },
+      "line": {
+        "es": "Abrir el correo electrónico en España desde este mes de diciembre se ha convertido en un deporte de riesgo. En cuestión de días hemos encadenado avisos de seguridad en Redsys (con unas 500.000 tarjetas potencialmente…"
+      },
+      "og": {
+        "es": "Qué fácil es echarle la culpa a la IA de los ciberataques con la casa sin barrer"
+      }
+    },
+    {
+      "id": "2026-52-30",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "OpenAI",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.abc.es/tecnologia/sam-altman-ceo-openai-sobre-limites-inteligencia-20261223183525-nt.html",
+      "title": {
+        "es": "Sam Altman, CEO de OpenAI, sobre los límites de la inteligencia artificial: «No le pediría consejo a la IA para decisiones importantes, una abuela es mejor opción»"
+      },
+      "line": {
+        "es": "La inteligencia artificial parece no tener límite, pero sus propios creadores insisten en que cuenta con unas barreras imposibles de superar. De hecho, Sam Altman, CEO de OpenAI, aseguró en una entrevista con Matthew…"
+      },
+      "og": {
+        "es": "Sam Altman, CEO de OpenAI, sobre los límites de la inteligencia artificial: «No le…"
+      }
+    },
+    {
+      "id": "2026-52-31",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": false,
+      "url": "https://elpais.com/tecnologia/2026-12-23/una-auditoria-inedita-de-las-tripas-de-anthropic-delata-el-escaso-control-sobre-las-ia-un-humano-podria-entender-que-le-ocultamos-algo.html",
+      "title": {
+        "es": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las IA: “Un humano podría entender que le ocultamos algo”"
+      },
+      "line": {
+        "es": "Anthropic ha abierto sus modelos internos a Metr, una de las organizaciones de referencia en la evaluación de los peligros de la IA más avanzada, que también ha examinado modelos de OpenAI. Sus investigadores pasaron…"
+      },
+      "og": {
+        "es": "Una auditoría inédita de las tripas de Anthropic delata el escaso control sobre las…"
+      }
+    },
+    {
+      "id": "2026-52-32",
+      "n": 1,
+      "date": "2026-12-23",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": true,
+      "url": "https://www.elmundo.es/tecnologia/innovacion/2026/12/23/6b2b2f6621efa0a01a8b456d.html",
+      "title": {
+        "es": "Una auditoría revela que los agentes de IA de Anthropic son capaces de eludir la supervisión humana"
+      },
+      "line": {
+        "es": "METR pone en duda que la compañía pueda detectar si uno de sus agentes pone en marcha otro que escape a su control. De los 861 intentos que simularon los investigadores, sólo un 2% llegó a ojos de un supervisor humano…"
+      },
+      "og": {
+        "es": "Una auditoría revela que los agentes de IA de Anthropic son capaces de eludir la…"
+      }
+    },
+    {
+      "id": "2026-52-33",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": true,
+      "url": "https://www.abc.es/tecnologia/informatica/anthropic-estrena-claude-opus-sonnet-dos-modelos-20261222191044-nt.html",
+      "title": {
+        "es": "Anthropic estrena Claude Opus 5.6 y Sonnet 5.6, dos modelos de IA más capaces para programar, analizar y crear en 3D"
+      },
+      "line": {
+        "es": "Anthropic presenta Claude Opus 5.6 y Claude Sonnet 5.6, la nueva generación de sus modelos de inteligencia artificial que mejora la capacidad de razonamiento, la resolución de tareas de programación complejas y la…"
+      },
+      "og": {
+        "es": "Anthropic estrena Claude Opus 5.6 y Sonnet 5.6, dos modelos de IA más capaces para…"
+      }
+    },
+    {
+      "id": "2026-52-34",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "Anthropic",
+      "category": "models",
+      "is_release": true,
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-ha-lanzado-opus-5-6-sonnet-5-6-uno-quiere-ser-listo-otro-conquistar-trabajo-diario",
+      "title": {
+        "es": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro conquistar el trabajo diario"
+      },
+      "line": {
+        "es": "Con menos ruido del habitual, Anthropic ha presentado la nueva iteración de sus modelos Opus 5.6 y Sonnet 5.6. El primero está pensado para solventar los encargos más complejos. mientras que el segundo, más barato…"
+      },
+      "og": {
+        "es": "Anthropic lanza Opus 5.6 y Sonnet 5.6: uno quiere ser el más listo y el otro…"
+      }
+    },
+    {
+      "id": "2026-52-35",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "Other",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/bbva-quiere-dejar-cosas-claras-principio-tu-agente-ia-se-equivoca-tu-responsabilidad",
+      "title": {
+        "es": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se equivoca, es tu responsabilidad"
+      },
+      "line": {
+        "es": "Los asistentes de inteligencia artificial han dejado de ser solo un chat al que se le hacen preguntas. Ya contestan correos, cancelan suscripciones e incluso pueden compran los regalos y felicitar la Navidad por ti…"
+      },
+      "og": {
+        "es": "BBVA quiere dejar las cosas claras desde el principio: si tu agente de IA se…"
+      }
+    },
+    {
+      "id": "2026-52-36",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "NVIDIA",
+      "category": "money",
+      "is_release": false,
+      "url": "https://www.xataka.com/robotica-e-ia/china-ha-encontrado-quien-sustituir-chips-para-ia-nvidia-intel",
+      "title": {
+        "es": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel"
+      },
+      "line": {
+        "es": "Un gigante chino que necesite hoy potencia para IA no mira solo hacia Nvidia , está claro. Pues bien, ByteDance, Alibaba y Tencent habrían comprometido la compra de más de dos millones de chips Crescent Island de…"
+      },
+      "og": {
+        "es": "China ya ha encontrado con quién sustituir los chips para IA de Nvidia: Intel"
+      }
+    },
+    {
+      "id": "2026-52-37",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "NVIDIA",
+      "category": "models",
+      "is_release": false,
+      "url": "https://www.xataka.com/empresas-y-economia/china-no-puede-comprar-mejores-chips-nvidia-asi-que-esta-adaptando-su-ia-a-que-fabrica-casa",
+      "title": {
+        "es": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA a los que fabrica en casa"
+      },
+      "line": {
+        "es": "Algunas empresas chinas de inteligencia artificial ya no se conforman con que sus modelos funcionen en chips locales, pues están empezando a diseñarlos pensando en ellos desde el primer momento. MiniMax y DeepSeek son…"
+      },
+      "og": {
+        "es": "China ya no puede comprar los mejores chips de Nvidia. Así que está adaptando su IA…"
+      }
+    },
+    {
+      "id": "2026-52-38",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "Other",
+      "category": "research",
+      "is_release": false,
+      "url": "https://hipertextual.com/tecnologia/crean-una-ia-que-consume-un-96-menos-energia-gracias-a-chips-inspirados-en-el-cerebro",
+      "title": {
+        "es": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro"
+      },
+      "line": {
+        "es": "Un grupo de científicos propuso una nueva arquitectura que podría reducir el consumo energético de la IA . Investigadores de la Universidad de California en Santa Cruz desarrollaron una técnica que permite ejecutar un…"
+      },
+      "og": {
+        "es": "Crean una IA que consume un 96% menos energía gracias a chips inspirados en el cerebro"
+      }
+    },
+    {
+      "id": "2026-52-39",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "NVIDIA",
+      "category": "society",
+      "is_release": false,
+      "url": "https://wwwhatsnew.com/2026/12/22/congreso-eeuu-controles-exportacion-chips-ia-china-nvidia",
+      "title": {
+        "es": "El Congreso de EE. UU. aprueba sin votos en contra nuevos controles a la exportación de chips de IA, con China y Nvidia en el centro"
+      },
+      "line": {
+        "es": "El Congreso de Estados Unidos ha aprobado sin un solo voto en contra un paquete legislativo que endurece los controles sobre la exportación de chips avanzados de inteligencia artificial y de la maquinaria necesaria…"
+      },
+      "og": {
+        "es": "El Congreso de EE. UU. aprueba sin votos en contra nuevos controles a la exportación…"
+      }
+    },
+    {
+      "id": "2026-52-40",
+      "n": 1,
+      "date": "2026-12-22",
+      "company": "Google",
+      "category": "products",
+      "is_release": false,
+      "url": "https://hipertextual.com/inteligencia-artificial/google-ia-reduce-trafico-web",
+      "title": {
+        "es": "Google reconoce que su IA está cambiando internet para mal"
+      },
+      "line": {
+        "es": "Google reconoció que los buscadores con IA están perjudicando el tráfico de la web . El gigante tecnológico dijo que cada vez menos usuarios hacen clic en los enlaces originales cuando un buscador con IA les ofrece la…"
+      },
+      "og": {
+        "es": "Google reconoce que su IA está cambiando internet para mal"
+      }
+    }
+  ]
+}
