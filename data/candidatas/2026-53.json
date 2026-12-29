@@ -2,9 +2,119 @@
   "week": "2026-53",
   "from": "2026-12-28",
   "to": "2027-01-03",
-  "updatedAt": "2026-12-28T16:47:08.426Z",
+  "updatedAt": "2026-12-29T15:05:59.806Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
+      "linea": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los…",
+      "url": "https://www.xataka.com/opinion/facebook-paso-ser-red-social-querida-a-empresas-odiadas-anthropic-esta-siguiendo-sus-pasos",
+      "fecha": "2026-12-29",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "La nueva letra pequeña de PlayStation permite entrenar IA con tus datos. Y no incluye un botón para decir que no",
+      "linea": "El 26 de diciembre, justo después de Navidad, muchos usuarios de PlayStation recibieron un correo anunciando una actualización pensada para unificar sus políticas de privacidad y aclarar cómo se usan los datos. El…",
+      "url": "https://www.xataka.com/consolas-de-sobremesa/nueva-letra-pequena-playstation-permite-entrenar-ia-tus-datos-no-incluye-boton-para-decir-que-no",
+      "fecha": "2026-12-29",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "ChatGPT ya permite crear y probar apps de iPhone desde el propio móvil",
+      "linea": "OpenAI ha añadido a Codex Cloud , su agente de programación en la nube, una vista previa interactiva de aplicaciones para iPhone y iPad. Esto quiere decir que ahora el usuario puede describir en ChatGPT la app que…",
+      "url": "https://www.xataka.com/aplicaciones/chatgpt-permite-crear-probar-apps-iphone-propio-movil",
+      "fecha": "2026-12-29",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Claude analizó el ordenador de miles de usuarios sin avisar. Ahora Anthropic ha explicado por qué",
+      "linea": "Qué es lo que puede hacer una herramienta como Claude en nuestro ordenador? Literalmente, casi cualquier cosa: desde configurar los ajustes de red a desarrollar una app para nuestro teléfono. Como tiene acceso a todo…",
+      "url": "https://www.xataka.com/robotica-e-ia/anthropic-retira-vigilante-oculto-claude-admite-que-podia-acceder-a-datos-que-recogio",
+      "fecha": "2026-12-29",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Madrid tiene un plan de 878 millones de euros para digitalizar su Administración: más IA, menos papeleo y un escudo contra ciberataques",
+      "linea": "La Comunidad de Madrid ha presentado su Estrategia de Digitalización 2026-2028, un plan en el que pretende invertir un total de 877,8 millones de euros. En él se reúnen 54 medidas y 18 iniciativas, y sustituye al de…",
+      "url": "https://www.xataka.com/seguridad/madrid-tiene-plan-878-millones-euros-para-digitalizar-su-administracion-ia-papeleo-escudo-ciberataques",
+      "fecha": "2026-12-29",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Hackers con herramientas de IA atacan los pagos que conectan a empresas chinas con sus bancos, según Caixin",
+      "linea": "Atacantes que, según el medio financiero chino Caixin , usaron herramientas de inteligencia artificial han dirigido sus ataques contra los sistemas de pago que conectan directamente a empresas con bancos de China. Al…",
+      "url": "https://wwwhatsnew.com/2026/12/29/hackers-ia-pagos-directos-empresas-bancos-china-kingdee-yonyou-caixin/",
+      "fecha": "2026-12-29",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Seguridad",
+        "bancos",
+        "china",
+        "ciberseguridad",
+        "fraude",
+        "inteligencia artificial",
+        "pagos"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Anthropic retira de Claude Desktop una comprobación oculta que podía examinar a fondo el ordenador del usuario",
+      "linea": "Anthropic ha eliminado de las últimas versiones de Claude Desktop un módulo oculto, llamado Umber Finch , capaz de recopilar información detallada del ordenador en el que estaba instalada la aplicación. Lo destaparon…",
+      "url": "https://wwwhatsnew.com/2026/12/29/anthropic-retira-umber-finch-claude-desktop-comprobacion-oculta-ordenador/",
+      "fecha": "2026-12-29",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Seguridad",
+        "Anthropic",
+        "ciberseguridad",
+        "claude",
+        "inteligencia artificial",
+        "Privacidad",
+        "protección de datos"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Mistral AI confirma un ciberataque de noviembre contra entornos de trabajo de su asistente Vibe",
+      "linea": "Mistral AI ha confirmado que sufrió un ciberataque en noviembre que alcanzó una parte de los entornos de trabajo de su asistente Vibe . La empresa francesa lo comunicó el domingo 27 de diciembre a la Agence Radio…",
+      "url": "https://wwwhatsnew.com/2026/12/29/mistral-ai-confirma-ciberataque-noviembre-entornos-vibe-sandbox/",
+      "fecha": "2026-12-29",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Seguridad",
+        "brecha de datos",
+        "ciberseguridad",
+        "Francia",
+        "inteligencia artificial",
+        "Mistral AI",
+        "protección de datos"
+      ],
+      "empresa": "Mistral"
+    },
+    {
+      "titulo": "Anthropic retira el módulo oculto de Claude para ordenador tras las acusaciones de software espía",
+      "linea": "Anthropic ha retirado la prueba de una herramienta incluida en la versión de escritorio de Claude que escaneaba el ordenador actuando en la práctica como un 'software' espía, aunque la compañía ha defendido su uso para…",
+      "url": "https://www.abc.es/tecnologia/anthropic-retira-modulo-oculto-claude-ordenador-tras-20261229120311-nt.html",
+      "fecha": "2026-12-29",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
     {
       "titulo": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
       "linea": "Los agentes de IA pueden comunicarse con otros servicios a través del correo electrónico, por eso es bueno que tengan su propia bandeja: no molestarán en la tuya y existe un menor riesgo de que envíen mails por error…",
@@ -98,6 +208,71 @@
         "Tecnología"
       ],
       "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Satya Nadella, CEO de Microsoft, sobre la IA: \"A veces me sorprendo preguntándome si algo de todo esto hará realmente que la gente viva mejor\"",
+      "linea": "Satya Nadella, CEO de Microsoft, lleva unas semanas un tanto activo en redes y ha tenido tiempo para filosofar acerca de la IA. Hace tan solo unos días destacábamos sus palabras acerca de la proliferación de…",
+      "url": "https://www.xataka.com/empresas-y-economia/satya-nadella-ceo-microsoft-ia-a-veces-me-sorprendo-preguntandome-algo-todo-esto-hara-realmente-que-gente-viva-mejor",
+      "fecha": "2026-12-28",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "Juan, electricista con más de 25 años de experiencia: “La IA nos convertirá en los mejor pagados: ya se ganan más de 2.000 €”",
+      "linea": "Juan Castro afirma que está recibiendo solicitudes de trabajo que superan sus posibilidades como electricista. Según afirma, ha trabajado en este sector durante 25 años y considera que será uno de los mejor pagados…",
+      "url": "https://www.genbeta.com/protagonista/juan-electricista-25-anos-experiencia-ia-nos-convertira-mejor-pagados-se-ganan-2-000-eur",
+      "fecha": "2026-12-28",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Claude desactiva una función oculta de su app de escritorio tras acusaciones de spyware",
+      "linea": "Anthropic se ha visto envuelta en una nueva polémica tras revelarse que las apps de escritorio de Claude recopilaban datos de los ordenadores en los que estaba instalada. Un módulo oculto llamado Umber Finch realizaba…",
+      "url": "https://hipertextual.com/inteligencia-artificial/anthropic-desactiva-polemica-funcion-umber-finch-apps-escritorio-claude/",
+      "fecha": "2026-12-28",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Anthropic retira una función oculta de Claude que identificaba el ordenador de los usuarios",
+      "linea": "La aplicación podía comprobar qué antivirus tenía instalado el equipo o contar las pulsaciones del teclado. La compañía asegura que trataba de detectar la reventa de acceso a su inteligencia artificial Leer",
+      "url": "https://www.elmundo.es/tecnologia/creadores/2026/12/28/6b32d7d721efa0767b8b456f.html",
+      "fecha": "2026-12-28",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Anthropic",
+        "Tecnología"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Cuidado con los consejos médicos que pides a ChatGPT y Gemini: los chatbots pueden dar recomendaciones peligrosas si les insistes en que están equivocados",
+      "linea": "Uno de los mayores usos que damos a los chatbots de inteligencia artificial es la resolución de dudas sobre temas de salud. Pero confiar ciegamente en ellos puede generar graves peligros. Un estudio publicado en '…",
+      "url": "https://www.abc.es/tecnologia/informatica/cuidado-consejos-medicos-pides-chatgpt-gemini-chatbots-20261228193137-nt.html",
+      "fecha": "2026-12-28",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "OpenAI"
+    },
+    {
+      "titulo": "Elon Musk endurece las normas de X: la red social responsabilizará a los usuarios por las imágenes y contenidos generados con IA",
+      "linea": "La red social X ha actualizado sus condiciones de servicio para trasladar de forma explícita la responsabilidad legal de los contenidos publicados, creados o difundidos directamente a los propios usuarios. La normativa…",
+      "url": "https://www.abc.es/tecnologia/redes/elon-musk-endurece-normas-red-social-responsabilizara-20261228184700-nt.html",
+      "fecha": "2026-12-28",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Redes"
+      ],
+      "empresa": "Other"
     }
   ]
 }
