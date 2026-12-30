@@ -2,9 +2,118 @@
   "week": "2026-53",
   "from": "2026-12-28",
   "to": "2027-01-03",
-  "updatedAt": "2026-12-29T15:05:59.806Z",
+  "updatedAt": "2026-12-30T14:26:03.287Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
+      "linea": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca…",
+      "url": "https://www.xataka.com/robotica-e-ia/alexandr-wang-jefe-ia-meta-ia-va-a-ser-duda-mejor-que-humanos-creando-empresas",
+      "fecha": "2026-12-30",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "SpaceX ya tiene un plan para llevar internet a la Luna: se llama Lunarlink y ha pedido permiso para desplegar 605 satélites",
+      "linea": "SpaceX quiere llevar a la Luna un sistema de comunicaciones por satélite inspirado en Starlink . La compañía de Elon Musk presentó el lunes una solicitud ante la Comisión Federal de Comunicaciones de Estados Unidos…",
+      "url": "https://www.xataka.com/espacio/spacex-tiene-plan-para-llevar-internet-a-luna-se-llama-lunarlink-ha-pedido-permiso-para-desplegar-605-satelites",
+      "fecha": "2026-12-30",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Samsung Galaxy Z Fold8 y Galaxy AI: no sólo el mejor hardware, también el más inteligente",
+      "linea": "De la Inteligencia Artificial se lleva hablando muchos años, pero no ha sido hasta que la hemos podido ver integrada en nuestro día a día, principalmente en nuestro teléfono, cuando hemos podido comprobar de primera…",
+      "url": "https://hipertextual.com/brands/samsung-galaxy-ai/",
+      "fecha": "2026-12-30",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Patrocinado"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "El Congreso de EE. UU. cita a Altman, Amodei, Musk, Pichai y Zuckerberg el 9 de febrero para hablar de IA",
+      "linea": "El Comité de Energía y Comercio de la Cámara de Representantes de Estados Unidos celebrará el 9 de febrero de 2027 una audiencia con los consejeros delegados de cinco empresas de inteligencia artificial: Dario Amodei…",
+      "url": "https://wwwhatsnew.com/2026/12/30/audiencia-ia-congreso-eeuu-9-febrero-altman-amodei-musk-pichai-zuckerberg/",
+      "fecha": "2026-12-30",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Leyes y política",
+        "Anthropic",
+        "google",
+        "inteligencia artificial",
+        "leyes",
+        "meta",
+        "OpenAI",
+        "regulación",
+        "SpaceX"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google confirma que un atacante copió código de dos modelos de Gemini 4 en un entorno de pruebas",
+      "linea": "Google ha reconocido que, los días 24 y 25 de diciembre , un atacante entró en un entorno de pruebas en la nube y obtuvo copias de código de versiones de dos de sus modelos de inteligencia artificial: Gemini 4 Hydrogen…",
+      "url": "https://wwwhatsnew.com/2026/12/30/google-atacante-copia-codigo-gemini-4-hydrogen-carbon-entorno-pruebas/",
+      "fecha": "2026-12-30",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Gemini",
+        "Inteligencia Artificial",
+        "Seguridad",
+        "ciberseguridad",
+        "GEMINI",
+        "google",
+        "inteligencia artificial",
+        "seguridad de la IA"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "El jefe de IA de Meta califica de “retrasados” a los humanos y vaticina que la tecnología terminará por suplantarlos",
+      "linea": "El director de Inteligencia Artificial de Meta , Alexandr Wang, describió a los seres humanos como “retrasados” y “estúpidos” durante un encuentro privado con empresarios de Silicon Valley, en el que pronosticó que la…",
+      "url": "https://elpais.com/us/2026-12-30/el-jefe-de-ia-de-meta-califica-de-retrasados-a-los-humanos-y-vaticina-que-la-tecnologia-terminara-por-suplantarlos.html",
+      "fecha": "2026-12-30",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Estados Unidos",
+        "América",
+        "Meta",
+        "Inteligencia artificial",
+        "Empresas",
+        "Negocios",
+        "Economía",
+        "Tecnología",
+        "Grandes tecnológicas"
+      ],
+      "empresa": "Meta"
+    },
+    {
+      "titulo": "Google reporta un robo de código de su IA Gemini 4 en Nochebuena y el día de Navidad",
+      "linea": "Los equipos de seguridad de Google bloquearon el acceso del hacker al entorno de pruebas Leer",
+      "url": "https://www.elmundo.es/tecnologia/2026/12/30/6b34c525e4d4d8b4328b4592.html",
+      "fecha": "2026-12-30",
+      "fuente": "El Mundo Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Google"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "El máximo responsable de IA en Meta llama «retrasados» y «estúpidos» a los humanos",
+      "linea": "El máximo responsable de inteligencia artificial de Meta, Alexandr Wang, afirmó en una reunión privada que los seres humanos son «retrasados» y «estúpidos» , según adelantó este miércoles The New York Times . «Somos…",
+      "url": "https://www.abc.es/tecnologia/maximo-responsable-ia-meta-llama-retrasados-estupidos-20261230103157-nt.html",
+      "fecha": "2026-12-30",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Meta"
+    },
     {
       "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
       "linea": "Hay empresas que se ganan una reputación en sus comienzos y, con el paso de los años, terminan despertando opiniones contrarias a las del inicio. Porque no cumplieron las expectativas, terminaron abandonando a los…",
@@ -114,6 +223,144 @@
         "Tecnología"
       ],
       "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Google ha confirmado el robo de código de dos modelos de Gemini 4. Lo que no ha dicho es cuánto se han llevado",
+      "linea": "Google ha reconocido este martes que un atacante accedió a uno de sus entornos de pruebas en la nube y se llevó código de dos de sus modelos de IA: Gemini 4 Hydrogen y Gemini 4 Carbon . La intrusión se produjo el 24 y…",
+      "url": "https://www.xataka.com/seguridad/google-ha-confirmado-robo-codigo-dos-modelos-gemini-4-que-no-ha-dicho-cuanto-se-han-llevado",
+      "fecha": "2026-12-29",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Pronto podrás chatear con Gemini desde el móvil sin tener internet",
+      "linea": "Google prepara una función que te permitirá chatear con Gemini desde la app oficial incluso aunque te quedes sin internet . Esta característica todavía no se encuentra disponible para el común de los usuarios, aunque…",
+      "url": "https://hipertextual.com/inteligencia-artificial/pronto-podras-chatear-con-gemini-desde-el-movil-sin-tener-internet/",
+      "fecha": "2026-12-29",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Navidad accidentada en Google: roban código de Gemini 4 en un hackeo",
+      "linea": "Google informó que fue víctima de un hackeo durante las fechas navideñas que derivó en el robo de código perteneciente a dos de sus más recientes modelos de IA: Gemini 4 Hydrogen y Carbon . La compañía indicó que el…",
+      "url": "https://hipertextual.com/inteligencia-artificial/google-confirma-el-robo-de-codigo-de-gemini-4-hydrogen-y-carbon/",
+      "fecha": "2026-12-29",
+      "fuente": "Hipertextual",
+      "categorias": [
+        "Inteligencia artificial"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "La política de privacidad de PlayStation permite entrenar IA con datos personales sin una opción específica para negarse",
+      "linea": "La política de privacidad de PlayStation permite a Sony Interactive Entertainment usar la información personal de sus usuarios para desarrollar nuevas tecnologías, incluido «el entrenamiento de la inteligencia…",
+      "url": "https://wwwhatsnew.com/2026/12/30/playstation-politica-privacidad-datos-personales-entrenar-ia-sin-opcion-rechazo/",
+      "fecha": "2026-12-29",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Juegos",
+        "inteligencia artificial",
+        "playstation",
+        "Privacidad",
+        "protección de datos",
+        "sony",
+        "videojuegos"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "China empieza a tramitar una ley general de inteligencia artificial de 6 capítulos y 81 artículos",
+      "linea": "China ha iniciado la tramitación de una ley general de inteligencia artificial . El borrador se sometió este lunes 28 de diciembre a su primera deliberación en el Comité Permanente de la Asamblea Popular Nacional…",
+      "url": "https://wwwhatsnew.com/2026/12/29/china-empieza-tramitar-ley-general-inteligencia-artificial-6-capitulos-81-articulos/",
+      "fecha": "2026-12-29",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Leyes y política",
+        "china",
+        "inteligencia artificial",
+        "leyes",
+        "regulación",
+        "Unión Europea"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google añade salvaguardas a Gemini para impedir que se use contra la criptografía de uso generalizado",
+      "linea": "Google ha empezado a desplegar en sus modelos Gemini más recientes, por ahora Carbon y Neon , salvaguardas destinadas a impedir que se usen para romper esquemas criptográficos de uso generalizado. Lo anunció Google…",
+      "url": "https://wwwhatsnew.com/2026/12/29/google-gemini-salvaguardas-criptoanalisis-carbon-neon-criptografia/",
+      "fecha": "2026-12-29",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Gemini",
+        "Inteligencia Artificial",
+        "Seguridad",
+        "ciberseguridad",
+        "criptografí­a",
+        "criptografía poscuántica",
+        "GEMINI",
+        "google",
+        "inteligencia artificial",
+        "seguridad de la IA"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Google anuncia que unos hackers le han robado código de sus modelos más recientes de IA en Navidad",
+      "linea": "Google ha anunciado este martes en un comunicado de cuatro párrafos que los días de Nochebuena y Navidad unos hackers atacaron servidores donde alojaban modelos Gemini. Los atacantes accedieron gracias a “una…",
+      "url": "https://elpais.com/tecnologia/2026-12-29/google-anuncia-que-unos-hackers-le-han-robado-codigo-de-sus-modelos-mas-recientes-de-ia-en-navidad.html",
+      "fecha": "2026-12-29",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Google",
+        "Tecnología",
+        "Hacker",
+        "Ciberespionaje",
+        "Inteligencia artificial",
+        "Software",
+        "Delitos informáticos",
+        "Ataques informáticos"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "Los actores de doblaje temen que la IA use sus voces: «Dan la materia prima para algo que puede reemplazarlos y no tienen poder para hacer nada al respecto»",
+      "linea": "A principios de año, cientos de actores de doblaje alemanes paralizaron su trabajo para Netflix como protesta ante los nuevos contratos vinculados a la inteligencia artificial. El colectivo teme que sus voces terminen…",
+      "url": "https://www.abc.es/tecnologia/actores-doblaje-temen-ia-use-voces-dan-20261229190010-nt.html",
+      "fecha": "2026-12-29",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Google informa del robo de código de los dos modelos más recientes de Gemini",
+      "linea": "Google ha informado de un acceso no autorizado a un entorno de pruebas independiente que ha permitido al atacante obtener copias del código de dos de sus modelos más recientes, Gemini 4 Hydrogen y Gemini 4 Carbon. El…",
+      "url": "https://www.abc.es/tecnologia/google-informa-robo-codigo-dos-modelos-recientes-20261229183038-nt.html",
+      "fecha": "2026-12-29",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Google"
+    },
+    {
+      "titulo": "PlayStation actualiza su política: Sony puede usar tus datos personales para desarrollar y entrenar modelos de IA",
+      "linea": "Sony está notificando a los usuarios de sus consolas PlayStation 4 y PlayStation 5 la incorporación de una actualización global de su política de privacidad que habilita a la compañía a utilizar la información personal…",
+      "url": "https://www.abc.es/tecnologia/videojuegos/playstation-actualiza-politica-sony-puede-usar-tus-20261229170457-nt.html",
+      "fecha": "2026-12-29",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Videojuegos"
+      ],
+      "empresa": "Other"
     },
     {
       "titulo": "Muse acaba de activar las cuentas de correo: así puedes tener tu propio email antes de que vuele",
