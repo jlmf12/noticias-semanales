@@ -2,9 +2,120 @@
   "week": "2026-53",
   "from": "2026-12-28",
   "to": "2027-01-03",
-  "updatedAt": "2026-12-30T14:26:03.287Z",
+  "updatedAt": "2026-12-31T14:38:13.944Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
+      "linea": "Así como Dario Amodei ya ha expresado que su mayor deseo y objetivo para la inteligencia artificial en 2027 es la seguridad, Mustafa Suleyman, el máximo responsable de Microsoft AI, ha publicado sus predicciones sobre…",
+      "url": "https://www.xataka.com/robotica-e-ia/mustafa-suleyman-ceo-microsoft-ia-tiene-15-predicciones-para-2027-estamos-viviendo-llegada-inteligencia-alienigena",
+      "fecha": "2026-12-31",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "El código de Windows 3.1 aparece en internet 34 años después. Estaba escondido en un disco de IBM",
+      "linea": "En abril de 1992, Microsoft lanzaba Windows 3.1 , un sistema operativo que evidentemente hoy, con Windows 11 como última versión, está obsoleto (aunque haya gente que haya sido capaz de meterle ChatGPT ) pero que en su…",
+      "url": "https://www.xataka.com/aplicaciones/codigo-windows-3-1-aparece-internet-34-anos-despues-estaba-escondido-disco-ibm",
+      "fecha": "2026-12-31",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Microsoft"
+    },
+    {
+      "titulo": "SpaceX entrenó a Grok con respuestas de Claude hasta que le pillaron. Elon Musk responde: \"No nos cortaron ellos, los corté yo\"",
+      "linea": "El equipo de ingeniería de SpaceX usó de tapadillo los modelos de Anthropic para entrenar a Grok, según The New York Times . Esta práctica de usar a Claude como profesor se prolongó durante más de un año y en ese…",
+      "url": "https://www.xataka.com/robotica-e-ia/spacex-entreno-a-grok-respuestas-claude-que-le-pillaron-elon-musk-responde-no-nos-cortaron-ellos-corte-yo",
+      "fecha": "2026-12-31",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "xAI"
+    },
+    {
+      "titulo": "Alibaba lanza Qwen-Image-3.5 y asegura que puede editar una imagen más de 100 veces sin estropearla",
+      "linea": "Alibaba presentó este miércoles Qwen-Image-3.5 , un modelo de generación y edición de imágenes del que afirma que mantiene intacto el resto de la foto tras más de 100 ediciones encadenadas. La compañía no ha publicado…",
+      "url": "https://wwwhatsnew.com/2026/12/31/alibaba-qwen-image-3-5-promete-100-ediciones-sin-degradar/",
+      "fecha": "2026-12-31",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Multimedia",
+        "Alibaba",
+        "china",
+        "edición de imágenes",
+        "imágenes",
+        "inteligencia artificial",
+        "Qwen"
+      ],
+      "empresa": "Alibaba"
+    },
+    {
+      "titulo": "España presenta su candidatura a una gigafactoría europea de IA con Móra la Nova como sede y Madrid pendiente de los socios",
+      "linea": "El consorcio público-privado que impulsa la candidatura española a una de las gigafactorías de inteligencia artificial de la Unión Europea registró su propuesta el martes 29 de diciembre, un día antes de que venciera…",
+      "url": "https://wwwhatsnew.com/2026/12/31/espana-candidatura-gigafactoria-ia-mora-la-nova-eurohpc-lote-2/",
+      "fecha": "2026-12-31",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Leyes y política",
+        "centros de datos",
+        "España",
+        "inteligencia artificial",
+        "supercomputación",
+        "telefónica",
+        "Unión Europea"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "The New York Times: ingenieros de SpaceX usaron Claude más de un año para mejorar Grok, y Musk le resta importancia",
+      "linea": "Ingenieros de SpaceX utilizaron durante más de un año los modelos Claude , de Anthropic , para mejorar su propio chatbot, Grok , según una investigación de The New York Times publicada este 30 de diciembre que resume…",
+      "url": "https://wwwhatsnew.com/2026/12/31/spacex-claude-entrenar-grok-destilacion-new-york-times-musk/",
+      "fecha": "2026-12-31",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Claude",
+        "Inteligencia Artificial",
+        "Anthropic",
+        "claude",
+        "Elon Musk",
+        "Grok",
+        "inteligencia artificial",
+        "SpaceX"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "Anthropic frena una tentativa de ciberataque apenas días después del robo de código que sufrió la IA de Google",
+      "linea": "La empresa de inteligencia artificial (IA) Anthropic ha frenado un intento de ciberataque esta semana. Así lo ha confirmado el director ejecutivo de la compañía, Dario Amodei , esta madrugada en un mensaje en la red…",
+      "url": "https://elpais.com/tecnologia/2026-12-31/anthropic-frena-una-tentativa-de-ciberataque-apenas-dias-despues-del-robo-de-codigo-que-sufrio-la-ia-de-google.html",
+      "fecha": "2026-12-31",
+      "fuente": "El País Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Ataques informáticos",
+        "Internet",
+        "Inteligencia artificial",
+        "Delitos",
+        "Anthropic",
+        "Google",
+        "Empresas",
+        "Dario Amodei"
+      ],
+      "empresa": "Anthropic"
+    },
+    {
+      "titulo": "EE.UU. pide acelerar el remplazo de sistemas de cifrado ante los avances de la IA",
+      "linea": "La Agencia de Seguridad Nacional de Estados Unidos (NSA) instó este miércoles a organizaciones públicas y privadas a acelerar “con urgencia” y “priorización”, la sustitución de varios algoritmos criptográficos que…",
+      "url": "https://www.lavanguardia.com/vida/20261231/11720044/inteligencia-artificial-sistemas-riesgo-cifrado-poscuantico.html",
+      "fecha": "2026-12-31",
+      "fuente": "La Vanguardia Tecnología",
+      "categorias": [
+        "Sociedad"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
       "linea": "Alexandr Wang, director de IA de Meta, dijo el pasado verano ante un grupo de fundadores de startups que la inteligencia artificial acabará siendo mejor que las personas creando empresas, en un tono pasado de rosca…",
@@ -113,6 +224,63 @@
         "Tecnología"
       ],
       "empresa": "Meta"
+    },
+    {
+      "titulo": "España ya compite por una de las grandes gigafactorías de IA de Europa. A un día antes del cierre tiene sede confirmada: Tarragona",
+      "linea": "España ya compite de manera oficial por una de las grandes gigafactorías de inteligencia artificial de la Unión Europea. El consorcio que impulsa el proyecto entregó su propuesta el martes 29 de diciembre, justo a un…",
+      "url": "https://www.xataka.com/empresas-y-economia/espana-compite-grandes-gigafactorias-ia-europa-a-dia-antes-cierre-tiene-sede-confirmada-tarragona",
+      "fecha": "2026-12-30",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Un modelo de IA detectó en muestras de heces el 90 % de los cánceres colorrectales en un estudio de 2025",
+      "linea": "Un equipo de la Universidad de Ginebra (UNIGE) desarrolló un modelo que busca señales de cáncer colorrectal en las bacterias de una muestra de heces. Con aprendizaje automático, detectó el 90 % de los casos, según sus…",
+      "url": "https://wwwhatsnew.com/2026/12/31/modelo-ia-heces-cancer-colorrectal-estudio-2025-universidad-ginebra/",
+      "fecha": "2026-12-30",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Tecnología en Salud",
+        "biotecnología",
+        "ciencia",
+        "inteligencia artificial",
+        "Investigación",
+        "medicina",
+        "salud"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Corea del Sur fija en una guía voluntaria cuándo un robot humanoide puede trabajar junto a personas sin valla",
+      "linea": "Corea del Sur ha publicado una guía de seguridad para los robots humanoides en el trabajo. El texto, presentado el 29 de diciembre por los ministerios de Trabajo y de Industria, admite que estas máquinas compartan…",
+      "url": "https://wwwhatsnew.com/2026/12/30/corea-del-sur-guia-voluntaria-robots-humanoides-trabajar-sin-valla/",
+      "fecha": "2026-12-30",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Leyes y política",
+        "Robots",
+        "Corea del Sur",
+        "Hyundai",
+        "regulación",
+        "robots",
+        "robots humanoides",
+        "trabajo"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Así puedes desactivar Gemini en las cuentas de tus hijos: Google permite bloquear el acceso a su IA",
+      "linea": "Google ha integrado en su plataforma de control parental, Family Link, la opción de habilitar o bloquear el acceso de los menores a Gemini, su inteligencia artificial, para que puedan hacer un uso responsable de las…",
+      "url": "https://www.abc.es/tecnologia/informatica/puedes-desactivar-gemini-cuentas-tus-hijos-google-20261230192147-nt.html",
+      "fecha": "2026-12-30",
+      "fuente": "ABC Tecnología",
+      "categorias": [
+        "Tecnología",
+        "Informática"
+      ],
+      "empresa": "Google"
     },
     {
       "titulo": "Facebook pasó de ser la red social más querida a una de las empresas más odiadas. Anthropic está siguiendo sus pasos",
