@@ -2,9 +2,69 @@
   "week": "2026-53",
   "from": "2026-12-28",
   "to": "2027-01-03",
-  "updatedAt": "2026-12-31T14:38:13.944Z",
+  "updatedAt": "2027-01-01T15:01:18.498Z",
   "fuentes": 9,
   "noticias": [
+    {
+      "titulo": "Los niños que lloraron la muerte de su Tamagotchi ya tienen sueldo. Y la industria del juguete lo está aprovechando",
+      "linea": "Parece que la IA puede ser nuestro psicólogo , darnos la receta perfecta para Nochebuena o generar casi cualquier tipo de imagen que le pidamos. Puede facilitarnos muchas tareas, pero parece que hay algo que todavía no…",
+      "url": "https://www.xataka.com/magnet/ninos-que-lloraron-muerte-su-tamagotchi-tienen-sueldo-industria-juguete-esta-aprovechando",
+      "fecha": "2027-01-01",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "China ya tiene sobre la mesa su gran ley de IA: 81 artículos para controlar una tecnología estratégica",
+      "linea": "La inteligencia artificial es la gran tecnología de los últimos años sin lugar a dudas y, según a quién le preguntes, también el mayor peligro . Dicho esto, grandes personajes de la tecnología como Bill Gates ya han…",
+      "url": "https://www.xataka.com/robotica-e-ia/china-tiene-mesa-su-gran-ley-ia-81-articulos-para-controlar-tecnologia-estrategica",
+      "fecha": "2027-01-01",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Un escritor australiano premiado niega haber generado sus textos con IA, después de que varias revistas literarias los retiren o los cuestionen",
+      "linea": "Un escritor australiano hasta ahora desconocido ganó en 2026 varios premios literarios con relatos y poemas. Desde finales de noviembre, varias de las revistas que lo publicaron han retirado sus textos o han difundido…",
+      "url": "https://wwwhatsnew.com/2027/01/01/escritor-australiano-premiado-niega-uso-ia-revistas-literarias-detectores/",
+      "fecha": "2027-01-01",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Australia",
+        "escritura",
+        "inteligencia artificial",
+        "Literatura"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "Un robot humanoide aprende solo a encestar una bola en un vaso en menos de 24 horas, según la startup Vesoma",
+      "linea": "Según la startup Vesoma , un robot humanoide de su laboratorio ha aprendido a balancear una bola atada a una cuerda y a encestarla en un vaso sin que nadie le enseñara cómo hacerlo. Le bastaron menos de 24 horas de…",
+      "url": "https://wwwhatsnew.com/2027/01/01/vesoma-robot-humanoide-aprende-solo-encestar-bola-vaso-24-horas/",
+      "fecha": "2027-01-01",
+      "fuente": "WWWhat's new",
+      "categorias": [
+        "Inteligencia Artificial",
+        "Robots",
+        "aprendizaje por refuerzo",
+        "inteligencia artificial",
+        "robots",
+        "robots humanoides"
+      ],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "La IA empuja a las empresas a recuperar antiguos métodos de búsqueda de talento",
+      "linea": "LinkedIn Talent Connect, el encuentro anual para responsables de contratación organizado por la red social profesional, pretende ser un evento motivador En la última edición, celebrada en septiembre en Nueva York, una…",
+      "url": "https://www.lavanguardia.com/tecnologia/20270101/11719365/inteligencia-artificial-ia-reclutamiento-empresas-curriculums.html",
+      "fecha": "2027-01-01",
+      "fuente": "La Vanguardia Tecnología",
+      "categorias": [
+        "Tecnología"
+      ],
+      "empresa": "Other"
+    },
     {
       "titulo": "Mustafa Suleyman, CEO de Microsoft IA, tiene 15 predicciones para 2027: \"Estamos viviendo la llegada de una inteligencia alienígena\"",
       "linea": "Así como Dario Amodei ya ha expresado que su mayor deseo y objetivo para la inteligencia artificial en 2027 es la seguridad, Mustafa Suleyman, el máximo responsable de Microsoft AI, ha publicado sus predicciones sobre…",
@@ -115,6 +175,24 @@
         "Sociedad"
       ],
       "empresa": "Other"
+    },
+    {
+      "titulo": "La IA está cambiando el mapa energético de España: el norte tiene lo que Madrid necesita para alimentar sus centros de datos",
+      "linea": "España tiene terreno, recursos renovables, conexiones y el apetito de las grandes tecnológicas. Sin embargo, también tiene una paradoja: mientras Madrid y Aragón concentran buena parte del interés inversor, son las…",
+      "url": "https://www.xataka.com/energia/ia-esta-cambiando-mapa-energetico-espana-norte-tiene-que-madrid-necesita-para-alimentar-sus-centros-datos",
+      "fecha": "2026-12-31",
+      "fuente": "Xataka",
+      "categorias": [],
+      "empresa": "Other"
+    },
+    {
+      "titulo": "OpenAI dice haber demostrado la conjetura de Beal, otro problema matemático de un millón de dólares",
+      "linea": "Un banquero norteamericano y apasionado por las matemáticas lleva desde hace más de tres décadas esperando que alguien logre demostrar el denominado problema de Beal . Y quien pueda conseguirlo puede ganarse un premio…",
+      "url": "https://www.genbeta.com/ciencia-1/openai-dice-haber-demostrado-conjetura-beal-otro-problema-matematico-millon-dolares",
+      "fecha": "2026-12-31",
+      "fuente": "Genbeta",
+      "categorias": [],
+      "empresa": "OpenAI"
     },
     {
       "titulo": "Alexandr Wang, jefe de IA de Meta: \"La IA va a ser, sin duda, mejor que los humanos creando empresas\"",
